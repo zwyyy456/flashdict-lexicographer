@@ -1,0 +1,821 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlashDict Learner Entry v3.1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 3
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "headword": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "lexemes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lexeme"
+      },
+      "minItems": 1
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/expression"
+      },
+      "minItems": 0
+    },
+    "retiredIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[sx][1-9][0-9]*$"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "headword",
+    "lexemes",
+    "expressions"
+  ],
+  "$defs": {
+    "pronunciations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uk": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "ipa": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "form": {
+                "enum": [
+                  "default",
+                  "strong",
+                  "weak"
+                ]
+              }
+            },
+            "required": [
+              "ipa",
+              "form"
+            ]
+          },
+          "minItems": 1
+        },
+        "us": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "ipa": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "form": {
+                "enum": [
+                  "default",
+                  "strong",
+                  "weak"
+                ]
+              }
+            },
+            "required": [
+              "ipa",
+              "form"
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "uk",
+        "us"
+      ]
+    },
+    "tier": {
+      "enum": [
+        "core",
+        "extended",
+        "rare"
+      ]
+    },
+    "label": {
+      "enum": [
+        "figurative",
+        "us",
+        "written",
+        "domain:law",
+        "domain:sports",
+        "spoken",
+        "formal",
+        "euphemistic",
+        "domain:nautical",
+        "domain:golf",
+        "uk",
+        "extended",
+        "uncommon",
+        "informal",
+        "declining",
+        "domain:procedure",
+        "dated",
+        "proverb",
+        "solemn",
+        "domain:computing",
+        "domain:business",
+        "domain:politics",
+        "domain:music",
+        "domain:academic",
+        "domain:printing",
+        "domain:engineering",
+        "domain:finance",
+        "domain:linguistics",
+        "domain:medicine",
+        "domain:publishing",
+        "domain:cricket",
+        "domain:baseball",
+        "literary",
+        "slang"
+      ],
+      "x-zh": {
+        "figurative": "比喻",
+        "us": "美式",
+        "written": "书面",
+        "domain:law": "法律",
+        "domain:sports": "体育",
+        "spoken": "口语",
+        "formal": "正式",
+        "euphemistic": "委婉",
+        "domain:nautical": "航海",
+        "domain:golf": "高尔夫",
+        "uk": "英式",
+        "extended": "引申",
+        "uncommon": "较少用",
+        "informal": "非正式",
+        "declining": "渐少用",
+        "domain:procedure": "议事",
+        "dated": "旧式",
+        "proverb": "谚语",
+        "solemn": "庄重",
+        "domain:computing": "计算机",
+        "domain:business": "商业",
+        "domain:politics": "政治",
+        "domain:music": "音乐",
+        "domain:academic": "学术",
+        "domain:printing": "印刷",
+        "domain:engineering": "工程",
+        "domain:finance": "金融",
+        "domain:linguistics": "语言学",
+        "domain:medicine": "医学",
+        "domain:publishing": "出版",
+        "domain:cricket": "板球",
+        "domain:baseball": "棒球",
+        "literary": "文学",
+        "slang": "俚语"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "enum": [
+              "usage",
+              "common_mistake",
+              "comparison"
+            ]
+          },
+          "zh": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "type",
+          "zh"
+        ]
+      },
+      "minItems": 1
+    },
+    "construction": {
+      "enum": [
+        "phrasal_verb",
+        "prepositional_verb",
+        "idiom",
+        "collocation"
+      ]
+    },
+    "source": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dataset": {
+              "const": "tatoeba-cc0"
+            },
+            "sentenceId": {
+              "type": "string",
+              "pattern": "^[1-9][0-9]*$"
+            }
+          },
+          "required": [
+            "dataset",
+            "sentenceId"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dataset": {
+              "const": "oanc"
+            },
+            "documentId": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "locator": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dataset",
+            "documentId",
+            "locator"
+          ]
+        }
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "form": {
+          "enum": [
+            "default",
+            "base",
+            "singular",
+            "thirdPersonSingular",
+            "past",
+            "pastParticiple",
+            "presentParticiple",
+            "plural",
+            "comparative",
+            "superlative"
+          ]
+        },
+        "spans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "text"
+            ]
+          },
+          "minItems": 1,
+          "description": "Ordered disjoint [start,end) offsets in Unicode code points of en. text must equal en[start:end]."
+        }
+      },
+      "required": [
+        "form",
+        "spans"
+      ]
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^s[1-9][0-9]*\\.e[1-9][0-9]*$"
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "zh": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        },
+        "origin": {
+          "enum": [
+            "corpus",
+            "generated"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "required": [
+        "id",
+        "en",
+        "zh",
+        "target",
+        "origin"
+      ],
+      "if": {
+        "properties": {
+          "origin": {
+            "const": "corpus"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "source"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "source"
+          ]
+        }
+      }
+    },
+    "grammar": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "transitivity": {
+          "enum": [
+            "intransitive",
+            "transitive",
+            "both"
+          ]
+        },
+        "passive": {
+          "enum": [
+            "not_applicable",
+            "prepositional_only",
+            "allowed"
+          ]
+        },
+        "preposition": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "complement": {
+          "enum": [
+            "state",
+            "adjective"
+          ]
+        },
+        "countability": {
+          "enum": [
+            "countable",
+            "uncountable",
+            "both"
+          ]
+        },
+        "numberRestriction": {
+          "enum": [
+            "usually_singular",
+            "usually_plural",
+            "plural_only",
+            "singular_only"
+          ]
+        },
+        "construction": {
+          "$ref": "#/$defs/construction"
+        },
+        "position": {
+          "enum": [
+            "attributive_only",
+            "predicative_only",
+            "usually_attributive",
+            "usually_predicative"
+          ]
+        },
+        "gradable": {
+          "type": "boolean"
+        }
+      }
+    },
+    "sense": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^s[1-9][0-9]*$"
+        },
+        "tier": {
+          "$ref": "#/$defs/tier"
+        },
+        "definition": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "zh": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(?![（(\\s])[^;；,\\r\\n]*[^;；,。！？\\s]$"
+            }
+          },
+          "required": [
+            "en",
+            "zh"
+          ]
+        },
+        "grammar": {
+          "$ref": "#/$defs/grammar"
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/label"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "pattern": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "zh": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "pattern",
+              "zh"
+            ]
+          },
+          "minItems": 1
+        },
+        "collocations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "zh": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "en",
+              "zh"
+            ]
+          },
+          "minItems": 1
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/example"
+          },
+          "minItems": 1
+        },
+        "synonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "antonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "usageNotes": {
+          "$ref": "#/$defs/notes"
+        },
+        "relatedSenses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^s[1-9][0-9]*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "tier",
+        "definition",
+        "grammar",
+        "examples"
+      ],
+      "if": {
+        "properties": {
+          "tier": {
+            "const": "core"
+          }
+        }
+      },
+      "then": {
+        "anyOf": [
+          {
+            "required": [
+              "patterns"
+            ]
+          },
+          {
+            "required": [
+              "collocations"
+            ]
+          },
+          {
+            "properties": {
+              "grammar": {
+                "required": [
+                  "construction"
+                ],
+                "properties": {
+                  "construction": {
+                    "enum": [
+                      "idiom",
+                      "collocation"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "inflection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "pronunciations": {
+          "$ref": "#/$defs/pronunciations"
+        },
+        "region": {
+          "enum": [
+            "mainly_uk",
+            "mainly_us"
+          ],
+          "description": "Usage tendency of this spelling, independent of the IPA accent."
+        }
+      },
+      "required": [
+        "text",
+        "pronunciations"
+      ]
+    },
+    "lexeme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^l[1-9][0-9]*$"
+        },
+        "pos": {
+          "enum": [
+            "verb",
+            "noun",
+            "adjective",
+            "adverb",
+            "preposition",
+            "conjunction",
+            "modal",
+            "determiner",
+            "pronoun",
+            "interjection",
+            "numeral",
+            "particle",
+            "auxiliary"
+          ]
+        },
+        "guide": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "pronunciations": {
+          "$ref": "#/$defs/pronunciations"
+        },
+        "inflections": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "thirdPersonSingular": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "past": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "pastParticiple": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "presentParticiple": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "plural": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "comparative": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            },
+            "superlative": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/inflection"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        "usageNotes": {
+          "$ref": "#/$defs/notes"
+        },
+        "senses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sense"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "pos",
+        "guide",
+        "pronunciations",
+        "inflections",
+        "senses"
+      ]
+    },
+    "expression": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^x[1-9][0-9]*$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "type": {
+          "$ref": "#/$defs/construction"
+        },
+        "baseLexeme": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^l[1-9][0-9]*$"
+        },
+        "tier": {
+          "$ref": "#/$defs/tier"
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "senses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sense"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "type",
+        "baseLexeme",
+        "tier",
+        "senses"
+      ]
+    }
+  }
+}
