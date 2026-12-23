@@ -1,0 +1,37 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 while
+@l1 conjunction | 连接同时发生与对比的情况
+  s1 [core] (-) 在……期间，当……的时候 | during the time that something happens
+    句型 while doing something=在做某事时
+    s1.e1(default): She listened to music [[while]] she cooked dinner. // 她做晚饭时听音乐。
+  s2 [core] (-) 而，然而 | used to contrast two facts or situations
+    搭配 while others=而其他人
+    s2.e1(default): My brother likes the city, [[while]] I prefer the countryside. // 我哥哥喜欢城市，而我更喜欢乡村。
+  s3 [core] (-) 虽然，尽管 | despite the fact that
+    句型 while something is true=虽然某事属实
+    s3.e1(default): [[While]] the apartment is small, it has plenty of natural light. // 这套公寓虽然小，采光却很充足。
+@l2 noun | 表示一段时间及常见时间表达 plural:whiles
+  s4 [core] (numberRestriction=usually_singular) 一段时间，一会儿 | a period of time, especially a short one
+    句型 for a while=一段时间 ~ a long while=很长一段时间
+    s4.e1(singular): We waited for a [[while]] before the bus arrived. // 我们等了一会儿，公交车才到。
+@l3 verb | 常与away连用表示消磨时间 thirdPersonSingular:whiles past:whiled pastParticiple:whiled presentParticiple:whiling
+  s8 [core] (transitivity=transitive,passive=allowed) 消磨，打发时间 | to spend time in a pleasant or relaxed way
+    句型 while away the time=消磨时间 ~ while away the hours=消磨时光
+    s8.e1(past): We [[whiled]] away the afternoon playing cards by the fire. // 我们在炉火旁打牌，消磨了整个下午。
+@x1 (l2 idiom core) once in a while
+  s5 [core] (-) 偶尔，有时 | sometimes but not often
+    搭配 every once in a while=偶尔
+    s5.e1(singular): I visit my old neighborhood [[once in a while]]. // 我偶尔会去看看以前住过的街区。
+@x2 (l2 idiom core) after a while
+  s6 [core] (-) 过了一会儿，不久之后 | after a short period of time
+    搭配 after a little while=过了一小会儿
+    s6.e1(singular): The rain stopped [[after a while]], and we went outside. // 过了一会儿雨停了，我们就出去了。
+@x3 (l2 idiom extended) in a while
+  s7 [extended] (-) 过一会儿，过一段时间后 | after a short period of time; soon
+    s7.e1(singular): I'm a little busy right now, but I'll call you back [[in a while]]. // 我现在有点忙，过一会儿再给你回电话。
+    note[usage]: 用于否定句时表示‘有一段时间’，如 I haven't seen him in a while.

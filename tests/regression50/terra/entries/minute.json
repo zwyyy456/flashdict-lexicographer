@@ -1,0 +1,836 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "ˈmɪnɪt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "ˈmɪnət"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "minutes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnɪts"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnəts"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "时间分秒与会议记录",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "分钟",
+            "en": "a unit of time equal to 60 seconds or one sixtieth of an hour"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The train leaves in ten minutes.",
+              "zh": "火车十分钟后开出。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 31,
+                    "text": "minutes"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "in a minute / in minutes",
+              "zh": "一分钟后／几分钟后"
+            },
+            {
+              "pattern": "minutes past the hour",
+              "zh": "几点过几分"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "five minutes",
+              "zh": "五分钟"
+            },
+            {
+              "en": "a ten-minute walk",
+              "zh": "十分钟的步行路程"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "片刻，一会儿",
+            "en": "a short period of time"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Can you wait a minute while I find my keys?",
+              "zh": "我找一下钥匙，你能等一会儿吗？",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 21,
+                    "text": "minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "wait a minute",
+              "zh": "等一会儿"
+            },
+            {
+              "pattern": "for a minute",
+              "zh": "一会儿"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "时刻，瞬间",
+            "en": "a particular point in time"
+          },
+          "grammar": {
+            "countability": "countable",
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "I knew something was wrong the minute I saw her face.",
+              "zh": "我一看到她的脸色，就知道出事了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 37,
+                    "text": "minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "the minute something happens",
+              "zh": "某事一发生就"
+            },
+            {
+              "pattern": "at the last minute",
+              "zh": "在最后一刻"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "会议记录",
+            "en": "the official written record of what was discussed and decided at a meeting"
+          },
+          "grammar": {
+            "numberRestriction": "usually_plural"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The secretary sent the minutes to everyone after the meeting.",
+              "zh": "会后，秘书把会议记录发给了所有人。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 30,
+                    "text": "minutes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take the minutes",
+              "zh": "做会议记录"
+            },
+            {
+              "en": "approve the minutes",
+              "zh": "批准会议记录"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "分，角分",
+            "en": "a unit for measuring angles equal to one sixtieth of a degree"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The angle measures 30 degrees and 15 minutes.",
+              "zh": "这个角是30度15分。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 37,
+                    "end": 44,
+                    "text": "minutes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "minutes of arc",
+              "zh": "角分"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "minute 表示时间时通常读作 /ˈmɪnɪt/"
+        },
+        {
+          "type": "usage",
+          "zh": "minutes 表示会议记录时通常用复数"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "maɪˈnjuːt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "maɪˈnuːt"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "极其微小与细致入微",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "极小的，微小的",
+            "en": "extremely small"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The crack was so minute that I needed a magnifying glass to see it.",
+              "zh": "裂缝极其细小，我得用放大镜才能看见。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 23,
+                    "text": "minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a minute amount",
+              "zh": "极少量"
+            },
+            {
+              "en": "a minute difference",
+              "zh": "极小的差异"
+            }
+          ],
+          "synonyms": [
+            "tiny"
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "极细致的，周密的",
+            "en": "involving or showing very careful attention to small details"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The inspector made a minute examination of the damaged engine.",
+              "zh": "检查员对受损的发动机进行了极为细致的检查。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 27,
+                    "text": "minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a minute examination",
+              "zh": "细致入微的检查"
+            },
+            {
+              "en": "minute detail",
+              "zh": "细节"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "形容词通常读作 /maɪˈnjuːt/，美式英语也读作 /maɪˈnuːt/"
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "ˈmɪnɪt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "ˈmɪnət"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "minutes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnɪts"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnəts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "minuted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnətɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "minuted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnətɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "minuting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈmɪnətɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "把会议事项正式记入记录",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "core",
+          "definition": {
+            "zh": "将……记入会议记录",
+            "en": "to record something in the official written record of a meeting"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The secretary minuted the committee's decision to postpone the vote.",
+              "zh": "秘书将委员会推迟投票的决定记入了会议记录。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "text": "minuted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "minute a decision",
+              "zh": "将决定记入会议记录"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "in a minute",
+      "senses": [
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "马上，立刻",
+            "en": "very soon"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "I'll be with you in a minute.",
+              "zh": "我马上就来陪你。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 28,
+                    "text": "in a minute"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "at the minute",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "目前，眼下",
+            "en": "at the present time"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I'm busy at the minute, but I can call you later.",
+              "zh": "我现在正忙，不过晚点可以给你打电话。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 22,
+                    "text": "at the minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "uk",
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "just a minute",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "稍等一下",
+            "en": "used to ask somebody to wait or pause"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "Just a minute, I need to turn off the stove.",
+              "zh": "稍等一下，我得关掉炉子。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "text": "Just a minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "wait a minute",
+      "senses": [
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "等一下，且慢",
+            "en": "used to interrupt because you have noticed or questioned something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "Wait a minute, this bill includes a meal we didn't order.",
+              "zh": "等一下，这张账单上有一道我们没点的菜。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "text": "Wait a minute"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "any minute",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "随时，很快",
+            "en": "very soon or at any moment"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The guests should arrive any minute now.",
+              "zh": "客人们应该随时都会到了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 39,
+                    "text": "any minute now"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "variants": [
+        "any minute now"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "one minute ... the next",
+      "senses": [
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然或经常改变",
+            "en": "used to describe a situation that changes repeatedly or suddenly"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "One minute she was laughing, the next she was crying.",
+              "zh": "她刚才还在笑，转眼就哭了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "text": "One minute"
+                  },
+                  {
+                    "start": 29,
+                    "end": 37,
+                    "text": "the next"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "until the last minute",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "直到最后一刻",
+            "en": "until the latest possible time"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "He left his homework until the last minute.",
+              "zh": "他把作业拖到最后一刻才做。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 42,
+                    "text": "until the last minute"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "at the last minute",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "在最后时刻",
+            "en": "at the latest possible time or just before something happens"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "Our speaker cancelled at the last minute.",
+              "zh": "我们的演讲嘉宾在最后一刻取消了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 40,
+                    "text": "at the last minute"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "minute",
+  "headword": "minute",
+  "variants": [],
+  "schemaVersion": 3
+}

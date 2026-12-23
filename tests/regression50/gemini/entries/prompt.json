@@ -1,0 +1,751 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɒmpt",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɑːmpt",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "prompts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɒmpts",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɑːmpts",
+                  "form": "default"
+                },
+                {
+                  "ipa": "prɑːmps",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "prompted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmptɪd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmptɪd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "prompted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmptɪd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmptɪd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "prompting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmptɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmptɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "促使行动与提供提示",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "促使，推动",
+            "en": "to make somebody decide to do something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The report prompted the council to review its safety rules.",
+              "zh": "这份报告促使市议会重新审查安全规定。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 19,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "prompt somebody to do something",
+              "zh": "促使某人做某事"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "引起，导致",
+            "en": "to cause a reaction or event"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The announcement prompted an immediate protest.",
+              "zh": "这项公告立即引发了抗议。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 25,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "prompt a reaction",
+              "zh": "引起反应"
+            },
+            {
+              "en": "prompt a response",
+              "zh": "引发回应"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "extended",
+          "definition": {
+            "zh": "提示，提醒",
+            "en": "to help somebody remember what to say or do by giving them a clue"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The teacher prompted the child with the first letter of the word.",
+              "zh": "老师用这个词的首字母提示了那个孩子。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "prompt somebody with something",
+              "zh": "用某事物提示某人"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "给演员提词",
+            "en": "to tell a performer the words they have forgotten"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The actor paused until someone prompted him from offstage.",
+              "zh": "那位演员停了下来，直到有人在侧台给他提词。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 39,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "提示用户操作",
+            "en": "to ask a user to provide information or take an action"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The app prompted me to enter my email address.",
+              "zh": "应用程序提示我输入电子邮件地址。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "prompt somebody to do something",
+              "zh": "提示某人做某事"
+            },
+            {
+              "pattern": "prompt somebody for something",
+              "zh": "提示某人输入或提供某物"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "向人工智能输入提示",
+            "en": "to give an artificial intelligence system an instruction or input to produce a response"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "She prompted the AI to summarize the article in plain English.",
+              "zh": "她指示人工智能用通俗英语概括这篇文章。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "prompted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "prompt something to do something",
+              "zh": "指示某系统做某事"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɒmpt",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɑːmpt",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "prompts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɒmpts",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɑːmpts",
+                  "form": "default"
+                },
+                {
+                  "ipa": "prɑːmps",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "操作提示、提醒线索与创作提示",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "提示，提示语",
+            "en": "a message or instruction that tells somebody what to do"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "Follow the prompts on the screen to finish setting up your account.",
+              "zh": "按照屏幕上的提示完成账户设置。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "text": "prompts"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow the prompts",
+              "zh": "按照提示操作"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "创作提示，写作题目",
+            "en": "a topic, question or idea that gives somebody a starting point for writing or discussion"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The writing prompt asked students to describe a memorable journey.",
+              "zh": "这道写作题要求学生描述一次难忘的旅行。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a writing prompt",
+              "zh": "写作提示"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "人工智能提示词，提示指令",
+            "en": "text or other input given to an artificial intelligence system to guide its response"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "His prompt asked the AI to create a picture of a city under the sea.",
+              "zh": "他的提示词要求人工智能生成一幅海底城市的图片。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "enter a prompt",
+              "zh": "输入提示词"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "命令提示符",
+            "en": "a symbol or message showing that a computer is ready to receive a command"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "Type the command at the prompt and press Enter.",
+              "zh": "在提示符后输入命令并按回车键。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 30,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a command prompt",
+              "zh": "命令提示符"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "提词",
+            "en": "words supplied to a performer who has forgotten what to say"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "After a quiet prompt from backstage, the actor continued his speech.",
+              "zh": "后台有人轻声提词后，演员继续说台词。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "提示线索，提醒",
+            "en": "something that helps somebody remember something or encourages them to say or do something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The teacher used visual prompts to help the children remember the steps.",
+              "zh": "老师使用视觉提示来帮助孩子们记住步骤。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 31,
+                    "text": "prompts"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "visual prompts",
+              "zh": "视觉提示"
+            },
+            {
+              "en": "a gentle prompt",
+              "zh": "温和的提醒"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɒmpt",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɑːmpt",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "迅速行动与按时完成",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "迅速的，即时的",
+            "en": "done without delay"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The injured cyclist received prompt medical attention.",
+              "zh": "受伤的骑车人及时得到了医疗救治。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 35,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "prompt action",
+              "zh": "迅速采取的行动"
+            },
+            {
+              "en": "a prompt reply",
+              "zh": "迅速的答复"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "行动迅速的，及时的",
+            "en": "quick to act or deal with something"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The staff were prompt in responding to our request.",
+              "zh": "工作人员迅速回应了我们的请求。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 21,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "prompt in doing something",
+              "zh": "迅速做某事"
+            },
+            {
+              "pattern": "prompt to do something",
+              "zh": "迅速做某事"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "pos": "adverb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "prɒmpt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "prɑːmpt"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示在约定时间准时",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "准时地，整",
+            "en": "exactly at the stated time"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The meeting starts at nine o'clock prompt.",
+              "zh": "会议九点整开始。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 41,
+                    "text": "prompt"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "nine o'clock prompt",
+              "zh": "九点整"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [],
+  "id": "prompt",
+  "headword": "prompt",
+  "variants": [],
+  "schemaVersion": 3
+}

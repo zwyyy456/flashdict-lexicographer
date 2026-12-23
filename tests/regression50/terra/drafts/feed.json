@@ -1,0 +1,717 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "guide": "喂养进食与持续供给",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "喂养，给……食物",
+            "en": "to give food to a person or animal"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "thirdPersonSingular",
+              "en": "She [[feeds]] the chickens every morning.",
+              "zh": "她每天早晨喂鸡。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed somebody something",
+              "zh": "给某人吃某物"
+            },
+            {
+              "pattern": "feed something to somebody",
+              "zh": "把某物喂给某人"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed a baby",
+              "zh": "给婴儿喂食"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "为……提供食物，养活",
+            "en": "to provide enough food for a person or group"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "The family grows enough vegetables to [[feed]] six people.",
+              "zh": "这家人种的蔬菜足够六个人吃。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed a family",
+              "zh": "养活一家人"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "进食，觅食",
+            "en": "to eat food, especially when referring to an animal"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "The birds [[feed]] on insects near the lake.",
+              "zh": "这些鸟在湖边以昆虫为食。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed on something",
+              "zh": "以某物为食"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "供……食用，成为……的食物",
+            "en": "to be eaten by a person or animal"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "The seeds [[feed]] many small birds during winter.",
+              "zh": "这些种子在冬天为许多小鸟提供食物。"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "持续输送，供给",
+            "en": "to supply something continuously to a machine, system or process"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "thirdPersonSingular",
+              "en": "A pipe [[feeds]] water into the tank.",
+              "zh": "一根管道不断向水箱供水。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed something into something",
+              "zh": "将某物持续输送到某处"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed data into a computer",
+              "zh": "向计算机输入数据"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "流入，注入",
+            "en": "to flow or pass into a larger place or system"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "Several small streams [[feed]] into the river.",
+              "zh": "几条小溪汇入这条河。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed into something",
+              "zh": "汇入某处"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "促进，助长",
+            "en": "to make a feeling, situation or process stronger"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The rumor [[fed]] public anxiety about the shortage.",
+              "zh": "这则谣言加剧了公众对短缺的担忧。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed anxiety",
+              "zh": "加剧焦虑"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "满足，助长",
+            "en": "to satisfy or encourage a desire or need"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The praise [[fed]] his desire for attention.",
+              "zh": "赞扬助长了他对关注的渴望。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed somebody's ego",
+              "zh": "满足某人的自我膨胀"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "给……施肥",
+            "en": "to give nutrients to a plant or the soil"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "[[Feed]] the roses regularly during the growing season.",
+              "zh": "在生长季节要定期给玫瑰施肥。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "feed plants",
+              "zh": "给植物施肥"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "向……提供信息",
+            "en": "to supply information to a person or organization"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "An informant [[fed]] the reporter details of the meeting.",
+              "zh": "一名消息人士向记者提供了会议的细节。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed somebody something",
+              "zh": "向某人提供某事物"
+            },
+            {
+              "pattern": "feed something to somebody",
+              "zh": "向某人提供某事物"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "帮助……提示台词",
+            "en": "to give an actor the words or cues needed for a performance"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The prompter [[fed]] the actor his next line.",
+              "zh": "提词员给演员提示了下一句台词。"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "向……传球",
+            "en": "to pass a ball to a teammate in a position to play it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The midfielder [[fed]] the striker near the goal.",
+              "zh": "中场球员把球传给了球门附近的前锋。"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "给……加燃料",
+            "en": "to put fuel on a fire or into a device to keep it burning"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "He [[fed]] the fire with dry wood.",
+              "zh": "他往火里添了些干木柴。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed something with something",
+              "zh": "给某物添加某物"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "feed 后可接人或动物作宾语，也可用 feed something to somebody 表示喂食的内容"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "guide": "饲料餐食与信息流",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "饲料",
+            "en": "food for farm animals or other domestic animals"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The farmer stored the [[feed]] in a dry shed.",
+              "zh": "农场主把饲料存放在干燥的棚屋里。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "animal feed",
+              "zh": "动物饲料"
+            },
+            {
+              "en": "chicken feed",
+              "zh": "鸡饲料"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "一餐的喂食量，一次喂食",
+            "en": "an amount of food given to a baby or animal at one time, or the occasion when it is given"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The baby usually sleeps after her evening [[feed]].",
+              "zh": "宝宝通常在晚上吃过奶后睡觉。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a night feed",
+              "zh": "夜间喂奶"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "一顿饭",
+            "en": "a meal, especially a large or satisfying one"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "We had a good [[feed]] after the long walk.",
+              "zh": "走了很长的路后，我们饱餐了一顿。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a good feed",
+              "zh": "一顿丰盛的饭"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "信息流，动态消息",
+            "en": "a regularly updated stream of online posts or information"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "Her social media [[feed]] was full of travel photos.",
+              "zh": "她的社交媒体动态里满是旅行照片。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "news feed",
+              "zh": "新闻信息流"
+            },
+            {
+              "en": "social media feed",
+              "zh": "社交媒体动态"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "实时传输的内容，直播信号",
+            "en": "a continuous supply of video, audio or data from a particular source"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The control room watched a live [[feed]] from the camera.",
+              "zh": "控制室里的工作人员观看了摄像头传回的实时画面。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live feed",
+              "zh": "实时传输的画面或声音"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "供给，输入，供给装置",
+            "en": "the supply of material, power or information to a machine or system, or the device that supplies it"
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The printer stopped because the paper [[feed]] was jammed.",
+              "zh": "打印机因进纸装置卡住而停止工作。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "paper feed",
+              "zh": "进纸装置"
+            },
+            {
+              "en": "power feed",
+              "zh": "电力供应"
+            }
+          ],
+          "labels": [
+            "domain:engineering"
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "传球",
+            "en": "a pass that gives a teammate an opportunity to play or score"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "Her [[feed]] allowed the striker to score.",
+              "zh": "她的传球让前锋得以进球。"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "feed on something",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "以……为食",
+            "en": "to eat a particular kind of food"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "These butterflies [[feed on]] flower nectar.",
+              "zh": "这些蝴蝶以花蜜为食。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed on nectar",
+              "zh": "以花蜜为食"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "利用……获利，从……中捞好处",
+            "en": "to gain an advantage from a person or situation, especially unfairly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "Fraudsters [[feed on]] the fears of vulnerable people.",
+              "zh": "骗子利用弱势群体的恐惧从中获利。"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "因……而增强",
+            "en": "to become stronger because of a particular feeling or situation"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "Her confidence [[fed on]] the support of the crowd.",
+              "zh": "人群的支持增强了她的信心。"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "feed into something",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "core",
+          "definition": {
+            "zh": "汇入，进入",
+            "en": "to flow or pass into something larger"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "form": "thirdPersonSingular",
+              "en": "The canal [[feeds into]] the harbor.",
+              "zh": "这条运河通向港口。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "feed into a river",
+              "zh": "汇入河流"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "影响，成为……的一部分",
+            "en": "to contribute to a larger process or result"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "The survey results will [[feed into]] the final report.",
+              "zh": "调查结果将纳入最终报告。"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "feed somebody up",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "给……吃更多食物以养肥",
+            "en": "to give a person or animal extra food so that they gain weight"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The farmer [[fed]] the calf [[up]] before winter.",
+              "zh": "农场主在冬天来临前把小牛喂得壮实了些。"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        }
+      ]
+    }
+  ]
+}

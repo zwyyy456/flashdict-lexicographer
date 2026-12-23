@@ -1,0 +1,211 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 break
+@l1 verb | 打破、终止与突然变化 thirdPersonSingular:breaks past:broke pastParticiple:broken presentParticiple:breaking
+  词元提示[common_mistake]: 过去式是 broke，过去分词是 broken
+  词元提示[comparison]: break into 后接进入的地点；break in 不直接接地点宾语
+  s1 [core] (transitivity=both) 打破，弄断，破碎 | to separate into pieces or make something separate into pieces
+    句型 break something into pieces=把某物打碎
+    s1.e1(past): The glass [[broke]] when it fell onto the floor. // 玻璃杯掉到地板上摔碎了。
+    s1.e2(past): He [[broke]] the chocolate in half. // 他把巧克力掰成两半。
+  s2 [core] (transitivity=transitive,passive=allowed) 使骨折 | to fracture a bone or a part of the body
+    搭配 break your arm / break your leg=手臂／腿骨折
+    s2.e1(past): She [[broke]] her wrist in a fall. // 她摔了一跤，手腕骨折了。
+  s3 [core] (transitivity=both) 弄坏，损坏 | to stop working or make something stop working
+    搭配 break a machine=弄坏机器
+    s3.e1(past): The printer [[broke]] just before the meeting. // 打印机恰好在会议前坏了。
+    s3.e2(past): I [[broke]] my phone when I dropped it. // 我把手机掉在地上摔坏了。
+  s4 [core] (transitivity=transitive,passive=allowed) 违反 | to fail to obey a law, rule, agreement or promise
+    搭配 break the law=违法 ~ break a rule=违反规定 ~ break a promise=违背诺言
+    s4.e1(base): Drivers who [[break]] the speed limit can be fined. // 超速驾驶的人可能被罚款。
+  s5 [core] (transitivity=transitive,passive=allowed) 中断，打断 | to interrupt an activity, sound or state
+    搭配 break the silence=打破沉默 ~ break the sequence=打断顺序
+    s5.e1(past): A sudden shout [[broke]] the silence. // 一声突如其来的喊叫打破了寂静。
+  s6 [core] (transitivity=transitive,passive=allowed) 结束，摆脱 | to end a habit, pattern or connection
+    搭配 break a habit=改掉习惯 ~ break a cycle=打破循环 ~ break ties with somebody=与某人断绝关系
+    s6.e1(past): He finally [[broke]] the habit of checking his phone at night. // 他终于改掉了晚上查看手机的习惯。
+  s7 [core] (transitivity=transitive,passive=allowed) 打破，超过 | to achieve a better result than an existing record
+    搭配 break a record=打破纪录
+    s7.e1(past): She [[broke]] the world record in the final. // 她在决赛中打破了世界纪录。
+  s8 [core] (transitivity=intransitive,passive=not_applicable) 突然传出，被披露 | to become publicly known for the first time
+    搭配 news breaks=消息传出
+    s8.e1(past): The news [[broke]] while we were on the train. // 消息传出时我们正在火车上。
+  s9 [core] (transitivity=transitive,passive=allowed) 告知，透露 | to tell somebody news, especially unpleasant news
+    句型 break the news to somebody=把消息告诉某人
+    s9.e1(past): The doctor [[broke]] the news to the family gently. // 医生委婉地把消息告诉了家属。
+  s10 [extended] (transitivity=transitive,passive=allowed) 制服，使屈服 | to destroy somebody's strength, confidence or resistance
+    搭配 break somebody's spirit=摧垮某人的意志
+    s10.e1(base): Years of hardship did not [[break]] her spirit. // 多年的艰难生活没有摧垮她的意志。
+  s11 [extended] (transitivity=transitive,passive=allowed) 驯服 | to train an animal to accept a rider or human control
+    搭配 break a horse=驯马 ~ break a horse to the saddle=把马驯得可以备鞍骑乘
+    s11.e1(past): They [[broke]] the young horse to the saddle. // 他们把那匹小马驯得可以备鞍骑乘了。
+  s12 [extended] (transitivity=intransitive,passive=not_applicable) 因情绪发颤，哽咽，青春期变声 | to change suddenly in tone because of emotion, or for a boy's voice to become permanently deeper at puberty
+    搭配 somebody's voice breaks=某人的声音哽咽／变声
+    s12.e1(past): His voice [[broke]] as he spoke about his friend. // 他谈到朋友时声音哽咽了。
+    s12.e2(past): His voice [[broke]] when he was thirteen. // 他十三岁时开始变声。
+  s13 [extended] (transitivity=intransitive,passive=not_applicable) 破晓 | to begin to appear as daylight
+    搭配 dawn breaks=天破晓
+    s13.e1(presentParticiple): Dawn was [[breaking]] as the hikers reached the top. // 徒步者到达山顶时天正破晓。
+  s14 [extended] (transitivity=intransitive,passive=not_applicable) 拍岸，碎成浪花 | to curl over and fall into foam
+    句型 waves break against something=海浪拍打某物
+    s14.e1(past): Waves [[broke]] against the rocks below. // 海浪拍打着下面的岩石。
+  s15 [extended] (transitivity=transitive,passive=allowed) 破开，刺破 | to make an opening in a surface
+    搭配 break the skin=刺破皮肤
+    s15.e1(past): The thorn [[broke]] the skin on her finger. // 刺扎破了她手指上的皮肤。
+  s16 [extended] (transitivity=intransitive,passive=not_applicable) 突然结束，消散 | to end suddenly or become less intense
+    搭配 a fever breaks=烧退了
+    s16.e1(past): The fever [[broke]] during the night. // 夜里烧退了。
+  s17 [extended] (transitivity=transitive,passive=allowed) 兑换，换开 | to exchange a banknote for smaller units of money
+    搭配 break a bill=把钞票换开
+    s17.e1(base): Can you [[break]] a twenty-dollar bill? // 你能把一张二十美元的钞票换开吗？
+  s18 [extended] (transitivity=transitive,passive=allowed) 破解，破案 | to discover the meaning of a secret code or solve a difficult crime or mystery
+    搭配 break a code=破解密码 ~ break a case=破案
+    s18.e1(past): Experts finally [[broke]] the secret code. // 专家们终于破解了密码。
+  s19 [extended] (transitivity=intransitive,passive=not_applicable) [domain:sports] 开球 | to take the first shot in a game of pool or billiards
+    s19.e1(past): Maya [[broke]] and sent two balls into the pockets. // 玛雅开球，打进了两个球。
+  s60 [extended] (transitivity=transitive,passive=allowed) 强行终止，瓦解 | to force something such as a strike or monopoly to end
+    搭配 break a strike=使罢工结束 ~ break a monopoly=打破垄断
+    s60.e1(base): The company tried to [[break]] the strike by hiring temporary workers. // 该公司试图通过雇佣临时工来瓦解罢工。
+@l2 noun | 间歇、破损与关键机会 plural:breaks
+  s45 [core] (countability=countable) 休息，间歇 | a short period when you stop working or doing an activity
+    搭配 take a break=休息一下 ~ a lunch break=午休
+    s45.e1(singular): Let's take a [[break]] after this exercise. // 做完这个练习后我们休息一下吧。
+  s46 [core] (countability=countable) 短假 | a short holiday or period away from your usual activities
+    搭配 a weekend break=周末短假 ~ a short break=短假
+    s46.e1(singular): We booked a weekend [[break]] by the sea. // 我们预订了一次海边周末短假。
+  s47 [core] (countability=countable) 中断，间断 | a period or point at which something continuous stops
+    句型 a break in something=某事物的中断
+    s47.e1(singular): There was a [[break]] in the rain, so we went outside. // 雨停了一阵，所以我们出去了。
+  s48 [core] (countability=countable) 破裂处，断口 | a place where something has cracked or separated
+    句型 a break in something=某物的破裂处
+    s48.e1(singular): The [[break]] in the pipe caused water to leak into the basement. // 管道的破裂处导致水漏进地下室。
+  s49 [core] (countability=countable) 骨折 | a fracture in a bone
+    搭配 a clean break=断面整齐的骨折
+    s49.e1(singular): The X-ray showed a clean [[break]] in her ankle. // X 光片显示她的脚踝骨折断面整齐。
+  s50 [extended] (countability=countable) 决裂，断绝 | an ending of a relationship or connection
+    句型 a break between people=人与人之间的决裂 ~ a break with somebody / a break with something=与某人断绝关系／与某事物决裂
+    s50.e1(singular): The dispute caused a [[break]] between the two families. // 这场争执导致两个家庭关系破裂。
+  s51 [extended] (countability=countable) 机会，转机，好运 | an opportunity or piece of good luck, especially one that helps somebody succeed
+    搭配 get a break=得到机会 ~ a big break=重大机遇 ~ a lucky break=幸运的转机
+    s51.e1(singular): Her first major role gave her the [[break]] she needed. // 她的第一个重要角色给了她需要的成名机会。
+    s51.e2(singular): Finding a hotel room at the last minute was a lucky [[break]]. // 最后一刻找到酒店房间真是运气好。
+  s53 [extended] (countability=countable) [domain:finance] 减免，优惠 | a reduction in the amount somebody has to pay
+    搭配 a tax break=税收优惠
+    s53.e1(singular): The new law gives small businesses a tax [[break]]. // 新法律给小企业提供税收优惠。
+  s54 [extended] (countability=countable) 逃脱，越狱 | an attempt to escape, especially from prison
+    句型 make a break for something=向某处冲去以求逃脱
+    s54.e1(singular): The prisoners made a [[break]] for the gate. // 囚犯们向大门冲去，试图逃跑。
+  s55 [extended] (countability=countable) [domain:sports] 开球 | the first shot in a game of pool or billiards
+    搭配 on the break=在开球时
+    s55.e1(singular): She sank a ball on the [[break]]. // 她开球时打进了一个球。
+  s56 [extended] (countability=countable) [domain:sports] 破发 | a game won against an opponent's serve in tennis
+    搭配 a break of serve=破发
+    s56.e1(singular): The player gained a [[break]] in the final set. // 这名选手在决胜盘中取得了一次破发。
+  s57 [extended] (countability=countable) 声音突变 | a sudden change in the tone or pitch of a voice
+    句型 a break in somebody's voice=某人声音的突变
+    s57.e1(singular): There was a [[break]] in his voice as he thanked the crowd. // 他感谢人群时声音突然哽咽了一下。
+  s58 [extended] (countability=countable) 间隙，空隙 | an opening in something that otherwise forms a continuous line or surface
+    句型 a break in something=某物中的空隙
+    s58.e1(singular): We saw the mountains through a [[break]] in the clouds. // 我们透过云层的空隙看到了群山。
+  s59 [extended] (countability=countable) [domain:music] 间奏，器乐段 | a passage in a piece of music featuring a particular instrument or rhythm
+    搭配 a drum break=鼓间奏
+    s59.e1(singular): The drummer played a short [[break]] before the final chorus. // 鼓手在最后一段副歌前演奏了一小段间奏。
+@x1 (l1 phrasal_verb core) break down
+  s20 [core] (transitivity=intransitive,passive=not_applicable) 损坏，出故障 | to stop working because of a fault
+    搭配 a car breaks down=汽车抛锚
+    s20.e1(past): Our car [[broke down]] on the way home. // 我们的车在回家路上抛锚了。
+  s21 [core] (transitivity=intransitive,passive=not_applicable) 失败，破裂 | to fail because agreement or progress is no longer possible
+    搭配 talks break down=谈判破裂
+    s21.e1(past): The talks [[broke down]] over the price. // 谈判因价格问题破裂了。
+  s22 [core] (transitivity=intransitive,passive=not_applicable) 情绪失控，崩溃 | to lose control of your feelings and start to cry
+    句型 break down in tears=忍不住哭起来
+    s22.e1(past): She [[broke down]] when she heard the verdict. // 她听到裁决时情绪崩溃了。
+  s23 [core] (transitivity=both) 分解，拆分 | to separate into smaller parts or make something do this
+    句型 break something down into something=把某物分解成若干部分
+    s23.e1(thirdPersonSingular): The report [[breaks down]] costs by department. // 报告按部门细分了成本。
+    s23.e2(thirdPersonSingular): Food [[breaks down]] in the stomach. // 食物在胃里分解。
+@x2 (l1 phrasal_verb core) break in
+  s24 [core] (transitivity=intransitive,passive=not_applicable) 强行进入，闯入 | to enter a building by force, especially to steal
+    句型 break in through something=从某处闯入
+    s24.e1(past): Someone [[broke in]] through the kitchen window. // 有人从厨房窗户闯了进来。
+  s26 [extended] (transitivity=intransitive,passive=not_applicable) 打断，插话 | to interrupt somebody who is speaking
+    句型 break in to do something=插话做某事
+    s26.e1(past): She [[broke in]] to correct the speaker's mistake. // 她插话纠正了发言人的错误。
+@x3 (l1 prepositional_verb core) break into something
+  s25 [core] (transitivity=intransitive,passive=prepositional_only,preposition=into) 强行闯入 | to enter a building or vehicle by force
+    句型 break into a house=闯入房屋
+    s25.e1(past): Thieves [[broke into]] the shop overnight. // 窃贼夜间闯入了商店。
+    s25.e2(pastParticiple): The shop was [[broken into]] overnight. // 那家商店夜间遭人闯入。
+  s37 [extended] (transitivity=intransitive,passive=not_applicable) 突然开始 | to suddenly begin to do something
+    搭配 break into applause=突然鼓起掌 ~ break into a run=突然跑起来 ~ break into a smile=突然笑起来
+    s37.e1(past): The audience [[broke into]] applause. // 观众突然鼓起掌来。
+    s37.e2(past): He [[broke into]] a smile when he saw his daughter. // 他看到女儿时突然笑了起来。
+@x4 (l1 phrasal_verb extended) break something in
+  s27 [extended] (transitivity=transitive,passive=allowed) 磨合，使逐渐舒适 | to make new shoes or equipment more comfortable or ready to use through use
+    搭配 break in new shoes=把新鞋穿得合脚
+    s27.e1(base): Wear the boots indoors to [[break]] them [[in]]. // 在室内穿穿这双靴子，让它们逐渐合脚。
+@x5 (l1 phrasal_verb core) break out
+  s28 [core] (transitivity=intransitive,passive=not_applicable) 爆发，突然发生 | to begin suddenly, especially when unpleasant or dangerous
+    搭配 war breaks out=战争爆发 ~ a fire breaks out=火灾发生
+    s28.e1(past): A fire [[broke out]] in the kitchen. // 厨房突然起火了。
+  s29 [extended] (transitivity=intransitive,passive=not_applicable) 逃脱，越狱 | to escape from a place where you are confined
+    句型 break out of somewhere=从某处逃脱
+    s29.e1(past): Two prisoners [[broke out]] of the jail. // 两名囚犯从监狱逃脱了。
+@x6 (l1 prepositional_verb extended) break out in something
+  s30 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=in) 突然长出（皮疹等），突然冒出（汗） | to suddenly develop spots, a rash or sweat on your skin
+    句型 break out in a rash=突然起皮疹
+    搭配 break out in a cold sweat=突然冒冷汗
+    s30.e1(past): He [[broke out in]] a rash after eating shrimp. // 他吃了虾之后突然起了皮疹。
+@x7 (l1 phrasal_verb core) break up
+  s31 [core] (transitivity=intransitive,passive=not_applicable) 分手，结束关系 | to end a romantic relationship
+    句型 break up with somebody=与某人分手
+    s31.e1(past): They [[broke up]] after three years together. // 他们交往三年后分手了。
+  s32 [core] (transitivity=both) 解散，结束 | to separate or make a group separate
+    搭配 break up a crowd=驱散人群
+    s32.e1(past): The police [[broke up]] the crowd outside the station. // 警察驱散了车站外的人群。
+    s32.e2(past): The band [[broke up]] last year. // 那支乐队去年解散了。
+  s61 [extended] (transitivity=intransitive,passive=not_applicable) 通话或信号断断续续，听不清 | to become unclear and cut in and out because of a bad connection, as of a phone call, signal or voice
+    搭配 the signal breaks up=信号断断续续
+    s61.e1(presentParticiple): Sorry, you're [[breaking up]]—could you say that again? // 抱歉，你这边信号断断续续的，能再说一遍吗？
+@x8 (l1 phrasal_verb extended) break something up
+  s33 [extended] (transitivity=transitive,passive=allowed) 弄碎，拆开 | to separate something into smaller pieces
+    句型 break something up into pieces=把某物弄成碎块
+    s33.e1(base): [[Break up]] the chocolate before adding it to the bowl. // 先把巧克力掰碎再放进碗里。
+@x9 (l1 phrasal_verb extended) break away
+  s34 [extended] (transitivity=intransitive,passive=not_applicable) 挣脱，脱离 | to escape from somebody or leave a group or organization
+    句型 break away from somebody / break away from something=挣脱某人／脱离某事物
+    s34.e1(past): The child [[broke away]] from her father's hand. // 孩子挣脱了父亲的手。
+@x10 (l1 phrasal_verb extended) break through
+  s35 [extended] (transitivity=intransitive,passive=not_applicable) 取得突破 | to make progress past a barrier or difficulty
+    句型 break through in something=在某方面取得突破
+    s35.e1(past): The company finally [[broke through]] in the European market after years of effort. // 经过多年努力，这家公司终于在欧洲市场取得了突破。
+@x11 (l1 prepositional_verb extended) break through something
+  s36 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=through) 突破，冲破 | to force a way through a barrier
+    句型 break through a barrier=冲破障碍
+    s36.e1(past): Protesters [[broke through]] the gate. // 抗议者冲破了大门。
+@x13 (l1 idiom core) break somebody's heart
+  s39 [core] (transitivity=transitive,passive=allowed) 使心碎，使极度伤心 | to make somebody feel extremely sad
+    搭配 break somebody's heart=使某人心碎
+    s39.e1(past): Leaving the dog behind [[broke her heart]]. // 把狗留下让她心碎了。
+@x14 (l1 idiom extended) break the ice
+  s40 [extended] (transitivity=intransitive,passive=not_applicable) 打破僵局，消除隔阂 | to make people feel more relaxed when they first meet
+    s40.e1(base): A simple game helped [[break the ice]] at the party. // 一个简单的游戏帮助大家在聚会上打破了拘谨。
+@x15 (l1 prepositional_verb extended) break with something
+  s41 [extended] (transitivity=intransitive,passive=not_applicable) 违背，打破 | to do something different from an established pattern
+    搭配 break with tradition=打破传统
+    s41.e1(thirdPersonSingular): The new policy [[breaks with]] tradition. // 这项新政策打破了传统。
+@x16 (l1 phrasal_verb extended) break something off
+  s42 [extended] (transitivity=transitive,passive=allowed) 中断，终止，断绝 | to suddenly end a relationship, connection, discussion or negotiation
+    搭配 break off contact=中断联系 ~ break off negotiations=中断谈判
+    s42.e1(past): The organization [[broke off]] contact with the supplier. // 该组织中断了与供应商的联系。
+@x17 (l1 phrasal_verb extended) break off
+  s43 [extended] (transitivity=both) 折断，脱落 | to become detached or detach something by breaking it
+    句型 break something off something=把某物从另一物上折断
+    s43.e1(past): A branch [[broke off]] in the storm. // 一根树枝在暴风雨中折断了。
+@x18 (l1 idiom extended) break even
+  s44 [extended] (transitivity=intransitive,passive=not_applicable) [domain:business] 收支平衡 | to have income equal to costs
+    s44.e1(base): The cafe expects to [[break even]] next year. // 这家咖啡馆预计明年实现收支平衡。

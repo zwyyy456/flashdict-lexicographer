@@ -1,0 +1,232 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>must · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/must.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>情态动词 01</span>表达必要、推断和坚持<small>5</small></a><a href="#l2"><span>名词 02</span>必需之物与葡萄汁<small>3</small></a>
+<p class="dim">8 个用法 · 10 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="must">
+<header class="entry-header"><h1 class="headword" lang="en">must</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="modal">情态动词 01</span>表达必要、推断和坚持</h2><div class="pronunciations"><span class="pronunciation uk" data-form="strong"><small>英强读</small> <span lang="en">/mʌst/</span></span><span class="pronunciation uk" data-form="weak"><small>英弱读</small> <span lang="en">/məst/</span></span><span class="pronunciation us" data-form="strong"><small>美强读</small> <span lang="en">/mʌst/</span></span><span class="pronunciation us" data-form="weak"><small>美弱读</small> <span lang="en">/məst/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">必须，得</span></h4>
+<p class="def-en" lang="en">used to say that something is necessary or required</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">must do something</span><span class="pat-zh">必须做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">You <mark class="target" data-form="base">must</mark> show your ticket at the entrance.</p><p class="ex-zh">你必须在入口处出示车票。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>must 后接动词原形；表示过去的义务通常用 had to</p></div></section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">一定，准是</span></h4>
+<p class="def-en" lang="en">used to say that you are certain something is true</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">must be something</span><span class="pat-zh">一定是某种状态</span></div><div class="pattern"><span class="pat-en" lang="en">must have done something</span><span class="pat-zh">过去一定做过某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">The lights are off, so they <mark class="target" data-form="base">must</mark> be asleep.</p><p class="ex-zh">灯都关了，所以他们一定睡着了。</p></div><div class="example" data-example-id="s2.e2" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="base">must</mark> have missed the train; she is usually on time.</p><p class="ex-zh">她一定是没赶上火车，她通常很准时。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">不得，禁止</span></h4>
+<p class="def-en" lang="en">used with not to say that something is forbidden</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">must not do something</span><span class="pat-zh">不得做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">Visitors <mark class="target" data-form="base">must</mark> not touch the paintings.</p><p class="ex-zh">参观者不得触摸画作。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>must not 表示禁止；不必做某事通常用 need not 或 do not have to</p></div></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　一定要，务必 · 偏要，非得</summary>
+<section class="sense" data-sense-id="s4" data-tier="extended" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">一定要，务必</span></h4>
+<p class="def-en" lang="en">used to strongly recommend something or insist on doing it</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">must try something</span><span class="pat-zh">一定要尝尝或试试某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">You <mark class="target" data-form="base">must</mark> try the soup; it is delicious.</p><p class="ex-zh">你一定要尝尝这汤，味道好极了。</p></div><div class="example" data-example-id="s4.e2" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="base">must</mark> have lunch together sometime.</p><p class="ex-zh">我们一定要找个时间一起吃午饭。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="extended" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">偏要，非得</span></h4>
+<p class="def-en" lang="en">used to complain that somebody insists on doing something annoying</p></div>
+<div class="grammar"><span class="label" data-value="spoken">口语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">must somebody do something?</span><span class="pat-zh">某人非得做某事吗</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Must</mark> you tap your pen while I&#x27;m working?</p><p class="ex-zh">我工作的时候你非得敲笔吗？</p></div></div>
+
+</section>
+</details>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>必需之物与葡萄汁</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/mʌst/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/mʌst/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">musts</b><small class="form-ipa" data-accent="uk-us" data-form="default">/mʌsts/</small></span></div></header>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">必需品，必不可少的事物</span></h4>
+<p class="def-en" lang="en">something that is necessary or strongly recommended</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="numberRestriction" data-value="usually_singular">通常用单数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a must for somebody / something</span><span class="pat-zh">对某人或某事必不可少的东西</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">A warm coat is a <mark class="target" data-form="singular">must</mark> for winter in this city.</p><p class="ex-zh">在这座城市过冬，一件暖和的外套必不可少。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">an absolute must</span><span class="col-zh">绝对必需的东西</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　葡萄醪，未发酵或正在发酵的葡萄汁</summary>
+<section class="sense" data-sense-id="s7" data-tier="extended" id="s7">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">葡萄醪，未发酵或正在发酵的葡萄汁</span></h4>
+<p class="def-en" lang="en">freshly pressed grape juice before or during fermentation</p></div>
+<div class="grammar"><span class="countability" data-value="uncountable">不可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">The winemaker checked the sugar level in the <mark class="target" data-form="singular">must</mark>.</p><p class="ex-zh">酿酒师检查了葡萄醪的含糖量。</p></div></div>
+
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　霉味，陈腐味</summary>
+<section class="sense" data-sense-id="s8" data-tier="rare" id="s8">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">霉味，陈腐味</span></h4>
+<p class="def-en" lang="en">the smell or taste of something old, stale, or mouldy</p></div>
+<div class="grammar"><span class="countability" data-value="uncountable">不可数</span><span class="label" data-value="uncommon">较少用</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">There was a faint smell of <mark class="target" data-form="singular">must</mark> in the old cupboard.</p><p class="ex-zh">旧橱柜里有一股淡淡的霉味。</p></div></div>
+
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

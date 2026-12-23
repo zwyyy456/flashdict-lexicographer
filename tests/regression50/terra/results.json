@@ -1,0 +1,2041 @@
+{
+  "counts": {
+    "words": 50,
+    "senses": 1192,
+    "examples": 1219,
+    "forms": 6,
+    "flags": 243,
+    "flagWords": 48,
+    "main": 856,
+    "mainOK": 846,
+    "phrase": 363,
+    "phraseOK": 360
+  },
+  "kinds": {
+    "grammar": 46,
+    "usage": 31,
+    "missing": 77,
+    "meaning": 59,
+    "overlap": 24,
+    "tier": 6
+  },
+  "cards": {
+    "record": {
+      "core": 7,
+      "total": 15,
+      "examples": 16,
+      "expressions": 4,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "lie": {
+      "core": 7,
+      "total": 20,
+      "examples": 20,
+      "expressions": 6,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "for": {
+      "core": 9,
+      "total": 15,
+      "examples": 15,
+      "expressions": 2,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "post": {
+      "core": 11,
+      "total": 18,
+      "examples": 18,
+      "expressions": 1,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "run": {
+      "core": 28,
+      "total": 65,
+      "examples": 65,
+      "expressions": 15,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "read": {
+      "core": 9,
+      "total": 26,
+      "examples": 26,
+      "expressions": 7,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    },
+    "charge": {
+      "core": 10,
+      "total": 27,
+      "examples": 30,
+      "expressions": 4,
+      "fonts": [
+        [
+          360,
+          360,
+          "32px",
+          "16.799999px",
+          "16px"
+        ],
+        [
+          360,
+          360,
+          "40px",
+          "21px",
+          "20px"
+        ]
+      ]
+    }
+  },
+  "usage": {
+    "audit": {
+      "n": 50,
+      "seconds": 1093.78,
+      "input_tokens": 1088136,
+      "cached_input_tokens": 848640,
+      "output_tokens": 14578,
+      "reasoning_output_tokens": 5899,
+      "usd": 0.354818
+    },
+    "quiz": {
+      "n": 50,
+      "seconds": 903.21,
+      "input_tokens": 1003065,
+      "cached_input_tokens": 847360,
+      "output_tokens": 2878,
+      "reasoning_output_tokens": 166,
+      "usd": 0.212463
+    },
+    "all": {
+      "n": 100,
+      "seconds": 1996.99,
+      "input_tokens": 2091201,
+      "cached_input_tokens": 1696000,
+      "output_tokens": 17456,
+      "reasoning_output_tokens": 6065,
+      "usd": 0.567281
+    }
+  },
+  "words": [
+    {
+      "k": "afford",
+      "correct": 3,
+      "total": 3,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s3",
+          "grammar",
+          "“提供、给予”义可用于被动，如 “An opportunity was afforded to them”，不应标为 passive=not_applicable。"
+        ],
+        [
+          "s3",
+          "usage",
+          "例句使用 afford something，但句型只列出带 somebody 的形式；建议补充 afford something。"
+        ]
+      ]
+    },
+    {
+      "k": "apply",
+      "correct": 9,
+      "total": 9,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s1",
+          "missing",
+          "补充 apply to a university 等表示“向机构申请”的用法，以及 apply to do something 表示“申请做某事”的句型。"
+        ]
+      ]
+    },
+    {
+      "k": "available",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "usage",
+          "available 放在名词前不一定表示“现有的全部资源”；the available rooms 和 the rooms available 都可指可用的房间，应删除该绝对区分。"
+        ],
+        [
+          "s2",
+          "meaning",
+          "suitable 表示“适合”，不足以表达“可供使用”；建议改为 able to be used or obtained for use。"
+        ]
+      ]
+    },
+    {
+      "k": "avoid",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "fix": [],
+      "flags": []
+    },
+    {
+      "k": "before",
+      "correct": 13,
+      "total": 13,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s12",
+          "usage",
+          "“a lake appeared before”单独用 before 表示方位不自然；建议改用自然的文学性例句，如 “They gazed at the mountains before.”"
+        ]
+      ]
+    },
+    {
+      "k": "block",
+      "correct": 36,
+      "total": 36,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s24",
+          "grammar",
+          "writer’s block 通常为不可数形式，与本义项仅标 countable 不符；应补充不可数用法。"
+        ],
+        [
+          "s28",
+          "meaning",
+          "block 是滑车，block and tackle 才是由滑车和绳索组成的滑轮组；建议区分两者的中译。"
+        ],
+        [
+          "x2",
+          "missing",
+          "缺少 block out 遮挡光线、声音等的常见用法，可补充例句。"
+        ],
+        [
+          "s35.e1",
+          "usage",
+          "目标短语被拆成了 “The new” 和 “kid on the block”，其中 new 不属于该习语；建议改为 The bakery is [[the new kid on the block]]."
+        ]
+      ]
+    },
+    {
+      "k": "break",
+      "correct": 64,
+      "total": 64,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s11",
+          "usage",
+          "break a horse to ride 不够自然；建议用 break a horse in 或 break a horse to saddle，并调整例句。"
+        ],
+        [
+          "s12",
+          "meaning",
+          "声音因情绪而发颤、哽咽，以及青春期嗓音变粗，不等同于“变哑”；建议分别说明。"
+        ],
+        [
+          "s18",
+          "usage",
+          "break a puzzle 搭配不自然；建议改为 break a code，释义和例句相应调整为“破解密码”。"
+        ],
+        [
+          "s35",
+          "usage",
+          "break through in the search for a treatment 不够自然；建议改为 make a breakthrough in the search for a treatment。"
+        ],
+        [
+          "s37",
+          "grammar",
+          "此义通常不用于介词被动；建议将 passive 改为 not_applicable。"
+        ],
+        [
+          "s37、s38",
+          "overlap",
+          "break into a smile 是“突然开始”义的固定搭配，语义重叠；建议作为 s37 的搭配或例句收录。"
+        ],
+        [
+          "s40",
+          "grammar",
+          "break the ice 整体不及物，不能据其中的 break the ice 推断被动；现有标签正确，但可补充不同主语的常见用法。"
+        ],
+        [
+          "s41",
+          "grammar",
+          "break with 为介词动词，此义通常不用于被动；建议标为 intransitive、passive=not_applicable。"
+        ],
+        [
+          "s42",
+          "meaning",
+          "释义仅限关系或联系，未涵盖搭配中的 negotiations；建议扩展为“中断或终止谈话、谈判、关系等”。"
+        ],
+        [
+          "s51、s52",
+          "overlap",
+          "“机会”和“幸运的转机”在实际用法中高度重叠；建议合并并说明可指好运带来的机会。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 break a code“破解密码”和 break a strike“使罢工结束”等常见用法；建议补充，其中密码义可修订 s18。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 break out in a sweat“突然出汗”；建议扩展 s30 的释义并补充搭配。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 break up 表示通话或信号断断续续的常见用法；建议补充。"
+        ]
+      ]
+    },
+    {
+      "k": "by",
+      "correct": 28,
+      "total": 29,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s7.e1",
+          "en": "The workers are paid by the hour.",
+          "expected": "s7",
+          "predicted": "s8",
+          "expectedZh": "根据，按照",
+          "predictedZh": "以……为单位"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s11",
+          "meaning",
+          "“by profession”表示“职业上是”，并非“由于某种品质或情况”；应补充表示身份或分类的义项，并调整例句归属。"
+        ],
+        [
+          "s7、s8",
+          "overlap",
+          "“按小时”和“按打”都表示计量单位，义项边界不清；建议合并，或明确区分计费标准与数量单位。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 by accident“偶然；意外地”，可与 by chance 关联。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 by now“到现在为止；现在应该已经”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少表示逐个或逐步变化的结构，如 one by one“一个接一个”、day by day“逐日”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常见短语动词 get by“勉强维持生计；设法应付”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 go by 表示时间“流逝”，以及“依据；遵循”的常用义。"
+        ]
+      ]
+    },
+    {
+      "k": "can",
+      "correct": 17,
+      "total": 17,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s5",
+          "meaning",
+          "推断用 can't 表示“不可能”，而非仅表示“不大可能”；建议删除英文释义中的“or unlikely”。"
+        ],
+        [
+          "-",
+          "missing",
+          "可补充非正式表达 can it，意为“闭嘴；别说了”。"
+        ],
+        [
+          "s14",
+          "meaning",
+          "in the can 也可指录音或其他作品制作完成；建议扩展释义，不限于拍摄完成。"
+        ]
+      ]
+    },
+    {
+      "k": "charge",
+      "correct": 29,
+      "total": 30,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s17.e1",
+          "en": "The children were left in the charge of their aunt.",
+          "expected": "s17",
+          "predicted": "s25",
+          "expectedZh": "掌管，负责，照管",
+          "predictedZh": "在……控制下，由……负责"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s18",
+          "grammar",
+          "“enough charge”中的 charge 不可数；电荷、电量均可作不可数名词，建议标为 both。"
+        ],
+        [
+          "s7、s8",
+          "overlap",
+          "用信用卡支付是把费用记到信用卡账户上的具体方式，建议合并，并保留信用卡例句。"
+        ],
+        [
+          "s17、s24、s25",
+          "overlap",
+          "s24、s25 与 s17 的释义和句型高度重合；建议在名词义项中集中处理，或明确短语条目只承担索引作用。"
+        ],
+        [
+          "s26",
+          "usage",
+          "词头写作 take charge of somebody，例句和释义却包含事物；建议改为 take charge of somebody / something。"
+        ]
+      ]
+    },
+    {
+      "k": "close",
+      "correct": 53,
+      "total": 54,
+      "miss": [
+        {
+          "group": "phrase",
+          "example": "s45.e1",
+          "en": "Her answer was wrong, but it was close enough for the team to guess the right one.",
+          "expected": "s45",
+          "predicted": "s33",
+          "expectedZh": "差一点就成功",
+          "predictedZh": "几乎达到的，接近的"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s24",
+          "grammar",
+          "close 是及物动词，以 the book 为宾语；不应标为 intransitive、passive=not_applicable，可用“the book was closed on the issue”表示被动。"
+        ],
+        [
+          "s24",
+          "meaning",
+          "close the book on something 不仅指停止讨论，还可指结束处理某事或将其彻底了结；建议扩充释义。"
+        ],
+        [
+          "s45",
+          "meaning",
+          "close enough 表示“足够接近或足够准确，可以满足需要”，不是“差一点就成功”；例句和用法说明也支持前者。"
+        ],
+        [
+          "s25、s26",
+          "overlap",
+          "演讲的 close 既可指结束，也可指结尾，现有释义和例句区分不足；建议合并，或明确区分结束时刻与最后部分。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 close up 表示商店等停止营业、打烊的常见义项。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 close ranks：团结一致，尤指共同抵御批评或威胁。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 close one's eyes to something：对某事视而不见。"
+        ]
+      ]
+    },
+    {
+      "k": "cloud",
+      "correct": 16,
+      "total": 16,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s3",
+          "grammar",
+          "及物用法可用于被动，如 The water was clouded by sediment；建议补充 passive=allowed。"
+        ],
+        [
+          "s6",
+          "grammar",
+          "及物用法可用于被动，如 The sky was clouded with smoke；建议补充 passive=allowed。"
+        ],
+        [
+          "s8",
+          "missing",
+          "cloud over 也常指脸色或表情变得阴沉；建议补充这一引申用法。"
+        ]
+      ]
+    },
+    {
+      "k": "consider",
+      "correct": 8,
+      "total": 9,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s3.e1",
+          "en": "The committee must consider the cost before approving the plan.",
+          "expected": "s3",
+          "predicted": "s1",
+          "expectedZh": "考虑到，顾及",
+          "predictedZh": "仔细考虑，斟酌"
+        }
+      ],
+      "fix": [
+        {
+          "id": "s7.e1",
+          "old": "past",
+          "new": "pastParticiple",
+          "en": "All things considered, the trip was a success."
+        }
+      ],
+      "flags": [
+        [
+          "s4",
+          "overlap",
+          "“考虑选用或任命”是仔细考虑的具体对象，可并入 s1，并保留 consider somebody for something 句型。"
+        ],
+        [
+          "s6",
+          "overlap",
+          "“以……为例”是引导读者思考某个例子的用法，与 s1 重叠；可作为用法或例句收入 s1，不必限定于学术领域。"
+        ],
+        [
+          "s7.e1",
+          "grammar",
+          "considered 在独立结构中是过去分词，应将形态标签 past 改为 pastParticiple。"
+        ]
+      ]
+    },
+    {
+      "k": "depend",
+      "correct": 5,
+      "total": 5,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s2",
+          "grammar",
+          "可用于介词被动，如 The river is depended on for water；建议将 passive 标为适用介词被动。"
+        ],
+        [
+          "s3",
+          "grammar",
+          "可用于介词被动，如 Maya can be depended on to arrive on time；建议将 passive 标为适用介词被动。"
+        ]
+      ]
+    },
+    {
+      "k": "feed",
+      "correct": 24,
+      "total": 26,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s6.e1",
+          "en": "Several small streams feed into the river.",
+          "expected": "s6",
+          "predicted": "s17",
+          "expectedZh": "流入，注入",
+          "predictedZh": "汇入，进入"
+        },
+        {
+          "group": "main",
+          "example": "s3.e1",
+          "en": "The birds feed on insects near the lake.",
+          "expected": "s3",
+          "predicted": "s14",
+          "expectedZh": "进食，觅食",
+          "predictedZh": "以……为食"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少常见短语动词 feed back：反馈信息、意见等；亦可表示声音产生啸叫。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常见短语 feed off：以……为食；也可指依靠或利用某事物，或因其而增强。"
+        ],
+        [
+          "s7、s8",
+          "overlap",
+          "两项都包含“助长欲望或情绪”，边界不清；可合并，并在释义中兼顾满足与助长。"
+        ],
+        [
+          "s14",
+          "grammar",
+          "feed on 可用于介词被动，如 The plant is fed on by several insects；应标明被动可用。"
+        ],
+        [
+          "s15",
+          "meaning",
+          "“从中捞好处”过于限定；比喻义也可表示利用某人的恐惧等维持自身活动，不一定直接获利。"
+        ],
+        [
+          "s19",
+          "meaning",
+          "“养肥”用于人时不够自然；建议改为“给……多吃些以增重或恢复体力”。"
+        ]
+      ]
+    },
+    {
+      "k": "file",
+      "correct": 13,
+      "total": 13,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少常用固定搭配 on file，表示“存档，备查”，如 keep personal details on file。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常用固定搭配 the rank and file，表示“普通成员，基层人员”。"
+        ],
+        [
+          "s7",
+          "missing",
+          "可补充 file something away 的引申义：把信息记在心里以备日后使用。"
+        ]
+      ]
+    },
+    {
+      "k": "follow",
+      "correct": 23,
+      "total": 23,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s7/s11",
+          "overlap",
+          "s7 的英文释义已包含注视移动中的人或物，与 s11 重叠；可将 s7 限定为关注事态发展，保留 s11 的目光追随义。"
+        ],
+        [
+          "s1/s14",
+          "overlap",
+          "s14 是 s1 跟随义的秘密或监视性用法，可并入 s1，并注明“跟踪、尾随”。"
+        ],
+        [
+          "s5/s12",
+          "overlap",
+          "s12 的 follow a tradition 与 s5 的遵循原则义重叠；可移至 s5，s12 保留从事职业、信奉宗教等用法。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常见搭配 follow up on something（跟进、进一步调查某事）；可补充句型及介词被动用法，如 The complaint was followed up on。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 follow something up with something，表示在某事之后接着做或提供另一事，以加强或延续前者。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 follow from something，表示由某事合乎逻辑地得出；可补入 s10 的句型。"
+        ],
+        [
+          "s18",
+          "meaning",
+          "“随大流”带有盲从色彩，原义只表示照着别人刚做的事去做；建议改为“跟着做，仿效”。"
+        ]
+      ]
+    },
+    {
+      "k": "for",
+      "correct": 15,
+      "total": 15,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "usage",
+          "词元提示“表示某人做某事的目的通常用 for somebody to do something”过于笼统；一般目的常用 to do，for somebody to do 用于明确动作的执行者等情况，建议改写并举例。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少“为……工作；受雇于”的常见用法，如 work for a company。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少“寻找；寻求”的常见用法，如 look for a job、ask for help。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少“就……来说；考虑到”的比较用法，如 She is tall for her age（就年龄而言她个子很高）。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少“就任；竞选”的常见用法，如 run for president。"
+        ],
+        [
+          "s9",
+          "overlap",
+          "搭配 use something for a purpose 表示用途，与 s2 重叠；建议移至 s2，s9 保留表示充当或用作某物的例子。"
+        ],
+        [
+          "s14",
+          "meaning",
+          "释义指某人或某物造成阻碍，中文“因为，由于”未体现这一限制，例句也不适合说明该用法；建议改为“因……而不能”并使用 can’t see the road for the fog 等例句。"
+        ]
+      ]
+    },
+    {
+      "k": "get",
+      "correct": 59,
+      "total": 59,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s14",
+          "meaning",
+          "英文释义限定“不愉快的经历”，与热烈欢迎和褒贬不一的回应不符；改为经历某事或受到某种待遇。"
+        ],
+        [
+          "s15",
+          "overlap",
+          "罚款和判刑属于 s14 的待遇或经历，与 s14 重叠；建议合并。"
+        ],
+        [
+          "s29",
+          "meaning",
+          "例句中的离开含义由 get out 表达，get 本身不能独立表示“立即离开”；建议并入相应短语义项。"
+        ],
+        [
+          "s32",
+          "meaning",
+          "种公马是繁育出小马驹，并非亲自生下；中译宜改为“这匹种公马繁育出了几匹健康的小马驹”。"
+        ],
+        [
+          "s45",
+          "meaning",
+          "get through an exam 可指完成或熬过考试，不能仅凭例句确定通过；应区分“考完”与“通过”的语境。"
+        ],
+        [
+          "s57",
+          "tier",
+          "人选义带有美式非正式语域，不宜列为 core；建议降为 extended。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 get used to something / doing something“习惯于……”；应与 used to do“过去常常做”区分。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少高频短语 get together“聚会，相聚”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 get into / out of a car 等“上／下小汽车”，可与 get on / off 公共交通工具对照。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 get through to somebody“使某人理解或接受”的常用义。"
+        ]
+      ]
+    },
+    {
+      "k": "hold",
+      "correct": 67,
+      "total": 69,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s9.e1",
+          "en": "The police held the suspect in custody overnight.",
+          "expected": "s9",
+          "predicted": "s10",
+          "expectedZh": "使保持某种状态",
+          "predictedZh": "关押，拘留"
+        },
+        {
+          "group": "main",
+          "example": "s2.e1",
+          "en": "Hold the door open while I carry the boxes in.",
+          "expected": "s2",
+          "predicted": "s9",
+          "expectedZh": "使保持在某个位置",
+          "predictedZh": "使保持某种状态"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s9、s10",
+          "overlap",
+          "“hold somebody in custody”属于拘留义，与 s10 重叠；建议移至 s10，s9 保留其他状态用法。"
+        ],
+        [
+          "s18",
+          "grammar",
+          "hold your breath 可以用于被动，如 breath was held；建议将 passive 改为 allowed。"
+        ],
+        [
+          "s56、s63",
+          "overlap",
+          "两项都表示对事物或权力的控制，建议合并，并保留对应搭配。"
+        ],
+        [
+          "s57",
+          "usage",
+          "“have a good hold on the basic principles”不够地道；建议改用 have a good grasp of the basic principles，并相应调整句型。"
+        ],
+        [
+          "s48",
+          "meaning",
+          "此处侧重因某事而对某人心存怨恨或介意，“归咎于”容易误导；建议改为“因某事而记恨某人”。"
+        ],
+        [
+          "s65",
+          "usage",
+          "例句中短语目标被拆成三段；建议将完整的连字符形式标为 [[no-holds-barred]]。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 hold something up“举起某物”义项，如 hold up your hand。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 hold off“推迟、暂缓”及“暂时不做某事”的常见用法。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 hold out hope“抱有或给予希望”等常见搭配。"
+        ]
+      ]
+    },
+    {
+      "k": "issue",
+      "correct": 14,
+      "total": 14,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s13",
+          "usage",
+          "take issue with 也可接人，表示不同意某人；建议补充 take issue with somebody。"
+        ],
+        [
+          "s14",
+          "meaning",
+          "have issues with something 也常指对某事有异议或遇到问题，不一定涉及心理问题或心结；建议补充这一常见用法。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充 make an issue of something，意为“小题大做”或“把某事当作重要问题提出”。"
+        ]
+      ]
+    },
+    {
+      "k": "keep",
+      "correct": 46,
+      "total": 46,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s18",
+          "meaning",
+          "板球中的 wicketkeeper 是“守门员”以外的专门位置，应译为“守门员（击球手身后的守门员）”或直接译为“板球守门员”。"
+        ],
+        [
+          "s29",
+          "grammar",
+          "可用介词被动，如 The agreed schedule must be kept to；应标注允许被动。"
+        ],
+        [
+          "s22",
+          "grammar",
+          "可用介词被动，如 Changes in the law must be kept up with；应标注允许被动。"
+        ],
+        [
+          "s24",
+          "grammar",
+          "可用介词被动，如 The area should be kept away from；应标注允许被动。"
+        ],
+        [
+          "s38",
+          "grammar",
+          "可用被动，如 The children were kept an eye on；应标注允许被动。"
+        ],
+        [
+          "s41",
+          "grammar",
+          "keep 的宾语是 a straight face，应标为及物；是否允许被动另按实际用法判断。"
+        ],
+        [
+          "s42",
+          "grammar",
+          "keep 的宾语是 your finger，应标为及物；是否允许被动另按实际用法判断。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 keep off：避开、不踏上，以及使某人或某物不接近，如 Keep off the grass。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少不及物 keep up：继续下去或保持同等速度，如 The rain kept up 和 I can't keep up。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 keep on 的独立用法：继续做或反复做，如 She kept on talking；现有 s3 只列出句型，未收录该短语。"
+        ],
+        [
+          "s32",
+          "missing",
+          "keep something back 还可表示扣留、留存或隐瞒某物、信息，如 keep back part of the money。"
+        ],
+        [
+          "s20",
+          "missing",
+          "缺少 keep oneself from doing something／can't keep from doing something，表示克制自己不做某事或忍不住做某事。"
+        ]
+      ]
+    },
+    {
+      "k": "lay",
+      "correct": 29,
+      "total": 29,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s4",
+          "grammar",
+          "产下的蛋可作被动句主语，如 Eggs are laid in a nest；应补标 passive=allowed。"
+        ],
+        [
+          "s14",
+          "meaning",
+          "英文释义只涵盖“放下”，未涵盖“停止使用”；建议删除后者，或补充停止使用武器等的用法。"
+        ],
+        [
+          "s13",
+          "tier",
+          "粗俗口语中的性交义并非罕见；建议由 rare 调整为 extended。"
+        ],
+        [
+          "s29",
+          "meaning",
+          "词元概述遗漏了俚语中的性交及性伴侣义；建议补入。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 lay something out 表示“花费一笔钱”的常见义项，如 lay out money on repairs。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充 lay down one’s life（牺牲生命）和 lay down one’s arms（放下武器、停止战斗）等常见搭配。"
+        ]
+      ]
+    },
+    {
+      "k": "lead",
+      "correct": 32,
+      "total": 32,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s12",
+          "usage",
+          "lead up to 强调一系列事情逐渐发展至某事件；初次见面本身通常不适合作主语。可改为 Their meetings led up to a lasting friendship，或改用 led to。"
+        ],
+        [
+          "s13",
+          "tier",
+          "表示事件发生前的一段时间是 lead up to 的常见用法，建议升为 core。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 lead up to 表示逐步引出或转入某个话题的用法，如 lead up to a difficult question。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充常见搭配 lead somebody astray（使某人误入歧途）和 lead by example（以身作则）。"
+        ],
+        [
+          "s27",
+          "meaning",
+          "英文释义指“首出牌的动作”，例句中的 Her lead 则指首出的牌；建议将释义扩充为首次出牌或首出的牌。"
+        ],
+        [
+          "s31",
+          "meaning",
+          "铅笔芯并非仅供书写或绘画的深色材料；可明确其通常为石墨与黏土制成的芯，也可指一根替换芯。"
+        ]
+      ]
+    },
+    {
+      "k": "lie",
+      "correct": 20,
+      "total": 20,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s12",
+          "grammar",
+          "可用于介词被动，如 I was lied to；将 passive 改为适用，并补充 lie to somebody 的被动用法。"
+        ],
+        [
+          "s13",
+          "usage",
+          "The photograph lies about the true size of the room 不自然；可改用 Photographs can lie，并调整句型说明，避免暗示 lie about 可普遍用于物作主语。"
+        ],
+        [
+          "s18",
+          "tier",
+          "名词义“地势、布局”主要见于固定搭配 the lie of the land，标为 core 偏高，建议调整为 extended。"
+        ],
+        [
+          "s8",
+          "meaning",
+          "lie down 既可表示“躺下”，也可表示“躺着”；释义应涵盖躺卧状态。"
+        ],
+        [
+          "s14",
+          "meaning",
+          "该短语强调明知不实却毫不犹豫或毫不羞愧地撒谎，谎言不一定明显；建议删除 obvious。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 lie awake（躺着睡不着）这一常见搭配。"
+        ],
+        [
+          "-",
+          "usage",
+          "建议补充不及物动词 lie（躺）与及物动词 lay（放置）的区别：lay 既是 lie 的过去式，也是“放置”的原形。"
+        ]
+      ]
+    },
+    {
+      "k": "live",
+      "correct": 27,
+      "total": 29,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s4.e1",
+          "en": "She lived a happy life surrounded by friends.",
+          "expected": "s4",
+          "predicted": "s3",
+          "expectedZh": "过着，度过",
+          "predictedZh": "过生活"
+        },
+        {
+          "group": "main",
+          "example": "s3.e1",
+          "en": "After retiring, they lived quietly in the countryside.",
+          "expected": "s3",
+          "predicted": "s4",
+          "expectedZh": "过生活",
+          "predictedZh": "过着，度过"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少 live it up“尽情享乐、纵情玩乐”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 live out one’s life / days“度过余生”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 live in / live out“住在工作或学习的地方／住在外面”，如住家保姆与非住家保姆的区别。"
+        ],
+        [
+          "s17",
+          "usage",
+          "表达“通过他人的经历满足自己”时，更常说 live vicariously through somebody；建议将其作为主要句型，并调整例句。"
+        ]
+      ]
+    },
+    {
+      "k": "minute",
+      "correct": 16,
+      "total": 16,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s15",
+          "meaning",
+          "“minute detail”译为“细节”漏掉了 minute 的含义，建议译为“极细微的细节”。"
+        ],
+        [
+          "s16",
+          "tier",
+          "动词 minute 表示记入会议记录的用法较专门，建议由 core 调整为 extended。"
+        ],
+        [
+          "s11",
+          "meaning",
+          "“突然或经常改变”未体现句型的两种状态对比，建议译为“刚才还……转眼就……；一会儿……一会儿……”。"
+        ]
+      ]
+    },
+    {
+      "k": "miss",
+      "correct": 24,
+      "total": 25,
+      "miss": [
+        {
+          "group": "main",
+          "example": "s4.e1",
+          "en": "The arrow missed the target by a few centimetres.",
+          "expected": "s4",
+          "predicted": "s13",
+          "expectedZh": "未击中，未投中",
+          "predictedZh": "未命中"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s10",
+          "meaning",
+          "释义“未察觉……不见了”与英文释义及例句相反，应改为“发现……不见了”。"
+        ],
+        [
+          "s12",
+          "grammar",
+          "可用于被动，如 The dog was narrowly missed by the cyclist；将 passive 改为 allowed。"
+        ],
+        [
+          "s15",
+          "usage",
+          "短语词头只写 somebody，但释义和例句也适用于事物；改为 miss somebody/something out。"
+        ],
+        [
+          "s16",
+          "usage",
+          "短语词头只写 somebody，但释义和例句也适用于事物；改为 miss somebody/something off。"
+        ],
+        [
+          "-",
+          "missing",
+          "补充常见固定搭配 hit and miss，表示“时好时坏的；效果不稳定的”。"
+        ]
+      ]
+    },
+    {
+      "k": "must",
+      "correct": 10,
+      "total": 10,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s8",
+          "grammar",
+          "标注为不可数，但例句用了 “a faint must”；可改为不带 a 的表达，或核实后调整可数性标注。"
+        ]
+      ]
+    },
+    {
+      "k": "post",
+      "correct": 18,
+      "total": 18,
+      "miss": [],
+      "fix": [
+        {
+          "id": "s10.e1",
+          "old": "past",
+          "new": "pastParticiple",
+          "en": "I'll keep you posted on the progress of the repairs."
+        }
+      ],
+      "flags": [
+        [
+          "s1",
+          "grammar",
+          "post 表示在网上发布内容时也可不带宾语，如 post on social media；应补充不及物用法。"
+        ],
+        [
+          "s6",
+          "usage",
+          "释义包含比分等体育成绩，但 domain:business 过窄；建议调整领域标签，并补充体育搭配。"
+        ],
+        [
+          "s11",
+          "meaning",
+          "柱或杆不一定固定在地面上；建议删除释义中 fixed in the ground 的限制。"
+        ],
+        [
+          "s10",
+          "grammar",
+          "该短语可用于被动结构，如 You will be kept posted；应将 passive 改为 allowed。"
+        ],
+        [
+          "s10.e1",
+          "grammar",
+          "例句中的 keep 是原形，posted 是过去分词，整句并非过去时；应将例句形态标为 base。"
+        ],
+        [
+          "-",
+          "missing",
+          "可补充常用固定搭配 post office（邮局）。"
+        ]
+      ]
+    },
+    {
+      "k": "present",
+      "correct": 27,
+      "total": 27,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "x1、x2、x3",
+          "grammar",
+          "三者都是 present 的反身结构，不是短语动词；x2、x3 中 present 是及物动词，反身代词作宾语。x1 的反身结构也不能直接改为被动，passive 应标为 not_applicable。"
+        ],
+        [
+          "x1",
+          "overlap",
+          "present yourself as 是 s5“把某人描绘成”的反身用法，可并入 s5。"
+        ]
+      ]
+    },
+    {
+      "k": "prompt",
+      "correct": 14,
+      "total": 14,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s4",
+          "meaning",
+          "offstage 指舞台外或侧台，不一定是台下；建议译为“有人在侧台给他提词”。"
+        ],
+        [
+          "-",
+          "missing",
+          "名词缺少帮助记忆或引导行动的提示、线索义，如 visual prompts；建议补充。"
+        ]
+      ]
+    },
+    {
+      "k": "raise",
+      "correct": 29,
+      "total": 29,
+      "miss": [],
+      "fix": [
+        {
+          "id": "s18.e1",
+          "old": "past",
+          "new": "pastParticiple",
+          "en": "Two raised to the third power is eight."
+        }
+      ],
+      "flags": [
+        [
+          "s8",
+          "overlap",
+          "“提高嗓门”属于 s2“提高”的常见搭配，可并入 s2。"
+        ],
+        [
+          "s9",
+          "overlap",
+          "“提高士气或信心”属于 s2“提高”的常见搭配，可并入 s2。"
+        ],
+        [
+          "s18",
+          "usage",
+          "例句中的 raised 是过去分词，作后置修饰语，应将例句形态由 past 改为 pastParticiple。"
+        ],
+        [
+          "s18",
+          "meaning",
+          "释义“自乘指定次数”不能涵盖零次幂、负数次幂及分数次幂；建议改为“求某数的指定次幂”。"
+        ],
+        [
+          "s23",
+          "meaning",
+          "“从地上扶起来”不一定表示扶至站立；建议扩大英文释义，或修改例句以明确站起。"
+        ],
+        [
+          "s27",
+          "meaning",
+          "raise the alarm 强调对危险或问题发出警报，而非泛指使某事受到关注；建议修改中英文释义。"
+        ],
+        [
+          "-",
+          "missing",
+          "可补充常见搭配 raise eyebrows，表示“引起惊讶、不满或质疑”。"
+        ],
+        [
+          "-",
+          "missing",
+          "可补充常见搭配 raise a glass，表示“举杯祝酒”。"
+        ]
+      ]
+    },
+    {
+      "k": "read",
+      "correct": 26,
+      "total": 26,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s19",
+          "grammar",
+          "整个短语可带介词宾语，也可用于介词被动，如 The subject can be read up on；应标为及物并允许介词被动。"
+        ],
+        [
+          "s20",
+          "grammar",
+          "read something into something 带直接宾语，不能标为 intransitive；直接宾语也可作被动主语，如 More was read into his reply than he intended。建议标为 transitive、passive=allowed。"
+        ],
+        [
+          "s24",
+          "meaning",
+          "释义漏了“读物、可读的作品”，而搭配和例句均使用此义；建议补入英文释义。"
+        ],
+        [
+          "-",
+          "missing",
+          "漏掉常用短语 read something off，表示从清单、仪表等上逐一读出或念出。"
+        ]
+      ]
+    },
+    {
+      "k": "record",
+      "correct": 16,
+      "total": 16,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s12",
+          "grammar",
+          "及物的“录制”常用于被动，如 The interview was recorded；应补充 passive=allowed。"
+        ],
+        [
+          "s5",
+          "meaning",
+          "纪录不一定经过官方测量或认证；建议删去英文释义中的 officially。"
+        ],
+        [
+          "s7",
+          "missing",
+          "on record 还可表示“有记录以来”，如 the hottest summer on record；建议补充该用法。"
+        ],
+        [
+          "s10.e1",
+          "grammar",
+          "set the record straight 是动词短语，此处 set 为动词原形，singular 形态标签不适用；建议改为原形标签。"
+        ]
+      ]
+    },
+    {
+      "k": "run",
+      "correct": 65,
+      "total": 65,
+      "miss": [],
+      "fix": [
+        {
+          "id": "s40.e1",
+          "old": "pastParticiple",
+          "new": "base",
+          "en": "Let's run through the plan before the meeting."
+        }
+      ],
+      "flags": [
+        [
+          "s2/s3",
+          "overlap",
+          "两项都包含参加赛跑；建议将 s2 限定为跑完距离，或将参赛用法集中到 s3。"
+        ],
+        [
+          "s11",
+          "usage",
+          "“a running nose”不自然，常用表达是“a runny nose”。"
+        ],
+        [
+          "s25",
+          "meaning",
+          "“冒遭受……的风险”表述不通顺，建议改为“冒……的风险”。"
+        ],
+        [
+          "s26",
+          "meaning",
+          "“run in the family”表示某特征在家族成员中常见，不一定通过遗传；建议将句型译为“在家族中常见”。"
+        ],
+        [
+          "s27",
+          "meaning",
+          "英文释义是让动物或车辆参赛，中文“参加”易误解为主体自行参赛；建议改为“让……参赛”。"
+        ],
+        [
+          "s30",
+          "meaning",
+          "此处 run 指墨水或染料晕开、掉色，“褪色”易误解为颜色变淡；建议改为“晕开，掉色”。"
+        ],
+        [
+          "s32",
+          "grammar",
+          "“run a red light”可用于被动，如“The red light was run”；建议将 passive 改为 allowed。"
+        ],
+        [
+          "s39",
+          "meaning",
+          "run somebody over 可以指车辆撞倒某人，不一定从其身上碾过；建议修改英文释义。"
+        ],
+        [
+          "s40.e1",
+          "grammar",
+          "“Let's run through”中的 run 是动词原形，形态标签应为 base。"
+        ],
+        [
+          "s46",
+          "grammar",
+          "“run across something”以整个介词动词计算为及物；应将 transitivity 改为 transitive。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 run out 表示合同、期限等“到期，失效”的常用义。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 run on 表示机器“以……为燃料或动力运行”的常用搭配。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 run late 表示“迟到，晚于预定时间”的常用搭配。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 run through something 表示“迅速用完、花光”的常用义。"
+        ]
+      ]
+    },
+    {
+      "k": "set",
+      "correct": 53,
+      "total": 54,
+      "miss": [
+        {
+          "group": "phrase",
+          "example": "s22.e1",
+          "en": "She set out to find a cheaper way to heat the house.",
+          "expected": "s22",
+          "predicted": null,
+          "expectedZh": "着手，开始",
+          "predictedZh": "无匹配"
+        }
+      ],
+      "fix": [
+        {
+          "id": "s15.e1",
+          "old": "past",
+          "new": "pastParticiple",
+          "en": "She had her hair set for the wedding yesterday."
+        }
+      ],
+      "flags": [
+        [
+          "s15",
+          "grammar",
+          "“had her hair set”中的 set 是过去分词，应将例句形态从 past 改为 pastParticiple。"
+        ],
+        [
+          "s17",
+          "grammar",
+          "例句中的 set 以 fruit 为宾语，应标为 transitive；fruit 作宾语并不因搭配固定而消失。"
+        ],
+        [
+          "s29",
+          "grammar",
+          "表示“花费某人多少钱”的 set somebody back 通常不用被动，应将 passive 改为 not_applicable。"
+        ],
+        [
+          "s22",
+          "usage",
+          "“着手做某事”这一义项适用于 set out to do，不适用于 set off；应限定该义项的短语形式。"
+        ],
+        [
+          "s49",
+          "meaning",
+          "be set against something 表示“坚决反对”，与“决心做或拥有某事”并不等同；应补充释义或单列义项。"
+        ],
+        [
+          "s52",
+          "usage",
+          "be set against something 既可表示“以……为背景”，也可表示“坚决反对”；应注明语境区别，避免与 s49 混淆。"
+        ],
+        [
+          "s23",
+          "missing",
+          "set something out 还常表示把物品摆放、陈列出来，建议补充。"
+        ],
+        [
+          "s33",
+          "missing",
+          "set something down 还常表示把手中物品放下，建议补充。"
+        ],
+        [
+          "s19",
+          "missing",
+          "set up 还常表示安排会议、活动等，建议补充。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充常见搭配 set foot in/on，表示“踏入；进入”。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充常见搭配 set fire to，表示“放火烧；使着火”；它与 s5 的 set something on fire 句型不同。"
+        ]
+      ]
+    },
+    {
+      "k": "share",
+      "correct": 13,
+      "total": 13,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s1",
+          "grammar",
+          "及物用法可用于被动，如 The room is shared by two sisters；应补标被动可用。"
+        ],
+        [
+          "s3",
+          "grammar",
+          "“分享信息或感受”也可不带宾语，如 Would you like to share? 建议将及物性改为 both。"
+        ],
+        [
+          "s4",
+          "usage",
+          "可补充常见句型 share something with somebody，表示把食物等分给某人一起享用。"
+        ],
+        [
+          "s13",
+          "meaning",
+          "“已经有过”限定了时间，而该表达也可用于现在时；建议改为“有过或经历过不少”。"
+        ]
+      ]
+    },
+    {
+      "k": "should",
+      "correct": 7,
+      "total": 7,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s3",
+          "meaning",
+          "should have done 也可表示对过去情况的推测，如 She should have arrived by now，并不一定表示事情没有发生；建议补充这一用法和例句。"
+        ],
+        [
+          "s6",
+          "meaning",
+          "从句中的 should 表示建议、要求或重要性，不一定有“必须”的强制意味；建议释义改为“应该，宜”。"
+        ]
+      ]
+    },
+    {
+      "k": "since",
+      "correct": 6,
+      "total": 6,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s6",
+          "overlap",
+          "“很久”由 long 表示，since 仍表示“此后”；建议将 long since 作为 s5 的搭配，合并 s6。"
+        ]
+      ]
+    },
+    {
+      "k": "stream",
+      "correct": 14,
+      "total": 14,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s10",
+          "meaning",
+          "英文释义只提事物或事件，与搭配中的 visitors 不符；建议补充连续涌现的人群。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充常见固定搭配 stream of consciousness（意识流）。"
+        ]
+      ]
+    },
+    {
+      "k": "suggest",
+      "correct": 7,
+      "total": 7,
+      "miss": [],
+      "fix": [],
+      "flags": []
+    },
+    {
+      "k": "take",
+      "correct": 81,
+      "total": 81,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s5",
+          "grammar",
+          "乘坐义可用被动，如 The train was taken by hundreds of commuters；建议将 passive 改为 allowed。"
+        ],
+        [
+          "s9",
+          "usage",
+          "take space 不如 take up space 自然；例句也建议改为 The sofa takes up most of the room，并与 s52 合并。"
+        ],
+        [
+          "s14",
+          "overlap",
+          "英文释义包含测量，与 s15 重叠；建议只保留拍摄义。"
+        ],
+        [
+          "s26",
+          "usage",
+          "take a lawyer 表示聘请律师不自然；建议删除该义项，常用 hire a lawyer。"
+        ],
+        [
+          "s36",
+          "overlap",
+          "与 s8 的“需要”义重叠，且被动标注不一致；建议合并，统一标为 passive=not_applicable。"
+        ],
+        [
+          "s38",
+          "meaning",
+          "take the next left 指在下一个左转路口转弯，释义宜涵盖选择转弯处，而不只是转向。"
+        ],
+        [
+          "s48",
+          "meaning",
+          "收回说过的话不一定承认其错误；建议释为“撤回或不再坚持所说的话”。"
+        ],
+        [
+          "s67",
+          "missing",
+          "缺少 take care of something“处理、负责某事”，如 take care of the paperwork。"
+        ],
+        [
+          "s70",
+          "grammar",
+          "可用介词被动，如 The race was taken part in by fifty students；建议标注 prepositional_only，介词为 in。"
+        ],
+        [
+          "s72",
+          "usage",
+          "词目限定 somebody，例句宾语却是 her kindness；建议扩展词目或改用人物作宾语的例句。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 take off“休假、不工作”义，如 take a day off。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常见短语动词 take after somebody“长得或性格像某位长辈”、take something apart“拆开”及 take something down“记下；拆除”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少常见固定搭配 take something into account / consideration“把……考虑在内”。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 take something away from something“从经历中获得、领悟到某事”的常见用法。"
+        ]
+      ]
+    },
+    {
+      "k": "tear",
+      "correct": 25,
+      "total": 25,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s1",
+          "grammar",
+          "及物用法可用于被动语态，如 The letter was torn into pieces；补标 passive=allowed。"
+        ],
+        [
+          "s7",
+          "missing",
+          "tear something up 还可指挖开或破坏道路、地面等，建议补充义项。"
+        ],
+        [
+          "x3",
+          "missing",
+          "tear something apart 常指把某物撕开或拆成碎片，建议补充字面义。"
+        ],
+        [
+          "s14",
+          "grammar",
+          "介词宾语可作被动句主语，如 The proposal was torn into by critics；补标介词被动。"
+        ],
+        [
+          "s22",
+          "meaning",
+          "crocodile tears 是名词短语，释义宜改为“鳄鱼的眼泪；假惺惺的眼泪”。"
+        ]
+      ]
+    },
+    {
+      "k": "thread",
+      "correct": 13,
+      "total": 13,
+      "miss": [],
+      "fix": [
+        {
+          "id": "s12.e1",
+          "old": "past",
+          "new": "pastParticiple",
+          "en": "She had her eyebrows threaded at the salon."
+        }
+      ],
+      "flags": [
+        [
+          "s8",
+          "meaning",
+          "英文释义描述的是“把线穿过”，而句型中的宾语是针或缝纫机；建议改为“to put thread through a needle or sewing machine”。"
+        ],
+        [
+          "s12",
+          "grammar",
+          "例句中的 threaded 是过去分词，构成 have something done，目标形态应标为 pastParticiple。"
+        ]
+      ]
+    },
+    {
+      "k": "use",
+      "correct": 17,
+      "total": 17,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少 used to do 的独立义项：表示过去经常做某事或过去存在某种状态；仅列词元提示不足以收录该常用结构。"
+        ],
+        [
+          "s3",
+          "meaning",
+          "“利用完后抛弃”比英文释义更具体，use somebody 不一定暗示抛弃；建议改为“利用某人谋取私利”。"
+        ],
+        [
+          "s1",
+          "usage",
+          "建议补充常见句型 use something as something，表示“把某物用作某物”。"
+        ]
+      ]
+    },
+    {
+      "k": "while",
+      "correct": 7,
+      "total": 8,
+      "miss": [
+        {
+          "group": "phrase",
+          "example": "s7.e1",
+          "en": "We'll stay with my parents for the time being, but we'll look for our own place in a while.",
+          "expected": "s7",
+          "predicted": null,
+          "expectedZh": "暂时，眼下",
+          "predictedZh": "无匹配"
+        }
+      ],
+      "fix": [],
+      "flags": [
+        [
+          "s8",
+          "meaning",
+          "英文释义中的“等待某事”限制过窄；消磨时间不一定是在等待，可删除 while waiting for something。"
+        ],
+        [
+          "s7",
+          "meaning",
+          "“暂时，眼下”及 for the present time 与例句和用法提示矛盾；应改为“过一会儿，过一段时间后”，并补充用于否定句时表示“有一段时间”。"
+        ],
+        [
+          "s6",
+          "tier",
+          "after a while 是常用时间表达，建议由 extended 调整为 core。"
+        ]
+      ]
+    },
+    {
+      "k": "wind",
+      "correct": 26,
+      "total": 26,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s17",
+          "grammar",
+          "wind one’s way 通常不能用于被动；将 passive 改为 not_applicable。"
+        ],
+        [
+          "s21",
+          "meaning",
+          "例句表示“使烦躁”，现有释义未涵盖；补充“使恼怒”，或改用表现紧张、兴奋的例句。"
+        ],
+        [
+          "s24",
+          "meaning",
+          "标记为及物和不及物，但英文释义只涵盖及物用法；补充“不及物：逐渐减少或结束”。"
+        ],
+        [
+          "-",
+          "missing",
+          "建议补充固定搭配 get a second wind，表示疲惫后重新恢复精力。"
+        ]
+      ]
+    },
+    {
+      "k": "with",
+      "correct": 22,
+      "total": 22,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s5",
+          "meaning",
+          "with care 表示做事方式，不一定表示情绪或态度；英文释义宜补充 manner。"
+        ],
+        [
+          "s17",
+          "meaning",
+          "“赞成”不属于该义项，应删除；保留“由……决定或负责”。"
+        ],
+        [
+          "s20",
+          "meaning",
+          "“与……相比”未被现有英文释义和搭配充分体现；可补充 compare A with B 等例证，或调整释义。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少表示交换或付出之物的常用法，如 pay with cash（用现金支付）、part with money（花钱或舍弃钱财）。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少表示患有疾病或受某种症状困扰的常用法，如 be in bed with the flu（因流感卧床）。"
+        ],
+        [
+          "-",
+          "missing",
+          "缺少 with 的常用固定搭配，如 with regard to / with respect to（关于）。"
+        ]
+      ]
+    },
+    {
+      "k": "would",
+      "correct": 12,
+      "total": 12,
+      "miss": [],
+      "fix": [],
+      "flags": [
+        [
+          "s4",
+          "meaning",
+          "该义也可表示机器等“怎么也不肯”运转，如 The car wouldn't start；释义不宜限于人。"
+        ],
+        [
+          "s6",
+          "overlap",
+          "反复发生且令人不快的行为属于 s5 过去习惯的语境用法，建议并入 s5 并注明可表达不满。"
+        ],
+        [
+          "s6",
+          "usage",
+          "例句对应 would do something；would keep doing something 另有“持续或反复做”的含义，建议修改句型。"
+        ],
+        [
+          "x1",
+          "usage",
+          "would like 不是短语动词，建议归为固定表达；可补充 Would you like ...? 用于礼貌地提议或招待。"
+        ],
+        [
+          "s11",
+          "usage",
+          "“would rather 后直接接动词原形”只适用于同一主语；接不同主语时可用 would rather somebody did something，建议限定说明。"
+        ]
+      ]
+    }
+  ]
+}

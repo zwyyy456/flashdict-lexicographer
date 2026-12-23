@@ -1,0 +1,2308 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kiːp"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kiːp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "keeps",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kiːps"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kiːps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "kept",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kept"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kept"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "kept",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kept"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kept"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "keeping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkiːpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkiːpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "保持状态、保留或持续做事",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "保持，使继续处于",
+            "en": "to make somebody or something remain in a particular state or position"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Keep the door closed while the oven is on.",
+              "zh": "烤箱开着时请关好门。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep something closed",
+              "zh": "让某物保持关闭"
+            },
+            {
+              "pattern": "keep somebody or something safe",
+              "zh": "保证某人或某物安全"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "保持，继续处于",
+            "en": "to remain in a particular state"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "complement": "state"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Keep calm and tell me what happened.",
+              "zh": "保持冷静，告诉我发生了什么。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep calm",
+              "zh": "保持冷静"
+            },
+            {
+              "pattern": "keep warm",
+              "zh": "保暖"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "继续，反复",
+            "en": "to continue doing something or do it repeatedly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The dog kept barking until its owner returned.",
+              "zh": "那条狗一直叫到主人回来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep doing something",
+              "zh": "一直做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示继续做某事时用 keep doing，不用 keep to do"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "留有，保留",
+            "en": "to continue to have something and not give it away or return it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "You can keep the book if you like it.",
+              "zh": "如果你喜欢这本书，可以把它留下。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep something for somebody",
+              "zh": "为某人留着某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep the change",
+              "zh": "不用找零钱"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "存放，放置",
+            "en": "to store something in a particular place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "We keep the spare keys in a kitchen drawer.",
+              "zh": "我们把备用钥匙放在厨房的抽屉里。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep something in something",
+              "zh": "把某物放在某处"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "养，饲养",
+            "en": "to own and care for animals"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "My neighbours keep chickens in their garden.",
+              "zh": "我的邻居在花园里养鸡。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep a pet",
+              "zh": "养宠物"
+            },
+            {
+              "en": "keep bees",
+              "zh": "养蜜蜂"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "遵守，信守",
+            "en": "to do what a promise, agreement or rule requires"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "She kept her promise to visit her grandfather every week.",
+              "zh": "她遵守诺言，每周都去看望祖父。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep a promise",
+              "zh": "信守诺言"
+            },
+            {
+              "en": "keep an agreement",
+              "zh": "遵守协议"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "记录，记载",
+            "en": "to regularly write down information or maintain a record"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "He keeps a diary of his travels.",
+              "zh": "他记旅行日记。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "keeps"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep a diary",
+              "zh": "记日记"
+            },
+            {
+              "en": "keep records",
+              "zh": "保存记录"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "耽搁，使等待",
+            "en": "to delay somebody or make them wait"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I'm sorry I kept you waiting outside.",
+              "zh": "对不起，让你在外面久等了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep somebody waiting",
+              "zh": "让某人等候"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "保持新鲜，不变质",
+            "en": "to remain fresh enough to be used or eaten"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "This cheese will keep for a week in the fridge.",
+              "zh": "这种奶酪放在冰箱里可以保存一周。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep for a week",
+              "zh": "可以保存一周"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "供养，养活",
+            "en": "to provide somebody with the things they need to live"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "She earns enough to keep her family.",
+              "zh": "她挣的钱足以养家。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 24,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "经营，开设",
+            "en": "to own or manage a shop, hotel or other business"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "Her parents kept a small grocery shop.",
+              "zh": "她的父母经营着一家小杂货店。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "备有，供应",
+            "en": "to have a supply of something available"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The pharmacy keeps basic first aid supplies.",
+              "zh": "这家药房备有基本的急救用品。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "keeps"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "拘留，扣留",
+            "en": "to prevent somebody from leaving a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The police kept the suspect at the station overnight.",
+              "zh": "警方将嫌疑人留在警察局过夜。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "隐瞒，保守",
+            "en": "to avoid telling other people something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "Can you keep a secret?",
+              "zh": "你能保守秘密吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep a secret",
+              "zh": "保守秘密"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "庆祝，遵守",
+            "en": "to observe a religious festival or custom"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "Her family keeps the festival with a special meal.",
+              "zh": "她的家人以一顿特别的饭菜庆祝这个节日。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "keeps"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "可以留待以后处理",
+            "en": "to be suitable to deal with at a later time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "The dishes can keep until after dinner.",
+              "zh": "碗碟可以等晚饭后再洗。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "守门",
+            "en": "to play as a goalkeeper or wicketkeeper"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "She kept for the team throughout the cricket match.",
+              "zh": "她在整场板球比赛中都为球队担任守门员。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "kept"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kiːp"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kiːp"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "keeps",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kiːps"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kiːps"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "生计费用与城堡主塔",
+      "senses": [
+        {
+          "id": "s43",
+          "tier": "core",
+          "definition": {
+            "zh": "生活费用，生计",
+            "en": "the food, housing and other things that somebody needs in order to live"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "He pays his parents for his keep.",
+              "zh": "他付钱给父母作为自己的生活费。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 32,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "pay for your keep",
+              "zh": "支付自己的生活费用"
+            },
+            {
+              "en": "earn your keep",
+              "zh": "挣够自己的生活费"
+            }
+          ]
+        },
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "城堡主塔",
+            "en": "the strongest central tower of a medieval castle"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "Visitors can climb the castle keep for a view of the valley.",
+              "zh": "游客可以登上城堡主塔，俯瞰山谷。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 34,
+                    "text": "keep"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep to something",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "core",
+          "definition": {
+            "zh": "继续前进，保持",
+            "en": "to continue moving or stay in a particular direction or position"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "Keep to the left when you reach the bridge.",
+              "zh": "到桥边时靠左走。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "Keep to"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep to the left",
+              "zh": "靠左行"
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "遵循，按……行事",
+            "en": "to follow a plan, subject or agreed limit"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "to",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "Please keep to the topic during the meeting.",
+              "zh": "开会时请紧扣主题。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "text": "keep to"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep to a schedule",
+              "zh": "按计划进行"
+            },
+            {
+              "en": "keep to the point",
+              "zh": "切中要点"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep somebody from something",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "阻止，妨碍",
+            "en": "to prevent somebody or something from doing something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "Heavy rain can keep hikers from leaving the campsite.",
+              "zh": "大雨可能使徒步旅行者无法离开营地。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 27,
+                    "end": 31,
+                    "text": "from"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep somebody from doing something",
+              "zh": "阻止某人做某事"
+            },
+            {
+              "pattern": "keep oneself from doing something",
+              "zh": "克制自己不做某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep at something",
+      "senses": [
+        {
+          "id": "s21",
+          "tier": "core",
+          "definition": {
+            "zh": "继续，坚持",
+            "en": "to continue doing something despite difficulty"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "Keep at your studies and you will improve.",
+              "zh": "坚持学习，你会进步的。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "Keep at"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep at something",
+              "zh": "坚持做某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep up with somebody",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "core",
+          "definition": {
+            "zh": "跟上，不落后",
+            "en": "to move or progress at the same rate as somebody or something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The children can keep up with their teacher on the hike.",
+              "zh": "徒步旅行时，孩子们能跟上老师。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 29,
+                    "text": "keep up with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep up with somebody",
+              "zh": "跟上某人"
+            },
+            {
+              "pattern": "keep up with the news",
+              "zh": "及时了解新闻"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep something up",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "保持，继续",
+            "en": "to maintain something at the same level or rate"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The team kept up the pressure until the final whistle.",
+              "zh": "球队持续施压，直到终场哨响。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "text": "kept up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep up the pressure",
+              "zh": "持续施压"
+            },
+            {
+              "pattern": "keep up the good work",
+              "zh": "继续努力"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep away from something",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "core",
+          "definition": {
+            "zh": "避开，不靠近",
+            "en": "to stay away from somebody or something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "Keep away from the edge of the cliff.",
+              "zh": "不要靠近悬崖边。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "text": "Keep away from"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep away from something",
+              "zh": "远离某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep somebody away from something",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "core",
+          "definition": {
+            "zh": "使不接近，使远离",
+            "en": "to prevent somebody or something from approaching a person or place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "A fence can keep children away from the pond.",
+              "zh": "围栏可以使孩子们远离池塘。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 26,
+                    "end": 35,
+                    "text": "away from"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep somebody away from something",
+              "zh": "使某人远离某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep out of something",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "core",
+          "definition": {
+            "zh": "不进入，待在外面",
+            "en": "to stay outside a place"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "Keep out of the shed while the paint dries.",
+              "zh": "油漆未干时不要进入棚屋。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "text": "Keep out of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep out of something",
+              "zh": "不要进入某处"
+            }
+          ]
+        },
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "不卷入，避开",
+            "en": "to avoid becoming involved in something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "He tried to keep out of their argument.",
+              "zh": "他尽量不卷入他们的争吵。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 23,
+                    "text": "keep out of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep something out",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "把……挡在外面",
+            "en": "to prevent somebody or something from entering a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "The curtains keep most of the sunlight out.",
+              "zh": "窗帘挡住了大部分阳光。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 39,
+                    "end": 42,
+                    "text": "out"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep something to yourself",
+      "senses": [
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "隐瞒，不告诉他人",
+            "en": "to avoid telling other people something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "She kept the news to herself until the deal was final.",
+              "zh": "在交易敲定之前，她没有把消息告诉别人。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "kept"
+                  },
+                  {
+                    "start": 18,
+                    "end": 28,
+                    "text": "to herself"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep to yourself",
+      "senses": [
+        {
+          "id": "s31",
+          "tier": "extended",
+          "definition": {
+            "zh": "不与人交往，独处",
+            "en": "to avoid spending much time with other people"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "Our new neighbour mostly keeps to herself.",
+              "zh": "我们的新邻居大多独来独往。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 41,
+                    "text": "keeps to herself"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep something back",
+      "senses": [
+        {
+          "id": "s32",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制，抑制",
+            "en": "to prevent a feeling, reaction or sound from being expressed"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "He could hardly keep back his tears during the speech.",
+              "zh": "演讲时他几乎忍不住流泪。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 25,
+                    "text": "keep back"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s47",
+          "tier": "extended",
+          "definition": {
+            "zh": "扣留，留存，隐瞒",
+            "en": "to not give or pay the whole amount of something, or to avoid telling somebody all the information you have"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "The company kept back part of the payment until the work was finished.",
+              "zh": "公司扣留了部分款项，直到工程完工。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "kept back"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep back part of the money",
+              "zh": "扣留部分款项"
+            },
+            {
+              "en": "keep back information",
+              "zh": "隐瞒信息"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep something in",
+      "senses": [
+        {
+          "id": "s33",
+          "tier": "extended",
+          "definition": {
+            "zh": "克制，隐瞒",
+            "en": "to stop yourself from expressing a feeling or telling somebody something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "She could not keep the excitement in any longer.",
+              "zh": "她再也无法掩饰兴奋之情。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 34,
+                    "end": 36,
+                    "text": "in"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep something down",
+      "senses": [
+        {
+          "id": "s34",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制，压低",
+            "en": "to prevent the amount or level of something from rising"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "We buy in bulk to keep costs down.",
+              "zh": "我们通过批量采购来降低成本。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 29,
+                    "end": 33,
+                    "text": "down"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s35",
+          "tier": "extended",
+          "definition": {
+            "zh": "吃下后不吐出",
+            "en": "to eat or drink something without vomiting it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "He was so ill that he could not keep any food down.",
+              "zh": "他病得很厉害，吃什么吐什么。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 36,
+                    "text": "keep"
+                  },
+                  {
+                    "start": 46,
+                    "end": 50,
+                    "text": "down"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x15",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "keep somebody up",
+      "senses": [
+        {
+          "id": "s36",
+          "tier": "extended",
+          "definition": {
+            "zh": "使熬夜，使不能入睡",
+            "en": "to prevent somebody from going to bed or sleeping"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "The noise from the party kept me up all night.",
+              "zh": "聚会的噪声让我整夜没睡。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 29,
+                    "text": "kept"
+                  },
+                  {
+                    "start": 33,
+                    "end": 35,
+                    "text": "up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x16",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep in touch",
+      "senses": [
+        {
+          "id": "s37",
+          "tier": "extended",
+          "definition": {
+            "zh": "保持联系",
+            "en": "to continue communicating with somebody"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "We kept in touch after she moved abroad.",
+              "zh": "她搬到国外后，我们仍保持联系。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 16,
+                    "text": "kept in touch"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x17",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep an eye on something",
+      "senses": [
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "留意，照看",
+            "en": "to watch somebody or something carefully"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "Could you keep an eye on my bag while I buy a ticket?",
+              "zh": "我买票时，你能帮我照看一下包吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 24,
+                    "text": "keep an eye on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x18",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep an eye out for something",
+      "senses": [
+        {
+          "id": "s39",
+          "tier": "extended",
+          "definition": {
+            "zh": "留神，小心",
+            "en": "to remain alert for somebody or something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "Keep an eye out for a blue sign near the entrance.",
+              "zh": "留意入口附近的蓝色标志。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "text": "Keep an eye out for"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x19",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep something in mind",
+      "senses": [
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "记住，考虑到",
+            "en": "to remember or consider something when making a decision"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "Keep the budget in mind when choosing a hotel.",
+              "zh": "选择酒店时要考虑预算。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Keep"
+                  },
+                  {
+                    "start": 16,
+                    "end": 23,
+                    "text": "in mind"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x20",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep a straight face",
+      "senses": [
+        {
+          "id": "s41",
+          "tier": "extended",
+          "definition": {
+            "zh": "忍住笑，不笑出声",
+            "en": "to avoid laughing or showing amusement"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "I could hardly keep a straight face when he wore that hat.",
+              "zh": "他戴上那顶帽子时，我差点忍不住笑出来。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 35,
+                    "text": "keep a straight face"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x21",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "keep your finger on the pulse",
+      "senses": [
+        {
+          "id": "s42",
+          "tier": "extended",
+          "definition": {
+            "zh": "继续关注事态发展",
+            "en": "to remain informed about what is happening"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "She reads industry newsletters to keep her finger on the pulse.",
+              "zh": "她阅读行业简报，以便了解最新动态。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 62,
+                    "text": "keep her finger on the pulse"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x22",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "for keeps",
+      "senses": [
+        {
+          "id": "s45",
+          "tier": "extended",
+          "definition": {
+            "zh": "永久地，归自己所有",
+            "en": "as something that one may have permanently"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "The prize was hers for keeps.",
+              "zh": "这件奖品永久归她所有。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 28,
+                    "text": "for keeps"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s46",
+          "tier": "extended",
+          "definition": {
+            "zh": "认真地，动真格地",
+            "en": "in a serious way with a lasting result"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "This time the teams are playing for keeps.",
+              "zh": "这次两支队伍是在动真格地较量。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 41,
+                    "text": "for keeps"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x23",
+      "text": "keep off something",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s48",
+          "tier": "core",
+          "definition": {
+            "zh": "不踏上，避开，不接近",
+            "en": "to avoid walking on, touching or going near something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "Please keep off the grass.",
+              "zh": "请勿践踏草坪。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 15,
+                    "text": "keep off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep off something",
+              "zh": "不踏上某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep off the grass",
+              "zh": "勿踏草坪"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x24",
+      "text": "keep somebody/something off something",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s49",
+          "tier": "core",
+          "definition": {
+            "zh": "使不接近，不让踏上",
+            "en": "to prevent somebody or something from touching or going onto something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "Keep the dog off the sofa.",
+              "zh": "别让狗上沙发。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Keep"
+                  },
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "text": "off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep somebody or something off something",
+              "zh": "使某人或某物远离某物"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x25",
+      "text": "keep up",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s50",
+          "tier": "core",
+          "definition": {
+            "zh": "跟上，不掉队",
+            "en": "to move or progress at the same speed as somebody or something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s50.e1",
+              "en": "Walk a bit slower—I can't keep up.",
+              "zh": "走慢点，我跟不上了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 33,
+                    "text": "keep up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep up",
+              "zh": "跟上，不掉队"
+            }
+          ]
+        },
+        {
+          "id": "s51",
+          "tier": "extended",
+          "definition": {
+            "zh": "持续，继续下去",
+            "en": "to continue without stopping or becoming weaker"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s51.e1",
+              "en": "The rain kept up all afternoon.",
+              "zh": "雨下了一整个下午。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "text": "kept up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x26",
+      "text": "keep on",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s52",
+          "tier": "core",
+          "definition": {
+            "zh": "继续，反复做某事",
+            "en": "to continue doing something or go on without stopping"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s52.e1",
+              "en": "She kept on talking despite the noise.",
+              "zh": "尽管很吵，她仍继续说个不停。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "text": "kept on"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep on doing something",
+              "zh": "继续做某事"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x27",
+      "text": "keep from something",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s53",
+          "tier": "extended",
+          "definition": {
+            "zh": "克制自己不做某事，忍不住",
+            "en": "to stop yourself from doing something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s53.e1",
+              "en": "I couldn't keep from smiling when I heard the news.",
+              "zh": "听到这个消息时，我忍不住笑了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "text": "keep from"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "keep from doing something",
+              "zh": "克制自己不做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常与 can't 或 couldn't 连用"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "keep",
+  "headword": "keep",
+  "variants": [],
+  "schemaVersion": 3
+}

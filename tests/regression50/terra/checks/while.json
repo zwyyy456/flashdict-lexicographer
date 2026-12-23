@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "main": {
+      "total": 5,
+      "correct": 5,
+      "options": 5,
+      "rate": 1.0
+    },
+    "phrase": {
+      "total": 3,
+      "correct": 2,
+      "options": 3,
+      "rate": 0.6666666666666666
+    }
+  },
+  "total": 8,
+  "correct": 7,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "phrase",
+      "example": "s7.e1",
+      "en": "We'll stay with my parents for the time being, but we'll look for our own place in a while.",
+      "expected": "s7",
+      "predicted": null
+    }
+  ]
+}

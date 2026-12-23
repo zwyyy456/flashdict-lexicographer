@@ -1,0 +1,523 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "modal",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "strong",
+            "ipa": "wʊd"
+          },
+          {
+            "form": "weak",
+            "ipa": "wəd"
+          }
+        ],
+        "us": [
+          {
+            "form": "strong",
+            "ipa": "wʊd"
+          },
+          {
+            "form": "weak",
+            "ipa": "wəd"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表达假设、意愿与过去的习惯",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "将会，会",
+            "en": "used as the past form of will when reporting a future event"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Maya said she would call the next day.",
+              "zh": "玛雅说她第二天会打电话。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would do something",
+              "zh": "将会做某事"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "会，将会",
+            "en": "used to describe what could happen in an imagined situation"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "I would buy the house if I had enough money.",
+              "zh": "如果我有足够的钱，我会买下那栋房子。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "text": "would"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s2.e2",
+              "en": "We would have missed the train without your help.",
+              "zh": "如果没有你的帮助，我们本来会错过火车。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would do something if ...",
+              "zh": "如果……就会做某事"
+            },
+            {
+              "pattern": "would have done something",
+              "zh": "本来会做某事"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "愿意",
+            "en": "used to ask politely whether somebody is willing to do something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Would you open the window, please?",
+              "zh": "请你打开窗户好吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "Would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would you do something?",
+              "zh": "请你做某事好吗？"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "愿意，不肯，怎么也不",
+            "en": "used to say that somebody was willing or unwilling to do something, or that something refused to work"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The driver would not take any money for the ride.",
+              "zh": "司机不愿意收这趟车的钱。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "would"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s4.e2",
+              "en": "The car would not start this morning.",
+              "zh": "今天早上汽车怎么也发动不起来。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would not / wouldn't do something",
+              "zh": "不愿意做某事，不肯做某事"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "总是，常常，老是，总要",
+            "en": "used to describe something that happened regularly in the past"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Every summer, we would swim in the river.",
+              "zh": "每年夏天，我们都会在河里游泳。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "text": "would"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s5.e2",
+              "en": "He would leave his dirty cups on my desk.",
+              "zh": "他老是把脏杯子留在我桌上。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would often do something",
+              "zh": "过去常常做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "表示过去的习惯动作时可用 would；表示过去的状态通常用 used to"
+            },
+            {
+              "type": "usage",
+              "zh": "用于描述过去反复发生且令人不满的行为时，常译为“老是”“总要”"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "偏要，偏偏会",
+            "en": "used to express irritation that somebody has behaved in a predictable way"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "You would tell her my secret!",
+              "zh": "你偏偏把我的秘密告诉了她！",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "大概，想必",
+            "en": "used to express a tentative opinion or guess"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "That would be the delivery driver at the door.",
+              "zh": "门口的想必是送货员。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would be something",
+              "zh": "大概是某事物"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "愿，但愿",
+            "en": "used to express a wish that something were different"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I wish the neighbors would turn down their music.",
+              "zh": "但愿邻居们把音乐声调小一点。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "text": "would"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "wish somebody would do something",
+              "zh": "希望某人做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "wish 后的 would 常表示希望行为或情况改变"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "would like something",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "想要",
+            "en": "used to say politely what somebody wants"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "I would like a glass of water, please.",
+              "zh": "我想要一杯水，谢谢。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 12,
+                    "text": "would like"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would like something",
+              "zh": "想要某物"
+            },
+            {
+              "pattern": "would like to do something",
+              "zh": "想做某事"
+            },
+            {
+              "pattern": "would like somebody to do something",
+              "zh": "想让某人做某事"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "你想要……吗，要不要……",
+            "en": "used to politely offer something to somebody or invite somebody to do something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "Would you like some tea?",
+              "zh": "你想喝点茶吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "Would"
+                  },
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "like"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "Would you like something?",
+              "zh": "你想要……吗？"
+            },
+            {
+              "pattern": "Would you like to do something?",
+              "zh": "你要不要做某事？"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "would rather",
+      "senses": [
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "宁愿，更愿意",
+            "en": "used to say what somebody prefers"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "I would rather stay home tonight.",
+              "zh": "今晚我宁愿待在家里。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 14,
+                    "text": "would rather"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "would rather do something",
+              "zh": "宁愿做某事"
+            },
+            {
+              "pattern": "would rather do something than do something",
+              "zh": "宁愿做某事而不愿做另一事"
+            },
+            {
+              "pattern": "would rather somebody did something",
+              "zh": "宁愿某人做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "同一主语时，would rather 后直接接动词原形（不加 to）；接不同主语时，从句动词通常用过去式（would rather somebody did something）"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    }
+  ],
+  "id": "would",
+  "headword": "would",
+  "variants": [],
+  "schemaVersion": 3
+}

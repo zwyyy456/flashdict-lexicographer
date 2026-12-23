@@ -1,0 +1,698 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪʃuː",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪʃuː",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "issues",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪʃuːz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪʃuːz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "issued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪʃuːd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪʃuːd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "issued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪʃuːd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪʃuːd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "issuing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪʃuːɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪʃuːɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "发布文件与正式发放",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "发布，颁布",
+            "en": "to officially announce or make a document or statement available"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The court issued a warrant for his arrest.",
+              "zh": "法院签发了逮捕他的令状。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "issued"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "issue a statement",
+              "zh": "发表声明"
+            },
+            {
+              "en": "issue a warning",
+              "zh": "发出警告"
+            },
+            {
+              "en": "issue a warrant",
+              "zh": "签发令状"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "发给，配发",
+            "en": "to officially give something to people who need or are entitled to it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The school issued laptops to all new students.",
+              "zh": "学校给所有新生配发了笔记本电脑。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "text": "issued"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "issue something to somebody",
+              "zh": "把某物发给某人"
+            },
+            {
+              "pattern": "issue somebody with something",
+              "zh": "向某人配发某物"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "extended",
+          "definition": {
+            "zh": "发行，出版",
+            "en": "to make something available for people to buy or use"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The bank issued new shares to raise money.",
+              "zh": "银行发行新股以筹集资金。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "text": "issued"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "issue shares",
+              "zh": "发行股票"
+            },
+            {
+              "en": "issue a stamp",
+              "zh": "发行邮票"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "rare",
+          "definition": {
+            "zh": "流出，出来",
+            "en": "to come out from somewhere"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "Smoke issued from the damaged engine.",
+              "zh": "烟从受损的发动机里冒出来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "text": "issued"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "issue from something",
+              "zh": "从某处出来"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪʃuː",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪʃuː",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "issues",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪʃuːz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪʃuːz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "问题争议与出版期次",
+      "senses": [
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "重要议题，争论的问题",
+            "en": "an important subject or question that people discuss or disagree about"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Housing is a major issue in the election.",
+              "zh": "住房是这次选举中的一个重大议题。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 24,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "address an issue",
+              "zh": "处理问题"
+            },
+            {
+              "en": "raise an issue",
+              "zh": "提出问题"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "问题，困难",
+            "en": "a problem or difficulty that needs attention"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "There is an issue with the heating in my room.",
+              "zh": "我房间里的暖气有问题。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "an issue with something",
+              "zh": "某事物存在的问题"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "issue 常用作 problem 的委婉说法，有时直接说 problem 更清楚"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "期，号",
+            "en": "one of a regular series of a newspaper or magazine"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The latest issue of the magazine has an article about urban gardens.",
+              "zh": "这本杂志最新一期有一篇关于城市花园的文章。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "an issue of something",
+              "zh": "某刊物的一期"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the latest issue",
+              "zh": "最新一期"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "发行，发放，颁发",
+            "en": "the official act of making something available or giving it to people"
+          },
+          "grammar": {
+            "countability": "uncountable",
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The issue of new passports will begin next month.",
+              "zh": "新护照的签发将于下个月开始。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "the issue of something",
+              "zh": "某物的发行或颁发"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "发行物，发行的一批",
+            "en": "a set of things made available at the same time"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The stamp issue celebrates the town's history.",
+              "zh": "这套发行的邮票是为纪念该镇的历史。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a new issue of shares",
+              "zh": "新发行的一批股票"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "rare",
+          "definition": {
+            "zh": "子嗣，后代",
+            "en": "a person's children or other descendants"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The property will pass to her issue under the will.",
+              "zh": "根据遗嘱，这份财产将传给她的后代。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 35,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:law",
+            "formal"
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "rare",
+          "definition": {
+            "zh": "结果，结局",
+            "en": "the result of an action or situation"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The issue of the dispute remained uncertain.",
+              "zh": "争端的结果仍不明朗。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "formal",
+            "uncommon"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "at issue",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "争论中的，有待解决的",
+            "en": "being discussed or disputed"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "At issue is whether the contract is valid.",
+              "zh": "争议在于这份合同是否有效。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "text": "At issue"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "at issue",
+              "zh": "争论中的"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "take issue with something",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "对某事表示异议",
+            "en": "used to say that somebody disagrees with or objects to something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "She took issue with the report's conclusion.",
+              "zh": "她对报告的结论表示异议。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 19,
+                    "text": "took issue with"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "have issues",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "有心理问题，对某事有心结",
+            "en": "used to say that somebody has emotional problems or strong negative feelings about something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "He has issues with trusting other people.",
+              "zh": "他在信任别人方面有心结。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 18,
+                    "text": "has issues with"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "variants": [
+        "have issues with something"
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "issue",
+  "headword": "issue",
+  "variants": [],
+  "schemaVersion": 3
+}

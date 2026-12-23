@@ -1,0 +1,98 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 feed
+@l1 verb | 喂养进食与持续供给 thirdPersonSingular:feeds past:fed pastParticiple:fed presentParticiple:feeding
+  词元提示[common_mistake]: feed 后可接人或动物作宾语，也可用 feed something to somebody 表示喂食的内容
+  s1 [core] (transitivity=transitive,passive=allowed) 喂养，给……食物 | to give food to a person or animal
+    句型 feed somebody something=给某人吃某物 ~ feed something to somebody=把某物喂给某人
+    搭配 feed a baby=给婴儿喂食
+    s1.e1(thirdPersonSingular): She [[feeds]] the chickens every morning. // 她每天早晨喂鸡。
+  s2 [core] (transitivity=transitive,passive=allowed) 为……提供食物，养活 | to provide enough food for a person or group
+    搭配 feed a family=养活一家人
+    s2.e1(base): The family grows enough vegetables to [[feed]] six people. // 这家人种的蔬菜足够六个人吃。
+  s3 [core] (transitivity=intransitive,passive=not_applicable) 进食，觅食 | to eat food, especially when referring to an animal
+    句型 feed on something=以某物为食
+    s3.e1(base): The birds usually [[feed]] near the lake at dawn. // 这些鸟通常在黎明时分在湖边觅食。
+  s5 [core] (transitivity=transitive,passive=allowed) 持续输送，供给 | to supply something continuously to a machine, system or process
+    句型 feed something into something=将某物持续输送到某处
+    搭配 feed data into a computer=向计算机输入数据
+    s5.e1(thirdPersonSingular): A pipe [[feeds]] water into the tank. // 一根管道不断向水箱供水。
+  s4 [extended] (transitivity=transitive,passive=allowed) 供……食用，成为……的食物 | to be eaten by a person or animal
+    s4.e1(base): The seeds [[feed]] many small birds during winter. // 这些种子在冬天为许多小鸟提供食物。
+  s6 [extended] (transitivity=intransitive,passive=not_applicable) 流入，注入 | to flow or pass into a larger place or system
+    句型 feed into something=汇入某处
+    s6.e1(thirdPersonSingular): Water from the reservoir [[feeds]] directly to the farmland. // 水库里的水直接流入农田。
+  s7 [extended] (transitivity=transitive,passive=allowed) [figurative] 加剧，助长，满足（欲望、需求或虚荣心等） | to make a feeling, desire, or situation stronger, or to satisfy a need, habit, or desire
+    搭配 feed anxiety=加剧焦虑 ~ feed somebody's ego=满足某人的虚荣心
+    s7.e1(past): The rumor [[fed]] public anxiety about the shortage. // 这则谣言加剧了公众对短缺的担忧。
+    s7.e2(past): The praise [[fed]] his desire for attention. // 赞扬助长了他对关注的渴望。
+  s9 [extended] (transitivity=transitive,passive=allowed) 给……施肥 | to give nutrients to a plant or the soil
+    搭配 feed plants=给植物施肥
+    s9.e1(base): [[Feed]] the roses regularly during the growing season. // 在生长季节要定期给玫瑰施肥。
+  s10 [extended] (transitivity=transitive,passive=allowed) 向……提供信息 | to supply information to a person or organization
+    句型 feed somebody something=向某人提供某事物 ~ feed something to somebody=向某人提供某事物
+    s10.e1(past): An informant [[fed]] the reporter details of the meeting. // 一名消息人士向记者提供了会议的细节。
+  s11 [extended] (transitivity=transitive,passive=allowed) 帮助……提示台词 | to give an actor the words or cues needed for a performance
+    s11.e1(past): The prompter [[fed]] the actor his next line. // 提词员给演员提示了下一句台词。
+  s12 [extended] (transitivity=transitive,passive=allowed) [domain:sports] 向……传球 | to pass a ball to a teammate in a position to play it
+    s12.e1(past): The midfielder [[fed]] the striker near the goal. // 中场球员把球传给了球门附近的前锋。
+  s13 [extended] (transitivity=transitive,passive=allowed) 给……加燃料 | to put fuel on a fire or into a device to keep it burning
+    句型 feed something with something=给某物添加某物
+    s13.e1(past): He [[fed]] the fire with dry wood. // 他往火里添了些干木柴。
+@l2 noun | 饲料餐食与信息流 plural:feeds
+  s20 [core] (countability=uncountable) 饲料 | food for farm animals or other domestic animals
+    搭配 animal feed=动物饲料 ~ chicken feed=鸡饲料
+    s20.e1(singular): The farmer stored the [[feed]] in a dry shed. // 农场主把饲料存放在干燥的棚屋里。
+  s23 [core] (countability=countable) [domain:computing] 信息流，动态消息 | a regularly updated stream of online posts or information
+    搭配 news feed=新闻信息流 ~ social media feed=社交媒体动态
+    s23.e1(singular): Her social media [[feed]] was full of travel photos. // 她的社交媒体动态里满是旅行照片。
+  s21 [extended] (countability=countable) [uk] 一餐的喂食量，一次喂食 | an amount of food given to a baby or animal at one time, or the occasion when it is given
+    搭配 a night feed=夜间喂奶
+    s21.e1(singular): The baby usually sleeps after her evening [[feed]]. // 宝宝通常在晚上吃过奶后睡觉。
+  s22 [extended] (countability=countable) [informal] 一顿饭 | a meal, especially a large or satisfying one
+    搭配 a good feed=一顿丰盛的饭
+    s22.e1(singular): We had a good [[feed]] after the long walk. // 走了很长的路后，我们饱餐了一顿。
+  s24 [extended] (countability=countable) 实时传输的内容，直播信号 | a continuous supply of video, audio or data from a particular source
+    搭配 live feed=实时传输的画面或声音
+    s24.e1(singular): The control room watched a live [[feed]] from the camera. // 控制室里的工作人员观看了摄像头传回的实时画面。
+  s25 [extended] (countability=both) [domain:engineering] 供给，输入，供给装置 | the supply of material, power or information to a machine or system, or the device that supplies it
+    搭配 paper feed=进纸装置 ~ power feed=电力供应
+    s25.e1(singular): The printer stopped because the paper [[feed]] was jammed. // 打印机因进纸装置卡住而停止工作。
+  s26 [extended] (countability=countable) [domain:sports] 传球 | a pass that gives a teammate an opportunity to play or score
+    s26.e1(singular): Her [[feed]] allowed the striker to score. // 她的传球让前锋得以进球。
+@x1 (l1 prepositional_verb core) feed on something
+  s14 [core] (transitivity=intransitive,passive=prepositional_only,preposition=on) 以……为食 | to eat a particular kind of food
+    句型 feed on nectar=以花蜜为食
+    s14.e1(base): These butterflies [[feed on]] flower nectar. // 这些蝴蝶以花蜜为食。
+  s15 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 利用……牟利，靠……维持或壮大 | to exploit or rely on a person, feeling, or situation to sustain an activity or gain an unfair advantage
+    s15.e1(base): Fraudsters [[feed on]] the fears of vulnerable people. // 骗子利用弱势群体的恐惧从中获利。
+  s16 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 因……而增强 | to become stronger because of a particular feeling or situation
+    s16.e1(past): Her confidence [[fed on]] the support of the crowd. // 人群的支持增强了她的信心。
+@x2 (l1 prepositional_verb core) feed into something
+  s17 [core] (transitivity=intransitive,passive=not_applicable) 汇入，进入 | to flow or pass into something larger
+    句型 feed into a river=汇入河流
+    s17.e1(thirdPersonSingular): The canal [[feeds into]] the harbor. // 这条运河通向港口。
+  s18 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 影响，成为……的一部分 | to contribute to a larger process or result
+    s18.e1(base): The survey results will [[feed into]] the final report. // 调查结果将纳入最终报告。
+@x3 (l1 phrasal_verb extended) feed somebody/something up
+  s19 [extended] (transitivity=transitive,passive=allowed) [uk] 给……多吃些以增重或恢复体力 | to give a person or animal extra food so that they gain weight or become stronger
+    s19.e1(past): The farmer [[fed]] the calf [[up]] before winter. // 农场主在冬天来临前把小牛喂得壮实了些。
+    s19.e2(base): His grandmother tried to [[feed]] him [[up]] with homemade soup. // 他的祖母想用自制浓汤让他多吃些，好恢复体力。
+@x4 (l1 phrasal_verb core) feed back
+  s27 [core] (transitivity=both) 反馈信息或意见，提供反馈 | to give information, opinions, or results about something to someone so that it can be evaluated or improved
+    句型 feed something back to somebody=把某事反馈给某人 ~ feed back on something=就某事给出反馈
+    s27.e1(base): The manager promised to [[feed]] our suggestions [[back]] to the board. // 经理承诺会把我们的建议反馈给董事会。
+    s27.e2(base): Teachers asked students to [[feed back]] on the new course. // 老师请学生们就新课程提供反馈意见。
+  s28 [extended] (transitivity=intransitive,passive=not_applicable) 产生回授啸叫，发出刺耳啸叫 | to produce a loud unpleasant high-pitched noise when sound from a loudspeaker enters a microphone
+    s28.e1(base): The microphone started to [[feed back]] as soon as she stepped onto the stage. // 她一走上舞台，麦克风就开始发出刺耳的啸叫。
+@x5 (l1 prepositional_verb core) feed off something/somebody
+  s29 [core] (transitivity=intransitive,passive=not_applicable) 以……为食 | to eat a particular kind of food
+    句型 feed off plants=以植物为食
+    s29.e1(base): Small fish [[feed off]] algae growing on the rocks. // 小鱼以长在岩石上的藻类为食。
+  s30 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 从……汲取能量或灵感，依赖或利用……而增强 | to get energy, ideas, or strength from someone or something, or to rely on and exploit something
+    搭配 feed off the crowd's energy=从观众的热情中汲取能量 ~ feed off each other=相互激发，彼此借力
+    s30.e1(base): The band seemed to [[feed off]] the crowd's energy during the concert. // 乐队在演唱会期间似乎从观众的热情中汲取了能量。

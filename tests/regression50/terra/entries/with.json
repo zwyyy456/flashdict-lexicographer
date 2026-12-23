@@ -1,0 +1,808 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "preposition",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "wɪð"
+          },
+          {
+            "form": "default",
+            "ipa": "wɪθ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "wɪð"
+          },
+          {
+            "form": "default",
+            "ipa": "wɪθ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示伴随、使用及关系等",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "和……一起，跟",
+            "en": "in the company of somebody"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "I went to the cinema with my sister.",
+              "zh": "我和姐姐一起去了电影院。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "with somebody",
+              "zh": "和某人一起"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "带着，携带",
+            "en": "having or carrying something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "A woman with an umbrella waited outside.",
+              "zh": "一位带着伞的女士在外面等候。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "with something",
+              "zh": "带着某物"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "具有，带有",
+            "en": "having a particular feature or quality"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "They live in a house with a red door.",
+              "zh": "他们住在一所带红门的房子里。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a person with experience",
+              "zh": "有经验的人"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "用，以",
+            "en": "using a tool, substance or method"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "He cut the bread with a knife.",
+              "zh": "他用刀切面包。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "do something with something",
+              "zh": "用某物做某事"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "以，怀着",
+            "en": "showing or feeling a particular emotion or attitude"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "She accepted the award with pride.",
+              "zh": "她自豪地接受了这个奖项。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "with confidence",
+              "zh": "自信地"
+            },
+            {
+              "en": "with care",
+              "zh": "小心地"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "由于，因为",
+            "en": "because of a feeling or condition"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "His hands were shaking with fear.",
+              "zh": "他的双手因恐惧而颤抖。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "tremble with fear",
+              "zh": "吓得发抖"
+            },
+            {
+              "en": "red with embarrassment",
+              "zh": "窘得脸红"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "对，关于",
+            "en": "concerning somebody or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "What is wrong with the printer?",
+              "zh": "这台打印机出了什么问题？",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "what is wrong with something",
+              "zh": "某物出了什么问题"
+            },
+            {
+              "pattern": "the problem with something",
+              "zh": "某事物的问题"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "与……有关系，与……交往",
+            "en": "having a particular relationship or interaction with somebody"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "She is very patient with young children.",
+              "zh": "她对幼儿很有耐心。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 24,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "agree with somebody",
+              "zh": "同意某人的看法"
+            },
+            {
+              "en": "be patient with somebody",
+              "zh": "对某人有耐心"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "支持，赞同",
+            "en": "supporting somebody or sharing their opinion"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I'm with you on that proposal.",
+              "zh": "我赞同你的那项提议。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be with somebody on something",
+              "zh": "在某事上赞同某人"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "与……相对抗",
+            "en": "against somebody in a fight, argument or competition"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The two neighbours argued with each other about the fence.",
+              "zh": "两位邻居为篱笆争吵起来。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 30,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "fight with somebody",
+              "zh": "与某人打斗"
+            },
+            {
+              "en": "compete with somebody",
+              "zh": "与某人竞争"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "随着，与……同时",
+            "en": "at the same time as something or as a result of its development"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The pain should ease with time.",
+              "zh": "疼痛应该会随着时间推移而减轻。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "with age",
+              "zh": "随着年龄增长"
+            },
+            {
+              "en": "with time",
+              "zh": "随着时间推移"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "在……情况下，随着",
+            "en": "used to describe a situation that exists while something else happens"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "With the windows open, the room felt cooler.",
+              "zh": "窗户开着，房间感觉凉快了些。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "With"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "with something open",
+              "zh": "在某物打开的情况下"
+            },
+            {
+              "pattern": "with somebody doing something",
+              "zh": "在某人做某事的情况下"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "with 后可接名词及其补足语，构成表示伴随情况的结构"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "由……负责，由……保管",
+            "en": "in the care or possession of somebody"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "I left the keys with the receptionist.",
+              "zh": "我把钥匙留给了前台接待员保管。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "leave something with somebody",
+              "zh": "把某物留给某人保管"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "受雇于，为……工作",
+            "en": "employed by an organization"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "She has been with the company for ten years.",
+              "zh": "她在这家公司工作了十年。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be with a company",
+              "zh": "在一家公司工作"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "用……填满，用……覆盖",
+            "en": "used to say what fills or covers something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The garden was covered with snow.",
+              "zh": "花园被雪覆盖了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "fill something with something",
+              "zh": "用某物填满某物"
+            },
+            {
+              "pattern": "cover something with something",
+              "zh": "用某物覆盖某物"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "顺着，沿着",
+            "en": "in the same direction as something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The boat drifted with the current.",
+              "zh": "小船顺流漂去。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "with the wind",
+              "zh": "顺风"
+            },
+            {
+              "en": "with the current",
+              "zh": "顺流"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "赞成，由……作出决定",
+            "en": "used to say who is responsible for making a decision"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "The final decision rests with the director.",
+              "zh": "最终决定权在主管手中。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 29,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "rest with somebody",
+              "zh": "由某人决定"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "尽管有，虽然",
+            "en": "despite a particular fact or condition"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "With all his experience, he still made a mistake.",
+              "zh": "尽管他经验丰富，还是犯了一个错误。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "With"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "with all something",
+              "zh": "尽管有某事物"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "在……方面，以……来看",
+            "en": "in relation to a particular person or group"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "This dish is popular with children.",
+              "zh": "这道菜很受孩子们欢迎。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "popular with somebody",
+              "zh": "受某人欢迎"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "与……一致，与……相比",
+            "en": "in comparison or agreement with something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "Her account of the meeting agrees with mine.",
+              "zh": "她对会议的描述与我的一致。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 38,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "in common with somebody",
+              "zh": "与某人一样"
+            },
+            {
+              "en": "agree with something",
+              "zh": "与某事物一致"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "对于……来说，在……身上",
+            "en": "used to identify who experiences a condition or situation"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "It's different with my brother; he enjoys working at night.",
+              "zh": "我弟弟的情况不同，他喜欢晚上工作。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "跟着，理解",
+            "en": "following or understanding what somebody is saying"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "Are you still with me, or should I explain that again?",
+              "zh": "你还跟得上吗，还是我应该再解释一遍？",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be with somebody",
+              "zh": "跟上某人的思路"
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [],
+  "id": "with",
+  "headword": "with",
+  "variants": [],
+  "schemaVersion": 3
+}

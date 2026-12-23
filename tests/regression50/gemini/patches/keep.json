@@ -1,0 +1,191 @@
+{
+  "add_expressions": [
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "collocations": [
+            "keep off the grass=勿踏草坪"
+          ],
+          "definition": {
+            "en": "to avoid walking on, touching or going near something",
+            "zh": "不踏上，避开，不接近"
+          },
+          "examples": [
+            {
+              "example": "Please keep off the grass.",
+              "form": "b",
+              "translation": "请勿践踏草坪。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "keep off something=不踏上某物"
+          ],
+          "tier": "core"
+        }
+      ],
+      "text": "keep off something",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to prevent somebody or something from touching or going onto something",
+            "zh": "使不接近，不让踏上"
+          },
+          "examples": [
+            {
+              "example": "[[Keep]] the dog [[off]] the sofa.",
+              "form": "b",
+              "translation": "别让狗上沙发。"
+            }
+          ],
+          "grammar": "T",
+          "patterns": [
+            "keep somebody or something off something=使某人或某物远离某物"
+          ],
+          "tier": "core"
+        }
+      ],
+      "text": "keep somebody/something off something",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to move or progress at the same speed as somebody or something",
+            "zh": "跟上，不掉队"
+          },
+          "examples": [
+            {
+              "example": "Walk a bit slower—I can't keep up.",
+              "form": "b",
+              "translation": "走慢点，我跟不上了。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "keep up=跟上，不掉队"
+          ],
+          "tier": "core"
+        },
+        {
+          "definition": {
+            "en": "to continue without stopping or becoming weaker",
+            "zh": "持续，继续下去"
+          },
+          "examples": [
+            {
+              "example": "The rain kept up all afternoon.",
+              "form": "p",
+              "translation": "雨下了一整个下午。"
+            }
+          ],
+          "grammar": "I",
+          "tier": "extended"
+        }
+      ],
+      "text": "keep up",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to continue doing something or go on without stopping",
+            "zh": "继续，反复做某事"
+          },
+          "examples": [
+            {
+              "example": "She kept on talking despite the noise.",
+              "form": "p",
+              "translation": "尽管很吵，她仍继续说个不停。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "keep on doing something=继续做某事"
+          ],
+          "tier": "core"
+        }
+      ],
+      "text": "keep on",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to stop yourself from doing something",
+            "zh": "克制自己不做某事，忍不住"
+          },
+          "examples": [
+            {
+              "example": "I couldn't keep from smiling when I heard the news.",
+              "form": "b",
+              "translation": "听到这个消息时，我忍不住笑了。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "keep from doing something=克制自己不做某事"
+          ],
+          "tier": "extended",
+          "usageNotes": [
+            "常与 can't 或 couldn't 连用"
+          ]
+        }
+      ],
+      "text": "keep from something",
+      "type": "phrasal_verb"
+    }
+  ],
+  "add_senses": [
+    {
+      "collocations": [
+        "keep back part of the money=扣留部分款项",
+        "keep back information=隐瞒信息"
+      ],
+      "definition": {
+        "en": "to not give or pay the whole amount of something, or to avoid telling somebody all the information you have",
+        "zh": "扣留，留存，隐瞒"
+      },
+      "examples": [
+        {
+          "example": "The company kept back part of the payment until the work was finished.",
+          "form": "p",
+          "translation": "公司扣留了部分款项，直到工程完工。"
+        }
+      ],
+      "grammar": "T",
+      "parent": "x12",
+      "tier": "extended"
+    }
+  ],
+  "sense_updates": [
+    {
+      "grammar": "IP:to",
+      "id": "s29"
+    },
+    {
+      "id": "s3",
+      "patterns": [
+        "keep doing something=一直做某事"
+      ]
+    },
+    {
+      "id": "s20",
+      "patterns": [
+        "keep somebody from doing something=阻止某人做某事",
+        "keep oneself from doing something=克制自己不做某事"
+      ]
+    }
+  ]
+}

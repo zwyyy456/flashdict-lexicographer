@@ -1,0 +1,195 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈveɪləbəl",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈveɪləbəl",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "可获得可使用或有空",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "可获得的，可买到的",
+            "en": "able to be obtained or bought"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Tickets are available online.",
+              "zh": "可以在网上买到票。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "available"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "available from somebody",
+              "zh": "可从某人处获得"
+            },
+            {
+              "pattern": "available to somebody",
+              "zh": "某人可获得"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "widely available",
+              "zh": "广泛供应的"
+            },
+            {
+              "en": "commercially available",
+              "zh": "市面上有售的"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "可用的，可供使用的",
+            "en": "able or ready to be used"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Is there a room available for the meeting?",
+              "zh": "有可供开会使用的房间吗？",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 25,
+                    "text": "available"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "available for something",
+              "zh": "可供某用途使用"
+            },
+            {
+              "pattern": "available to do something",
+              "zh": "可用于做某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "available resources",
+              "zh": "可用资源"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "有空的，可联系到的",
+            "en": "not busy and able to meet or help someone"
+          },
+          "grammar": {
+            "position": "usually_predicative"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The doctor is available to see you this afternoon.",
+              "zh": "医生今天下午有空给你看诊。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "text": "available"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "available to do something",
+              "zh": "有空做某事"
+            },
+            {
+              "pattern": "available for something",
+              "zh": "有空参加某事"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "单身的，可交往的",
+            "en": "not in a romantic relationship and open to one"
+          },
+          "grammar": {
+            "position": "usually_predicative"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "She wondered whether he was available.",
+              "zh": "她想知道他是否单身且愿意交往。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 37,
+                    "text": "available"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "available 可置于名词前或名词后表示“可用的”，两者语义通常接近（如 the available rooms / the rooms available 都可指“可用的房间”），置于名词后多见于强调当下空出/可获取，或与 only、最高级及 there be 结构连用（如 the only tickets available、a room available for the meeting）。"
+        }
+      ]
+    }
+  ],
+  "expressions": [],
+  "id": "available",
+  "headword": "available",
+  "variants": [],
+  "schemaVersion": 3
+}

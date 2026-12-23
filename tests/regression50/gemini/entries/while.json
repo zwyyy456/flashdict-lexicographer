@@ -1,0 +1,483 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "conjunction",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "连接同时发生与对比的情况",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "在……期间，当……的时候",
+            "en": "during the time that something happens"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She listened to music while she cooked dinner.",
+              "zh": "她做晚饭时听音乐。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 27,
+                    "text": "while"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "while doing something",
+              "zh": "在做某事时"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "而，然而",
+            "en": "used to contrast two facts or situations"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "My brother likes the city, while I prefer the countryside.",
+              "zh": "我哥哥喜欢城市，而我更喜欢乡村。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 32,
+                    "text": "while"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "while others",
+              "zh": "而其他人"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "虽然，尽管",
+            "en": "despite the fact that"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "While the apartment is small, it has plenty of natural light.",
+              "zh": "这套公寓虽然小，采光却很充足。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "While"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "while something is true",
+              "zh": "虽然某事属实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "whiles",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "waɪlz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "waɪlz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "表示一段时间及常见时间表达",
+      "senses": [
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "一段时间，一会儿",
+            "en": "a period of time, especially a short one"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "We waited for a while before the bus arrived.",
+              "zh": "我们等了一会儿，公交车才到。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "text": "while"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "for a while",
+              "zh": "一段时间"
+            },
+            {
+              "pattern": "a long while",
+              "zh": "很长一段时间"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "waɪl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "whiles",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "waɪlz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "waɪlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "whiled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "waɪld"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "waɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "whiled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "waɪld"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "waɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "whiling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈwaɪlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈwaɪlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "常与away连用表示消磨时间",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "消磨，打发时间",
+            "en": "to spend time in a pleasant or relaxed way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "We whiled away the afternoon playing cards by the fire.",
+              "zh": "我们在炉火旁打牌，消磨了整个下午。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "text": "whiled"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "while away the time",
+              "zh": "消磨时间"
+            },
+            {
+              "pattern": "while away the hours",
+              "zh": "消磨时光"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "once in a while",
+      "senses": [
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "偶尔，有时",
+            "en": "sometimes but not often"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "I visit my old neighborhood once in a while.",
+              "zh": "我偶尔会去看看以前住过的街区。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 43,
+                    "text": "once in a while"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "every once in a while",
+              "zh": "偶尔"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "after a while",
+      "senses": [
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "过了一会儿，不久之后",
+            "en": "after a short period of time"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The rain stopped after a while, and we went outside.",
+              "zh": "过了一会儿雨停了，我们就出去了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 30,
+                    "text": "after a while"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "after a little while",
+              "zh": "过了一小会儿"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "in a while",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "过一会儿，过一段时间后",
+            "en": "after a short period of time; soon"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I'm a little busy right now, but I'll call you back in a while.",
+              "zh": "我现在有点忙，过一会儿再给你回电话。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 52,
+                    "end": 62,
+                    "text": "in a while"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "用于否定句时表示‘有一段时间’，如 I haven't seen him in a while."
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "while",
+  "headword": "while",
+  "variants": [],
+  "schemaVersion": 3
+}

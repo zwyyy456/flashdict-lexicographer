@@ -1,0 +1,348 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "modal",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "strong",
+            "ipa": "ʃʊd"
+          },
+          {
+            "form": "weak",
+            "ipa": "ʃəd"
+          }
+        ],
+        "us": [
+          {
+            "form": "strong",
+            "ipa": "ʃʊd"
+          },
+          {
+            "form": "weak",
+            "ipa": "ʃəd"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表达建议义务与预期",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "应该，应当",
+            "en": "used to say what is advisable or the right thing to do"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "You should drink more water in hot weather.",
+              "zh": "天气炎热时，你应该多喝水。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "somebody should do something",
+              "zh": "某人应该做某事"
+            },
+            {
+              "pattern": "somebody should not do something",
+              "zh": "某人不应该做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "should 后接动词原形，不随主语的人称或数变化"
+            },
+            {
+              "type": "comparison",
+              "zh": "should 通常比 must 语气委婉，表示建议或责任而非强制要求"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "应该会，应该已经",
+            "en": "used to say that something is likely or expected to happen or to have happened"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The train should arrive at noon if it is on time.",
+              "zh": "如果火车准点，应该中午到达。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "should"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s2.e2",
+              "en": "She should have arrived by now.",
+              "zh": "按理说她现在应该已经到了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "something should happen",
+              "zh": "某事应该会发生"
+            },
+            {
+              "pattern": "somebody should have done something",
+              "zh": "某人应该已经做了某事"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "本应该，本不该",
+            "en": "used with have and a past participle to say that a past action was advisable or expected but did not happen, or that it happened when it was not advisable"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "I should have checked the address before leaving.",
+              "zh": "我出门前本应该核对一下地址。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "somebody should have done something",
+              "zh": "某人本应该做某事"
+            },
+            {
+              "pattern": "somebody should not have done something",
+              "zh": "某人本不该做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "should have 后接过去分词，在此表示对过去行为的遗憾或批评；若用于表示对过去情况的推测（应该已经），见 s2"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "竟然，居然",
+            "en": "used to express surprise or another reaction to a fact or possibility"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "It's strange that she should know my name.",
+              "zh": "真奇怪，她竟然知道我的名字。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 28,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it is strange that somebody should do something",
+              "zh": "某人竟然做某事，真奇怪"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "万一，假如",
+            "en": "used in a conditional clause to introduce a possible but uncertain event"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "If you should need help, call this number.",
+              "zh": "万一你需要帮助，就拨打这个号码。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "if somebody should do something",
+              "zh": "万一某人做某事"
+            },
+            {
+              "pattern": "should somebody do something",
+              "zh": "万一某人做某事"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "应该，应当",
+            "en": "used in a clause after a suggestion, demand or expression of importance"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The doctor recommended that he should rest for a week.",
+              "zh": "医生建议他休息一周。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 37,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "recommend that somebody should do something",
+              "zh": "建议某人做某事"
+            },
+            {
+              "pattern": "it is important that somebody should do something",
+              "zh": "某人做某事很重要"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "在这类从句中，should 有时可以省略，此时动词仍用原形，译成汉语时常可不译出"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "会，愿意",
+            "en": "used with I or we to express a hypothetical result, wish or preference"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I should be grateful if you could reply by Friday.",
+              "zh": "如果您能在周五前回复，我将不胜感激。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "should"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "I should be grateful if ...",
+              "zh": "如果……我将不胜感激"
+            },
+            {
+              "pattern": "I should like something",
+              "zh": "我想要某物"
+            }
+          ],
+          "labels": [
+            "uk",
+            "formal"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "should 常用于提出建议、表达预期和谈论假设情况"
+        }
+      ]
+    }
+  ],
+  "expressions": [],
+  "id": "should",
+  "headword": "should",
+  "variants": [],
+  "schemaVersion": 3
+}

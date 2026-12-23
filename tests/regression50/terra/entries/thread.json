@@ -1,0 +1,641 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "θred"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "θred"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "threads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "θredz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "θredz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "线、线索与连续交流",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "线，纱线",
+            "en": "a thin strand of cotton, silk or another material used for sewing or weaving"
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She used red thread to mend the shirt.",
+              "zh": "她用红线补好了衬衫。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 19,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "sewing thread",
+              "zh": "缝纫线"
+            },
+            {
+              "en": "a spool of thread",
+              "zh": "一卷线"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "思路，线索，贯穿的主题",
+            "en": "an idea or connection that continues through a story, discussion or series of events"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The interruption made me lose the thread of my argument.",
+              "zh": "这次打断让我忘了自己的论证思路。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 40,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lose the thread",
+              "zh": "思路中断"
+            },
+            {
+              "en": "a common thread",
+              "zh": "共同的线索"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "帖子串，邮件串",
+            "en": "a series of connected messages or posts about the same subject"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "I added the new figures to the email thread.",
+              "zh": "我在邮件串中补充了新数据。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 37,
+                    "end": 43,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "an email thread",
+              "zh": "邮件串"
+            },
+            {
+              "en": "a discussion thread",
+              "zh": "讨论帖串"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "extended",
+          "definition": {
+            "zh": "细丝，细线状物",
+            "en": "a long, thin piece or line of something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "A thread of smoke rose from the chimney.",
+              "zh": "一缕烟从烟囱里升起。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a thread of something",
+              "zh": "一缕或一丝某物"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "线程",
+            "en": "a sequence of instructions that can run as part of a computer program"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The program uses a separate thread to download files.",
+              "zh": "这个程序使用单独的线程下载文件。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 34,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "螺纹",
+            "en": "the raised spiral line around a screw or inside a matching hole"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The thread on the bolt was damaged.",
+              "zh": "螺栓上的螺纹损坏了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "thread"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a screw thread",
+              "zh": "螺纹"
+            }
+          ],
+          "labels": [
+            "domain:engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "θred"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "θred"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "threads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "θredz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "θredz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "threaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "threaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "threading",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈθredɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "穿线、串起与穿行",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "给……穿线",
+            "en": "to pass a thread through the eye of a needle or through a machine"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "She threaded the needle before sewing the button on.",
+              "zh": "她给针穿好线，然后缝上纽扣。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "thread a needle",
+              "zh": "给针穿线"
+            },
+            {
+              "pattern": "thread a sewing machine",
+              "zh": "给缝纫机穿线"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "把……穿过，把……串在",
+            "en": "to pass something long and thin through an opening or put objects onto it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "He threaded the beads onto a length of string.",
+              "zh": "他把珠子串到一段绳子上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "thread something through something",
+              "zh": "把某物穿过某物"
+            },
+            {
+              "pattern": "thread something onto something",
+              "zh": "把某物串到某物上"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "蜿蜒穿行，使穿过",
+            "en": "to move or guide something carefully through a narrow or crowded space"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "She threaded her way through the crowd to the exit.",
+              "zh": "她穿过人群走到出口。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "thread your way through something",
+              "zh": "穿过某处"
+            },
+            {
+              "pattern": "thread something through something",
+              "zh": "使某物穿过某处"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "以线交织，引入",
+            "en": "to include an idea or feature throughout a story, argument or other work"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The author threaded humor through the serious story.",
+              "zh": "作者在这个严肃的故事中贯穿了幽默元素。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 19,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "thread something through something",
+              "zh": "使某事物贯穿某作品"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "用线绞除",
+            "en": "to remove hair by twisting a fine thread around it and pulling it out"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "She had her eyebrows threaded at the salon.",
+              "zh": "她在美容院用线绞修了眉毛。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 29,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "have your eyebrows threaded",
+              "zh": "用线绞修眉毛"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "rare",
+          "definition": {
+            "zh": "给……加工螺纹",
+            "en": "to cut a spiral groove on or inside an object so that it can be joined with a screw"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The mechanic threaded the hole to fit the bolt.",
+              "zh": "机械师在孔内加工了螺纹，以便装入螺栓。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 21,
+                    "text": "threaded"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:engineering"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hang by a thread",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "命悬一线，岌岌可危",
+            "en": "to be in a situation where failure, death or destruction is very likely"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "After the accident, his life was hanging by a thread.",
+              "zh": "事故发生后，他的生命危在旦夕。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 33,
+                    "end": 52,
+                    "text": "hanging by a thread"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "thread",
+  "headword": "thread",
+  "variants": [],
+  "schemaVersion": 3
+}

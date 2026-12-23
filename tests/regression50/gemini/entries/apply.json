@@ -1,0 +1,485 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈplaɪ",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈplaɪ",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "applies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈplaɪz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈplaɪz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "applied",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈplaɪd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈplaɪd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "applied",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈplaɪd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈplaɪd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "applying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈplaɪɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈplaɪɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "申请、应用与适用",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "申请，请求",
+            "en": "to make a formal request for something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Maya applied for a job at the library.",
+              "zh": "玛雅申请了图书馆的一份工作。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 12,
+                    "text": "applied"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply for something",
+              "zh": "申请某事物"
+            },
+            {
+              "pattern": "apply to somebody / something (for something)",
+              "zh": "向某人或某机构申请（某事物）"
+            },
+            {
+              "pattern": "apply to do something",
+              "zh": "申请做某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply to a university",
+              "zh": "申请大学"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "适用，有效",
+            "en": "to have an effect on or be relevant to a particular person or situation"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The discount applies to all students.",
+              "zh": "这项折扣适用于所有学生。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "text": "applies"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply to somebody / something",
+              "zh": "适用于某人或某事物"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "应用，运用",
+            "en": "to use a method, principle or skill in a particular situation"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "You can apply this technique to other problems.",
+              "zh": "你可以把这项技巧应用于其他问题。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "text": "apply"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply something to something",
+              "zh": "把某事物应用于某事物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply a principle",
+              "zh": "运用原则"
+            },
+            {
+              "en": "apply knowledge",
+              "zh": "运用知识"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "实施，执行",
+            "en": "to put a law, rule or policy into effect"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The school applies the same rules to every student.",
+              "zh": "学校对每个学生都执行相同的规定。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "text": "applies"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply a rule",
+              "zh": "执行规定"
+            },
+            {
+              "en": "apply the law",
+              "zh": "执行法律"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "涂，敷，施",
+            "en": "to put a substance on a surface"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Apply the cream to clean skin twice a day.",
+              "zh": "每天两次将乳霜涂在洁净的皮肤上。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "Apply"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply something to something",
+              "zh": "把某物涂在某物上"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply sunscreen",
+              "zh": "涂防晒霜"
+            },
+            {
+              "en": "apply paint",
+              "zh": "涂油漆"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "施加，施用",
+            "en": "to use force or pressure on something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "Apply gentle pressure to the wound with a clean cloth.",
+              "zh": "用干净的布轻轻按压伤口。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "Apply"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply pressure",
+              "zh": "施加压力"
+            },
+            {
+              "en": "apply force",
+              "zh": "施力"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "使用，踩下",
+            "en": "to make a device operate especially by pressing a control"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The driver applied the brakes as the child crossed the road.",
+              "zh": "孩子过马路时，司机踩了刹车。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "text": "applied"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "apply the brakes",
+              "zh": "踩刹车"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "使用，称呼",
+            "en": "to use a word or name to describe somebody or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The label is often applied to writers with very different styles.",
+              "zh": "这个称号常被用于风格迥异的作家。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 26,
+                    "text": "applied"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply something to somebody / something",
+              "zh": "用某词语称呼某人或描述某事物"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "apply oneself to something",
+      "senses": [
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "专心致力于",
+            "en": "to work hard and with attention at something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "Nora applied herself to learning the language.",
+              "zh": "诺拉专心学习这门语言。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 23,
+                    "text": "applied herself to"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "apply oneself to something",
+              "zh": "专心致力于某事"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "apply",
+  "headword": "apply",
+  "variants": [],
+  "schemaVersion": 3
+}

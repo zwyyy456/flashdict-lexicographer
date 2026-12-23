@@ -1,0 +1,1079 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "lying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlaɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlaɪɪŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lay",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪ"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lain",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪn"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪn"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "躺卧、位置与事物所在",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "躺，平卧",
+            "en": "to be in a flat or resting position on a surface"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "He lay on the bed with his eyes closed.",
+              "zh": "他闭着眼睛躺在床上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "text": "lay"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie on something",
+              "zh": "躺在某物上"
+            },
+            {
+              "pattern": "lie on one's back",
+              "zh": "仰卧"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示躺卧时，过去式和过去分词分别为 lay 和 lain"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "平放，处于某处",
+            "en": "to be resting on a surface in a particular place"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "A letter was lying on the kitchen table.",
+              "zh": "一封信放在厨房的桌子上。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "lying"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie on something",
+              "zh": "放在某物上"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "位于，坐落在",
+            "en": "to be situated in a particular place or direction"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The village lies north of the lake.",
+              "zh": "这个村庄位于湖的北面。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "lies"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie north / south / east / west of something",
+              "zh": "位于某地以北／以南／以东／以西"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "处于并保持某种状态",
+            "en": "to remain in a particular condition"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "complement": "state"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The factory has lain empty for years.",
+              "zh": "这座工厂已经闲置多年。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "lain"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie empty / unused",
+              "zh": "空置／闲置"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "在于，存在于",
+            "en": "to exist or be found in a particular thing"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The difficulty lies in finding enough trained staff.",
+              "zh": "困难在于找到足够的受过培训的员工。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "lies"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie in something",
+              "zh": "在于某事"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "归属，属于",
+            "en": "to belong to a particular person or group"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The final decision lies with the committee.",
+              "zh": "最终决定权属于委员会。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "text": "lies"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie with somebody",
+              "zh": "属于某人"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "展现在前方，尚待经历",
+            "en": "to be in the future and yet to be experienced"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "Many challenges lie ahead for the new team.",
+              "zh": "这支新团队今后还将面临许多挑战。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "challenges lie ahead",
+              "zh": "挑战在前方"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "lying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlaɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlaɪɪŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lied",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lied",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪd"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "说谎及故意误导他人",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "说谎，撒谎",
+            "en": "to say something that one knows is not true in order to deceive someone"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "He lied to his parents about where he had been.",
+              "zh": "他就自己的去向对父母撒了谎。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "lied"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie to somebody about something",
+              "zh": "就某事对某人撒谎"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示说谎时，过去式和过去分词都是 lied"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "提供虚假信息，误导",
+            "en": "to give a false impression or convey information that is not true"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The photograph lies about the true size of the room.",
+              "zh": "这张照片让人误以为房间的实际面积比真实情况大或小。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "lies"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie about something",
+              "zh": "歪曲某事"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "lies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "谎话、谎言与虚假印象",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "谎话，谎言",
+            "en": "a statement that someone makes knowing it is not true, usually in order to deceive"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "She told a lie to avoid hurting his feelings.",
+              "zh": "她为了不伤他的心而说了谎。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "tell a lie",
+              "zh": "说谎"
+            },
+            {
+              "en": "a pack of lies",
+              "zh": "一派谎言"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "虚假的东西，假象",
+            "en": "something that gives a false impression or is based on deception"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "He came to feel that his perfect public image was a lie.",
+              "zh": "他渐渐觉得自己在公众面前的完美形象是个假象。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 52,
+                    "end": 55,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "lies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "laɪz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "事物的位置、形势与球位",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "core",
+          "definition": {
+            "zh": "位置，布局，地势",
+            "en": "the way that land or other things are positioned or arranged"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "We studied the lie of the land before choosing a route.",
+              "zh": "我们先观察地势，然后才选择路线。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the lie of the land",
+              "zh": "地势，地形"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "美国英语中也用 the lay of the land"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "情况，形势",
+            "en": "the way a situation is organized or developing"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "I spent my first week learning the lie of the land at my new job.",
+              "zh": "我在新工作的第一周都在了解情况。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 38,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "learn the lie of the land",
+              "zh": "了解情况"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "球位，球的停放状态",
+            "en": "the position of a golf ball and the condition of the ground around it"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The ball had a difficult lie in the long grass.",
+              "zh": "球停在长草里，球位不利于击打。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a difficult lie",
+              "zh": "难打的球位"
+            }
+          ],
+          "labels": [
+            "domain:golf"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lie down",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "躺下",
+            "en": "to move into a flat or resting position"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "She lay down on the sofa for a rest.",
+              "zh": "她躺在沙发上休息了一会儿。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "lay down"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lie down on something",
+              "zh": "躺到某物上"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lie in",
+      "senses": [
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "睡懒觉",
+            "en": "to stay in bed later than usual in the morning"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I like to lie in on Sundays.",
+              "zh": "我喜欢星期天睡懒觉。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "lie in"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "lie low",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "暂时隐匿，保持低调",
+            "en": "to avoid attracting attention for a period of time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "After the scandal, the actor decided to lie low.",
+              "zh": "丑闻发生后，这名演员决定暂时保持低调。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 40,
+                    "end": 47,
+                    "text": "lie low"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "let something lie",
+      "senses": [
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "搁置不处理，听其自然",
+            "en": "to avoid discussing or dealing with a matter any further"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "We had settled the argument, so I decided to let it lie.",
+              "zh": "我们已经解决了争执，所以我决定不再提这件事。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "text": "let"
+                  },
+                  {
+                    "start": 52,
+                    "end": 55,
+                    "text": "lie"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "lie through one's teeth",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "睁眼说瞎话",
+            "en": "to tell obvious or deliberate lies without admitting it"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "He lied through his teeth when he said he had never met her.",
+              "zh": "他说从未见过她，完全是在睁眼说瞎话。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 25,
+                    "text": "lied through his teeth"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l3",
+      "type": "collocation",
+      "text": "white lie",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "善意的谎言",
+            "en": "a harmless or polite lie told to avoid upsetting someone"
+          },
+          "grammar": {
+            "construction": "collocation"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "I told a white lie and said I liked the gift.",
+              "zh": "我说了个善意的谎言，表示自己喜欢这份礼物。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "text": "white lie"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "lie",
+  "headword": "lie",
+  "variants": [],
+  "schemaVersion": 3
+}

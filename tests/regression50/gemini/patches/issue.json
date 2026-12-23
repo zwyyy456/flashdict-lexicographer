@@ -1,0 +1,84 @@
+{
+  "add_expressions": [
+    {
+      "baseLexeme": "l2",
+      "senses": [
+        {
+          "collocations": [
+            "make a big issue (out) of something=把某事大做文章，小题大做"
+          ],
+          "definition": {
+            "en": "to treat something as more important than it really is, especially by arguing about it",
+            "zh": "小题大做，把某事当成重要问题来争论"
+          },
+          "examples": [
+            {
+              "example": "Don't [[make an issue of]] it—it was just a small mistake.",
+              "form": "s",
+              "translation": "别小题大做了——那只是个小错误。"
+            }
+          ],
+          "grammar": "-",
+          "tier": "extended"
+        }
+      ],
+      "text": "make an issue of something",
+      "type": "idiom"
+    }
+  ],
+  "add_senses": [
+    {
+      "definition": {
+        "en": "to disagree with or be unhappy about something",
+        "zh": "对某事有意见、不满或异议"
+      },
+      "examples": [
+        {
+          "example": "She [[has an issue with]] the way the decision was made.",
+          "form": "s",
+          "translation": "她对做出这个决定的方式有意见。"
+        }
+      ],
+      "grammar": "-",
+      "labels": [
+        "informal"
+      ],
+      "parent": "x3",
+      "patterns": [
+        "have an issue/issues with something=对某事有意见或异议"
+      ],
+      "tier": "extended"
+    }
+  ],
+  "expression_updates": [
+    {
+      "id": "x2",
+      "text": "take issue with somebody/something"
+    },
+    {
+      "id": "x3",
+      "variants": [
+        "have issues with something",
+        "have an issue with something"
+      ]
+    }
+  ],
+  "sense_updates": [
+    {
+      "collocations": [
+        "have issues with something=在某事上遇到问题"
+      ],
+      "id": "s6"
+    },
+    {
+      "definition": {
+        "en": "used to say that somebody disagrees with or objects to somebody or something",
+        "zh": "对某事或某人表示异议"
+      },
+      "id": "s13",
+      "patterns": [
+        "take issue with somebody (on/over something)=就某事对某人表示异议"
+      ]
+    }
+  ]
+}

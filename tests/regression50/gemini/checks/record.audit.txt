@@ -1,0 +1,61 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 record
+@l1 noun | 记录、履历与最高成绩 plural:records
+  词元提示[usage]: record 作名词时重音通常在第一个音节，作动词时通常在第二个音节
+  s1 [core] (countability=countable) 记录，记载 | information about something that has been written down or stored for future use
+    句型 a record of something=某事的记录 ~ keep a record of something=记录某事
+    搭配 medical records=医疗记录 ~ historical records=历史记载
+    s1.e1(singular): The hospital keeps a [[record]] of every patient's treatment. // 医院保存着每位患者的治疗记录。
+  s2 [core] (countability=countable) 唱片 | a flat disc on which music or other sounds are stored and played
+    搭配 play a record=播放唱片 ~ vinyl record=黑胶唱片
+    s2.e1(singular): He put a jazz [[record]] on the turntable. // 他在唱机上放了一张爵士唱片。
+  s3 [core] (countability=countable,numberRestriction=usually_singular) 履历，业绩，表现 | the things that somebody or something has done or achieved over a period of time
+    句型 a record of doing something=做某事的过往表现
+    搭配 a proven record=经过证明的业绩 ~ a safety record=安全记录
+    s3.e1(singular): The company has a good [[record]] of treating its employees fairly. // 这家公司一向善待员工。
+  s5 [core] (countability=countable) 纪录，最高或最低纪录 | the best or most extreme result that has ever been achieved or measured
+    搭配 break a record=打破纪录 ~ set a record=创造纪录 ~ hold a record=保持纪录 ~ world record=世界纪录
+    s5.e1(singular): She broke the world [[record]] for the marathon. // 她打破了马拉松世界纪录。
+  s4 [extended] (countability=countable) [domain:sports] 战绩 | the number of games or contests that a team or player has won, lost or tied
+    s4.e1(singular): The team finished the season with a [[record]] of ten wins and two losses. // 这支球队以十胜两负的战绩结束了赛季。
+  s6 [extended] (countability=countable,numberRestriction=usually_singular) 犯罪记录，前科 | an official account of the crimes for which somebody has been convicted
+    搭配 a criminal record=犯罪记录
+    s6.e1(singular): Applicants must declare whether they have a criminal [[record]]. // 申请人必须申报自己是否有犯罪记录。
+@l2 verb | 记录信息、录制声音与显示数据 thirdPersonSingular:records past:recorded pastParticiple:recorded presentParticiple:recording
+  s11 [core] (transitivity=transitive,passive=allowed) 记录，记载 | to write down or store information so that it can be used later
+    句型 record something in something=将某事记录在某处
+    搭配 record information=记录信息 ~ record details=记录详情
+    s11.e1(past): The nurse [[recorded]] the patient's temperature in the chart. // 护士把病人的体温记录在表格上。
+  s12 [core] (transitivity=both) 录制，录音，录像 | to capture sounds or moving images so that they can be played back
+    句型 record something with something=用某物录制某事物
+    s12.e1(past): We [[recorded]] the interview with a small microphone. // 我们用一个小麦克风录下了采访。
+    s12.e2(presentParticiple): The camera was [[recording]] when the lights went out. // 灯熄灭时，摄像机正在录像。
+  s13 [core] (transitivity=transitive,passive=allowed) 显示，测出 | to show or measure a particular value
+    搭配 record a temperature=测得温度 ~ record a reading=显示读数
+    s13.e1(past): The thermometer [[recorded]] a temperature of 38 degrees. // 温度计显示温度为38度。
+  s14 [extended] (transitivity=transitive,passive=allowed) 取得，创下 | to achieve a particular result that is officially noted
+    搭配 record a profit=实现利润 ~ record a victory=取得胜利
+    s14.e1(past): The company [[recorded]] a profit of two million dollars last year. // 这家公司去年实现了200万美元的利润。
+  s15 [rare] (transitivity=transitive,passive=not_applicable) [literary] 注意到，意识到 | to notice or become aware of something
+    s15.e1(past): She [[recorded]] his surprise but continued speaking. // 她注意到了他的惊讶，但继续说了下去。
+@x1 (l1 idiom extended) on record
+  s7 [extended] (-) 公开记录在案，可供引用 | stated officially or publicly and available to be reported
+    句型 go on record as doing something=公开表示做某事
+    s7.e1(singular): The minister went [[on record]] as opposing the proposal. // 部长公开表示反对这项提案。
+  s16 [extended] (-) 有记录以来，有记载的 | known to have happened or existed because it has been recorded
+    搭配 the hottest summer on record=有记录以来最热的夏天
+    s16.e1(singular): Last year was the hottest summer [[on record]]. // 去年是有记录以来最热的夏天。
+@x2 (l1 idiom extended) off the record
+  s8 [extended] (-) 不公开发表，不供报道 | said privately and not intended to be reported or officially recorded
+    s8.e1(singular): The official spoke [[off the record]] about the negotiations. // 那位官员私下谈到了谈判情况，所说内容不供报道。
+@x3 (l1 idiom extended) for the record
+  s9 [extended] (-) 为澄清事实，郑重声明 | used to introduce a statement that makes the facts or your position clear
+    s9.e1(singular): [[For the record]], I voted against the change. // 郑重声明，我投票反对了这项变更。
+@x4 (l1 idiom extended) set the record straight
+  s10 [extended] (-) 澄清事实，纠正错误说法 | to make the true facts known after an incorrect account has been given
+    s10.e1(singular): She wrote to the newspaper to [[set the record straight]] about her role. // 她给报社写信，澄清自己所扮演的角色。

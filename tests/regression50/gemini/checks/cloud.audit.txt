@@ -1,0 +1,58 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 cloud
+@l1 verb | 使模糊、蒙阴或变浑浊 thirdPersonSingular:clouds past:clouded pastParticiple:clouded presentParticiple:clouding
+  s1 [core] (transitivity=transitive,passive=allowed) 使模糊，使难以看清 | to make something difficult to see clearly
+    搭配 cloud a mirror=使镜子变模糊
+    s1.e1(past): Steam [[clouded]] the bathroom mirror. // 水蒸气使浴室的镜子变得模糊。
+  s2 [core] (transitivity=transitive,passive=allowed) [figurative] 使不清晰，影响 | to make a thought, judgment or situation less clear
+    搭配 cloud somebody's judgment=影响某人的判断力
+    s2.e1(past): Anger [[clouded]] her judgment during the argument. // 争吵时，愤怒影响了她的判断力。
+  s3 [extended] (transitivity=both) 使变浑浊，变浑浊 | to make a liquid or transparent substance less clear or to become less clear
+    句型 cloud with something=因某物而变浑浊
+    s3.e1(past): The water [[clouded]] when I added the powder. // 我加入粉末后，水变浑浊了。
+  s4 [extended] (transitivity=transitive,passive=allowed) [figurative] 使蒙上阴影，使忧愁 | to make a person, event or period less happy
+    s4.e1(past): News of the accident [[clouded]] their celebration. // 事故的消息给他们的庆祝活动蒙上了一层阴影。
+  s5 [extended] (transitivity=transitive,passive=allowed) [figurative] 使受到怀疑，使名誉受损 | to cause people to doubt the honesty or reputation of someone
+    s5.e1(past): The allegations [[clouded]] the minister's reputation. // 这些指控使部长的声誉蒙上了阴影。
+  s6 [extended] (transitivity=both) 布满云，使布满云 | to cover the sky with clouds or become covered with clouds
+    s6.e1(past): The sky [[clouded]] as the storm approached. // 暴风雨逼近时，天空布满了云。
+  s7 [extended] (transitivity=intransitive,passive=not_applicable) 变得阴沉，流露出忧愁 | to begin to show worry, sadness or anger
+    搭配 somebody's face clouds=某人脸色阴沉下来
+    s7.e1(past): His face [[clouded]] when he heard the news. // 听到这个消息，他的脸色阴沉下来。
+@l2 noun | 天空中的云与遮蔽物 plural:clouds
+  s9 [core] (countability=countable) 云，云朵 | a visible mass of very small drops of water or pieces of ice in the sky
+    搭配 a dark cloud=乌云 ~ cloud cover=云层覆盖
+    s9.e1(singular): A dark [[cloud]] passed over the mountain. // 一片乌云飘过山顶。
+  s10 [core] (countability=countable) 一团，一大片 | a mass of dust, smoke, insects or other small things moving or floating together
+    句型 a cloud of something=一团某物
+    s10.e1(singular): A [[cloud]] of dust rose behind the truck. // 卡车后面扬起了一团尘土。
+  s11 [core] (numberRestriction=usually_singular) [domain:computing] 云，云端 | remote computers accessed over the internet for storing data or running software
+    搭配 in the cloud=在云端 ~ cloud storage=云存储
+    s11.e1(singular): Your photos are stored in the [[cloud]]. // 你的照片存储在云端。
+    note[usage]: 通常与 the 连用
+  s12 [extended] (countability=countable) [figurative] 阴影，忧虑 | something that causes worry or makes a situation seem less hopeful
+    句型 a cloud over something=笼罩在某事上的阴影
+    s12.e1(singular): The threat of closure hung like a [[cloud]] over the factory. // 关闭的威胁像阴云一样笼罩着这家工厂。
+  s13 [extended] (numberRestriction=usually_singular) [figurative] 疑云，嫌疑 | a feeling of suspicion that damages someone's reputation
+    句型 under a cloud=受到怀疑，名誉受损
+    s13.e1(singular): The official left office under a [[cloud]] after the inquiry. // 调查结束后，那名官员在疑云笼罩下离任。
+@x1 (l1 phrasal_verb extended) cloud over
+  s8 [extended] (transitivity=intransitive,passive=not_applicable) 变得阴沉，布满云 | to become covered with clouds
+    s8.e1(past): It [[clouded over]] just before the picnic. // 野餐刚要开始，天就阴了下来。
+  s17 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 突然变得阴沉，流露出忧愁或愤怒 | (of someone's face or eyes) to suddenly look sad, worried or angry
+    搭配 somebody's face/eyes cloud over=某人脸色/眼神阴沉下来
+    s17.e1(past): Her face [[clouded over]] when she heard the bad news. // 听到这个坏消息，她的脸色顿时阴沉下来。
+@x2 (l2 idiom extended) be on cloud nine
+  s14 [extended] (-) [informal] 极其快乐，欣喜若狂 | extremely happy
+    s14.e1(singular): Maya [[was on cloud nine]] after hearing that she had won. // 玛雅听说自己获胜后欣喜若狂。
+@x3 (l2 idiom extended) have your head in the clouds
+  s15 [extended] (-) 不切实际，想入非非 | thinking about ideas or dreams instead of dealing with what is happening
+    s15.e1(plural): Leo [[has his head in the clouds]] if he thinks the work will finish itself. // 利奥要是以为工作会自己完成，那他就是在想入非非。
+@x4 (l2 idiom extended) every cloud has a silver lining
+  s16 [extended] (-) [proverb] 黑暗中总有一线希望 | every difficult situation has some positive aspect
+    s16.e1(singular): [[Every cloud has a silver lining]]: losing that job gave me time to retrain. // 黑暗中总有一线希望：失去那份工作让我有时间重新学习技能。

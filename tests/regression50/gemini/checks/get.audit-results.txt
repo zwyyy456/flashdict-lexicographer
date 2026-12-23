@@ -1,0 +1,4 @@
+s1-s4,s7,s9-s11,s16-s22,s24-s28,s36,s50 | grammar | 动词 get 在获得、购买、促使、理解、乘车、打动、取回等义项中通常不用于被动语态（如不能说 *A letter was got*、*My bike was got repaired*、*The joke wasn't got*），建议将 passive=allowed 改为 passive=not_applicable（仅 s32 繁育义可保留 passive=allowed）。
+s43 | grammar | get over something 为“不及物动词+介词”构成的介词动词，且不用于被动语态，建议与 x4/x5/x12 保持一致，将 transitivity=transitive,passive=allowed 改为 transitivity=intransitive,passive=not_applicable。
+s15 | overlap | s15（受到惩罚或后果，如 get a fine）与 s14（经历或受到某种对待/回应）语义重叠，建议合并入 s14 作为搭配或子例，避免核心义项过碎。
+- | missing | 遗漏高频短语动词及义项：get something across (to somebody)（使理解、传达清楚）、get out of (doing) something（逃避做某事）、get into something（迷上、对……产生兴趣；陷入麻烦等），以及 get in（到达、进站，如 The train got in late）。

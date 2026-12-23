@@ -1,0 +1,2962 @@
+{
+  "model": "Gemini Hydrogen (Medium)",
+  "wall_seconds": 144.22,
+  "audit_cum_seconds": 1208.35,
+  "quiz_cum_seconds": 430.15,
+  "audit_tokens": {
+    "input_tokens": 861723,
+    "output_tokens": 280783,
+    "cache_read_tokens": 12779,
+    "total_tokens": 1155285
+  },
+  "quiz_tokens": {
+    "input_tokens": 755625,
+    "output_tokens": 99071,
+    "cache_read_tokens": 38438,
+    "total_tokens": 893134
+  },
+  "total_tokens": {
+    "input_tokens": 1617348,
+    "output_tokens": 379854,
+    "cache_read_tokens": 51217,
+    "total_tokens": 2048419
+  },
+  "audit_failed": [],
+  "quiz_failed": [],
+  "counts": {
+    "words": 50,
+    "flags": 111,
+    "flagWords": 34,
+    "main": 867,
+    "mainOK": 864,
+    "phrase": 437,
+    "phraseOK": 437,
+    "totalExamples": 1304,
+    "totalOK": 1301,
+    "misses": 3
+  },
+  "kinds": {
+    "overlap": 10,
+    "usage": 22,
+    "tier": 12,
+    "meaning": 11,
+    "grammar": 46,
+    "missing": 10
+  },
+  "audits": [
+    {
+      "word": "afford",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 13.63,
+      "tokens": {
+        "input_tokens": 15615,
+        "output_tokens": 2105,
+        "cache_read_tokens": 0,
+        "total_tokens": 17720
+      },
+      "flags": [
+        [
+          "s1",
+          "usage",
+          "与 s2 相同，表示“买得起”时通常也需与 can、could 或 be able to 连用（尤用于否定句和疑问句），且一般不用于进行时；建议为 s1 补充相应的 note[usage]，避免学习者误用。"
+        ]
+      ],
+      "raw": "s1 | usage | 与 s2 相同，表示“买得起”时通常也需与 can、could 或 be able to 连用（尤用于否定句和疑问句），且一般不用于进行时；建议为 s1 补充相应的 note[usage]，避免学习者误用。"
+    },
+    {
+      "word": "apply",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 23.79,
+      "tokens": {
+        "input_tokens": 16088,
+        "output_tokens": 4748,
+        "cache_read_tokens": 0,
+        "total_tokens": 20836
+      },
+      "flags": [
+        [
+          "s9.e1",
+          "usage",
+          "目标标记 [[applied herself to]] 包含了短语中的其他词，应仅标注词头本身形态，改为 Nora [[applied]] herself to learning the language."
+        ]
+      ],
+      "raw": "s9.e1 | usage | 目标标记 [[applied herself to]] 包含了短语中的其他词，应仅标注词头本身形态，改为 Nora [[applied]] herself to learning the language."
+    },
+    {
+      "word": "available",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 12.27,
+      "tokens": {
+        "input_tokens": 15634,
+        "output_tokens": 1804,
+        "cache_read_tokens": 0,
+        "total_tokens": 17438
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "avoid",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 10.76,
+      "tokens": {
+        "input_tokens": 15602,
+        "output_tokens": 1723,
+        "cache_read_tokens": 0,
+        "total_tokens": 17325
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "before",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 18.3,
+      "tokens": {
+        "input_tokens": 16149,
+        "output_tokens": 3308,
+        "cache_read_tokens": 0,
+        "total_tokens": 19457
+      },
+      "flags": [
+        [
+          "s2",
+          "tier",
+          "空间义“在……前面”已标为 [written]，现代日常英语中高频核心表达为 in front of，before 此义项不宜设为 core，建议改为 extended。"
+        ],
+        [
+          "s11",
+          "usage",
+          "漏掉核心易混点：中国学习者常混淆单独使用的 before（泛指“以前”，常与完成时连用，或置于时间段后表过去某时之前）与 ago（“距今……以前”，与一般过去时连用），建议补充 common_mistake 说明。"
+        ],
+        [
+          "s13",
+          "usage",
+          "搭配栏 `before long=不久` 直接重复了短语词头本身，属于冗余信息，建议删除该搭配或改为更具体的语境搭配。"
+        ]
+      ],
+      "raw": "s2 | tier | 空间义“在……前面”已标为 [written]，现代日常英语中高频核心表达为 in front of，before 此义项不宜设为 core，建议改为 extended。\ns11 | usage | 漏掉核心易混点：中国学习者常混淆单独使用的 before（泛指“以前”，常与完成时连用，或置于时间段后表过去某时之前）与 ago（“距今……以前”，与一般过去时连用），建议补充 common_mistake 说明。\ns13 | usage | 搭配栏 `before long=不久` 直接重复了短语词头本身，属于冗余信息，建议删除该搭配或改为更具体的语境搭配。"
+    },
+    {
+      "word": "block",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 33.0,
+      "tokens": {
+        "input_tokens": 18452,
+        "output_tokens": 7841,
+        "cache_read_tokens": 0,
+        "total_tokens": 26293
+      },
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少常见短语动词 block something off（封锁、阻断道路或区域，如 Police blocked off the street），建议补充。"
+        ],
+        [
+          "s36",
+          "usage",
+          "该习语通常用于完成体 have been around the block（字面一般表“在附近”时才用 be），词条形式写作 be around the block 易引起误用，建议改为 have been around the block。"
+        ]
+      ],
+      "raw": "- | missing | 缺少常见短语动词 block something off（封锁、阻断道路或区域，如 Police blocked off the street），建议补充。\ns36 | usage | 该习语通常用于完成体 have been around the block（字面一般表“在附近”时才用 be），词条形式写作 be around the block 易引起误用，建议改为 have been around the block。"
+    },
+    {
+      "word": "break",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 35.79,
+      "tokens": {
+        "input_tokens": 20767,
+        "output_tokens": 8600,
+        "cache_read_tokens": 0,
+        "total_tokens": 29367
+      },
+      "flags": [
+        [
+          "s30",
+          "grammar",
+          "break out in something（突然长出皮疹／冒汗）不可用于被动语态，passive 应改为 not_applicable 并去掉 preposition=in"
+        ]
+      ],
+      "raw": "s30 | grammar | break out in something（突然长出皮疹／冒汗）不可用于被动语态，passive 应改为 not_applicable 并去掉 preposition=in"
+    },
+    {
+      "word": "by",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 26.1,
+      "tokens": {
+        "input_tokens": 17744,
+        "output_tokens": 5262,
+        "cache_read_tokens": 0,
+        "total_tokens": 23006
+      },
+      "flags": [
+        [
+          "s2",
+          "meaning",
+          "中文释义“沿着”不准确，易与 along 混淆，建议改为“经过，从……旁经过”。"
+        ],
+        [
+          "s3",
+          "missing",
+          "漏收表示作品作者或创作者的高频用法（如 a novel by Dickens），建议补充说明或单列。"
+        ],
+        [
+          "s10",
+          "meaning",
+          "中文释义“凭，抓住”中的“凭”不准确，建议改为“抓住，握住（某部位）”。"
+        ],
+        [
+          "s30",
+          "meaning",
+          "英文释义“used between repeated nouns”与搭配 one by one、little by little 不完全匹配，建议改为“used between repeated words”。"
+        ],
+        [
+          "s21",
+          "tier",
+          "@x9 (by special arrangement) 为较特定的正式搭配，标为 core 明显偏高，建议降为 extended 或 rare。"
+        ],
+        [
+          "-",
+          "missing",
+          "漏收高频核心习语 by all means（当然，务必）、by no means（绝不）以及常见时间用法 by day / by night（在白天/在夜晚）。"
+        ]
+      ],
+      "raw": "s2 | meaning | 中文释义“沿着”不准确，易与 along 混淆，建议改为“经过，从……旁经过”。\ns3 | missing | 漏收表示作品作者或创作者的高频用法（如 a novel by Dickens），建议补充说明或单列。\ns10 | meaning | 中文释义“凭，抓住”中的“凭”不准确，建议改为“抓住，握住（某部位）”。\ns30 | meaning | 英文释义“used between repeated nouns”与搭配 one by one、little by little 不完全匹配，建议改为“used between repeated words”。\ns21 | tier | @x9 (by special arrangement) 为较特定的正式搭配，标为 core 明显偏高，建议降为 extended 或 rare。\n- | missing | 漏收高频核心习语 by all means（当然，务必）、by no means（绝不）以及常见时间用法 by day / by night（在白天/在夜晚）。"
+    },
+    {
+      "word": "can",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 27.06,
+      "tokens": {
+        "input_tokens": 16677,
+        "output_tokens": 5370,
+        "cache_read_tokens": 0,
+        "total_tokens": 22047
+      },
+      "flags": [
+        [
+          "s5",
+          "usage",
+          "例句中 \"can not\" 分写不自然，现代英语表示“不可能”通常用 \"can't\" 或连写的 \"cannot\"（且本义项句型为 \"can't be\"），建议改为 \"That [[can]]'t be Lena; she is in Paris.\"。"
+        ],
+        [
+          "s13",
+          "meaning",
+          "所属短语为介词短语 \"in the can\"，但中英文释义写成了名词“监狱 | prison”，与例句搭配不符，建议改为“在狱中，在监狱里 | in prison”。"
+        ],
+        [
+          "s13",
+          "grammar",
+          "固定介词短语习语 \"in the can\" 不宜标注名词性语法标签 \"numberRestriction=usually_singular\"（同词条下 s14 标为 \"-\"），建议改为 \"(-)\"。"
+        ],
+        [
+          "s15",
+          "tier",
+          "动词义“把……装罐保存”在现代英语中频率远低于情态动词和名词核心义，标为 core 偏高，建议降为 extended。"
+        ]
+      ],
+      "raw": "s5 | usage | 例句中 \"can not\" 分写不自然，现代英语表示“不可能”通常用 \"can't\" 或连写的 \"cannot\"（且本义项句型为 \"can't be\"），建议改为 \"That [[can]]'t be Lena; she is in Paris.\"。\ns13 | meaning | 所属短语为介词短语 \"in the can\"，但中英文释义写成了名词“监狱 | prison”，与例句搭配不符，建议改为“在狱中，在监狱里 | in prison”。\ns13 | grammar | 固定介词短语习语 \"in the can\" 不宜标注名词性语法标签 \"numberRestriction=usually_singular\"（同词条下 s14 标为 \"-\"），建议改为 \"(-)\"。\ns15 | tier | 动词义“把……装罐保存”在现代英语中频率远低于情态动词和名词核心义，标为 core 偏高，建议降为 extended。"
+    },
+    {
+      "word": "charge",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 26.1,
+      "tokens": {
+        "input_tokens": 17583,
+        "output_tokens": 5865,
+        "cache_read_tokens": 0,
+        "total_tokens": 23448
+      },
+      "flags": [
+        [
+          "s24",
+          "tier",
+          "in charge of something 为高频核心搭配（A2/B1 级常用表达），建议由 extended 调整为 core（同步调整 @x1）。"
+        ],
+        [
+          "s26",
+          "tier",
+          "take charge of somebody / something 为高频核心搭配（且已收入 core 义项 s17 句型），建议由 extended 调整为 core（同步调整 @x3）。"
+        ],
+        [
+          "s27",
+          "tier",
+          "free of charge 为高频核心搭配（且已收入 core 义项 s14 句型），建议由 extended 调整为 core（同步调整 @x4）。"
+        ]
+      ],
+      "raw": "s24 | tier | in charge of something 为高频核心搭配（A2/B1 级常用表达），建议由 extended 调整为 core（同步调整 @x1）。\ns26 | tier | take charge of somebody / something 为高频核心搭配（且已收入 core 义项 s17 句型），建议由 extended 调整为 core（同步调整 @x3）。\ns27 | tier | free of charge 为高频核心搭配（且已收入 core 义项 s14 句型），建议由 extended 调整为 core（同步调整 @x4）。"
+    },
+    {
+      "word": "close",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 31.55,
+      "tokens": {
+        "input_tokens": 19830,
+        "output_tokens": 7496,
+        "cache_read_tokens": 0,
+        "total_tokens": 27326
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "cloud",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 32.89,
+      "tokens": {
+        "input_tokens": 16731,
+        "output_tokens": 6963,
+        "cache_read_tokens": 0,
+        "total_tokens": 23694
+      },
+      "flags": [
+        [
+          "s6",
+          "overlap",
+          "与 s8（cloud over）义项重复；现代英语表示“天空布满云/阴下来”通常用短语动词 cloud over，光杆动词 cloud 较少单用且极少作及物动词（to cover the sky with clouds）。建议删除 s6 并入 s8，或将 s6 改为 rare 且仅保留不及物用法。"
+        ],
+        [
+          "s9",
+          "grammar",
+          "仅标 countable，遗漏了“云层/云量”在天气语境中的高频不可数用法（如 thick/low/heavy cloud，以及本条搭配 cloud cover）。建议补充不可数用法（如改为 countable 与 uncountable 并存或加注用法说明）。"
+        ]
+      ],
+      "raw": "s6 | overlap | 与 s8（cloud over）义项重复；现代英语表示“天空布满云/阴下来”通常用短语动词 cloud over，光杆动词 cloud 较少单用且极少作及物动词（to cover the sky with clouds）。建议删除 s6 并入 s8，或将 s6 改为 rare 且仅保留不及物用法。\ns9 | grammar | 仅标 countable，遗漏了“云层/云量”在天气语境中的高频不可数用法（如 thick/low/heavy cloud，以及本条搭配 cloud cover）。建议补充不可数用法（如改为 countable 与 uncountable 并存或加注用法说明）。"
+    },
+    {
+      "word": "consider",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 21.23,
+      "tokens": {
+        "input_tokens": 15931,
+        "output_tokens": 4614,
+        "cache_read_tokens": 0,
+        "total_tokens": 20545
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "depend",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 18.65,
+      "tokens": {
+        "input_tokens": 15737,
+        "output_tokens": 4121,
+        "cache_read_tokens": 0,
+        "total_tokens": 19858
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "feed",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 34.38,
+      "tokens": {
+        "input_tokens": 18044,
+        "output_tokens": 8177,
+        "cache_read_tokens": 0,
+        "total_tokens": 26221
+      },
+      "flags": [
+        [
+          "s27",
+          "grammar",
+          "标记为 transitivity=both 但漏标 passive（如 Our suggestions were fed back to the board），建议补全 passive=allowed。"
+        ],
+        [
+          "s4",
+          "overlap",
+          "与 s2（为……提供食物，养活）语义高度重叠，仅主语由人变为食物本身；且 s4 标 passive=allowed 与“供……食用”语态不自然（通常不说 *birds are fed by the seeds），建议并入 s2 或将 passive 改为 not_applicable。"
+        ],
+        [
+          "s6",
+          "overlap",
+          "与短语动词 @x2（s17 feed into something：汇入，进入）语义重复，且 s6 句型也写作 feed into something 而分级却为 extended（s17 为 core），建议与 s17 合并或区分用法（如 s6 保留“输送/流向某处”）。"
+        ],
+        [
+          "s17",
+          "meaning",
+          "例句 s17.e1 中译“这条运河通向港口”未体现“汇入/注入”义，建议改为“这条运河汇入港口”。"
+        ],
+        [
+          "s14",
+          "usage",
+          "“句型 feed on nectar=以花蜜为食”属于具体名词搭配而非句型，建议改为“搭配”或删去。"
+        ],
+        [
+          "s17",
+          "usage",
+          "“句型 feed into a river=汇入河流”属于具体名词搭配而非句型，建议改为“搭配”或删去。"
+        ],
+        [
+          "s29",
+          "usage",
+          "“句型 feed off plants=以植物为食”属于具体名词搭配而非句型，建议改为“搭配”或删去。"
+        ]
+      ],
+      "raw": "s27 | grammar | 标记为 transitivity=both 但漏标 passive（如 Our suggestions were fed back to the board），建议补全 passive=allowed。\ns4 | overlap | 与 s2（为……提供食物，养活）语义高度重叠，仅主语由人变为食物本身；且 s4 标 passive=allowed 与“供……食用”语态不自然（通常不说 *birds are fed by the seeds），建议并入 s2 或将 passive 改为 not_applicable。\ns6 | overlap | 与短语动词 @x2（s17 feed into something：汇入，进入）语义重复，且 s6 句型也写作 feed into something 而分级却为 extended（s17 为 core），建议与 s17 合并或区分用法（如 s6 保留“输送/流向某处”）。\ns17 | meaning | 例句 s17.e1 中译“这条运河通向港口”未体现“汇入/注入”义，建议改为“这条运河汇入港口”。\ns14 | usage | “句型 feed on nectar=以花蜜为食”属于具体名词搭配而非句型，建议改为“搭配”或删去。\ns17 | usage | “句型 feed into a river=汇入河流”属于具体名词搭配而非句型，建议改为“搭配”或删去。\ns29 | usage | “句型 feed off plants=以植物为食”属于具体名词搭配而非句型，建议改为“搭配”或删去。"
+    },
+    {
+      "word": "file",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 16.79,
+      "tokens": {
+        "input_tokens": 16620,
+        "output_tokens": 3892,
+        "cache_read_tokens": 0,
+        "total_tokens": 20512
+      },
+      "flags": [
+        [
+          "s12",
+          "grammar",
+          "语法标签为 countable，但例句 s12.e1（in single [[file]]）中 file 为无冠词光杆单数；建议改为 countable_and_uncountable，或补充带冠词/复数的可数例句。"
+        ],
+        [
+          "s13",
+          "tier",
+          "“锉刀”作为工具义项在现代英语中频率低于文件、档案、文件夹，且对应动词义 s6（锉平）标为 extended，建议将 s13 从 core 调整为 extended。"
+        ],
+        [
+          "s5",
+          "tier",
+          "“排成纵队行进”在现代英语中频率低于归档、提交、申请等核心动词义项，且对应名词义 s12（纵队）标为 extended，建议将 s5 从 core 调整为 extended。"
+        ]
+      ],
+      "raw": "s12 | grammar | 语法标签为 countable，但例句 s12.e1（in single [[file]]）中 file 为无冠词光杆单数；建议改为 countable_and_uncountable，或补充带冠词/复数的可数例句。\ns13 | tier | “锉刀”作为工具义项在现代英语中频率低于文件、档案、文件夹，且对应动词义 s6（锉平）标为 extended，建议将 s13 从 core 调整为 extended。\ns5 | tier | “排成纵队行进”在现代英语中频率低于归档、提交、申请等核心动词义项，且对应名词义 s12（纵队）标为 extended，建议将 s5 从 core 调整为 extended。"
+    },
+    {
+      "word": "follow",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 23.72,
+      "tokens": {
+        "input_tokens": 17585,
+        "output_tokens": 5722,
+        "cache_read_tokens": 0,
+        "total_tokens": 23307
+      },
+      "flags": [
+        [
+          "s1",
+          "grammar",
+          "仅标 transitivity=transitive，但该义项也常作不及物动词使用（如 You go first and I'll follow），建议改为 transitivity=both。"
+        ],
+        [
+          "s3",
+          "grammar",
+          "标为 transitivity=both 但遗漏 passive 标签，且该义项极常用被动语态（如 The presentation was followed by a short discussion），建议补标 passive=allowed。"
+        ],
+        [
+          "s8",
+          "grammar",
+          "仅标 transitivity=transitive，但日常口语中常作不及物动词使用（如 Sorry, I don't follow / Do you follow?），建议改为 transitivity=both。"
+        ],
+        [
+          "s17",
+          "meaning",
+          "中文释义“步某人后尘”在现代汉语中多含贬义，与英文原义（中性或褒义，如例句继承母亲事业当医生）及英文释义不符，建议改为“追随某人的足迹，继承某人的事业”。"
+        ]
+      ],
+      "raw": "s1 | grammar | 仅标 transitivity=transitive，但该义项也常作不及物动词使用（如 You go first and I'll follow），建议改为 transitivity=both。\ns3 | grammar | 标为 transitivity=both 但遗漏 passive 标签，且该义项极常用被动语态（如 The presentation was followed by a short discussion），建议补标 passive=allowed。\ns8 | grammar | 仅标 transitivity=transitive，但日常口语中常作不及物动词使用（如 Sorry, I don't follow / Do you follow?），建议改为 transitivity=both。\ns17 | meaning | 中文释义“步某人后尘”在现代汉语中多含贬义，与英文原义（中性或褒义，如例句继承母亲事业当医生）及英文释义不符，建议改为“追随某人的足迹，继承某人的事业”。"
+    },
+    {
+      "word": "for",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 15.36,
+      "tokens": {
+        "input_tokens": 16780,
+        "output_tokens": 3303,
+        "cache_read_tokens": 0,
+        "total_tokens": 20083
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "get",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 33.46,
+      "tokens": {
+        "input_tokens": 21083,
+        "output_tokens": 7896,
+        "cache_read_tokens": 0,
+        "total_tokens": 28979
+      },
+      "flags": [
+        [
+          "s1-s4,s7,s9-s11,s16-s22,s24-s28,s36,s50",
+          "grammar",
+          "动词 get 在获得、购买、促使、理解、乘车、打动、取回等义项中通常不用于被动语态（如不能说 *A letter was got*、*My bike was got repaired*、*The joke wasn't got*），建议将 passive=allowed 改为 passive=not_applicable（仅 s32 繁育义可保留 passive=allowed）。"
+        ],
+        [
+          "s43",
+          "grammar",
+          "get over something 为“不及物动词+介词”构成的介词动词，且不用于被动语态，建议与 x4/x5/x12 保持一致，将 transitivity=transitive,passive=allowed 改为 transitivity=intransitive,passive=not_applicable。"
+        ],
+        [
+          "s15",
+          "overlap",
+          "s15（受到惩罚或后果，如 get a fine）与 s14（经历或受到某种对待/回应）语义重叠，建议合并入 s14 作为搭配或子例，避免核心义项过碎。"
+        ],
+        [
+          "-",
+          "missing",
+          "遗漏高频短语动词及义项：get something across (to somebody)（使理解、传达清楚）、get out of (doing) something（逃避做某事）、get into something（迷上、对……产生兴趣；陷入麻烦等），以及 get in（到达、进站，如 The train got in late）。"
+        ]
+      ],
+      "raw": "s1-s4,s7,s9-s11,s16-s22,s24-s28,s36,s50 | grammar | 动词 get 在获得、购买、促使、理解、乘车、打动、取回等义项中通常不用于被动语态（如不能说 *A letter was got*、*My bike was got repaired*、*The joke wasn't got*），建议将 passive=allowed 改为 passive=not_applicable（仅 s32 繁育义可保留 passive=allowed）。\ns43 | grammar | get over something 为“不及物动词+介词”构成的介词动词，且不用于被动语态，建议与 x4/x5/x12 保持一致，将 transitivity=transitive,passive=allowed 改为 transitivity=intransitive,passive=not_applicable。\ns15 | overlap | s15（受到惩罚或后果，如 get a fine）与 s14（经历或受到某种对待/回应）语义重叠，建议合并入 s14 作为搭配或子例，避免核心义项过碎。\n- | missing | 遗漏高频短语动词及义项：get something across (to somebody)（使理解、传达清楚）、get out of (doing) something（逃避做某事）、get into something（迷上、对……产生兴趣；陷入麻烦等），以及 get in（到达、进站，如 The train got in late）。"
+    },
+    {
+      "word": "hold",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 36.02,
+      "tokens": {
+        "input_tokens": 21021,
+        "output_tokens": 9426,
+        "cache_read_tokens": 0,
+        "total_tokens": 30447
+      },
+      "flags": [
+        [
+          "s2, s9",
+          "overlap",
+          "s2（使保持在某个位置，Hold the door open）与 s9（使保持某种状态，hold the ladder steady）句型和语义高度重叠，建议合并为同一义项。"
+        ],
+        [
+          "s6, s7",
+          "overlap",
+          "s6（拥有，持有：学位/职位/权利）与 s7（持有，拥有：股份/信息）中文释义几乎相同且同标 core，建议合并，或区分中文释义（如 s6 译“担任；持有（资格/职位/权利）”）并将 s7 降为 extended。"
+        ],
+        [
+          "s25",
+          "grammar",
+          "该义项（如 what the future holds）通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s41",
+          "grammar",
+          "prepositional_verb `hold out for something` 不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s52",
+          "grammar",
+          "固定习语 `hold all the cards` 整体作不及物谓语，不带外部宾语且不可被动，建议将 transitivity=transitive,passive=allowed 改为 transitivity=intransitive,passive=not_applicable。"
+        ],
+        [
+          "s60",
+          "tier",
+          "名词义项“货舱（a ship's hold）”属于专业/特定场景义，标为 core 明显失当，建议降为 extended。"
+        ]
+      ],
+      "raw": "s2, s9 | overlap | s2（使保持在某个位置，Hold the door open）与 s9（使保持某种状态，hold the ladder steady）句型和语义高度重叠，建议合并为同一义项。\ns6, s7 | overlap | s6（拥有，持有：学位/职位/权利）与 s7（持有，拥有：股份/信息）中文释义几乎相同且同标 core，建议合并，或区分中文释义（如 s6 译“担任；持有（资格/职位/权利）”）并将 s7 降为 extended。\ns25 | grammar | 该义项（如 what the future holds）通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns41 | grammar | prepositional_verb `hold out for something` 不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns52 | grammar | 固定习语 `hold all the cards` 整体作不及物谓语，不带外部宾语且不可被动，建议将 transitivity=transitive,passive=allowed 改为 transitivity=intransitive,passive=not_applicable。\ns60 | tier | 名词义项“货舱（a ship's hold）”属于专业/特定场景义，标为 core 明显失当，建议降为 extended。"
+    },
+    {
+      "word": "issue",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 19.57,
+      "tokens": {
+        "input_tokens": 16679,
+        "output_tokens": 4837,
+        "cache_read_tokens": 0,
+        "total_tokens": 21516
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "keep",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 38.37,
+      "tokens": {
+        "input_tokens": 19879,
+        "output_tokens": 10418,
+        "cache_read_tokens": 0,
+        "total_tokens": 30297
+      },
+      "flags": [
+        [
+          "s30",
+          "grammar",
+          "短语 keep something to yourself 含反身代词，通常不用于被动语态（如 *The news was kept to herself 不成立），建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "-",
+          "missing",
+          "遗漏高频习语/搭配 keep track (of something)（掌握……的动态，记录，跟踪了解），建议补充至 @l1 的 idiom 义项中。"
+        ]
+      ],
+      "raw": "s30 | grammar | 短语 keep something to yourself 含反身代词，通常不用于被动语态（如 *The news was kept to herself 不成立），建议将 passive=allowed 改为 passive=not_applicable。\n- | missing | 遗漏高频习语/搭配 keep track (of something)（掌握……的动态，记录，跟踪了解），建议补充至 @l1 的 idiom 义项中。"
+    },
+    {
+      "word": "lay",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 28.71,
+      "tokens": {
+        "input_tokens": 18105,
+        "output_tokens": 7175,
+        "cache_read_tokens": 0,
+        "total_tokens": 25280
+      },
+      "flags": [
+        [
+          "s4",
+          "grammar",
+          "缺少 passive 标签（其余动词义项均标注了 passive），产卵义可用于被动（如 eggs are laid），建议补标 passive=allowed。"
+        ],
+        [
+          "s17",
+          "grammar",
+          "义项标为 transitivity=intransitive，但句型包含带宾语的用法（lay off somebody / lay off something），存在语法矛盾；建议改为 transitivity=both。"
+        ],
+        [
+          "s24",
+          "grammar",
+          "习语 lay (one's) hands on something 通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s25",
+          "grammar",
+          "习语 lay a hand on somebody 通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s31",
+          "grammar",
+          "语法标签为空 (-)，缺少及物性与被动语态标注；该习语已包含宾语 one's life 且不可被动，建议补标 (transitivity=intransitive,passive=not_applicable)。"
+        ]
+      ],
+      "raw": "s4 | grammar | 缺少 passive 标签（其余动词义项均标注了 passive），产卵义可用于被动（如 eggs are laid），建议补标 passive=allowed。\ns17 | grammar | 义项标为 transitivity=intransitive，但句型包含带宾语的用法（lay off somebody / lay off something），存在语法矛盾；建议改为 transitivity=both。\ns24 | grammar | 习语 lay (one's) hands on something 通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns25 | grammar | 习语 lay a hand on somebody 通常不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns31 | grammar | 语法标签为空 (-)，缺少及物性与被动语态标注；该习语已包含宾语 one's life 且不可被动，建议补标 (transitivity=intransitive,passive=not_applicable)。"
+    },
+    {
+      "word": "lead",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 30.8,
+      "tokens": {
+        "input_tokens": 18100,
+        "output_tokens": 7305,
+        "cache_read_tokens": 0,
+        "total_tokens": 25405
+      },
+      "flags": [
+        [
+          "s2",
+          "grammar",
+          "义项标为 transitivity=transitive，但搭配中的 lead by example 为不及物用法；建议改为 transitivity=both 或调整搭配归属。"
+        ],
+        [
+          "s3",
+          "grammar",
+          "仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed（或根据语料限定为 not_applicable）。"
+        ],
+        [
+          "s7",
+          "grammar",
+          "lead a ... life 通常不用于被动语态，passive=allowed 建议改为 passive=not_applicable。"
+        ],
+        [
+          "s9",
+          "grammar",
+          "仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed（如 The orchestra was led by a violinist）。"
+        ],
+        [
+          "s11",
+          "grammar",
+          "仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed。"
+        ],
+        [
+          "s20",
+          "grammar",
+          "仅标 numberRestriction=usually_singular，漏标 countability；建议补充 countability=countable。"
+        ],
+        [
+          "s30",
+          "usage",
+          "遗漏核心易混点：未说明名词 lead（铅，读 /led/）与动词 lead（带领，读 /liːd/）同形异音，且易与动词过去式/过去分词 led（/led/）混淆；建议补充发音与拼写辨析提示。"
+        ]
+      ],
+      "raw": "s2 | grammar | 义项标为 transitivity=transitive，但搭配中的 lead by example 为不及物用法；建议改为 transitivity=both 或调整搭配归属。\ns3 | grammar | 仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed（或根据语料限定为 not_applicable）。\ns7 | grammar | lead a ... life 通常不用于被动语态，passive=allowed 建议改为 passive=not_applicable。\ns9 | grammar | 仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed（如 The orchestra was led by a violinist）。\ns11 | grammar | 仅标 transitivity=both，漏标 passive 标签；建议补充 passive=allowed。\ns20 | grammar | 仅标 numberRestriction=usually_singular，漏标 countability；建议补充 countability=countable。\ns30 | usage | 遗漏核心易混点：未说明名词 lead（铅，读 /led/）与动词 lead（带领，读 /liːd/）同形异音，且易与动词过去式/过去分词 led（/led/）混淆；建议补充发音与拼写辨析提示。"
+    },
+    {
+      "word": "lie",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 25.43,
+      "tokens": {
+        "input_tokens": 17242,
+        "output_tokens": 6096,
+        "cache_read_tokens": 0,
+        "total_tokens": 23338
+      },
+      "flags": [
+        [
+          "s12",
+          "grammar",
+          "语法标签为 passive=not_applicable，但 note[usage] 明确指出短语 lie to somebody 常用于介词被动 be lied to，存在矛盾且漏标常用介词被动；建议改为 passive=prepositional（或对应的介词被动标签）。"
+        ],
+        [
+          "s11",
+          "grammar",
+          "所属短语 @x4 为 let something lie，结构上必须带宾语 something（例句中为 [[let]] it [[lie]]），整个短语作及物使用，而 s11 却标注了 transitivity=intransitive，与短语句法结构不符；建议改为 transitivity=transitive 或移除不及物标签（如用 -）。"
+        ]
+      ],
+      "raw": "s12 | grammar | 语法标签为 passive=not_applicable，但 note[usage] 明确指出短语 lie to somebody 常用于介词被动 be lied to，存在矛盾且漏标常用介词被动；建议改为 passive=prepositional（或对应的介词被动标签）。\ns11 | grammar | 所属短语 @x4 为 let something lie，结构上必须带宾语 something（例句中为 [[let]] it [[lie]]），整个短语作及物使用，而 s11 却标注了 transitivity=intransitive，与短语句法结构不符；建议改为 transitivity=transitive 或移除不及物标签（如用 -）。"
+    },
+    {
+      "word": "live",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 28.1,
+      "tokens": {
+        "input_tokens": 18400,
+        "output_tokens": 6643,
+        "cache_read_tokens": 0,
+        "total_tokens": 25043
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "minute",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 20.64,
+      "tokens": {
+        "input_tokens": 16655,
+        "output_tokens": 4754,
+        "cache_read_tokens": 0,
+        "total_tokens": 21409
+      },
+      "flags": [
+        [
+          "-",
+          "usage",
+          "@l1 词元提示“minute 表示时间时通常读作 /ˈmɪnɪt/”表述偏窄，名词各义项（含会议记录、角分）均读作 /ˈmɪnɪt/，建议改为“作名词时通常读作 /ˈmɪnɪt/，以与形容词 /maɪˈnjuːt/ 区分”。"
+        ],
+        [
+          "s1",
+          "meaning",
+          "句型“in a minute / in minutes=一分钟后／几分钟后”有误：in a minute 惯常意为“马上、立刻”（已单列为 @x1），in minutes 意为“在几分钟内”，建议改为“in a few minutes=几分钟后”或“in minutes=在几分钟内”。"
+        ]
+      ],
+      "raw": "- | usage | @l1 词元提示“minute 表示时间时通常读作 /ˈmɪnɪt/”表述偏窄，名词各义项（含会议记录、角分）均读作 /ˈmɪnɪt/，建议改为“作名词时通常读作 /ˈmɪnɪt/，以与形容词 /maɪˈnjuːt/ 区分”。\ns1 | meaning | 句型“in a minute / in minutes=一分钟后／几分钟后”有误：in a minute 惯常意为“马上、立刻”（已单列为 @x1），in minutes 意为“在几分钟内”，建议改为“in a few minutes=几分钟后”或“in minutes=在几分钟内”。"
+    },
+    {
+      "word": "miss",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 26.53,
+      "tokens": {
+        "input_tokens": 17436,
+        "output_tokens": 6478,
+        "cache_read_tokens": 0,
+        "total_tokens": 23914
+      },
+      "flags": [
+        [
+          "s17",
+          "grammar",
+          "短语整体用作不及物习语（如 we've missed the boat 后不接宾语），标注 transitivity=transitive 与实际用法矛盾，建议改为 transitivity=intransitive"
+        ],
+        [
+          "s19",
+          "grammar",
+          "短语整体用作不及物习语（如 does not miss a beat 后不接宾语），标注 transitivity=transitive 与实际用法矛盾，建议改为 transitivity=intransitive"
+        ],
+        [
+          "s24.e1",
+          "grammar",
+          "例句中 hit and miss 为形容词性表语（s24 亦未标可数性），例句形态标为 singular 不当，建议改为 (-) 或去掉 singular 标注"
+        ]
+      ],
+      "raw": "s17 | grammar | 短语整体用作不及物习语（如 we've missed the boat 后不接宾语），标注 transitivity=transitive 与实际用法矛盾，建议改为 transitivity=intransitive\ns19 | grammar | 短语整体用作不及物习语（如 does not miss a beat 后不接宾语），标注 transitivity=transitive 与实际用法矛盾，建议改为 transitivity=intransitive\ns24.e1 | grammar | 例句中 hit and miss 为形容词性表语（s24 亦未标可数性），例句形态标为 singular 不当，建议改为 (-) 或去掉 singular 标注"
+    },
+    {
+      "word": "must",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 14.89,
+      "tokens": {
+        "input_tokens": 3211,
+        "output_tokens": 3096,
+        "cache_read_tokens": 12779,
+        "total_tokens": 19086
+      },
+      "flags": [
+        [
+          "s7",
+          "tier",
+          "“葡萄醪（未发酵或正在发酵的葡萄汁）”属于酿酒专业术语，在现代通用英语中使用频率极低，标为 [extended] 明显偏高，建议改为 [rare]。"
+        ],
+        [
+          "s2",
+          "usage",
+          "建议补充常见易混点 note[common_mistake]：表示否定推断（“不可能”）时不用 must not，而应使用 cannot / can't（如 He can't be at home）。"
+        ]
+      ],
+      "raw": "s7 | tier | “葡萄醪（未发酵或正在发酵的葡萄汁）”属于酿酒专业术语，在现代通用英语中使用频率极低，标为 [extended] 明显偏高，建议改为 [rare]。\ns2 | usage | 建议补充常见易混点 note[common_mistake]：表示否定推断（“不可能”）时不用 must not，而应使用 cannot / can't（如 He can't be at home）。"
+    },
+    {
+      "word": "post",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 19.78,
+      "tokens": {
+        "input_tokens": 16976,
+        "output_tokens": 4931,
+        "cache_read_tokens": 0,
+        "total_tokens": 21907
+      },
+      "flags": [
+        [
+          "s1",
+          "grammar",
+          "标为 transitivity=both 且及物用法常用被动（如 be posted online），但漏标 passive=allowed；建议补充 passive=allowed（与 s2–s8 保持一致）。"
+        ]
+      ],
+      "raw": "s1 | grammar | 标为 transitivity=both 且及物用法常用被动（如 be posted online），但漏标 passive=allowed；建议补充 passive=allowed（与 s2–s8 保持一致）。"
+    },
+    {
+      "word": "present",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 24.06,
+      "tokens": {
+        "input_tokens": 17520,
+        "output_tokens": 5981,
+        "cache_read_tokens": 0,
+        "total_tokens": 23501
+      },
+      "flags": [
+        [
+          "s12",
+          "overlap",
+          "英文释义“to have or show a particular appearance or symptom”中的 appearance 与 s14（to have a particular appearance or aspect when seen）重叠；建议 s12 聚焦医学语境的症状/体征（如 to show signs or symptoms of a medical condition），或与 s14 合并后补充医学搭配。"
+        ]
+      ],
+      "raw": "s12 | overlap | 英文释义“to have or show a particular appearance or symptom”中的 appearance 与 s14（to have a particular appearance or aspect when seen）重叠；建议 s12 聚焦医学语境的症状/体征（如 to show signs or symptoms of a medical condition），或与 s14 合并后补充医学搭配。"
+    },
+    {
+      "word": "prompt",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 20.99,
+      "tokens": {
+        "input_tokens": 16526,
+        "output_tokens": 4804,
+        "cache_read_tokens": 0,
+        "total_tokens": 21330
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "raise",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 29.47,
+      "tokens": {
+        "input_tokens": 17950,
+        "output_tokens": 6473,
+        "cache_read_tokens": 0,
+        "total_tokens": 24423
+      },
+      "flags": [
+        [
+          "s12",
+          "grammar",
+          "仅标 transitivity=both，漏标 passive 标签；例句为及物用法且可被动化（The bet was raised by ten dollars.），建议补充 passive=allowed。"
+        ],
+        [
+          "s24, s25, s27",
+          "grammar",
+          "短语本身已包含宾语（an objection / awareness / the alarm），后接介词短语而非直接宾语，标为 transitivity=transitive 与例句及同组 s26/s30/s31 标 transitivity=intransitive 的体例矛盾；建议改为 transitivity=intransitive。"
+        ],
+        [
+          "s9",
+          "meaning",
+          "中文释义“使振奋，提高”中的“提高”不够自然，未能准确对应“make someone's spirits or confidence stronger”；建议改为“使振奋，提振”或“鼓舞，使振作”。"
+        ]
+      ],
+      "raw": "s12 | grammar | 仅标 transitivity=both，漏标 passive 标签；例句为及物用法且可被动化（The bet was raised by ten dollars.），建议补充 passive=allowed。\ns24, s25, s27 | grammar | 短语本身已包含宾语（an objection / awareness / the alarm），后接介词短语而非直接宾语，标为 transitivity=transitive 与例句及同组 s26/s30/s31 标 transitivity=intransitive 的体例矛盾；建议改为 transitivity=intransitive。\ns9 | meaning | 中文释义“使振奋，提高”中的“提高”不够自然，未能准确对应“make someone's spirits or confidence stronger”；建议改为“使振奋，提振”或“鼓舞，使振作”。"
+    },
+    {
+      "word": "read",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 37.42,
+      "tokens": {
+        "input_tokens": 17760,
+        "output_tokens": 8770,
+        "cache_read_tokens": 0,
+        "total_tokens": 26530
+      },
+      "flags": [
+        [
+          "s25",
+          "grammar",
+          "缺 countability=countable 标签（例句为单数可数用法 a read，且同词条 s24、s26 均标有 countability=countable），建议补全"
+        ],
+        [
+          "-",
+          "usage",
+          "动词 @l1 遗漏核心易错点说明：过去式与过去分词 read 拼写与原形相同但读作 /red/（非 /riːd/），建议补充 common_mistake 提示"
+        ]
+      ],
+      "raw": "s25 | grammar | 缺 countability=countable 标签（例句为单数可数用法 a read，且同词条 s24、s26 均标有 countability=countable），建议补全\n- | usage | 动词 @l1 遗漏核心易错点说明：过去式与过去分词 read 拼写与原形相同但读作 /red/（非 /riːd/），建议补充 common_mistake 提示"
+    },
+    {
+      "word": "record",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 17.6,
+      "tokens": {
+        "input_tokens": 16708,
+        "output_tokens": 3934,
+        "cache_read_tokens": 0,
+        "total_tokens": 20642
+      },
+      "flags": [
+        [
+          "-",
+          "missing",
+          "缺少作定语（形容词）的高频义项“创纪录的，破纪录的”（如 record profits、record temperatures、in record time），建议补充对应词元及义项。"
+        ]
+      ],
+      "raw": "- | missing | 缺少作定语（形容词）的高频义项“创纪录的，破纪录的”（如 record profits、record temperatures、in record time），建议补充对应词元及义项。"
+    },
+    {
+      "word": "run",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 46.09,
+      "tokens": {
+        "input_tokens": 21028,
+        "output_tokens": 12591,
+        "cache_read_tokens": 0,
+        "total_tokens": 33619
+      },
+      "flags": [
+        [
+          "s20",
+          "grammar",
+          "transitivity=both 缺少 passive 标签，该义项及物用法可被动（如 The story was run on the front page），建议补充 passive=allowed。"
+        ],
+        [
+          "s2",
+          "overlap",
+          "英文释义 \"or take part in a race by running\" 与 s3（参加赛跑 | to compete in a race on foot）重叠；建议 s2 英文释义收窄为 \"to cover a distance by running\"，或与 s3 合并。"
+        ],
+        [
+          "s41",
+          "tier",
+          "run away（逃走，离家出走）为高频基础短语动词，分级设为 extended 偏低，建议调整为 core（同步更新 @x7 分级）。"
+        ],
+        [
+          "-",
+          "missing",
+          "l1 动词漏收常见义项“开车顺便送某人去某处”（run somebody to somewhere / run somebody home），建议补充为 extended 义项。"
+        ]
+      ],
+      "raw": "s20 | grammar | transitivity=both 缺少 passive 标签，该义项及物用法可被动（如 The story was run on the front page），建议补充 passive=allowed。\ns2 | overlap | 英文释义 \"or take part in a race by running\" 与 s3（参加赛跑 | to compete in a race on foot）重叠；建议 s2 英文释义收窄为 \"to cover a distance by running\"，或与 s3 合并。\ns41 | tier | run away（逃走，离家出走）为高频基础短语动词，分级设为 extended 偏低，建议调整为 core（同步更新 @x7 分级）。\n- | missing | l1 动词漏收常见义项“开车顺便送某人去某处”（run somebody to somewhere / run somebody home），建议补充为 extended 义项。"
+    },
+    {
+      "word": "set",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 39.75,
+      "tokens": {
+        "input_tokens": 20840,
+        "output_tokens": 11006,
+        "cache_read_tokens": 0,
+        "total_tokens": 31846
+      },
+      "flags": [
+        [
+          "s44",
+          "grammar",
+          "标为 countability=uncountable，但例句中使用了带不定冠词的 a firm [[set]]，与标签矛盾；建议改为 countability=countable,numberRestriction=usually_singular，或改用无冠词的不可数例句。"
+        ],
+        [
+          "s21",
+          "usage",
+          "句型中混入了另一短语动词的搭配 set out on a journey=踏上旅程，应从 @x2 (set off) 下移除。"
+        ],
+        [
+          "@x14",
+          "missing",
+          "漏收 set out 的高频义项“出发，动身”（to begin a journey，如 set out on a journey / set out for a place），建议补充。"
+        ]
+      ],
+      "raw": "s44 | grammar | 标为 countability=uncountable，但例句中使用了带不定冠词的 a firm [[set]]，与标签矛盾；建议改为 countability=countable,numberRestriction=usually_singular，或改用无冠词的不可数例句。\ns21 | usage | 句型中混入了另一短语动词的搭配 set out on a journey=踏上旅程，应从 @x2 (set off) 下移除。\n@x14 | missing | 漏收 set out 的高频义项“出发，动身”（to begin a journey，如 set out on a journey / set out for a place），建议补充。"
+    },
+    {
+      "word": "share",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 19.66,
+      "tokens": {
+        "input_tokens": 16482,
+        "output_tokens": 4533,
+        "cache_read_tokens": 0,
+        "total_tokens": 21015
+      },
+      "flags": [
+        [
+          "s4",
+          "usage",
+          "句型 `share something between somebody` 和 `share something among somebody` 中的 `somebody` 为单数概念，与 `between`/`among` 需接复数对象（或两个人）的用法矛盾；建议改为 `share something between people`（或 `between A and B`）与 `share something among people`（或 `among a group`）。"
+        ],
+        [
+          "s7",
+          "usage",
+          "句型 `share something out among somebody` 中的 `somebody` 为单数概念，与 `among` 需接复数对象的用法矛盾；建议改为 `share something out among people`（或 `among a group`）。"
+        ]
+      ],
+      "raw": "s4 | usage | 句型 `share something between somebody` 和 `share something among somebody` 中的 `somebody` 为单数概念，与 `between`/`among` 需接复数对象（或两个人）的用法矛盾；建议改为 `share something between people`（或 `between A and B`）与 `share something among people`（或 `among a group`）。\ns7 | usage | 句型 `share something out among somebody` 中的 `somebody` 为单数概念，与 `among` 需接复数对象的用法矛盾；建议改为 `share something out among people`（或 `among a group`）。"
+    },
+    {
+      "word": "should",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 10.23,
+      "tokens": {
+        "input_tokens": 16053,
+        "output_tokens": 2033,
+        "cache_read_tokens": 0,
+        "total_tokens": 18086
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "since",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 10.46,
+      "tokens": {
+        "input_tokens": 15772,
+        "output_tokens": 2129,
+        "cache_read_tokens": 0,
+        "total_tokens": 17901
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "stream",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 17.86,
+      "tokens": {
+        "input_tokens": 16593,
+        "output_tokens": 3968,
+        "cache_read_tokens": 0,
+        "total_tokens": 20561
+      },
+      "flags": [
+        [
+          "s3",
+          "grammar",
+          "遗漏 passive 标签（transitivity=both 应补充 passive=allowed，如 The event was streamed live.）。"
+        ],
+        [
+          "-",
+          "missing",
+          "遗漏高频固定搭配 come/go/bring on stream（投入使用、投产、上线），建议在 l2 下补充短语义项。"
+        ]
+      ],
+      "raw": "s3 | grammar | 遗漏 passive 标签（transitivity=both 应补充 passive=allowed，如 The event was streamed live.）。\n- | missing | 遗漏高频固定搭配 come/go/bring on stream（投入使用、投产、上线），建议在 l2 下补充短语义项。"
+    },
+    {
+      "word": "suggest",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 9.45,
+      "tokens": {
+        "input_tokens": 15911,
+        "output_tokens": 1927,
+        "cache_read_tokens": 0,
+        "total_tokens": 17838
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "take",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 31.55,
+      "tokens": {
+        "input_tokens": 22559,
+        "output_tokens": 7615,
+        "cache_read_tokens": 0,
+        "total_tokens": 30174
+      },
+      "flags": [
+        [
+          "s21",
+          "grammar",
+          "静态容量义（\"The lift takes six people\"）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s22",
+          "grammar",
+          "静态\"使用/装用\"义（\"This camera takes standard batteries\"）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s28",
+          "grammar",
+          "话语标记用法（\"Take Maria: ...\"）不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s29",
+          "grammar",
+          "take shape / take a turn 等用法通常不可被动，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s37",
+          "grammar",
+          "take a loss / take a blow（遭受损失/打击）通常不可被动，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s38",
+          "grammar",
+          "take a left/right（转弯）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。"
+        ],
+        [
+          "s66",
+          "grammar",
+          "take to doing something（开始养成习惯）不可用于介词被动，建议将 passive=prepositional_only 改为 passive=not_applicable。"
+        ],
+        [
+          "s15, s31",
+          "overlap",
+          "s15（测量、记录，如 take somebody's temperature）与 s31（记录下，获取，如 take a blood sample）英文释义均包含获取/记录信息，场景高度重合，建议合并。"
+        ],
+        [
+          "s8",
+          "usage",
+          "note[common_mistake] 仅列出正确句型，未说明常见错误（如误用人作主语 *I took an hour to... 或与 spend 混淆），建议补充易错点说明。"
+        ],
+        [
+          "s34",
+          "meaning",
+          "中文释义仅作\"接受\"，无法覆盖 take something badly 等负面反应，建议改为\"对待，应对（消息、事件等）\"。"
+        ],
+        [
+          "s65",
+          "usage",
+          "句型 take to somebody immediately 误将修饰副词 immediately 纳入句型，建议改为 take to somebody/something=喜欢上某人/某物。"
+        ],
+        [
+          "s73",
+          "usage",
+          "句型 take it for granted that something 中 that 后应接从句而非 something，建议改为 take it for granted that...。"
+        ],
+        [
+          "s42, s67, s70, s71",
+          "usage",
+          "take off your coat、take care of a child、take part in an event、take advantage of an opportunity 均为具体搭配而非抽象句型，建议改标\"搭配\"或使用 somebody/something 占位。"
+        ]
+      ],
+      "raw": "s21 | grammar | 静态容量义（\"The lift takes six people\"）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns22 | grammar | 静态\"使用/装用\"义（\"This camera takes standard batteries\"）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns28 | grammar | 话语标记用法（\"Take Maria: ...\"）不用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns29 | grammar | take shape / take a turn 等用法通常不可被动，建议将 passive=allowed 改为 passive=not_applicable。\ns37 | grammar | take a loss / take a blow（遭受损失/打击）通常不可被动，建议将 passive=allowed 改为 passive=not_applicable。\ns38 | grammar | take a left/right（转弯）不可用于被动语态，建议将 passive=allowed 改为 passive=not_applicable。\ns66 | grammar | take to doing something（开始养成习惯）不可用于介词被动，建议将 passive=prepositional_only 改为 passive=not_applicable。\ns15, s31 | overlap | s15（测量、记录，如 take somebody's temperature）与 s31（记录下，获取，如 take a blood sample）英文释义均包含获取/记录信息，场景高度重合，建议合并。\ns8 | usage | note[common_mistake] 仅列出正确句型，未说明常见错误（如误用人作主语 *I took an hour to... 或与 spend 混淆），建议补充易错点说明。\ns34 | meaning | 中文释义仅作\"接受\"，无法覆盖 take something badly 等负面反应，建议改为\"对待，应对（消息、事件等）\"。\ns65 | usage | 句型 take to somebody immediately 误将修饰副词 immediately 纳入句型，建议改为 take to somebody/something=喜欢上某人/某物。\ns73 | usage | 句型 take it for granted that something 中 that 后应接从句而非 something，建议改为 take it for granted that...。\ns42, s67, s70, s71 | usage | take off your coat、take care of a child、take part in an event、take advantage of an opportunity 均为具体搭配而非抽象句型，建议改标\"搭配\"或使用 somebody/something 占位。"
+    },
+    {
+      "word": "tear",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 26.95,
+      "tokens": {
+        "input_tokens": 17758,
+        "output_tokens": 6877,
+        "cache_read_tokens": 0,
+        "total_tokens": 24635
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "thread",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 19.43,
+      "tokens": {
+        "input_tokens": 16379,
+        "output_tokens": 4181,
+        "cache_read_tokens": 0,
+        "total_tokens": 20560
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "use",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 28.61,
+      "tokens": {
+        "input_tokens": 16791,
+        "output_tokens": 6028,
+        "cache_read_tokens": 0,
+        "total_tokens": 22819
+      },
+      "flags": [
+        [
+          "s9",
+          "grammar",
+          "短语整体用作不及物习语（“动脑筋”），不外带宾语，建议将 `transitivity=transitive` 改为 `intransitive` 或 `(-)`。"
+        ],
+        [
+          "s15",
+          "meaning",
+          "`make use of something` 为动词短语，英文释义 `the act of taking advantage of something that is available` 错用成了名词性释义，建议改为 `to take advantage of something that is available`（或 `to use something that is available`）。"
+        ],
+        [
+          "s15",
+          "grammar",
+          "`make use of something` 整体是动词短语而非名词，建议参照 s16/s17 将 `countability=uncountable` 改为 `(-)`（或标为动词短语的及物/被动属性）。"
+        ]
+      ],
+      "raw": "s9 | grammar | 短语整体用作不及物习语（“动脑筋”），不外带宾语，建议将 `transitivity=transitive` 改为 `intransitive` 或 `(-)`。\ns15 | meaning | `make use of something` 为动词短语，英文释义 `the act of taking advantage of something that is available` 错用成了名词性释义，建议改为 `to take advantage of something that is available`（或 `to use something that is available`）。\ns15 | grammar | `make use of something` 整体是动词短语而非名词，建议参照 s16/s17 将 `countability=uncountable` 改为 `(-)`（或标为动词短语的及物/被动属性）。"
+    },
+    {
+      "word": "while",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 13.41,
+      "tokens": {
+        "input_tokens": 15929,
+        "output_tokens": 2959,
+        "cache_read_tokens": 0,
+        "total_tokens": 18888
+      },
+      "flags": [
+        [
+          "s8",
+          "tier",
+          "动词 while（几乎仅用于 while away）使用频率明显低于连词与名词义项及 in a while，标为 [core] 偏高，建议改为 [extended]。"
+        ],
+        [
+          "s8",
+          "usage",
+          "现代英语中动词 while 几乎不单独使用，须与 away 搭配为 while away；建议将其作为 l3 下的 phrasal_verb 词条 while away 收录，或在释义中明确标注须与 away 连用。"
+        ],
+        [
+          "-",
+          "missing",
+          "遗漏常见固定搭配 worth one's while（值得某人花时间/精力）和 all the while（一直，始终），建议补充为 l2 下的 idiom 义项。"
+        ]
+      ],
+      "raw": "s8 | tier | 动词 while（几乎仅用于 while away）使用频率明显低于连词与名词义项及 in a while，标为 [core] 偏高，建议改为 [extended]。\ns8 | usage | 现代英语中动词 while 几乎不单独使用，须与 away 搭配为 while away；建议将其作为 l3 下的 phrasal_verb 词条 while away 收录，或在释义中明确标注须与 away 连用。\n- | missing | 遗漏常见固定搭配 worth one's while（值得某人花时间/精力）和 all the while（一直，始终），建议补充为 l2 下的 idiom 义项。"
+    },
+    {
+      "word": "wind",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 27.3,
+      "tokens": {
+        "input_tokens": 17626,
+        "output_tokens": 6969,
+        "cache_read_tokens": 0,
+        "total_tokens": 24595
+      },
+      "flags": [],
+      "raw": "OK"
+    },
+    {
+      "word": "with",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 17.24,
+      "tokens": {
+        "input_tokens": 16833,
+        "output_tokens": 4155,
+        "cache_read_tokens": 0,
+        "total_tokens": 20988
+      },
+      "flags": [
+        [
+          "s8",
+          "usage",
+          "搭配“agree with somebody=同意某人的看法”表示赞同观点，与本义项“与……有关系，与……交往”不符，建议移至 s9 或替换为 get along with somebody / deal with somebody。"
+        ],
+        [
+          "s13",
+          "overlap",
+          "中文释义“由……负责”与 s17 重叠，且本义项英文释义为“in the care or possession of somebody”，建议改为“由……照管，由……保管”。"
+        ],
+        [
+          "s19",
+          "meaning",
+          "中文释义“在……方面，以……来看”与搭配“popular with somebody=受某人欢迎”及例句“popular with children”不够贴合，建议改为“（表示对象或范围）在……当中，受……（欢迎等）”。"
+        ]
+      ],
+      "raw": "s8 | usage | 搭配“agree with somebody=同意某人的看法”表示赞同观点，与本义项“与……有关系，与……交往”不符，建议移至 s9 或替换为 get along with somebody / deal with somebody。\ns13 | overlap | 中文释义“由……负责”与 s17 重叠，且本义项英文释义为“in the care or possession of somebody”，建议改为“由……照管，由……保管”。\ns19 | meaning | 中文释义“在……方面，以……来看”与搭配“popular with somebody=受某人欢迎”及例句“popular with children”不够贴合，建议改为“（表示对象或范围）在……当中，受……（欢迎等）”。"
+    },
+    {
+      "word": "would",
+      "stage": "audit",
+      "ok": true,
+      "seconds": 17.15,
+      "tokens": {
+        "input_tokens": 16349,
+        "output_tokens": 3881,
+        "cache_read_tokens": 0,
+        "total_tokens": 20230
+      },
+      "flags": [],
+      "raw": "OK"
+    }
+  ],
+  "quizzes": [
+    {
+      "word": "afford",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 3.12,
+      "tokens": {
+        "input_tokens": 15122,
+        "output_tokens": 286,
+        "cache_read_tokens": 0,
+        "total_tokens": 15408
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 3,
+            "correct": 3,
+            "options": 3,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 3,
+        "correct": 3,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "apply",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.58,
+      "tokens": {
+        "input_tokens": 15300,
+        "output_tokens": 775,
+        "cache_read_tokens": 0,
+        "total_tokens": 16075
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 9,
+        "correct": 9,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "available",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.69,
+      "tokens": {
+        "input_tokens": 15143,
+        "output_tokens": 466,
+        "cache_read_tokens": 0,
+        "total_tokens": 15609
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 4,
+            "correct": 4,
+            "options": 4,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 4,
+        "correct": 4,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "avoid",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 2.83,
+      "tokens": {
+        "input_tokens": 15139,
+        "output_tokens": 345,
+        "cache_read_tokens": 0,
+        "total_tokens": 15484
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 4,
+            "correct": 4,
+            "options": 4,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 4,
+        "correct": 4,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "before",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.05,
+      "tokens": {
+        "input_tokens": 15421,
+        "output_tokens": 1544,
+        "cache_read_tokens": 0,
+        "total_tokens": 16965
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 11,
+            "correct": 11,
+            "options": 11,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 2,
+            "correct": 2,
+            "options": 2,
+            "rate": 1.0
+          }
+        },
+        "total": 13,
+        "correct": 13,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "block",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 10.7,
+      "tokens": {
+        "input_tokens": 16347,
+        "output_tokens": 2730,
+        "cache_read_tokens": 0,
+        "total_tokens": 19077
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 30,
+            "correct": 30,
+            "options": 29,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          }
+        },
+        "total": 38,
+        "correct": 38,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "break",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 13.0,
+      "tokens": {
+        "input_tokens": 17058,
+        "output_tokens": 3541,
+        "cache_read_tokens": 0,
+        "total_tokens": 20599
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 38,
+            "correct": 38,
+            "options": 34,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 29,
+            "correct": 29,
+            "options": 25,
+            "rate": 1.0
+          }
+        },
+        "total": 67,
+        "correct": 67,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "by",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 8.19,
+      "tokens": {
+        "input_tokens": 16070,
+        "output_tokens": 1923,
+        "cache_read_tokens": 0,
+        "total_tokens": 17993
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 16,
+            "correct": 16,
+            "options": 15,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 17,
+            "correct": 17,
+            "options": 17,
+            "rate": 1.0
+          }
+        },
+        "total": 33,
+        "correct": 33,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "can",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 5.65,
+      "tokens": {
+        "input_tokens": 15580,
+        "output_tokens": 1222,
+        "cache_read_tokens": 0,
+        "total_tokens": 16802
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 15,
+            "correct": 15,
+            "options": 15,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 3,
+            "correct": 3,
+            "options": 3,
+            "rate": 1.0
+          }
+        },
+        "total": 18,
+        "correct": 18,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "charge",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.5,
+      "tokens": {
+        "input_tokens": 15919,
+        "output_tokens": 2940,
+        "cache_read_tokens": 0,
+        "total_tokens": 18859
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 26,
+            "correct": 26,
+            "options": 22,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 4,
+            "correct": 4,
+            "options": 4,
+            "rate": 1.0
+          }
+        },
+        "total": 30,
+        "correct": 30,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "close",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 13.81,
+      "tokens": {
+        "input_tokens": 16878,
+        "output_tokens": 3677,
+        "cache_read_tokens": 0,
+        "total_tokens": 20555
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 39,
+            "correct": 39,
+            "options": 33,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 19,
+            "correct": 19,
+            "options": 18,
+            "rate": 1.0
+          }
+        },
+        "total": 58,
+        "correct": 58,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "cloud",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 8.59,
+      "tokens": {
+        "input_tokens": 15641,
+        "output_tokens": 1979,
+        "cache_read_tokens": 0,
+        "total_tokens": 17620
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 12,
+            "correct": 12,
+            "options": 12,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 5,
+            "correct": 5,
+            "options": 5,
+            "rate": 1.0
+          }
+        },
+        "total": 17,
+        "correct": 17,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "consider",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.74,
+      "tokens": {
+        "input_tokens": 15274,
+        "output_tokens": 714,
+        "cache_read_tokens": 0,
+        "total_tokens": 15988
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 8,
+            "correct": 8,
+            "options": 5,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 9,
+        "correct": 9,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "depend",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.18,
+      "tokens": {
+        "input_tokens": 15183,
+        "output_tokens": 449,
+        "cache_read_tokens": 0,
+        "total_tokens": 15632
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 4,
+            "correct": 4,
+            "options": 3,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 5,
+        "correct": 5,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "feed",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.75,
+      "tokens": {
+        "input_tokens": 16148,
+        "output_tokens": 3096,
+        "cache_read_tokens": 0,
+        "total_tokens": 19244
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 20,
+            "correct": 20,
+            "options": 19,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 12,
+            "correct": 12,
+            "options": 10,
+            "rate": 1.0
+          }
+        },
+        "total": 32,
+        "correct": 32,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "file",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.41,
+      "tokens": {
+        "input_tokens": 15568,
+        "output_tokens": 1376,
+        "cache_read_tokens": 0,
+        "total_tokens": 16944
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 12,
+            "correct": 12,
+            "options": 12,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 4,
+            "correct": 4,
+            "options": 4,
+            "rate": 1.0
+          }
+        },
+        "total": 16,
+        "correct": 16,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "follow",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 9.62,
+      "tokens": {
+        "input_tokens": 15937,
+        "output_tokens": 2205,
+        "cache_read_tokens": 0,
+        "total_tokens": 18142
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 16,
+            "correct": 16,
+            "options": 16,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 10,
+            "correct": 10,
+            "options": 9,
+            "rate": 1.0
+          }
+        },
+        "total": 26,
+        "correct": 26,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "for",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.89,
+      "tokens": {
+        "input_tokens": 15606,
+        "output_tokens": 1578,
+        "cache_read_tokens": 0,
+        "total_tokens": 17184
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 16,
+            "correct": 16,
+            "options": 16,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 2,
+            "correct": 2,
+            "options": 2,
+            "rate": 1.0
+          }
+        },
+        "total": 18,
+        "correct": 18,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "get",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.8,
+      "tokens": {
+        "input_tokens": 16992,
+        "output_tokens": 3052,
+        "cache_read_tokens": 0,
+        "total_tokens": 20044
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 34,
+            "correct": 34,
+            "options": 33,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 30,
+            "correct": 30,
+            "options": 30,
+            "rate": 1.0
+          }
+        },
+        "total": 64,
+        "correct": 64,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "hold",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 16.52,
+      "tokens": {
+        "input_tokens": 17410,
+        "output_tokens": 4371,
+        "cache_read_tokens": 0,
+        "total_tokens": 21781
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 32,
+            "correct": 30,
+            "options": 32,
+            "rate": 0.9375
+          },
+          "phrase": {
+            "total": 39,
+            "correct": 39,
+            "options": 39,
+            "rate": 1.0
+          }
+        },
+        "total": 71,
+        "correct": 69,
+        "discriminating": true,
+        "misses": [
+          {
+            "group": "main",
+            "example": "s9.e1",
+            "en": "Please hold the ladder steady while I climb up.",
+            "expected": "s9",
+            "predicted": "s2"
+          },
+          {
+            "group": "main",
+            "example": "s2.e1",
+            "en": "Hold the door open with your foot while I carry the boxes in.",
+            "expected": "s2",
+            "predicted": "s9"
+          }
+        ]
+      }
+    },
+    {
+      "word": "issue",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 6.56,
+      "tokens": {
+        "input_tokens": 15586,
+        "output_tokens": 1417,
+        "cache_read_tokens": 0,
+        "total_tokens": 17003
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 11,
+            "correct": 11,
+            "options": 11,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 5,
+            "correct": 5,
+            "options": 5,
+            "rate": 1.0
+          }
+        },
+        "total": 16,
+        "correct": 16,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "keep",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.12,
+      "tokens": {
+        "input_tokens": 16792,
+        "output_tokens": 2636,
+        "cache_read_tokens": 0,
+        "total_tokens": 19428
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 20,
+            "correct": 20,
+            "options": 20,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 33,
+            "correct": 33,
+            "options": 33,
+            "rate": 1.0
+          }
+        },
+        "total": 53,
+        "correct": 53,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "lay",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 9.7,
+      "tokens": {
+        "input_tokens": 16119,
+        "output_tokens": 2473,
+        "cache_read_tokens": 0,
+        "total_tokens": 18592
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 17,
+            "correct": 17,
+            "options": 17,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 14,
+            "correct": 14,
+            "options": 14,
+            "rate": 1.0
+          }
+        },
+        "total": 31,
+        "correct": 31,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "lead",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.91,
+      "tokens": {
+        "input_tokens": 16139,
+        "output_tokens": 1984,
+        "cache_read_tokens": 0,
+        "total_tokens": 18123
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 27,
+            "correct": 27,
+            "options": 26,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 6,
+            "correct": 6,
+            "options": 6,
+            "rate": 1.0
+          }
+        },
+        "total": 33,
+        "correct": 33,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "lie",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.62,
+      "tokens": {
+        "input_tokens": 2928,
+        "output_tokens": 1737,
+        "cache_read_tokens": 12815,
+        "total_tokens": 17480
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 14,
+            "correct": 14,
+            "options": 14,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 6,
+            "correct": 6,
+            "options": 6,
+            "rate": 1.0
+          }
+        },
+        "total": 20,
+        "correct": 20,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "live",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.16,
+      "tokens": {
+        "input_tokens": 16172,
+        "output_tokens": 2726,
+        "cache_read_tokens": 0,
+        "total_tokens": 18898
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 18,
+            "correct": 18,
+            "options": 17,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 15,
+            "correct": 15,
+            "options": 15,
+            "rate": 1.0
+          }
+        },
+        "total": 33,
+        "correct": 33,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "minute",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.75,
+      "tokens": {
+        "input_tokens": 15562,
+        "output_tokens": 1514,
+        "cache_read_tokens": 0,
+        "total_tokens": 17076
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          }
+        },
+        "total": 16,
+        "correct": 16,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "miss",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 13.89,
+      "tokens": {
+        "input_tokens": 15911,
+        "output_tokens": 3514,
+        "cache_read_tokens": 0,
+        "total_tokens": 19425
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 18,
+            "correct": 17,
+            "options": 16,
+            "rate": 0.9444444444444444
+          },
+          "phrase": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          }
+        },
+        "total": 26,
+        "correct": 25,
+        "discriminating": true,
+        "misses": [
+          {
+            "group": "main",
+            "example": "s4.e1",
+            "en": "The archer's arrow missed the bullseye by a few centimetres.",
+            "expected": "s4",
+            "predicted": "s13"
+          }
+        ]
+      }
+    },
+    {
+      "word": "must",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.63,
+      "tokens": {
+        "input_tokens": 15319,
+        "output_tokens": 800,
+        "cache_read_tokens": 0,
+        "total_tokens": 16119
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 10,
+            "correct": 10,
+            "options": 8,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 10,
+        "correct": 10,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "post",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.03,
+      "tokens": {
+        "input_tokens": 15703,
+        "output_tokens": 1676,
+        "cache_read_tokens": 0,
+        "total_tokens": 17379
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 17,
+            "correct": 17,
+            "options": 17,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 2,
+            "correct": 2,
+            "options": 2,
+            "rate": 1.0
+          }
+        },
+        "total": 19,
+        "correct": 19,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "present",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 11.96,
+      "tokens": {
+        "input_tokens": 15853,
+        "output_tokens": 2866,
+        "cache_read_tokens": 0,
+        "total_tokens": 18719
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 25,
+            "correct": 25,
+            "options": 24,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 2,
+            "correct": 2,
+            "options": 2,
+            "rate": 1.0
+          }
+        },
+        "total": 27,
+        "correct": 27,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "prompt",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.35,
+      "tokens": {
+        "input_tokens": 15537,
+        "output_tokens": 1411,
+        "cache_read_tokens": 0,
+        "total_tokens": 16948
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 15,
+            "correct": 15,
+            "options": 15,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 15,
+        "correct": 15,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "raise",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.07,
+      "tokens": {
+        "input_tokens": 16044,
+        "output_tokens": 1554,
+        "cache_read_tokens": 0,
+        "total_tokens": 17598
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 25,
+            "correct": 25,
+            "options": 25,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 6,
+            "correct": 6,
+            "options": 6,
+            "rate": 1.0
+          }
+        },
+        "total": 31,
+        "correct": 31,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "read",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 8.29,
+      "tokens": {
+        "input_tokens": 15999,
+        "output_tokens": 1885,
+        "cache_read_tokens": 0,
+        "total_tokens": 17884
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 19,
+            "correct": 19,
+            "options": 19,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 8,
+            "correct": 8,
+            "options": 8,
+            "rate": 1.0
+          }
+        },
+        "total": 27,
+        "correct": 27,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "record",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 6.91,
+      "tokens": {
+        "input_tokens": 15620,
+        "output_tokens": 1511,
+        "cache_read_tokens": 0,
+        "total_tokens": 17131
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 12,
+            "correct": 12,
+            "options": 11,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 5,
+            "correct": 5,
+            "options": 5,
+            "rate": 1.0
+          }
+        },
+        "total": 17,
+        "correct": 17,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "run",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 13.77,
+      "tokens": {
+        "input_tokens": 17203,
+        "output_tokens": 3691,
+        "cache_read_tokens": 0,
+        "total_tokens": 20894
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 48,
+            "correct": 48,
+            "options": 48,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 21,
+            "correct": 21,
+            "options": 21,
+            "rate": 1.0
+          }
+        },
+        "total": 69,
+        "correct": 69,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "set",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 13.36,
+      "tokens": {
+        "input_tokens": 17112,
+        "output_tokens": 3754,
+        "cache_read_tokens": 0,
+        "total_tokens": 20866
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 39,
+            "correct": 39,
+            "options": 38,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 22,
+            "correct": 22,
+            "options": 22,
+            "rate": 1.0
+          }
+        },
+        "total": 61,
+        "correct": 61,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "share",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 5.92,
+      "tokens": {
+        "input_tokens": 2646,
+        "output_tokens": 1167,
+        "cache_read_tokens": 12811,
+        "total_tokens": 16624
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 11,
+            "correct": 11,
+            "options": 11,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 2,
+            "correct": 2,
+            "options": 2,
+            "rate": 1.0
+          }
+        },
+        "total": 13,
+        "correct": 13,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "should",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 5.53,
+      "tokens": {
+        "input_tokens": 15307,
+        "output_tokens": 844,
+        "cache_read_tokens": 0,
+        "total_tokens": 16151
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 8,
+            "correct": 8,
+            "options": 7,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 8,
+        "correct": 8,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "since",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 5.01,
+      "tokens": {
+        "input_tokens": 15245,
+        "output_tokens": 970,
+        "cache_read_tokens": 0,
+        "total_tokens": 16215
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 6,
+            "correct": 6,
+            "options": 6,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 6,
+        "correct": 6,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "stream",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 7.62,
+      "tokens": {
+        "input_tokens": 2724,
+        "output_tokens": 1553,
+        "cache_read_tokens": 12812,
+        "total_tokens": 17089
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 14,
+            "correct": 14,
+            "options": 14,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 15,
+        "correct": 15,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "suggest",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 3.8,
+      "tokens": {
+        "input_tokens": 15234,
+        "output_tokens": 565,
+        "cache_read_tokens": 0,
+        "total_tokens": 15799
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 6,
+            "correct": 6,
+            "options": 5,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 7,
+        "correct": 7,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "take",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 17.21,
+      "tokens": {
+        "input_tokens": 17690,
+        "output_tokens": 5033,
+        "cache_read_tokens": 0,
+        "total_tokens": 22723
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 42,
+            "correct": 42,
+            "options": 41,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 45,
+            "correct": 45,
+            "options": 45,
+            "rate": 1.0
+          }
+        },
+        "total": 87,
+        "correct": 87,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "tear",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 9.1,
+      "tokens": {
+        "input_tokens": 15989,
+        "output_tokens": 2284,
+        "cache_read_tokens": 0,
+        "total_tokens": 18273
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 13,
+            "correct": 13,
+            "options": 12,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 14,
+            "correct": 14,
+            "options": 14,
+            "rate": 1.0
+          }
+        },
+        "total": 27,
+        "correct": 27,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "thread",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 5.41,
+      "tokens": {
+        "input_tokens": 15508,
+        "output_tokens": 1211,
+        "cache_read_tokens": 0,
+        "total_tokens": 16719
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 12,
+            "correct": 12,
+            "options": 12,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 1,
+            "correct": 1,
+            "options": 1,
+            "rate": 1.0
+          }
+        },
+        "total": 13,
+        "correct": 13,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "use",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 6.79,
+      "tokens": {
+        "input_tokens": 15567,
+        "output_tokens": 1382,
+        "cache_read_tokens": 0,
+        "total_tokens": 16949
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 12,
+            "correct": 12,
+            "options": 12,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 5,
+            "correct": 5,
+            "options": 5,
+            "rate": 1.0
+          }
+        },
+        "total": 17,
+        "correct": 17,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "while",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 4.93,
+      "tokens": {
+        "input_tokens": 15280,
+        "output_tokens": 740,
+        "cache_read_tokens": 0,
+        "total_tokens": 16020
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 5,
+            "correct": 5,
+            "options": 5,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 3,
+            "correct": 3,
+            "options": 3,
+            "rate": 1.0
+          }
+        },
+        "total": 8,
+        "correct": 8,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "wind",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 8.16,
+      "tokens": {
+        "input_tokens": 15996,
+        "output_tokens": 1944,
+        "cache_read_tokens": 0,
+        "total_tokens": 17940
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 14,
+            "correct": 14,
+            "options": 14,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 14,
+            "correct": 14,
+            "options": 13,
+            "rate": 1.0
+          }
+        },
+        "total": 28,
+        "correct": 28,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "with",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 14.77,
+      "tokens": {
+        "input_tokens": 15678,
+        "output_tokens": 3474,
+        "cache_read_tokens": 0,
+        "total_tokens": 19152
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 22,
+            "correct": 22,
+            "options": 22,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 0,
+            "correct": 0,
+            "options": 0,
+            "rate": null
+          }
+        },
+        "total": 22,
+        "correct": 22,
+        "discriminating": true,
+        "misses": []
+      }
+    },
+    {
+      "word": "would",
+      "stage": "quiz",
+      "ok": true,
+      "seconds": 12.2,
+      "tokens": {
+        "input_tokens": 15426,
+        "output_tokens": 2486,
+        "cache_read_tokens": 0,
+        "total_tokens": 17912
+      },
+      "score": {
+        "groups": {
+          "main": {
+            "total": 11,
+            "correct": 11,
+            "options": 8,
+            "rate": 1.0
+          },
+          "phrase": {
+            "total": 3,
+            "correct": 3,
+            "options": 3,
+            "rate": 1.0
+          }
+        },
+        "total": 14,
+        "correct": 14,
+        "discriminating": true,
+        "misses": []
+      }
+    }
+  ]
+}

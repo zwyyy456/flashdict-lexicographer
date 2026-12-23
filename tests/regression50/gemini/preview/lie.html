@@ -1,0 +1,372 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lie · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/lie.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　4 组</div><a href="#l1"><span>动词 01</span>躺卧、位置与事物所在<small>7</small></a><a href="#l2"><span>动词 02</span>说谎及故意误导他人<small>2</small></a><a href="#l3"><span>名词 03</span>谎话、谎言与虚假印象<small>2</small></a><a href="#l4"><span>名词 04</span>事物的位置、形势与球位<small>3</small></a>
+<p class="dim">20 个用法 · 20 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="lie">
+<header class="entry-header"><h1 class="headword" lang="en">lie</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>躺卧、位置与事物所在</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/laɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/laɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">lies</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">lay</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪ/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">lain</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪn/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">lying</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈlaɪɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">躺，平卧</span></h4>
+<p class="def-en" lang="en">to be in a flat or resting position on a surface</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie on something</span><span class="pat-zh">躺在某物上</span></div><div class="pattern"><span class="pat-en" lang="en">lie on one&#x27;s back</span><span class="pat-zh">仰卧</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">lay</mark> on the bed with his eyes closed.</p><p class="ex-zh">他闭着眼睛躺在床上。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lie awake</span><span class="col-zh">躺着睡不着</span></div></div>
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>表示躺卧时是不及物动词，过去式和过去分词分别为 lay 和 lain；注意勿与及物动词 lay（放置，过去式和过去分词均为 laid）混淆，lay 既是 lie 的过去式，也是‘放置’的原形。</p></div></section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">平放，处于某处</span></h4>
+<p class="def-en" lang="en">to be resting on a surface in a particular place</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie on something</span><span class="pat-zh">放在某物上</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">A letter was <mark class="target" data-form="presentParticiple">lying</mark> on the kitchen table.</p><p class="ex-zh">一封信放在厨房的桌子上。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">位于，坐落在</span></h4>
+<p class="def-en" lang="en">to be situated in a particular place or direction</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie north / south / east / west of something</span><span class="pat-zh">位于某地以北／以南／以东／以西</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">The village <mark class="target" data-form="thirdPersonSingular">lies</mark> north of the lake.</p><p class="ex-zh">这个村庄位于湖的北面。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 4　处于并保持某种状态 · 在于，存在于 …</summary>
+<section class="sense" data-sense-id="s4" data-tier="extended" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">处于并保持某种状态</span></h4>
+<p class="def-en" lang="en">to remain in a particular condition</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="complement" data-value="state">接状态补语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie empty / unused</span><span class="pat-zh">空置／闲置</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">The factory has <mark class="target" data-form="pastParticiple">lain</mark> empty for years.</p><p class="ex-zh">这座工厂已经闲置多年。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="extended" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">在于，存在于</span></h4>
+<p class="def-en" lang="en">to exist or be found in a particular thing</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie in something</span><span class="pat-zh">在于某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">The difficulty <mark class="target" data-form="thirdPersonSingular">lies</mark> in finding enough trained staff.</p><p class="ex-zh">困难在于找到足够的受过培训的员工。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s6" data-tier="extended" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">归属，属于</span></h4>
+<p class="def-en" lang="en">to belong to a particular person or group</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie with somebody</span><span class="pat-zh">属于某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">The final decision <mark class="target" data-form="thirdPersonSingular">lies</mark> with the committee.</p><p class="ex-zh">最终决定权属于委员会。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="extended" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">展现在前方，尚待经历</span></h4>
+<p class="def-en" lang="en">to be in the future and yet to be experienced</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">Many challenges <mark class="target" data-form="base">lie</mark> ahead for the new team.</p><p class="ex-zh">这支新团队今后还将面临许多挑战。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">challenges lie ahead</span><span class="col-zh">挑战在前方</span></div></div>
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">lie down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">躺下，躺着休息</span></h4>
+<p class="def-en" lang="en">to move into or be in a flat position, especially in order to rest or sleep</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie down on something</span><span class="pat-zh">躺到某物上</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">lay down</mark> on the sofa for a rest.</p><p class="ex-zh">她躺在沙发上休息了一会儿。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 3　lie in · lie low …</summary>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="extended" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">lie in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s9" data-tier="extended" id="s9">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">睡懒觉</span></h4>
+<p class="def-en" lang="en">to stay in bed later than usual in the morning</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">I like to <mark class="target" data-form="base">lie in</mark> on Sundays.</p><p class="ex-zh">我喜欢星期天睡懒觉。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">lie low</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">暂时隐匿，保持低调</span></h4>
+<p class="def-en" lang="en">to avoid attracting attention for a period of time</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">After the scandal, the actor decided to <mark class="target" data-form="base">lie low</mark>.</p><p class="ex-zh">丑闻发生后，这名演员决定暂时保持低调。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="extended" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">let something lie</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">搁置不处理，听其自然</span></h4>
+<p class="def-en" lang="en">to avoid discussing or dealing with a matter any further</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">We had settled the argument, so I decided to <mark class="target" data-form="base">let</mark> it <mark class="target" data-form="base">lie</mark>.</p><p class="ex-zh">我们已经解决了争执，所以我决定不再提这件事。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 02</span>说谎及故意误导他人</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/laɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/laɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">lies</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">lied</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪd/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">lied</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪd/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">lying</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈlaɪɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">说谎，撒谎</span></h4>
+<p class="def-en" lang="en">to say something that one knows is not true in order to deceive someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lie to somebody about something</span><span class="pat-zh">就某事对某人撒谎</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">lied</mark> to his parents about where he had been.</p><p class="ex-zh">他就自己的去向对父母撒了谎。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>表示说谎时，过去式和过去分词都是 lied</p><p class="usage-note" data-type="usage"><b>用法</b>短语 lie to somebody 常用于介词被动 be lied to（如 I hate being lied to. / Nobody likes to be lied to.）</p></div></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　提供虚假信息，误导</summary>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">提供虚假信息，误导</span></h4>
+<p class="def-en" lang="en">to give a false impression or convey information that is not true</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">Photographs can <mark class="target" data-form="base">lie</mark>, especially when they have been edited.</p><p class="ex-zh">照片也可能会误导人，尤其是经过修图的时候。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the camera never lies</span><span class="col-zh">镜头不会说谎</span></div></div>
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　lie through one&#x27;s teeth</summary>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l2" data-tier="extended" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">lie through one&#x27;s teeth</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">睁眼说瞎话</span></h4>
+<p class="def-en" lang="en">to tell complete lies boldly or shamelessly, knowing they are completely untrue</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">lied through his teeth</mark> when he said he had never met her.</p><p class="ex-zh">他说从未见过她，完全是在睁眼说瞎话。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l3" id="l3">
+<header class="lexeme-header" data-lexeme-id="l3"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 03</span>谎话、谎言与虚假印象</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/laɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/laɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">lies</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪz/</small></span></div></header>
+<section class="sense" data-sense-id="s15" data-tier="core" id="s15">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">谎话，谎言</span></h4>
+<p class="def-en" lang="en">a statement that someone makes knowing it is not true, usually in order to deceive</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">She told a <mark class="target" data-form="singular">lie</mark> to avoid hurting his feelings.</p><p class="ex-zh">她为了不伤他的心而说了谎。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">tell a lie</span><span class="col-zh">说谎</span></div><div class="collocation"><span class="col-en" lang="en">a pack of lies</span><span class="col-zh">一派谎言</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　虚假的东西，假象</summary>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">虚假的东西，假象</span></h4>
+<p class="def-en" lang="en">something that gives a false impression or is based on deception</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">He came to feel that his perfect public image was a <mark class="target" data-form="singular">lie</mark>.</p><p class="ex-zh">他渐渐觉得自己在公众面前的完美形象是个假象。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　white lie</summary>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l3" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">white lie</span><span class="expression-type">固定搭配</span></h3></header>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">善意的谎言</span></h4>
+<p class="def-en" lang="en">a harmless or polite lie told to avoid upsetting someone</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">I told a <mark class="target" data-form="singular">white lie</mark> and said I liked the gift.</p><p class="ex-zh">我说了个善意的谎言，表示自己喜欢这份礼物。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l4" id="l4">
+<header class="lexeme-header" data-lexeme-id="l4"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 04</span>事物的位置、形势与球位</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/laɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/laɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">lies</b><small class="form-ipa" data-accent="uk-us" data-form="default">/laɪz/</small></span></div></header>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 3　位置，布局，地势 · 情况，形势 …</summary>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">位置，布局，地势</span></h4>
+<p class="def-en" lang="en">the way that land or other things are positioned or arranged</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">We studied the <mark class="target" data-form="singular">lie</mark> of the land before choosing a route.</p><p class="ex-zh">我们先观察地势，然后才选择路线。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the lie of the land</span><span class="col-zh">地势，地形</span></div></div>
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>美国英语中也用 the lay of the land</p></div></section>
+<section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">情况，形势</span></h4>
+<p class="def-en" lang="en">the way a situation is organized or developing</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">I spent my first week learning the <mark class="target" data-form="singular">lie</mark> of the land at my new job.</p><p class="ex-zh">我在新工作的第一周都在了解情况。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">learn the lie of the land</span><span class="col-zh">了解情况</span></div></div>
+</section>
+<section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">球位，球的停放状态</span></h4>
+<p class="def-en" lang="en">the position of a golf ball and the condition of the ground around it</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="domain:golf">高尔夫</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">The ball had a difficult <mark class="target" data-form="singular">lie</mark> in the long grass.</p><p class="ex-zh">球停在长草里，球位不利于击打。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a difficult lie</span><span class="col-zh">难打的球位</span></div></div>
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

@@ -1,0 +1,28 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 consider
+@l1 verb | 考虑、认为与体谅 thirdPersonSingular:considers past:considered pastParticiple:considered presentParticiple:considering
+  s1 [core] (transitivity=transitive,passive=allowed) 仔细考虑，斟酌 | to think carefully about something before making a decision
+    句型 consider doing something=考虑做某事 ~ consider whether to do something=考虑是否做某事 ~ consider somebody for something=考虑让某人担任某职务
+    s1.e1(presentParticiple): We are [[considering]] moving closer to the school. // 我们正在考虑搬到离学校更近的地方。
+    s1.e2(presentParticiple): The company is [[considering]] Maya for the manager's position. // 公司正在考虑让玛雅担任经理。
+    note[common_mistake]: 表示考虑做某事时，consider 后通常接动名词，不接不定式
+  s2 [core] (transitivity=transitive,passive=allowed) 认为，觉得 | to have a particular opinion about somebody or something
+    句型 consider somebody / something something=认为某人或某物是某种人或事物 ~ consider somebody / something to be something=认为某人或某物是某种人或事物
+    s2.e1(base): Most residents [[consider]] the park a valuable community space. // 大多数居民认为这个公园是社区宝贵的公共空间。
+    s2.e2(base): I [[consider]] it important to listen to both sides. // 我认为倾听双方的意见很重要。
+  s3 [core] (transitivity=transitive,passive=allowed) 考虑到，顾及 | to take a fact or somebody's needs into account when deciding what to do
+    搭配 consider the consequences=考虑后果 ~ consider somebody's needs=考虑某人的需求
+    s3.e1(base): The committee must [[consider]] the needs of local residents as well as the cost. // 委员会除了费用之外，还必须顾及当地居民的需求。
+    s3.e2(base): You should [[consider]] your neighbors when playing music late at night. // 深夜播放音乐时，你应该顾及邻居。
+  s5 [extended] (transitivity=transitive,passive=allowed) [written] 审视，端详 | to look at somebody or something carefully
+    s5.e1(past): She [[considered]] the painting for a moment before speaking. // 她端详了一会儿那幅画，然后才开口。
+  s6 [extended] (transitivity=transitive,passive=allowed) [domain:academic] 以……为例 | to think about an example in order to understand a wider point
+    s6.e1(base): [[Consider]] a family that spends half its income on rent. // 以一个把收入的一半用于支付房租的家庭为例。
+@x1 (l1 idiom extended) all things considered
+  s7 [extended] (-) 综合考虑，考虑到一切因素 | used to introduce a judgment that takes all relevant facts into account
+    s7.e1(pastParticiple): [[All things considered]], the trip was a success. // 综合考虑，这次旅行是成功的。

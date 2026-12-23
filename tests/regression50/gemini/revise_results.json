@@ -1,0 +1,868 @@
+{
+  "model": "Gemini Hydrogen (Medium)",
+  "wall_seconds": 133.52,
+  "cum_seconds": 847.84,
+  "tokens": {
+    "input_tokens": 1014374,
+    "output_tokens": 183531,
+    "cache_read_tokens": 462643,
+    "total_tokens": 1660548
+  },
+  "total_words": 50,
+  "ok_words": 50,
+  "revised_words": 48,
+  "skipped_clean": 2,
+  "first_pass_revised": 38,
+  "total_rework_calls": 17,
+  "failed_words": [],
+  "words": [
+    {
+      "word": "afford",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 8.17,
+      "tokens": {
+        "input_tokens": 17343,
+        "output_tokens": 700,
+        "cache_read_tokens": 0,
+        "total_tokens": 18043
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "afford OK | 0 expressions | 3 senses | 3 examples"
+    },
+    {
+      "word": "apply",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 7.48,
+      "tokens": {
+        "input_tokens": 17824,
+        "output_tokens": 709,
+        "cache_read_tokens": 0,
+        "total_tokens": 18533
+      },
+      "action_count": 1,
+      "miss_count": 0,
+      "stdout": "apply OK | 1 expressions | 9 senses | 9 examples"
+    },
+    {
+      "word": "available",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 9.36,
+      "tokens": {
+        "input_tokens": 17416,
+        "output_tokens": 1362,
+        "cache_read_tokens": 0,
+        "total_tokens": 18778
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "available OK | 0 expressions | 4 senses | 4 examples"
+    },
+    {
+      "word": "avoid",
+      "status": "skipped_clean",
+      "ok": true,
+      "attempts": 0,
+      "rework": 0,
+      "seconds": 0.0,
+      "tokens": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_read_tokens": 0,
+        "total_tokens": 0
+      },
+      "action_count": 0,
+      "miss_count": 0
+    },
+    {
+      "word": "before",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 8.68,
+      "tokens": {
+        "input_tokens": 17988,
+        "output_tokens": 1188,
+        "cache_read_tokens": 0,
+        "total_tokens": 19176
+      },
+      "action_count": 1,
+      "miss_count": 0,
+      "stdout": "before OK | 2 expressions | 13 senses | 13 examples"
+    },
+    {
+      "word": "block",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 16.62,
+      "tokens": {
+        "input_tokens": 20848,
+        "output_tokens": 3038,
+        "cache_read_tokens": 0,
+        "total_tokens": 23886
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "block OK | 6 expressions | 37 senses | 38 examples"
+    },
+    {
+      "word": "break",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 29.41,
+      "tokens": {
+        "input_tokens": 24359,
+        "output_tokens": 7355,
+        "cache_read_tokens": 0,
+        "total_tokens": 31714
+      },
+      "action_count": 12,
+      "miss_count": 0,
+      "stdout": "break OK | 17 expressions | 59 senses | 67 examples"
+    },
+    {
+      "word": "by",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 20.83,
+      "tokens": {
+        "input_tokens": 20333,
+        "output_tokens": 4699,
+        "cache_read_tokens": 0,
+        "total_tokens": 25032
+      },
+      "action_count": 6,
+      "miss_count": 1,
+      "stdout": "by OK | 16 expressions | 32 senses | 33 examples"
+    },
+    {
+      "word": "can",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 11.94,
+      "tokens": {
+        "input_tokens": 18678,
+        "output_tokens": 2157,
+        "cache_read_tokens": 0,
+        "total_tokens": 20835
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "can OK | 2 expressions | 18 senses | 18 examples"
+    },
+    {
+      "word": "charge",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 15.79,
+      "tokens": {
+        "input_tokens": 19816,
+        "output_tokens": 2693,
+        "cache_read_tokens": 0,
+        "total_tokens": 22509
+      },
+      "action_count": 3,
+      "miss_count": 1,
+      "stdout": "charge OK | 4 expressions | 26 senses | 30 examples"
+    },
+    {
+      "word": "close",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 22.0,
+      "tokens": {
+        "input_tokens": 22711,
+        "output_tokens": 4701,
+        "cache_read_tokens": 0,
+        "total_tokens": 27412
+      },
+      "action_count": 7,
+      "miss_count": 1,
+      "stdout": "close OK | 14 expressions | 51 senses | 58 examples"
+    },
+    {
+      "word": "cloud",
+      "status": "revised",
+      "ok": true,
+      "attempts": 2,
+      "rework": 1,
+      "seconds": 20.75,
+      "tokens": {
+        "input_tokens": 23171,
+        "output_tokens": 4577,
+        "cache_read_tokens": 18718,
+        "total_tokens": 46466
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "cloud OK | 4 expressions | 17 senses | 17 examples"
+    },
+    {
+      "word": "consider",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 14.74,
+      "tokens": {
+        "input_tokens": 17801,
+        "output_tokens": 3164,
+        "cache_read_tokens": 0,
+        "total_tokens": 20965
+      },
+      "action_count": 2,
+      "miss_count": 1,
+      "stdout": "consider OK | 1 expressions | 6 senses | 9 examples"
+    },
+    {
+      "word": "depend",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 5.06,
+      "tokens": {
+        "input_tokens": 17475,
+        "output_tokens": 917,
+        "cache_read_tokens": 0,
+        "total_tokens": 18392
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "depend OK | 1 expressions | 4 senses | 5 examples"
+    },
+    {
+      "word": "feed",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 32.69,
+      "tokens": {
+        "input_tokens": 20264,
+        "output_tokens": 7989,
+        "cache_read_tokens": 0,
+        "total_tokens": 28253
+      },
+      "action_count": 6,
+      "miss_count": 2,
+      "stdout": "feed OK | 5 expressions | 29 senses | 32 examples"
+    },
+    {
+      "word": "file",
+      "status": "revised",
+      "ok": true,
+      "attempts": 2,
+      "rework": 1,
+      "seconds": 16.17,
+      "tokens": {
+        "input_tokens": 21659,
+        "output_tokens": 3324,
+        "cache_read_tokens": 18456,
+        "total_tokens": 43439
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "file OK | 3 expressions | 16 senses | 16 examples"
+    },
+    {
+      "word": "follow",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 18.08,
+      "tokens": {
+        "input_tokens": 20041,
+        "output_tokens": 4518,
+        "cache_read_tokens": 0,
+        "total_tokens": 24559
+      },
+      "action_count": 6,
+      "miss_count": 0,
+      "stdout": "follow OK | 8 expressions | 25 senses | 26 examples"
+    },
+    {
+      "word": "for",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 15.28,
+      "tokens": {
+        "input_tokens": 19095,
+        "output_tokens": 3870,
+        "cache_read_tokens": 0,
+        "total_tokens": 22965
+      },
+      "action_count": 6,
+      "miss_count": 0,
+      "stdout": "for OK | 2 expressions | 18 senses | 18 examples"
+    },
+    {
+      "word": "get",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 27.97,
+      "tokens": {
+        "input_tokens": 23736,
+        "output_tokens": 6970,
+        "cache_read_tokens": 0,
+        "total_tokens": 30706
+      },
+      "action_count": 9,
+      "miss_count": 0,
+      "stdout": "get OK | 27 expressions | 63 senses | 64 examples"
+    },
+    {
+      "word": "hold",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 28.35,
+      "tokens": {
+        "input_tokens": 24348,
+        "output_tokens": 6492,
+        "cache_read_tokens": 0,
+        "total_tokens": 30840
+      },
+      "action_count": 8,
+      "miss_count": 2,
+      "stdout": "hold OK | 26 expressions | 71 senses | 71 examples"
+    },
+    {
+      "word": "issue",
+      "status": "revised",
+      "ok": true,
+      "attempts": 2,
+      "rework": 1,
+      "seconds": 20.34,
+      "tokens": {
+        "input_tokens": 22799,
+        "output_tokens": 4705,
+        "cache_read_tokens": 18572,
+        "total_tokens": 46076
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "issue OK | 4 expressions | 16 senses | 16 examples"
+    },
+    {
+      "word": "keep",
+      "status": "revised",
+      "ok": true,
+      "attempts": 3,
+      "rework": 2,
+      "seconds": 44.64,
+      "tokens": {
+        "input_tokens": 32777,
+        "output_tokens": 10701,
+        "cache_read_tokens": 51157,
+        "total_tokens": 94635
+      },
+      "action_count": 6,
+      "miss_count": 0,
+      "stdout": "keep OK | 27 expressions | 53 senses | 53 examples"
+    },
+    {
+      "word": "lay",
+      "status": "revised",
+      "ok": true,
+      "attempts": 3,
+      "rework": 2,
+      "seconds": 35.75,
+      "tokens": {
+        "input_tokens": 15515,
+        "output_tokens": 7604,
+        "cache_read_tokens": 58271,
+        "total_tokens": 81390
+      },
+      "action_count": 5,
+      "miss_count": 0,
+      "stdout": "lay OK | 11 expressions | 31 senses | 31 examples"
+    },
+    {
+      "word": "lead",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 10.53,
+      "tokens": {
+        "input_tokens": 20374,
+        "output_tokens": 2570,
+        "cache_read_tokens": 0,
+        "total_tokens": 22944
+      },
+      "action_count": 5,
+      "miss_count": 0,
+      "stdout": "lead OK | 4 expressions | 32 senses | 33 examples"
+    },
+    {
+      "word": "lie",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 11.59,
+      "tokens": {
+        "input_tokens": 19634,
+        "output_tokens": 2639,
+        "cache_read_tokens": 0,
+        "total_tokens": 22273
+      },
+      "action_count": 7,
+      "miss_count": 0,
+      "stdout": "lie OK | 6 expressions | 20 senses | 20 examples"
+    },
+    {
+      "word": "live",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 18.34,
+      "tokens": {
+        "input_tokens": 20557,
+        "output_tokens": 4187,
+        "cache_read_tokens": 0,
+        "total_tokens": 24744
+      },
+      "action_count": 3,
+      "miss_count": 2,
+      "stdout": "live OK | 14 expressions | 32 senses | 33 examples"
+    },
+    {
+      "word": "minute",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 7.96,
+      "tokens": {
+        "input_tokens": 18668,
+        "output_tokens": 1377,
+        "cache_read_tokens": 0,
+        "total_tokens": 20045
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "minute OK | 8 expressions | 16 senses | 16 examples"
+    },
+    {
+      "word": "miss",
+      "status": "revised",
+      "ok": true,
+      "attempts": 2,
+      "rework": 1,
+      "seconds": 21.33,
+      "tokens": {
+        "input_tokens": 23726,
+        "output_tokens": 4608,
+        "cache_read_tokens": 19683,
+        "total_tokens": 48017
+      },
+      "action_count": 5,
+      "miss_count": 1,
+      "stdout": "miss OK | 8 expressions | 24 senses | 26 examples"
+    },
+    {
+      "word": "must",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 5.94,
+      "tokens": {
+        "input_tokens": 17729,
+        "output_tokens": 1109,
+        "cache_read_tokens": 0,
+        "total_tokens": 18838
+      },
+      "action_count": 1,
+      "miss_count": 0,
+      "stdout": "must OK | 0 expressions | 8 senses | 10 examples"
+    },
+    {
+      "word": "post",
+      "status": "revised",
+      "ok": true,
+      "attempts": 2,
+      "rework": 1,
+      "seconds": 21.73,
+      "tokens": {
+        "input_tokens": 22815,
+        "output_tokens": 4383,
+        "cache_read_tokens": 19008,
+        "total_tokens": 46206
+      },
+      "action_count": 5,
+      "miss_count": 0,
+      "stdout": "post OK | 2 expressions | 19 senses | 19 examples"
+    },
+    {
+      "word": "present",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 15.51,
+      "tokens": {
+        "input_tokens": 19865,
+        "output_tokens": 3914,
+        "cache_read_tokens": 0,
+        "total_tokens": 23779
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "present OK | 2 expressions | 26 senses | 27 examples"
+    },
+    {
+      "word": "prompt",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 12.27,
+      "tokens": {
+        "input_tokens": 18392,
+        "output_tokens": 2701,
+        "cache_read_tokens": 0,
+        "total_tokens": 21093
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "prompt OK | 0 expressions | 15 senses | 15 examples"
+    },
+    {
+      "word": "raise",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 14.3,
+      "tokens": {
+        "input_tokens": 20373,
+        "output_tokens": 3256,
+        "cache_read_tokens": 0,
+        "total_tokens": 23629
+      },
+      "action_count": 6,
+      "miss_count": 0,
+      "stdout": "raise OK | 6 expressions | 31 senses | 31 examples"
+    },
+    {
+      "word": "read",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 10.49,
+      "tokens": {
+        "input_tokens": 19987,
+        "output_tokens": 2395,
+        "cache_read_tokens": 0,
+        "total_tokens": 22382
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "read OK | 8 expressions | 27 senses | 27 examples"
+    },
+    {
+      "word": "record",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 15.47,
+      "tokens": {
+        "input_tokens": 18694,
+        "output_tokens": 3246,
+        "cache_read_tokens": 0,
+        "total_tokens": 21940
+      },
+      "action_count": 3,
+      "miss_count": 0,
+      "stdout": "record OK | 4 expressions | 16 senses | 17 examples"
+    },
+    {
+      "word": "run",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 16.38,
+      "tokens": {
+        "input_tokens": 10332,
+        "output_tokens": 4243,
+        "cache_read_tokens": 13863,
+        "total_tokens": 28438
+      },
+      "action_count": 12,
+      "miss_count": 0,
+      "stdout": "run OK | 17 expressions | 69 senses | 69 examples"
+    },
+    {
+      "word": "set",
+      "status": "revised",
+      "ok": true,
+      "attempts": 5,
+      "rework": 4,
+      "seconds": 78.64,
+      "tokens": {
+        "input_tokens": 63976,
+        "output_tokens": 15625,
+        "cache_read_tokens": 171375,
+        "total_tokens": 250976
+      },
+      "action_count": 11,
+      "miss_count": 1,
+      "stdout": "set OK | 16 expressions | 60 senses | 61 examples"
+    },
+    {
+      "word": "share",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 13.23,
+      "tokens": {
+        "input_tokens": 18506,
+        "output_tokens": 3048,
+        "cache_read_tokens": 0,
+        "total_tokens": 21554
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "share OK | 2 expressions | 13 senses | 13 examples"
+    },
+    {
+      "word": "should",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 11.49,
+      "tokens": {
+        "input_tokens": 17896,
+        "output_tokens": 2383,
+        "cache_read_tokens": 0,
+        "total_tokens": 20279
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "should OK | 0 expressions | 7 senses | 8 examples"
+    },
+    {
+      "word": "since",
+      "status": "revised",
+      "ok": true,
+      "attempts": 3,
+      "rework": 2,
+      "seconds": 14.61,
+      "tokens": {
+        "input_tokens": 23859,
+        "output_tokens": 2217,
+        "cache_read_tokens": 33048,
+        "total_tokens": 59124
+      },
+      "action_count": 1,
+      "miss_count": 0,
+      "stdout": "since OK | 0 expressions | 6 senses | 6 examples"
+    },
+    {
+      "word": "stream",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 7.88,
+      "tokens": {
+        "input_tokens": 18383,
+        "output_tokens": 1624,
+        "cache_read_tokens": 0,
+        "total_tokens": 20007
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "stream OK | 1 expressions | 15 senses | 15 examples"
+    },
+    {
+      "word": "suggest",
+      "status": "skipped_clean",
+      "ok": true,
+      "attempts": 0,
+      "rework": 0,
+      "seconds": 0.0,
+      "tokens": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_read_tokens": 0,
+        "total_tokens": 0
+      },
+      "action_count": 0,
+      "miss_count": 0
+    },
+    {
+      "word": "take",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 29.59,
+      "tokens": {
+        "input_tokens": 26096,
+        "output_tokens": 7640,
+        "cache_read_tokens": 0,
+        "total_tokens": 33736
+      },
+      "action_count": 11,
+      "miss_count": 0,
+      "stdout": "take OK | 31 expressions | 86 senses | 87 examples"
+    },
+    {
+      "word": "tear",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 13.25,
+      "tokens": {
+        "input_tokens": 19961,
+        "output_tokens": 2993,
+        "cache_read_tokens": 0,
+        "total_tokens": 22954
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "tear OK | 9 expressions | 26 senses | 27 examples"
+    },
+    {
+      "word": "thread",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 7.85,
+      "tokens": {
+        "input_tokens": 18130,
+        "output_tokens": 1595,
+        "cache_read_tokens": 0,
+        "total_tokens": 19725
+      },
+      "action_count": 1,
+      "miss_count": 0,
+      "stdout": "thread OK | 1 expressions | 13 senses | 13 examples"
+    },
+    {
+      "word": "use",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 6.56,
+      "tokens": {
+        "input_tokens": 18705,
+        "output_tokens": 1052,
+        "cache_read_tokens": 0,
+        "total_tokens": 19757
+      },
+      "action_count": 2,
+      "miss_count": 0,
+      "stdout": "use OK | 5 expressions | 17 senses | 17 examples"
+    },
+    {
+      "word": "while",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 9.81,
+      "tokens": {
+        "input_tokens": 17956,
+        "output_tokens": 2066,
+        "cache_read_tokens": 0,
+        "total_tokens": 20022
+      },
+      "action_count": 3,
+      "miss_count": 1,
+      "stdout": "while OK | 3 expressions | 8 senses | 8 examples"
+    },
+    {
+      "word": "wind",
+      "status": "revised",
+      "ok": true,
+      "attempts": 3,
+      "rework": 2,
+      "seconds": 19.56,
+      "tokens": {
+        "input_tokens": 26293,
+        "output_tokens": 4055,
+        "cache_read_tokens": 40492,
+        "total_tokens": 70840
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "wind OK | 9 expressions | 27 senses | 28 examples"
+    },
+    {
+      "word": "with",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 7.13,
+      "tokens": {
+        "input_tokens": 18959,
+        "output_tokens": 1389,
+        "cache_read_tokens": 0,
+        "total_tokens": 20348
+      },
+      "action_count": 4,
+      "miss_count": 0,
+      "stdout": "with OK | 0 expressions | 22 senses | 22 examples"
+    },
+    {
+      "word": "would",
+      "status": "revised",
+      "ok": true,
+      "attempts": 1,
+      "rework": 0,
+      "seconds": 16.3,
+      "tokens": {
+        "input_tokens": 18511,
+        "output_tokens": 3783,
+        "cache_read_tokens": 0,
+        "total_tokens": 22294
+      },
+      "action_count": 5,
+      "miss_count": 0,
+      "stdout": "would OK | 2 expressions | 11 senses | 14 examples"
+    }
+  ]
+}

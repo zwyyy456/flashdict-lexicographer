@@ -1,0 +1,3417 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "teɪk"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "teɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "takes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "teɪks"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "teɪks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "took",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "tʊk"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "tʊk"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "taken",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈteɪkən"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈteɪkən"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "taking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈteɪkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈteɪkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "拿取、接受与经历",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "拿，取",
+            "en": "to get something into your hands or possession"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She took a pen from the drawer.",
+              "zh": "她从抽屉里拿了一支笔。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something from something",
+              "zh": "从某处拿取某物"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "带去，带走",
+            "en": "to carry something or accompany somebody to a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "I took my daughter to school.",
+              "zh": "我送女儿去了学校。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take somebody to a place",
+              "zh": "带某人去某处"
+            },
+            {
+              "pattern": "take something with you",
+              "zh": "随身带上某物"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "拿走，移走",
+            "en": "to remove something from a place or person"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Someone has taken my bag from the chair.",
+              "zh": "有人把我的包从椅子上拿走了。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "taken"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something from somebody",
+              "zh": "从某人那里拿走某物"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "接受，收下",
+            "en": "to accept something that is offered or given"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "He took the gift with a smile.",
+              "zh": "他微笑着收下了礼物。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take an offer",
+              "zh": "接受提议"
+            },
+            {
+              "en": "take advice",
+              "zh": "接受建议"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "乘坐，搭乘",
+            "en": "to travel by a particular vehicle or form of transport"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "We took the train to Bristol.",
+              "zh": "我们乘火车去了布里斯托尔。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a bus",
+              "zh": "乘公共汽车"
+            },
+            {
+              "en": "take a taxi",
+              "zh": "乘出租车"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "走，经由",
+            "en": "to use a particular road or route to reach a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "Take the first road on the left.",
+              "zh": "走左边第一条路。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a route",
+              "zh": "走某条路线"
+            },
+            {
+              "en": "take a shortcut",
+              "zh": "抄近路"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "选择，选用",
+            "en": "to choose somebody or something from the available options"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I'll take the blue one, please.",
+              "zh": "我要蓝色的那个，谢谢。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take your pick",
+              "zh": "任意挑选"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "需要，花费",
+            "en": "to need a particular amount of time, effort or resources"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "It takes about an hour to cook the beans.",
+              "zh": "煮这些豆子大约需要一小时。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it takes time to do something",
+              "zh": "做某事需要时间"
+            },
+            {
+              "pattern": "it takes somebody time to do something",
+              "zh": "某人做某事需要多长时间"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示某人花时间做某事时，常用 it takes somebody time to do something"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "占用，占据",
+            "en": "to use a particular amount of space"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The sofa takes most of the room.",
+              "zh": "沙发占了房间的大部分空间。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take space",
+              "zh": "占用空间"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "进行，从事",
+            "en": "to perform an action or carry out an activity"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "We took a short walk after lunch.",
+              "zh": "午饭后我们散了一会儿步。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a walk",
+              "zh": "散步"
+            },
+            {
+              "en": "take a break",
+              "zh": "休息一下"
+            },
+            {
+              "en": "take a shower",
+              "zh": "淋浴"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "采取，实施",
+            "en": "to do something in order to achieve a result"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The school took steps to reduce noise.",
+              "zh": "学校采取了措施来降低噪音。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take action",
+              "zh": "采取行动"
+            },
+            {
+              "en": "take steps",
+              "zh": "采取措施"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "服用，摄入",
+            "en": "to swallow or otherwise use a medicine or drug"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "Take this medicine after food.",
+              "zh": "饭后服用这种药。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take medicine",
+              "zh": "服药"
+            },
+            {
+              "en": "take a pill",
+              "zh": "吃药片"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "拍摄",
+            "en": "to produce a photograph or a measurement using equipment"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "She took a photograph of the bridge.",
+              "zh": "她给那座桥拍了张照片。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a photo",
+              "zh": "拍照"
+            },
+            {
+              "en": "take a picture",
+              "zh": "拍照"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "测量，记录",
+            "en": "to find and record a measurement or a piece of information"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The nurse took his temperature.",
+              "zh": "护士给他量了体温。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take somebody's temperature",
+              "zh": "量某人的体温"
+            },
+            {
+              "en": "take a measurement",
+              "zh": "测量"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "core",
+          "definition": {
+            "zh": "记下，记录",
+            "en": "to write down information as it is given"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "Please take notes during the meeting.",
+              "zh": "请在会议期间做笔记。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take notes",
+              "zh": "做笔记"
+            },
+            {
+              "en": "take a message",
+              "zh": "捎口信"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "core",
+          "definition": {
+            "zh": "参加，接受",
+            "en": "to do an examination, course or lesson"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "She is taking a biology course.",
+              "zh": "她正在修一门生物课程。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "text": "taking"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take an exam",
+              "zh": "参加考试"
+            },
+            {
+              "en": "take a course",
+              "zh": "修一门课"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "core",
+          "definition": {
+            "zh": "承担，担任",
+            "en": "to accept a duty, position or role"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "He took the role of team leader.",
+              "zh": "他担任了组长。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take responsibility",
+              "zh": "承担责任"
+            },
+            {
+              "en": "take a role",
+              "zh": "担任角色"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "core",
+          "definition": {
+            "zh": "理解，领会",
+            "en": "to understand words or actions in a particular way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "I took her silence as agreement.",
+              "zh": "我把她的沉默理解为同意。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something as something",
+              "zh": "把某事理解为某事"
+            },
+            {
+              "pattern": "take something to mean something",
+              "zh": "认为某事意味着某事"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "忍受，承受",
+            "en": "to endure something unpleasant or difficult"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "I can't take this noise any longer.",
+              "zh": "我再也受不了这种噪音了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take criticism",
+              "zh": "承受批评"
+            },
+            {
+              "en": "take the pain",
+              "zh": "忍受疼痛"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "core",
+          "definition": {
+            "zh": "容纳，装得下",
+            "en": "to have enough space for a particular number or amount"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The lift takes six people.",
+              "zh": "这部电梯可容纳六人。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take passengers",
+              "zh": "容纳乘客"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "吃，喝",
+            "en": "to consume food or drink"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "Do you take milk in your coffee?",
+              "zh": "你喝咖啡加牛奶吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take sugar",
+              "zh": "加糖"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "使用，适用",
+            "en": "to be designed to use or work with a particular thing"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "This camera takes standard batteries.",
+              "zh": "这台相机使用标准电池。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take batteries",
+              "zh": "使用电池"
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "攻占，夺取",
+            "en": "to gain control of a place by force"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The army took the town after a long battle.",
+              "zh": "经过一场漫长的战斗，军队攻占了这座城镇。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a city",
+              "zh": "攻占城市"
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "获得，赢得",
+            "en": "to win a prize, title or victory"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "Her team took first prize in the contest.",
+              "zh": "她的队伍在比赛中获得了一等奖。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take first place",
+              "zh": "获得第一名"
+            },
+            {
+              "en": "take a title",
+              "zh": "赢得冠军"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "接收，招收",
+            "en": "to admit somebody into a school, group or institution"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "The school takes children from the age of four.",
+              "zh": "这所学校招收四岁起的儿童。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take students",
+              "zh": "招收学生"
+            },
+            {
+              "en": "take patients",
+              "zh": "接收病人"
+            }
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "雇用，聘请",
+            "en": "to employ somebody to provide a service"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "They took a lawyer to help with the contract.",
+              "zh": "他们聘请了一名律师协助处理合同。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "租用，订购",
+            "en": "to rent or regularly pay for something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "They took a flat near the station.",
+              "zh": "他们在车站附近租了一套公寓。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a room",
+              "zh": "租一个房间"
+            },
+            {
+              "en": "take a newspaper",
+              "zh": "订阅报纸"
+            }
+          ]
+        },
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……为例",
+            "en": "to consider somebody or something as an example"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "Take Maria: she learned to swim at sixty.",
+              "zh": "以玛丽亚为例：她六十岁才学会游泳。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Take"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "呈现，具有",
+            "en": "to develop or have a particular form or quality"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "The discussion took a surprising turn.",
+              "zh": "讨论出现了出人意料的转折。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take shape",
+              "zh": "成形"
+            },
+            {
+              "en": "take a turn",
+              "zh": "发生转变"
+            }
+          ]
+        },
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "占据，进入",
+            "en": "to move into or occupy a particular position"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "The players took their places on the field.",
+              "zh": "球员们在场上各就各位。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take your place",
+              "zh": "就位"
+            },
+            {
+              "en": "take a seat",
+              "zh": "坐下"
+            }
+          ]
+        },
+        {
+          "id": "s31",
+          "tier": "extended",
+          "definition": {
+            "zh": "记录下，获取",
+            "en": "to obtain information or a sample from somebody or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "The doctor took a blood sample.",
+              "zh": "医生采集了一份血样。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a sample",
+              "zh": "采集样本"
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "tier": "extended",
+          "definition": {
+            "zh": "选用，搭配",
+            "en": "to be used with a particular grammatical form"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "This verb takes a direct object.",
+              "zh": "这个动词带直接宾语。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take an object",
+              "zh": "带宾语"
+            }
+          ],
+          "labels": [
+            "domain:linguistics"
+          ]
+        },
+        {
+          "id": "s33",
+          "tier": "extended",
+          "definition": {
+            "zh": "认作，误以为",
+            "en": "to believe somebody or something to be a particular person or thing"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "I took him for his brother.",
+              "zh": "我把他误认成了他的兄弟。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take somebody for somebody",
+              "zh": "把某人误认作某人"
+            }
+          ]
+        },
+        {
+          "id": "s34",
+          "tier": "extended",
+          "definition": {
+            "zh": "接受",
+            "en": "to react to news or an event in a particular way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "She took the news calmly.",
+              "zh": "她平静地接受了这个消息。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something well",
+              "zh": "欣然接受某事"
+            },
+            {
+              "pattern": "take something badly",
+              "zh": "对某事反应强烈"
+            }
+          ]
+        },
+        {
+          "id": "s35",
+          "tier": "extended",
+          "definition": {
+            "zh": "扣除，减去",
+            "en": "to subtract one number or amount from another"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "Take three from ten and you get seven.",
+              "zh": "十减三等于七。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Take"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something from something",
+              "zh": "从某数中减去某数"
+            }
+          ]
+        },
+        {
+          "id": "s36",
+          "tier": "extended",
+          "definition": {
+            "zh": "需要，要求",
+            "en": "to need a particular quality or kind of person for an activity"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "It takes patience to teach young children.",
+              "zh": "教年幼的孩子需要耐心。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "takes"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it takes something to do something",
+              "zh": "做某事需要某种条件"
+            }
+          ]
+        },
+        {
+          "id": "s37",
+          "tier": "extended",
+          "definition": {
+            "zh": "承受，遭受",
+            "en": "to suffer damage, a loss or a blow"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "The company took a heavy loss last year.",
+              "zh": "这家公司去年遭受了重大损失。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a loss",
+              "zh": "遭受损失"
+            },
+            {
+              "en": "take a blow",
+              "zh": "受到打击"
+            }
+          ]
+        },
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "转弯，转向",
+            "en": "to turn in a particular direction while travelling"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "Take the next left after the bridge.",
+              "zh": "过桥后在下一个路口左转。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a left",
+              "zh": "左转"
+            },
+            {
+              "en": "take a right",
+              "zh": "右转"
+            }
+          ]
+        },
+        {
+          "id": "s39",
+          "tier": "extended",
+          "definition": {
+            "zh": "开出，执行",
+            "en": "to perform a particular action in a game or sport"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "Maya took the penalty and scored.",
+              "zh": "玛雅主罚点球并得分。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a penalty",
+              "zh": "主罚点球"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "主持，负责",
+            "en": "to lead or be responsible for a class, meeting or service"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "Mr Lee will take the class tomorrow.",
+              "zh": "李老师明天将给这个班上课。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a class",
+              "zh": "给班级上课"
+            }
+          ]
+        },
+        {
+          "id": "s41",
+          "tier": "rare",
+          "definition": {
+            "zh": "突然侵袭",
+            "en": "to suddenly affect somebody with an illness or strong feeling"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "A sudden fear took him as the lights went out.",
+              "zh": "灯熄灭时，一阵突如其来的恐惧攫住了他。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "took"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "literary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "teɪk"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "teɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "takes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "teɪks"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "teɪks"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "看法、拍摄与收入",
+      "senses": [
+        {
+          "id": "s79",
+          "tier": "core",
+          "definition": {
+            "zh": "看法，见解",
+            "en": "an opinion or interpretation of something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s79.e1",
+              "en": "What's your take on the new proposal?",
+              "zh": "你对这项新提议有什么看法？",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "somebody's take on something",
+              "zh": "某人对某事的看法"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s80",
+          "tier": "core",
+          "definition": {
+            "zh": "一次拍摄，镜头",
+            "en": "one continuous recording of a scene or part of a scene"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s80.e1",
+              "en": "The actor got the scene right on the third take.",
+              "zh": "演员第三次拍摄时把这场戏演好了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 43,
+                    "end": 47,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the first take",
+              "zh": "第一次拍摄"
+            },
+            {
+              "en": "do another take",
+              "zh": "再拍一遍"
+            }
+          ]
+        },
+        {
+          "id": "s81",
+          "tier": "extended",
+          "definition": {
+            "zh": "收入，进款",
+            "en": "the amount of money received from a business or activity"
+          },
+          "grammar": {
+            "countability": "countable",
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s81.e1",
+              "en": "The café's take was higher than usual on Saturday.",
+              "zh": "这家咖啡馆星期六的收入比平时高。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "take"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the day's take",
+              "zh": "一天的收入"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something off",
+      "senses": [
+        {
+          "id": "s42",
+          "tier": "core",
+          "definition": {
+            "zh": "脱下",
+            "en": "to remove a piece of clothing from your body"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "He took off his coat when he came inside.",
+              "zh": "他进屋后脱下了外套。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "text": "took off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take off your coat",
+              "zh": "脱下外套"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take off",
+      "senses": [
+        {
+          "id": "s43",
+          "tier": "core",
+          "definition": {
+            "zh": "起飞",
+            "en": "to leave the ground and begin to fly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "The plane took off on time.",
+              "zh": "飞机准时起飞了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 18,
+                    "text": "took off"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take off from an airport",
+              "zh": "从机场起飞"
+            }
+          ]
+        },
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然成功，迅速流行",
+            "en": "to suddenly become successful or popular"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "Her business took off after the video went viral.",
+              "zh": "视频走红后，她的生意迅速发展起来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 21,
+                    "text": "took off"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something away",
+      "senses": [
+        {
+          "id": "s45",
+          "tier": "core",
+          "definition": {
+            "zh": "拿走，带走",
+            "en": "to remove something or somebody from a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "The waiter took away our empty plates.",
+              "zh": "服务员拿走了我们的空盘子。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "text": "took away"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something away from somewhere",
+              "zh": "从某处拿走某物"
+            }
+          ]
+        },
+        {
+          "id": "s46",
+          "tier": "extended",
+          "definition": {
+            "zh": "使消失，消除",
+            "en": "to remove a feeling, pain or problem"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "The medicine took away the pain.",
+              "zh": "药物缓解了疼痛。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "text": "took away"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "v:take somebody away"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something back",
+      "senses": [
+        {
+          "id": "s47",
+          "tier": "core",
+          "definition": {
+            "zh": "拿回，收回",
+            "en": "to return something to the person or place it came from"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "I took the faulty lamp back to the shop.",
+              "zh": "我把有问题的灯拿回了商店。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "took"
+                  },
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "text": "back"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something back to somewhere",
+              "zh": "把某物拿回某处"
+            }
+          ]
+        },
+        {
+          "id": "s48",
+          "tier": "extended",
+          "definition": {
+            "zh": "收回说过的话",
+            "en": "to admit that something you said was wrong"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "I take back what I said about your cooking.",
+              "zh": "我收回之前对你厨艺的评价。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 11,
+                    "text": "take back"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something over",
+      "senses": [
+        {
+          "id": "s49",
+          "tier": "core",
+          "definition": {
+            "zh": "接管，接任",
+            "en": "to gain control of something or responsibility for it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "A new manager took over the store.",
+              "zh": "一位新经理接管了这家商店。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "text": "took over"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take over a business",
+              "zh": "接管企业"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take over",
+      "senses": [
+        {
+          "id": "s50",
+          "tier": "core",
+          "definition": {
+            "zh": "接手，接任",
+            "en": "to begin to have control or responsibility"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s50.e1",
+              "en": "When the director retired, her deputy took over.",
+              "zh": "主任退休后，她的副手接任了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 38,
+                    "end": 47,
+                    "text": "took over"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take over from somebody",
+              "zh": "接替某人"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something up",
+      "senses": [
+        {
+          "id": "s51",
+          "tier": "core",
+          "definition": {
+            "zh": "开始从事",
+            "en": "to begin a hobby, activity or occupation"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s51.e1",
+              "en": "He took up gardening after he retired.",
+              "zh": "退休后他开始从事园艺。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "text": "took up"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take up a hobby",
+              "zh": "开始一项爱好"
+            }
+          ]
+        },
+        {
+          "id": "s52",
+          "tier": "core",
+          "definition": {
+            "zh": "占用",
+            "en": "to use an amount of space or time"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s52.e1",
+              "en": "The desk takes up too much space.",
+              "zh": "这张桌子占了太多空间。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "takes up"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take up space",
+              "zh": "占用空间"
+            },
+            {
+              "en": "take up time",
+              "zh": "占用时间"
+            }
+          ]
+        },
+        {
+          "id": "s53",
+          "tier": "extended",
+          "definition": {
+            "zh": "接受，采纳",
+            "en": "to accept an offer or opportunity"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s53.e1",
+              "en": "She took up the offer of a free lesson.",
+              "zh": "她接受了一节免费课程的邀约。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "text": "took up"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s54",
+          "tier": "extended",
+          "definition": {
+            "zh": "着手处理，提出讨论",
+            "en": "to start dealing with or discussing a matter"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s54.e1",
+              "en": "I will take up the problem with the landlord.",
+              "zh": "我会和房东交涉这个问题。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "text": "take up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something up with somebody",
+              "zh": "与某人交涉某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something in",
+      "senses": [
+        {
+          "id": "s55",
+          "tier": "core",
+          "definition": {
+            "zh": "理解，吸收",
+            "en": "to understand and remember information"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s55.e1",
+              "en": "I was too tired to take in the instructions.",
+              "zh": "我太累了，没能理解那些说明。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 26,
+                    "text": "take in"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take in information",
+              "zh": "理解并记住信息"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take somebody in",
+      "senses": [
+        {
+          "id": "s56",
+          "tier": "extended",
+          "definition": {
+            "zh": "欺骗，蒙骗",
+            "en": "to deceive somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s56.e1",
+              "en": "She was taken in by the fake advertisement.",
+              "zh": "她被虚假广告骗了。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "text": "taken in"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s57",
+          "tier": "extended",
+          "definition": {
+            "zh": "收留",
+            "en": "to allow somebody to stay in your home"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s57.e1",
+              "en": "The family took in a neighbour after the flood.",
+              "zh": "洪水过后，这家人收留了一位邻居。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "text": "took in"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something on",
+      "senses": [
+        {
+          "id": "s58",
+          "tier": "core",
+          "definition": {
+            "zh": "承担，接受",
+            "en": "to accept work or responsibility"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s58.e1",
+              "en": "She took on too many projects at once.",
+              "zh": "她一下子承担了太多项目。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "text": "took on"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take on responsibility",
+              "zh": "承担责任"
+            }
+          ]
+        },
+        {
+          "id": "s59",
+          "tier": "extended",
+          "definition": {
+            "zh": "呈现，开始具有",
+            "en": "to develop a particular appearance or quality"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s59.e1",
+              "en": "The sky took on a pink colour at sunset.",
+              "zh": "日落时天空呈现出粉红色。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "text": "took on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take somebody on",
+      "senses": [
+        {
+          "id": "s60",
+          "tier": "extended",
+          "definition": {
+            "zh": "雇用",
+            "en": "to employ somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s60.e1",
+              "en": "The café took on two new servers.",
+              "zh": "这家咖啡馆雇用了两名新服务员。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "text": "took on"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s61",
+          "tier": "extended",
+          "definition": {
+            "zh": "与……较量，挑战",
+            "en": "to compete or fight against somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s61.e1",
+              "en": "Our team will take on the champions tomorrow.",
+              "zh": "我们队明天将挑战冠军队。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "text": "take on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take something out",
+      "senses": [
+        {
+          "id": "s62",
+          "tier": "core",
+          "definition": {
+            "zh": "取出，拿出",
+            "en": "to remove something from inside a place or container"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s62.e1",
+              "en": "She took out her keys and opened the door.",
+              "zh": "她拿出钥匙打开了门。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "took out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something out of something",
+              "zh": "从某物中取出某物"
+            }
+          ]
+        },
+        {
+          "id": "s63",
+          "tier": "extended",
+          "definition": {
+            "zh": "取得，办理",
+            "en": "to obtain an official document or financial arrangement"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s63.e1",
+              "en": "They took out a loan to buy a car.",
+              "zh": "他们贷款买了一辆车。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "text": "took out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take out a loan",
+              "zh": "办理贷款"
+            },
+            {
+              "en": "take out insurance",
+              "zh": "购买保险"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "take somebody out",
+      "senses": [
+        {
+          "id": "s64",
+          "tier": "extended",
+          "definition": {
+            "zh": "带某人外出",
+            "en": "to go somewhere with somebody as a guest and usually pay for them"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s64.e1",
+              "en": "I took my parents out for dinner.",
+              "zh": "我带父母出去吃了晚饭。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "took"
+                  },
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "text": "out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take somebody out for dinner",
+              "zh": "带某人出去吃晚饭"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "take to somebody",
+      "senses": [
+        {
+          "id": "s65",
+          "tier": "core",
+          "definition": {
+            "zh": "喜欢上",
+            "en": "to begin to like somebody or something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "to",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s65.e1",
+              "en": "The children took to their new teacher immediately.",
+              "zh": "孩子们立刻喜欢上了新老师。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "text": "took to"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take to somebody immediately",
+              "zh": "立刻喜欢上某人"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "p:take to something"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x15",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "take to something",
+      "senses": [
+        {
+          "id": "s66",
+          "tier": "extended",
+          "definition": {
+            "zh": "开始养成……的习惯",
+            "en": "to begin doing something regularly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "to",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s66.e1",
+              "en": "He has taken to walking before breakfast.",
+              "zh": "他养成了早饭前散步的习惯。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 15,
+                    "text": "taken to"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take to doing something",
+              "zh": "开始习惯做某事"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x16",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take care of somebody",
+      "senses": [
+        {
+          "id": "s67",
+          "tier": "core",
+          "definition": {
+            "zh": "照顾，照料",
+            "en": "to look after somebody or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s67.e1",
+              "en": "Can you take care of the dog this weekend?",
+              "zh": "这个周末你能照顾一下狗吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 20,
+                    "text": "take care of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take care of a child",
+              "zh": "照顾孩子"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "i:take care of something"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x17",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take care",
+      "senses": [
+        {
+          "id": "s68",
+          "tier": "core",
+          "definition": {
+            "zh": "当心，小心",
+            "en": "to be careful to avoid harm or mistakes"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s68.e1",
+              "en": "Take care when you cross the road.",
+              "zh": "过马路时要小心。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "text": "Take care"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take care when doing something",
+              "zh": "做某事时小心"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x18",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take place",
+      "senses": [
+        {
+          "id": "s69",
+          "tier": "core",
+          "definition": {
+            "zh": "发生，举行",
+            "en": "to happen or be held"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s69.e1",
+              "en": "The meeting will take place on Monday.",
+              "zh": "会议将在星期一举行。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 27,
+                    "text": "take place"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take place on a date",
+              "zh": "在某日举行"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x19",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take part in something",
+      "senses": [
+        {
+          "id": "s70",
+          "tier": "core",
+          "definition": {
+            "zh": "参加，参与",
+            "en": "to participate in an activity"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s70.e1",
+              "en": "More than fifty students took part in the race.",
+              "zh": "五十多名学生参加了比赛。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 37,
+                    "text": "took part in"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take part in an event",
+              "zh": "参加活动"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x20",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take advantage of something",
+      "senses": [
+        {
+          "id": "s71",
+          "tier": "core",
+          "definition": {
+            "zh": "利用",
+            "en": "to use an opportunity or situation to gain a benefit"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s71.e1",
+              "en": "We took advantage of the sunshine and ate outside.",
+              "zh": "我们趁着阳光明媚在户外吃了饭。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 20,
+                    "text": "took advantage of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take advantage of an opportunity",
+              "zh": "利用机会"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x21",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take advantage of somebody",
+      "senses": [
+        {
+          "id": "s72",
+          "tier": "extended",
+          "definition": {
+            "zh": "占……的便宜，利用",
+            "en": "to treat somebody unfairly for your own benefit"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s72.e1",
+              "en": "He took advantage of her kindness and never paid her back.",
+              "zh": "他利用她的善良，从未还钱给她。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 20,
+                    "text": "took advantage of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x22",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take something for granted",
+      "senses": [
+        {
+          "id": "s73",
+          "tier": "core",
+          "definition": {
+            "zh": "认为……理所当然",
+            "en": "to assume something is true or will always be available without thinking about it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s73.e1",
+              "en": "We often take clean water for granted.",
+              "zh": "我们常常把洁净的水视为理所当然。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "take"
+                  },
+                  {
+                    "start": 26,
+                    "end": 37,
+                    "text": "for granted"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take it for granted that something",
+              "zh": "想当然地认为某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x23",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take the place of somebody",
+      "senses": [
+        {
+          "id": "s74",
+          "tier": "core",
+          "definition": {
+            "zh": "代替",
+            "en": "to do a job or serve a purpose instead of somebody or something else"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s74.e1",
+              "en": "Nothing can take the place of regular practice.",
+              "zh": "没有什么能代替经常练习。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 29,
+                    "text": "take the place of"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take the place of a person",
+              "zh": "代替某人"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "i:take the place of something"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x24",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take your time",
+      "senses": [
+        {
+          "id": "s75",
+          "tier": "extended",
+          "definition": {
+            "zh": "慢慢来，不着急",
+            "en": "to use as much time as you need"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s75.e1",
+              "en": "Take your time and read the question carefully.",
+              "zh": "别着急，仔细读题。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "text": "Take your time"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x25",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take it easy",
+      "senses": [
+        {
+          "id": "s76",
+          "tier": "extended",
+          "definition": {
+            "zh": "别紧张，放轻松",
+            "en": "to relax or avoid working too hard"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s76.e1",
+              "en": "The doctor told him to take it easy for a few days.",
+              "zh": "医生让他放松休息几天。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 35,
+                    "text": "take it easy"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x26",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take turns",
+      "senses": [
+        {
+          "id": "s77",
+          "tier": "extended",
+          "definition": {
+            "zh": "轮流",
+            "en": "to do something one after another rather than at the same time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s77.e1",
+              "en": "We took turns driving on the long journey.",
+              "zh": "长途旅行中我们轮流开车。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 13,
+                    "text": "took turns"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take turns doing something",
+              "zh": "轮流做某事"
+            },
+            {
+              "pattern": "take turns to do something",
+              "zh": "轮流做某事"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x27",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "take note of something",
+      "senses": [
+        {
+          "id": "s78",
+          "tier": "extended",
+          "definition": {
+            "zh": "记住，注意",
+            "en": "to notice and remember something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s78.e1",
+              "en": "Take note of the emergency exits.",
+              "zh": "请留意紧急出口。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "text": "Take note of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "take",
+  "headword": "take",
+  "variants": [],
+  "schemaVersion": 3
+}

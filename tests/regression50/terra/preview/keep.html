@@ -1,0 +1,618 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>keep · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/keep.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>动词 01</span>保持状态、保留或持续做事<small>18</small></a><a href="#l2"><span>名词 02</span>生计费用与城堡主塔<small>2</small></a>
+<p class="dim">46 个用法 · 46 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="keep">
+<header class="entry-header"><h1 class="headword" lang="en">keep</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>保持状态、保留或持续做事</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kiːp/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kiːp/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">keeps</b><small class="form-ipa" data-accent="uk-us" data-form="default">/kiːps/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">kept</b><small class="form-ipa" data-accent="uk-us" data-form="default">/kept/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">kept</b><small class="form-ipa" data-accent="uk-us" data-form="default">/kept/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">keeping</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈkiːpɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">保持，使继续处于</span></h4>
+<p class="def-en" lang="en">to make somebody or something remain in a particular state or position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep something closed</span><span class="pat-zh">让某物保持关闭</span></div><div class="pattern"><span class="pat-en" lang="en">keep somebody or something safe</span><span class="pat-zh">保证某人或某物安全</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep</mark> the door closed while the oven is on.</p><p class="ex-zh">烤箱开着时请关好门。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">保持，继续处于</span></h4>
+<p class="def-en" lang="en">to remain in a particular state</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="complement" data-value="state">接状态补语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep calm</span><span class="pat-zh">保持冷静</span></div><div class="pattern"><span class="pat-en" lang="en">keep warm</span><span class="pat-zh">保暖</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep</mark> calm and tell me what happened.</p><p class="ex-zh">保持冷静，告诉我发生了什么。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">继续，反复</span></h4>
+<p class="def-en" lang="en">to continue doing something or do it repeatedly</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep doing something</span><span class="pat-zh">一直做某事</span></div><div class="pattern"><span class="pat-en" lang="en">keep on doing something</span><span class="pat-zh">继续做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">The dog <mark class="target" data-form="past">kept</mark> barking until its owner returned.</p><p class="ex-zh">那条狗一直叫到主人回来。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>表示继续做某事时用 keep doing，不用 keep to do</p></div></section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">留有，保留</span></h4>
+<p class="def-en" lang="en">to continue to have something and not give it away or return it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep something for somebody</span><span class="pat-zh">为某人留着某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">You can <mark class="target" data-form="base">keep</mark> the book if you like it.</p><p class="ex-zh">如果你喜欢这本书，可以把它留下。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep the change</span><span class="col-zh">不用找零钱</span></div></div>
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">存放，放置</span></h4>
+<p class="def-en" lang="en">to store something in a particular place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep something in something</span><span class="pat-zh">把某物放在某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="base">keep</mark> the spare keys in a kitchen drawer.</p><p class="ex-zh">我们把备用钥匙放在厨房的抽屉里。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">养，饲养</span></h4>
+<p class="def-en" lang="en">to own and care for animals</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">My neighbours <mark class="target" data-form="base">keep</mark> chickens in their garden.</p><p class="ex-zh">我的邻居在花园里养鸡。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep a pet</span><span class="col-zh">养宠物</span></div><div class="collocation"><span class="col-en" lang="en">keep bees</span><span class="col-zh">养蜜蜂</span></div></div>
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">遵守，信守</span></h4>
+<p class="def-en" lang="en">to do what a promise, agreement or rule requires</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">kept</mark> her promise to visit her grandfather every week.</p><p class="ex-zh">她遵守诺言，每周都去看望祖父。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep a promise</span><span class="col-zh">信守诺言</span></div><div class="collocation"><span class="col-en" lang="en">keep an agreement</span><span class="col-zh">遵守协议</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">记录，记载</span></h4>
+<p class="def-en" lang="en">to regularly write down information or maintain a record</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="thirdPersonSingular">keeps</mark> a diary of his travels.</p><p class="ex-zh">他记旅行日记。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep a diary</span><span class="col-zh">记日记</span></div><div class="collocation"><span class="col-en" lang="en">keep records</span><span class="col-zh">保存记录</span></div></div>
+</section>
+<section class="sense" data-sense-id="s9" data-tier="core" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">耽搁，使等待</span></h4>
+<p class="def-en" lang="en">to delay somebody or make them wait</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep somebody waiting</span><span class="pat-zh">让某人等候</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;m sorry I <mark class="target" data-form="past">kept</mark> you waiting outside.</p><p class="ex-zh">对不起，让你在外面久等了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="core" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">保持新鲜，不变质</span></h4>
+<p class="def-en" lang="en">to remain fresh enough to be used or eaten</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep for a week</span><span class="pat-zh">可以保存一周</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">This cheese will <mark class="target" data-form="base">keep</mark> for a week in the fridge.</p><p class="ex-zh">这种奶酪放在冰箱里可以保存一周。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 8　供养，养活 · 经营，开设 …</summary>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">供养，养活</span></h4>
+<p class="def-en" lang="en">to provide somebody with the things they need to live</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">She earns enough to <mark class="target" data-form="base">keep</mark> her family.</p><p class="ex-zh">她挣的钱足以养家。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s12" data-tier="extended" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">经营，开设</span></h4>
+<p class="def-en" lang="en">to own or manage a shop, hotel or other business</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her parents <mark class="target" data-form="past">kept</mark> a small grocery shop.</p><p class="ex-zh">她的父母经营着一家小杂货店。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">备有，供应</span></h4>
+<p class="def-en" lang="en">to have a supply of something available</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">The pharmacy <mark class="target" data-form="thirdPersonSingular">keeps</mark> basic first aid supplies.</p><p class="ex-zh">这家药房备有基本的急救用品。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">拘留，扣留</span></h4>
+<p class="def-en" lang="en">to prevent somebody from leaving a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">The police <mark class="target" data-form="past">kept</mark> the suspect at the station overnight.</p><p class="ex-zh">警方将嫌疑人留在警察局过夜。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">15</span><span class="def-zh">隐瞒，保守</span></h4>
+<p class="def-en" lang="en">to avoid telling other people something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">Can you <mark class="target" data-form="base">keep</mark> a secret?</p><p class="ex-zh">你能保守秘密吗？</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep a secret</span><span class="col-zh">保守秘密</span></div></div>
+</section>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">16</span><span class="def-zh">庆祝，遵守</span></h4>
+<p class="def-en" lang="en">to observe a religious festival or custom</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="formal">正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her family <mark class="target" data-form="thirdPersonSingular">keeps</mark> the festival with a special meal.</p><p class="ex-zh">她的家人以一顿特别的饭菜庆祝这个节日。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">17</span><span class="def-zh">可以留待以后处理</span></h4>
+<p class="def-en" lang="en">to be suitable to deal with at a later time</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">The dishes can <mark class="target" data-form="base">keep</mark> until after dinner.</p><p class="ex-zh">碗碟可以等晚饭后再洗。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">18</span><span class="def-zh">守门</span></h4>
+<p class="def-en" lang="en">to play as a goalkeeper or wicketkeeper</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="domain:sports">体育</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">kept</mark> for the team throughout the cricket match.</p><p class="ex-zh">她在整场板球比赛中都为球队担任守门员。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">keep to something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s19" data-tier="core" id="s19">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">继续前进，保持</span></h4>
+<p class="def-en" lang="en">to continue moving or stay in a particular direction or position</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep to the left</span><span class="pat-zh">靠左行</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep to</mark> the left when you reach the bridge.</p><p class="ex-zh">到桥边时靠左走。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　遵循，按……行事</summary><section class="sense" data-sense-id="s29" data-tier="extended" id="s29">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">遵循，按……行事</span></h4>
+<p class="def-en" lang="en">to follow a plan, subject or agreed limit</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en">Please <mark class="target" data-form="base">keep to</mark> the topic during the meeting.</p><p class="ex-zh">开会时请紧扣主题。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep to a schedule</span><span class="col-zh">按计划进行</span></div><div class="collocation"><span class="col-en" lang="en">keep to the point</span><span class="col-zh">切中要点</span></div></div>
+</section></details></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">keep somebody from something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s20" data-tier="core" id="s20">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">阻止，妨碍</span></h4>
+<p class="def-en" lang="en">to prevent somebody or something from doing something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep somebody from doing something</span><span class="pat-zh">阻止某人做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">Heavy rain can <mark class="target" data-form="base">keep</mark> hikers <mark class="target" data-form="base">from</mark> leaving the campsite.</p><p class="ex-zh">大雨可能使徒步旅行者无法离开营地。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="core" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">keep at something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s21" data-tier="core" id="s21">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">继续，坚持</span></h4>
+<p class="def-en" lang="en">to continue doing something despite difficulty</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep at something</span><span class="pat-zh">坚持做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep at</mark> your studies and you will improve.</p><p class="ex-zh">坚持学习，你会进步的。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="core" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">keep up with somebody</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s22" data-tier="core" id="s22">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">跟上，不落后</span></h4>
+<p class="def-en" lang="en">to move or progress at the same rate as somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep up with somebody</span><span class="pat-zh">跟上某人</span></div><div class="pattern"><span class="pat-en" lang="en">keep up with the news</span><span class="pat-zh">及时了解新闻</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">The children can <mark class="target" data-form="base">keep up with</mark> their teacher on the hike.</p><p class="ex-zh">徒步旅行时，孩子们能跟上老师。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="core" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">keep something up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s23" data-tier="core" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">保持，继续</span></h4>
+<p class="def-en" lang="en">to maintain something at the same level or rate</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep up the pressure</span><span class="pat-zh">持续施压</span></div><div class="pattern"><span class="pat-en" lang="en">keep up the good work</span><span class="pat-zh">继续努力</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">The team <mark class="target" data-form="past">kept up</mark> the pressure until the final whistle.</p><p class="ex-zh">球队持续施压，直到终场哨响。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="core" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">keep away from something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s24" data-tier="core" id="s24">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">避开，不靠近</span></h4>
+<p class="def-en" lang="en">to stay away from somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep away from something</span><span class="pat-zh">远离某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep away from</mark> the edge of the cliff.</p><p class="ex-zh">不要靠近悬崖边。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="core" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">keep somebody away from something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s25" data-tier="core" id="s25">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使不接近，使远离</span></h4>
+<p class="def-en" lang="en">to prevent somebody or something from approaching a person or place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep somebody away from something</span><span class="pat-zh">使某人远离某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">A fence can <mark class="target" data-form="base">keep</mark> children <mark class="target" data-form="base">away from</mark> the pond.</p><p class="ex-zh">围栏可以使孩子们远离池塘。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="core" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">keep out of something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s26" data-tier="core" id="s26">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">不进入，待在外面</span></h4>
+<p class="def-en" lang="en">to stay outside a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">keep out of something</span><span class="pat-zh">不要进入某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep out of</mark> the shed while the paint dries.</p><p class="ex-zh">油漆未干时不要进入棚屋。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　不卷入，避开</summary><section class="sense" data-sense-id="s28" data-tier="extended" id="s28">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">不卷入，避开</span></h4>
+<p class="def-en" lang="en">to avoid becoming involved in something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">He tried to <mark class="target" data-form="base">keep out of</mark> their argument.</p><p class="ex-zh">他尽量不卷入他们的争吵。</p></div></div>
+
+</section></details></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 13　keep something out · keep something to yourself …</summary>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">keep something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">把……挡在外面</span></h4>
+<p class="def-en" lang="en">to prevent somebody or something from entering a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">The curtains <mark class="target" data-form="base">keep</mark> most of the sunlight <mark class="target" data-form="base">out</mark>.</p><p class="ex-zh">窗帘挡住了大部分阳光。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="extended" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">keep something to yourself</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s30" data-tier="extended" id="s30">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">隐瞒，不告诉他人</span></h4>
+<p class="def-en" lang="en">to avoid telling other people something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">kept</mark> the news <mark class="target" data-form="past">to herself</mark> until the deal was final.</p><p class="ex-zh">在交易敲定之前，她没有把消息告诉别人。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l1" data-tier="extended" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">keep to yourself</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s31" data-tier="extended" id="s31">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">不与人交往，独处</span></h4>
+<p class="def-en" lang="en">to avoid spending much time with other people</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">Our new neighbour mostly <mark class="target" data-form="thirdPersonSingular">keeps to herself</mark>.</p><p class="ex-zh">我们的新邻居大多独来独往。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l1" data-tier="extended" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">keep something back</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s32" data-tier="extended" id="s32">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">控制，抑制</span></h4>
+<p class="def-en" lang="en">to prevent a feeling, reaction or sound from being expressed</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">He could hardly <mark class="target" data-form="base">keep back</mark> his tears during the speech.</p><p class="ex-zh">演讲时他几乎忍不住流泪。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x13" data-base-lexeme="l1" data-tier="extended" id="x13">
+<header class="expression-header" data-expression-id="x13"><h3><span class="expression-text" lang="en">keep something in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s33" data-tier="extended" id="s33">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">克制，隐瞒</span></h4>
+<p class="def-en" lang="en">to stop yourself from expressing a feeling or telling somebody something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s33.e1" data-origin="generated">
+<p class="ex-en" lang="en">She could not <mark class="target" data-form="base">keep</mark> the excitement <mark class="target" data-form="base">in</mark> any longer.</p><p class="ex-zh">她再也无法掩饰兴奋之情。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x14" data-base-lexeme="l1" data-tier="extended" id="x14">
+<header class="expression-header" data-expression-id="x14"><h3><span class="expression-text" lang="en">keep something down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s34" data-tier="extended" id="s34">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">控制，压低</span></h4>
+<p class="def-en" lang="en">to prevent the amount or level of something from rising</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s34.e1" data-origin="generated">
+<p class="ex-en" lang="en">We buy in bulk to <mark class="target" data-form="base">keep</mark> costs <mark class="target" data-form="base">down</mark>.</p><p class="ex-zh">我们通过批量采购来降低成本。</p></div></div>
+
+</section><section class="sense" data-sense-id="s35" data-tier="extended" id="s35">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">吃下后不吐出</span></h4>
+<p class="def-en" lang="en">to eat or drink something without vomiting it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s35.e1" data-origin="generated">
+<p class="ex-en" lang="en">He was so ill that he could not <mark class="target" data-form="base">keep</mark> any food <mark class="target" data-form="base">down</mark>.</p><p class="ex-zh">他病得很厉害，吃什么吐什么。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x15" data-base-lexeme="l1" data-tier="extended" id="x15">
+<header class="expression-header" data-expression-id="x15"><h3><span class="expression-text" lang="en">keep somebody up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s36" data-tier="extended" id="s36">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使熬夜，使不能入睡</span></h4>
+<p class="def-en" lang="en">to prevent somebody from going to bed or sleeping</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s36.e1" data-origin="generated">
+<p class="ex-en" lang="en">The noise from the party <mark class="target" data-form="past">kept</mark> me <mark class="target" data-form="past">up</mark> all night.</p><p class="ex-zh">聚会的噪声让我整夜没睡。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x16" data-base-lexeme="l1" data-tier="extended" id="x16">
+<header class="expression-header" data-expression-id="x16"><h3><span class="expression-text" lang="en">keep in touch</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s37" data-tier="extended" id="s37">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">保持联系</span></h4>
+<p class="def-en" lang="en">to continue communicating with somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s37.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">kept in touch</mark> after she moved abroad.</p><p class="ex-zh">她搬到国外后，我们仍保持联系。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x17" data-base-lexeme="l1" data-tier="extended" id="x17">
+<header class="expression-header" data-expression-id="x17"><h3><span class="expression-text" lang="en">keep an eye on something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s38" data-tier="extended" id="s38">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">留意，照看</span></h4>
+<p class="def-en" lang="en">to watch somebody or something carefully</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s38.e1" data-origin="generated">
+<p class="ex-en" lang="en">Could you <mark class="target" data-form="base">keep an eye on</mark> my bag while I buy a ticket?</p><p class="ex-zh">我买票时，你能帮我照看一下包吗？</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x18" data-base-lexeme="l1" data-tier="extended" id="x18">
+<header class="expression-header" data-expression-id="x18"><h3><span class="expression-text" lang="en">keep an eye out for something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s39" data-tier="extended" id="s39">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">留神，小心</span></h4>
+<p class="def-en" lang="en">to remain alert for somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s39.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep an eye out for</mark> a blue sign near the entrance.</p><p class="ex-zh">留意入口附近的蓝色标志。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x19" data-base-lexeme="l1" data-tier="extended" id="x19">
+<header class="expression-header" data-expression-id="x19"><h3><span class="expression-text" lang="en">keep something in mind</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s40" data-tier="extended" id="s40">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">记住，考虑到</span></h4>
+<p class="def-en" lang="en">to remember or consider something when making a decision</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s40.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Keep</mark> the budget <mark class="target" data-form="base">in mind</mark> when choosing a hotel.</p><p class="ex-zh">选择酒店时要考虑预算。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x20" data-base-lexeme="l1" data-tier="extended" id="x20">
+<header class="expression-header" data-expression-id="x20"><h3><span class="expression-text" lang="en">keep a straight face</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s41" data-tier="extended" id="s41">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">忍住笑，不笑出声</span></h4>
+<p class="def-en" lang="en">to avoid laughing or showing amusement</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s41.e1" data-origin="generated">
+<p class="ex-en" lang="en">I could hardly <mark class="target" data-form="base">keep a straight face</mark> when he wore that hat.</p><p class="ex-zh">他戴上那顶帽子时，我差点忍不住笑出来。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x21" data-base-lexeme="l1" data-tier="extended" id="x21">
+<header class="expression-header" data-expression-id="x21"><h3><span class="expression-text" lang="en">keep your finger on the pulse</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s42" data-tier="extended" id="s42">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">继续关注事态发展</span></h4>
+<p class="def-en" lang="en">to remain informed about what is happening</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s42.e1" data-origin="generated">
+<p class="ex-en" lang="en">She reads industry newsletters to <mark class="target" data-form="base">keep her finger on the pulse</mark>.</p><p class="ex-zh">她阅读行业简报，以便了解最新动态。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>生计费用与城堡主塔</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kiːp/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kiːp/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">keeps</b><small class="form-ipa" data-accent="uk-us" data-form="default">/kiːps/</small></span></div></header>
+<section class="sense" data-sense-id="s43" data-tier="core" id="s43">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">生活费用，生计</span></h4>
+<p class="def-en" lang="en">the food, housing and other things that somebody needs in order to live</p></div>
+<div class="grammar"><span class="countability" data-value="uncountable">不可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s43.e1" data-origin="generated">
+<p class="ex-en" lang="en">He pays his parents for his <mark class="target" data-form="singular">keep</mark>.</p><p class="ex-zh">他付钱给父母作为自己的生活费。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">pay for your keep</span><span class="col-zh">支付自己的生活费用</span></div><div class="collocation"><span class="col-en" lang="en">earn your keep</span><span class="col-zh">挣够自己的生活费</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　城堡主塔</summary>
+<section class="sense" data-sense-id="s44" data-tier="extended" id="s44">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">城堡主塔</span></h4>
+<p class="def-en" lang="en">the strongest central tower of a medieval castle</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s44.e1" data-origin="generated">
+<p class="ex-en" lang="en">Visitors can climb the castle <mark class="target" data-form="singular">keep</mark> for a view of the valley.</p><p class="ex-zh">游客可以登上城堡主塔，俯瞰山谷。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　for keeps</summary>
+<section class="expression" data-expression-id="x22" data-base-lexeme="l2" data-tier="extended" id="x22">
+<header class="expression-header" data-expression-id="x22"><h3><span class="expression-text" lang="en">for keeps</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s45" data-tier="extended" id="s45">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">永久地，归自己所有</span></h4>
+<p class="def-en" lang="en">as something that one may have permanently</p></div>
+<div class="grammar"><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s45.e1" data-origin="generated">
+<p class="ex-en" lang="en">The prize was hers <mark class="target" data-form="plural">for keeps</mark>.</p><p class="ex-zh">这件奖品永久归她所有。</p></div></div>
+
+</section><section class="sense" data-sense-id="s46" data-tier="extended" id="s46">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">认真地，动真格地</span></h4>
+<p class="def-en" lang="en">in a serious way with a lasting result</p></div>
+<div class="grammar"><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s46.e1" data-origin="generated">
+<p class="ex-en" lang="en">This time the teams are playing <mark class="target" data-form="plural">for keeps</mark>.</p><p class="ex-zh">这次两支队伍是在动真格地较量。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

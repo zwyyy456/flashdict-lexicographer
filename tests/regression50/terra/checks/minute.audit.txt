@@ -1,0 +1,63 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 minute
+@l1 noun | 时间分秒与会议记录 plural:minutes
+  词元提示[usage]: minute 表示时间时通常读作 /ˈmɪnɪt/
+  词元提示[usage]: minutes 表示会议记录时通常用复数
+  s1 [core] (countability=countable) 分钟 | a unit of time equal to 60 seconds or one sixtieth of an hour
+    句型 in a minute / in minutes=一分钟后／几分钟后 ~ minutes past the hour=几点过几分
+    搭配 five minutes=五分钟 ~ a ten-minute walk=十分钟的步行路程
+    s1.e1(plural): The train leaves in ten [[minutes]]. // 火车十分钟后开出。
+  s2 [core] (countability=countable) 片刻，一会儿 | a short period of time
+    句型 wait a minute=等一会儿 ~ for a minute=一会儿
+    s2.e1(singular): Can you wait a [[minute]] while I find my keys? // 我找一下钥匙，你能等一会儿吗？
+  s3 [core] (countability=countable,numberRestriction=usually_singular) 时刻，瞬间 | a particular point in time
+    句型 the minute something happens=某事一发生就 ~ at the last minute=在最后一刻
+    s3.e1(singular): I knew something was wrong the [[minute]] I saw her face. // 我一看到她的脸色，就知道出事了。
+  s4 [core] (numberRestriction=usually_plural) 会议记录 | the official written record of what was discussed and decided at a meeting
+    搭配 take the minutes=做会议记录 ~ approve the minutes=批准会议记录
+    s4.e1(plural): The secretary sent the [[minutes]] to everyone after the meeting. // 会后，秘书把会议记录发给了所有人。
+  s5 [extended] (countability=countable) 分，角分 | a unit for measuring angles equal to one sixtieth of a degree
+    搭配 minutes of arc=角分
+    s5.e1(plural): The angle measures 30 degrees and 15 [[minutes]]. // 这个角是30度15分。
+@l2 adjective | 极其微小与细致入微
+  词元提示[usage]: 形容词通常读作 /maɪˈnjuːt/，美式英语也读作 /maɪˈnuːt/
+  s14 [core] (gradable=True) 极小的，微小的 | extremely small
+    搭配 a minute amount=极少量 ~ a minute difference=极小的差异
+    近义 tiny
+    s14.e1(default): The crack was so [[minute]] that I needed a magnifying glass to see it. // 裂缝极其细小，我得用放大镜才能看见。
+  s15 [extended] (gradable=True) 极细致的，周密的 | involving or showing very careful attention to small details
+    搭配 a minute examination=细致入微的检查 ~ minute detail=细节
+    s15.e1(default): The inspector made a [[minute]] examination of the damaged engine. // 检查员对受损的发动机进行了极为细致的检查。
+@l3 verb | 把会议事项正式记入记录 thirdPersonSingular:minutes past:minuted pastParticiple:minuted presentParticiple:minuting
+  s16 [core] (transitivity=transitive,passive=allowed) [formal] 将……记入会议记录 | to record something in the official written record of a meeting
+    句型 minute a decision=将决定记入会议记录
+    s16.e1(past): The secretary [[minuted]] the committee's decision to postpone the vote. // 秘书将委员会推迟投票的决定记入了会议记录。
+@x1 (l1 idiom extended) in a minute
+  s6 [extended] (-) 马上，立刻 | very soon
+    s6.e1(singular): I'll be with you [[in a minute]]. // 我马上就来陪你。
+@x2 (l1 idiom extended) at the minute
+  s7 [extended] (-) [uk,informal] 目前，眼下 | at the present time
+    s7.e1(singular): I'm busy [[at the minute]], but I can call you later. // 我现在正忙，不过晚点可以给你打电话。
+@x3 (l1 idiom extended) just a minute
+  s8 [extended] (-) [spoken] 稍等一下 | used to ask somebody to wait or pause
+    s8.e1(singular): [[Just a minute]], I need to turn off the stove. // 稍等一下，我得关掉炉子。
+@x4 (l1 idiom extended) wait a minute
+  s9 [extended] (-) [spoken] 等一下，且慢 | used to interrupt because you have noticed or questioned something
+    s9.e1(singular): [[Wait a minute]], this bill includes a meal we didn't order. // 等一下，这张账单上有一道我们没点的菜。
+@x5 (l1 idiom extended) any minute / any minute now
+  s10 [extended] (-) [informal] 随时，很快 | very soon or at any moment
+    s10.e1(singular): The guests should arrive [[any minute now]]. // 客人们应该随时都会到了。
+@x6 (l1 idiom extended) one minute ... the next
+  s11 [extended] (-) 突然或经常改变 | used to describe a situation that changes repeatedly or suddenly
+    s11.e1(singular): [[One minute]] she was laughing, [[the next]] she was crying. // 她刚才还在笑，转眼就哭了。
+@x7 (l1 idiom extended) until the last minute
+  s12 [extended] (-) 直到最后一刻 | until the latest possible time
+    s12.e1(singular): He left his homework [[until the last minute]]. // 他把作业拖到最后一刻才做。
+@x8 (l1 idiom extended) at the last minute
+  s13 [extended] (-) 在最后时刻 | at the latest possible time or just before something happens
+    s13.e1(singular): Our speaker cancelled [[at the last minute]]. // 我们的演讲嘉宾在最后一刻取消了。

@@ -1,0 +1,21 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 afford
+@l1 verb | 承担费用或后果，也指提供机会 thirdPersonSingular:affords past:afforded pastParticiple:afforded presentParticiple:affording
+  s1 [core] (transitivity=transitive,passive=not_applicable) 买得起，付得起 | to have enough money to pay for something
+    句型 afford something=买得起某物 ~ afford to do something=有钱做某事
+    搭配 afford the rent=付得起房租
+    s1.e1(base): We cannot [[afford]] a larger apartment. // 我们买不起更大的公寓。
+  s2 [core] (transitivity=transitive,passive=not_applicable) 承担得起，承受得住 | to be able to do or allow something without unacceptable consequences
+    句型 afford to do something=承担得起做某事的后果 ~ afford something=承受得住某事
+    搭配 afford a mistake=承受得住一次错误
+    s2.e1(base): We cannot [[afford]] to lose any more time. // 我们不能再浪费时间了。
+    note[usage]: 常与 can、could、be able to 连用，尤用于否定句和疑问句
+  s3 [extended] (transitivity=transitive,passive=allowed) [formal] 提供，给予 | to provide something such as an opportunity or a view
+    句型 afford something=提供某物 ~ afford somebody something=给予某人某物 ~ afford something to somebody=向某人提供某物
+    搭配 afford an opportunity=提供机会 ~ afford a view=提供视野
+    s3.e1(thirdPersonSingular): The balcony [[affords]] a clear view of the sea. // 从阳台可以清楚地看到大海。

@@ -1,0 +1,171 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 close
+@l1 verb | 关闭、结束与靠近 thirdPersonSingular:closes past:closed pastParticiple:closed presentParticiple:closing
+  s1 [core] (transitivity=both) 关上，合上 | to move something so that an opening is covered or no longer open, or to move into this position
+    搭配 close a door=关门 ~ close your eyes=闭上眼睛
+    s1.e1(base): Please [[close]] the window before you leave. // 离开前请关上窗户。
+    s1.e2(past): The door [[closed]] behind her. // 门在她身后关上了。
+  s2 [core] (transitivity=both) 关闭，停止营业 | to stop operating or providing a service, or to make a business or service do this
+    搭配 close for the day=当天停止营业 ~ close a business=关闭一家企业
+    s2.e1(thirdPersonSingular): The library [[closes]] at six on Fridays. // 图书馆周五六点关门。
+    s2.e2(past): The company [[closed]] its factory last year. // 公司去年关闭了工厂。
+  s3 [core] (transitivity=transitive,passive=allowed) 封闭，关闭 | to prevent people from using or entering a place
+    句型 close something to somebody=对某人关闭某处
+    s3.e1(past): Police [[closed]] the road after the accident. // 事故发生后，警方封闭了道路。
+  s4 [core] (transitivity=both) 结束，终止 | to end an event or activity, or to come to an end
+    句型 close something with something=以某事结束某活动 ~ close with something=以某事结束
+    s4.e1(past): The chair [[closed]] the meeting with a vote. // 主席以一场表决结束了会议。
+    s4.e2(past): The concert [[closed]] with a song everyone knew. // 音乐会以一首大家都熟悉的歌结束。
+  s5 [core] (transitivity=transitive,passive=allowed) [domain:computing] 关闭 | to remove a document, window or application from view or stop it running
+    搭配 close a window=关闭窗口 ~ close an application=关闭应用程序
+    s5.e1(base): [[Close]] the document before turning off the computer. // 关闭电脑前先关闭文档。
+  s6 [extended] (transitivity=transitive,passive=allowed) 注销，结清 | to end an account or a financial arrangement
+    搭配 close an account=注销账户
+    s6.e1(past): She [[closed]] her bank account after moving abroad. // 她搬到国外后注销了银行账户。
+  s7 [extended] (transitivity=transitive,passive=allowed) [domain:business] 达成，做成 | to complete a business deal or agreement
+    搭配 close a deal=达成交易
+    s7.e1(past): The two companies [[closed]] the deal on Monday. // 两家公司周一达成了交易。
+  s8 [extended] (transitivity=intransitive,passive=not_applicable) [domain:finance] 收盘 | to have a particular price or level at the end of trading
+    句型 close at something=以某价格或点位收盘
+    s8.e1(past): The shares [[closed]] at twelve dollars. // 这些股票收盘时报十二美元。
+  s9 [extended] (transitivity=both) 合拢，愈合 | to bring the edges or parts of something together, or to come together in this way
+    s9.e1(past): The surgeon [[closed]] the wound with stitches. // 外科医生用缝线缝合了伤口。
+    s9.e2(past): The wound [[closed]] without leaving a scar. // 伤口愈合了，没有留下疤痕。
+  s10 [extended] (transitivity=transitive,passive=allowed) 缩小，消除 | to reduce or remove a gap or difference
+    搭配 close a gap=缩小差距
+    s10.e1(base): The new policy aims to [[close]] the gap in pay. // 新政策旨在缩小薪酬差距。
+  s11 [rare] (transitivity=transitive,passive=allowed) [domain:baseball] 为……守住领先优势 | to finish a baseball game as a pitcher while protecting a lead
+    s11.e1(past): She [[closed]] the game with two scoreless innings. // 她在最后两局投球未让对手得分，守住了比赛的领先优势。
+@l2 noun | 结束与结尾
+  s25 [core] (numberRestriction=usually_singular) 结束，终结，结尾 | the end or final part of a period of time, event, activity, or speech
+    句型 come to a close=结束 ~ bring something to a close=使某事结束 ~ at the close of something=在某事结束时
+    s25.e1(singular): The exhibition will come to a [[close]] on Sunday. // 展览将于周日结束。
+    s25.e2(singular): At the [[close]] of her speech, she thanked the volunteers. // 演讲结束时，她感谢了志愿者们。
+  s27 [extended] (numberRestriction=usually_singular) [domain:finance] 收盘 | the end of a day's trading on a financial market
+    s27.e1(singular): The shares had risen by the [[close]] of trading. // 到收盘时，这些股票的价格已经上涨。
+@l3 noun | 住宅小街与围地 plural:closes
+  s28 [extended] (countability=countable) [uk] 住宅小街，住宅区的死胡同 | a short residential street, often with no exit at one end
+    s28.e1(singular): Their house is in a quiet [[close]] near the park. // 他们的房子在公园附近一条安静的住宅小街上。
+    note[usage]: 常用于住宅小街的街名
+  s29 [rare] (countability=countable) [uk] 大教堂围地 | an enclosed area of land around a cathedral and its associated buildings
+    s29.e1(singular): We walked through the cathedral [[close]] after the service. // 礼拜结束后，我们穿过了大教堂围地。
+@l4 adjective | 接近、紧密与仔细 comparative:closer superlative:closest
+  s30 [core] (gradable=True) 近的，接近的 | near in space or time
+    句型 close to something=靠近某处或某个时间 ~ close together=相互靠近
+    s30.e1(default): The hotel is [[close]] to the station. // 酒店离车站很近。
+    s30.e2(default): The deadline is getting [[close]]. // 截止日期快到了。
+  s31 [core] (gradable=True) 亲密的，关系密切的 | having a strong personal relationship with someone
+    句型 close to somebody=与某人关系亲密
+    搭配 a close friend=密友
+    s31.e1(default): Maya has always been [[close]] to her sister. // 玛雅一直和姐姐关系亲密。
+  s32 [core] (gradable=True) 密切相关的，紧密的 | strongly connected or related
+    搭配 a close connection=密切联系 ~ close cooperation=密切合作
+    s32.e1(default): There is a [[close]] connection between sleep and memory. // 睡眠与记忆之间有密切联系。
+  s33 [core] (gradable=True) 几乎达到的，接近的 | nearly reaching a particular amount, result or situation
+    句型 close to something=接近某事物 ~ close to doing something=几乎做某事
+    s33.e1(default): The team was [[close]] to victory. // 球队离胜利已经很近了。
+  s34 [core] (gradable=True) 势均力敌的，比分接近的 | having only a small difference between the competitors or their scores
+    搭配 a close race=势均力敌的竞赛 ~ a close vote=票数接近的表决
+    s34.e1(default): It was a [[close]] game until the final minute. // 直到最后一分钟，比赛双方的比分都很接近。
+  s35 [core] (position=usually_attributive,gradable=True) 仔细的，周密的 | careful and thorough
+    搭配 close attention=密切关注 ~ close examination=仔细检查
+    s35.e1(default): A [[close]] examination revealed a crack in the pipe. // 仔细检查发现管子上有一条裂缝。
+  s36 [extended] (gradable=True) 相似的，忠实于原作的 | very similar to something or faithful to an original
+    搭配 a close resemblance=非常相似 ~ a close translation=忠实的翻译
+    s36.e1(default): The film is a [[close]] adaptation of the novel. // 这部电影忠实地改编自那部小说。
+  s37 [extended] (gradable=True) 严密的，严格的 | strictly controlled or carefully watched
+    搭配 under close supervision=受到严格监督
+    s37.e1(default): The patient remained under [[close]] observation overnight. // 病人整夜受到严密观察。
+  s38 [extended] (gradable=True) 贴身的，紧密的 | fitting tightly against a surface or body
+    搭配 a close fit=贴合
+    s38.e1(default): The jacket has a [[close]] fit around the waist. // 这件夹克的腰部很贴身。
+  s39 [extended] (position=usually_attributive) 剪得很短的，贴近皮肤的 | cut very short or made very near the skin
+    搭配 a close shave=贴面剃须
+    s39.e1(default): He keeps his hair in a [[close]] cut. // 他把头发剪得很短。
+  s40 [extended] (gradable=True) 闷热不通风的 | unpleasantly warm and lacking fresh air
+    s40.e1(default): The room felt [[close]] after the windows had been shut all day. // 窗户关了一整天，房间里感觉闷热不通风。
+  s41 [rare] (gradable=True) 密集的，紧密排列的 | having parts or members packed tightly together
+    搭配 a close weave=紧密的织法
+    s41.e1(default): The fabric has a [[close]] weave that keeps out the wind. // 这种织物编织紧密，能够挡风。
+  s42 [rare] (position=usually_predicative,gradable=True) 守口如瓶的，不愿透露的 | unwilling to reveal information or talk about something
+    句型 close about something=对某事守口如瓶
+    s42.e1(default): She is very [[close]] about her plans for the future. // 她对自己未来的计划守口如瓶。
+  s43 [rare] (gradable=True) 吝啬的 | unwilling to spend or give money
+    句型 close with money=花钱吝啬
+    s43.e1(default): His uncle is [[close]] with his money. // 他的叔叔花钱很吝啬。
+@l5 adverb | 靠近与紧贴 comparative:closer superlative:closest
+  s46 [core] (-) 靠近地，在近处 | near someone or something in space
+    句型 come close=走近 ~ stay close to somebody=待在某人身边
+    s46.e1(default): Come [[close]] so I can show you the picture. // 靠近一点，我好给你看这张照片。
+    note[comparison]: 辨析 close 常表示距离近；closely 常表示仔细地或密切地
+  s47 [extended] (-) 紧贴地，贴近地 | with little or no space between something and a surface
+    搭配 hold somebody close=紧紧抱住某人
+    s47.e1(default): She held the letter [[close]] against her chest. // 她把信紧贴在胸前。
+  s48 [extended] (-) 几乎，差一点 | almost achieving or experiencing something
+    句型 come close to doing something=差点做某事
+    s48.e1(default): The cyclist came [[close]] to hitting the parked car. // 骑车人差点撞上那辆停着的车。
+  s49 [extended] (-) 接近地，大约 | nearly a particular amount or time
+    句型 close to a number=接近某个数量
+    s49.e1(default): The repair cost [[close]] to a thousand dollars. // 维修费接近一千美元。
+@x1 (l1 phrasal_verb core) close down
+  s12 [core] (transitivity=intransitive,passive=not_applicable) 停止营业，永久关闭 | to stop operating, especially permanently
+    搭配 close down permanently=永久停业
+    s12.e1(past): The small shop [[closed down]] after thirty years. // 那家小店营业三十年后关门了。
+@x2 (l1 phrasal_verb core) close something down
+  s13 [core] (transitivity=transitive,passive=allowed) 关闭，使停业 | to make a business or service stop operating
+    句型 close something down=关闭某企业或服务
+    s13.e1(past): The owners [[closed down]] the restaurant in June. // 店主六月关闭了这家餐厅。
+@x3 (l1 phrasal_verb extended) close in on somebody / close in on something
+  s14 [extended] (transitivity=intransitive,passive=not_applicable) 逼近，包围 | to move nearer to someone or something, especially in order to catch or attack them
+    句型 close in on somebody=逼近某人
+    s14.e1(presentParticiple): The police were [[closing in on]] the suspect. // 警方正逐渐逼近嫌疑人。
+  s15 [extended] (transitivity=intransitive,passive=not_applicable) [figurative] 逐渐靠近，使人感到压迫 | to seem to surround someone more closely and restrict them
+    s15.e1(base): The dark walls seemed to [[close in on]] her. // 漆黑的墙壁似乎向她逼近，让她感到压抑。
+@x4 (l1 phrasal_verb extended) close in
+  s16 [extended] (transitivity=intransitive,passive=not_applicable) 逐渐变暗 | to become darker as night approaches
+    s16.e1(presentParticiple): We reached the village as evening was [[closing in]]. // 暮色渐浓时，我们抵达了村庄。
+@x5 (l1 phrasal_verb extended) close something off
+  s17 [extended] (transitivity=transitive,passive=allowed) 封住，封锁 | to block an entrance, space or area so that people cannot use or enter it
+    s17.e1(past): Workers [[closed off]] the tunnel for repairs. // 工人封闭了隧道进行维修。
+@x6 (l1 phrasal_verb extended) close up
+  s18 [extended] (transitivity=intransitive,passive=not_applicable) 不愿交流，不再表露感情 | to stop communicating openly or showing feelings
+    s18.e1(past): He [[closed up]] when the conversation turned to his family. // 谈话转到他的家人时，他便不愿再说了。
+  s20 [extended] (transitivity=intransitive,passive=not_applicable) 愈合，合拢 | to become closed as the sides come together
+    s20.e1(past): The cut [[closed up]] within a week. // 伤口一周内就愈合了。
+  s21 [extended] (transitivity=intransitive,passive=not_applicable) 靠拢，缩小间距 | to move closer together or nearer to someone ahead
+    s21.e1(past): The runners [[closed up]] behind the leader. // 跑步者们在领跑者身后逐渐靠拢。
+  s50 [extended] (transitivity=intransitive,passive=not_applicable) 打烊，暂停营业 | (of a shop or business) to stop operating for the day or temporarily
+    s50.e1(thirdPersonSingular): The café [[closes up]] at nine on weekdays. // 这家咖啡馆工作日九点打烊。
+@x7 (l1 phrasal_verb extended) close something up
+  s19 [extended] (transitivity=transitive,passive=allowed) 关好 | to make a building secure by closing its doors and windows
+    搭配 close up shop=打烊，关门歇业
+    s19.e1(past): She [[closed up]] the house before leaving for the winter. // 她离开去别处过冬前，把房子的门窗都关好了。
+@x8 (l1 phrasal_verb extended) close something out
+  s22 [extended] (transitivity=transitive,passive=allowed) [us] 以……结束 | to bring an event or activity to an end with something
+    s22.e1(past): The band [[closed out]] the show with its best-known song. // 乐队以最著名的一首歌结束了演出。
+@x9 (l1 prepositional_verb extended) close on something
+  s23 [extended] (transitivity=intransitive,passive=not_applicable) [us] 达成购房交易 | to complete the legal and financial steps of buying property
+    s23.e1(base): They expect to [[close on]] the house next week. // 他们预计下周完成这栋房子的购房手续。
+@x10 (l1 idiom extended) close the book on something
+  s24 [extended] (transitivity=transitive,passive=allowed) 了结，结束处理，不再讨论 | to stop dealing with, investigating, or discussing something, considering it finished or settled
+    s24.e1(base): We have made our decision, so let's [[close the book on]] this issue. // 我们已经作出决定，所以就不要再讨论这个问题了。
+    s24.e2(pastParticiple): Police have finally [[closed the book on]] the case. // 警方终于了结了这起案件。
+@x11 (l4 collocation extended) a close call / a close shave
+  s44 [extended] (-) 刚好避开的危险，侥幸脱险 | a situation in which something dangerous or unpleasant is narrowly avoided
+    搭配 have a close call=侥幸脱险
+    s44.e1(default): The falling branch missed us by inches; that was [[a close call]]. // 掉落的树枝差几英寸就砸到我们，真是险些出事。
+@x12 (l4 idiom extended) close enough
+  s45 [extended] (-) 足够接近的，差不多可以接受的 | sufficiently near, accurate, or similar to be acceptable or serve a purpose
+    s45.e1(default): Her answer wasn't exact, but it was [[close enough]]. // 她的答案不完全准确，但已经足够接近、可以接受了。
+    note[usage]: 可单独用于口语，表示“差不多就行了”
+@x13 (l1 idiom extended) close ranks
+  s51 [extended] (transitivity=transitive,passive=not_applicable) 团结一致（尤指共同抵御批评或威胁） | (of a group of people) to unite and support each other, especially against criticism or a threat
+    s51.e1(past): Party leaders [[closed ranks]] to defend the minister. // 政党领导人团结一致为部长辩护。
+@x14 (l1 idiom extended) close your eyes to something / close one's eyes to something
+  s52 [extended] (transitivity=transitive,passive=not_applicable) 对……视而不见，装作没看见 | to refuse to notice or deal with something unpleasant
+    s52.e1(base): We cannot [[close our eyes to]] the problem of pollution. // 我们不能对污染问题视而不见。

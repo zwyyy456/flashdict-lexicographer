@@ -1,0 +1,466 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lay · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/lay.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　3 组</div><a href="#l1"><span>动词 01</span>放置、铺设与产卵<small>13</small></a><a href="#l2"><span>形容词 02</span>非专业或非神职的<small>2</small></a><a href="#l3"><span>名词 03</span>叙事歌谣；俚语性交或性伴侣<small>2</small></a>
+<p class="dim">31 个用法 · 31 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="lay">
+<header class="entry-header"><h1 class="headword" lang="en">lay</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>放置、铺设与产卵</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/leɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/leɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">lays</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">laid</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪd/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">laid</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪd/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">laying</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈleɪɪŋ/</small></span></div><div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>lay 的过去式和过去分词都是 laid；lay 也是 lie（躺）的过去式，lie 的过去分词是 lain</p></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">放下，搁置</span></h4>
+<p class="def-en" lang="en">to put somebody or something down gently or carefully</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay somebody / something on something</span><span class="pat-zh">把某人或某物放在某物上</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">laid</mark> the baby on the bed.</p><p class="ex-zh">她把婴儿轻轻放在床上。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">使平放，使躺下</span></h4>
+<p class="def-en" lang="en">to put somebody or something in a flat position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay something flat</span><span class="pat-zh">把某物平放</span></div><div class="pattern"><span class="pat-en" lang="en">lay somebody on their back</span><span class="pat-zh">让某人仰卧</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">laid</mark> the ladder flat on the ground.</p><p class="ex-zh">他把梯子平放在地上。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">铺设，铺放</span></h4>
+<p class="def-en" lang="en">to put a material or a series of things in position to cover a surface or form a path</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">Workers are <mark class="target" data-form="presentParticiple">laying</mark> a new floor in the hall.</p><p class="ex-zh">工人正在大厅里铺设新地板。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay a floor</span><span class="col-zh">铺设地板</span></div><div class="collocation"><span class="col-en" lang="en">lay bricks</span><span class="col-zh">砌砖</span></div><div class="collocation"><span class="col-en" lang="en">lay a cable</span><span class="col-zh">铺设电缆</span></div></div>
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">产卵，下蛋</span></h4>
+<p class="def-en" lang="en">to produce eggs from the body</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">The hen <mark class="target" data-form="past">laid</mark> an egg this morning.</p><p class="ex-zh">这只母鸡今天早上下了一个蛋。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay an egg</span><span class="col-zh">下蛋</span></div><div class="collocation"><span class="col-en" lang="en">lay eggs</span><span class="col-zh">产卵</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 8　摆放餐具，摆好餐桌 · 设置，布设 …</summary>
+<section class="sense" data-sense-id="s5" data-tier="extended" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">摆放餐具，摆好餐桌</span></h4>
+<p class="def-en" lang="en">to put plates and other things needed for a meal on a table</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">Mina <mark class="target" data-form="past">laid</mark> the table for dinner.</p><p class="ex-zh">米娜摆好了餐桌，准备吃晚饭。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay the table</span><span class="col-zh">摆好餐桌</span></div></div>
+</section>
+<section class="sense" data-sense-id="s6" data-tier="extended" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">设置，布设</span></h4>
+<p class="def-en" lang="en">to put something in position so that it is ready to be used</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">The soldiers <mark class="target" data-form="past">laid</mark> mines along the road.</p><p class="ex-zh">士兵们沿路布设了地雷。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay a trap</span><span class="col-zh">设下陷阱</span></div><div class="collocation"><span class="col-en" lang="en">lay mines</span><span class="col-zh">布设地雷</span></div></div>
+</section>
+<section class="sense" data-sense-id="s7" data-tier="extended" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">奠定，建立</span></h4>
+<p class="def-en" lang="en">to establish a basis for something that will develop later</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">Their early research <mark class="target" data-form="past">laid</mark> the foundations for the new treatment.</p><p class="ex-zh">他们早期的研究为这种新疗法奠定了基础。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay the foundations for something</span><span class="col-zh">为某事奠定基础</span></div><div class="collocation"><span class="col-en" lang="en">lay the groundwork for something</span><span class="col-zh">为某事做好准备</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="extended" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">提出，提交</span></h4>
+<p class="def-en" lang="en">to present a proposal or information for somebody to consider</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="formal">正式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay something before somebody</span><span class="pat-zh">向某人提交某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">The minister <mark class="target" data-form="past">laid</mark> the report before parliament.</p><p class="ex-zh">部长向议会提交了报告。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s9" data-tier="extended" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">施加，强加</span></h4>
+<p class="def-en" lang="en">to impose a duty, burden or punishment on somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="formal">正式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay something on somebody</span><span class="pat-zh">把某事强加于某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">The new law <mark class="target" data-form="thirdPersonSingular">lays</mark> extra duties on employers.</p><p class="ex-zh">新法律给雇主增加了义务。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">将……归咎于</span></h4>
+<p class="def-en" lang="en">to say that somebody or something is responsible for a problem or mistake</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay the blame for something on somebody / something</span><span class="pat-zh">把某事归咎于某人或某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">The report <mark class="target" data-form="past">laid</mark> the blame for the delay on poor planning.</p><p class="ex-zh">报告把延误归咎于规划不当。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">平息，消除</span></h4>
+<p class="def-en" lang="en">to stop a fear, doubt or suspicion from troubling people</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">The inspection <mark class="target" data-form="past">laid</mark> residents&#x27; fears about the bridge to rest.</p><p class="ex-zh">检查消除了居民对这座桥的担忧。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay fears to rest</span><span class="col-zh">消除恐惧</span></div><div class="collocation"><span class="col-en" lang="en">lay doubts to rest</span><span class="col-zh">消除疑虑</span></div></div>
+</section>
+<section class="sense" data-sense-id="s12" data-tier="extended" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">打赌，下赌注</span></h4>
+<p class="def-en" lang="en">to risk money on the result of an event</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">laid</mark> a bet on the final race.</p><p class="ex-zh">他在最后一场比赛上下了赌注。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay a bet</span><span class="col-zh">下赌注</span></div></div>
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　与……性交</summary>
+<section class="sense" data-sense-id="s13" data-tier="rare" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">与……性交</span></h4>
+<p class="def-en" lang="en">to have sex with somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="slang">俚语</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">He bragged that he had <mark class="target" data-form="pastParticiple">laid</mark> her.</p><p class="ex-zh">他吹嘘说自己和她上过床。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>此用法粗俗，常使人感到冒犯</p></div></section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">lay something down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s14" data-tier="core" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">放下，停止使用</span></h4>
+<p class="def-en" lang="en">to put something that you are holding onto a surface, or to stop using something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay something down</span><span class="pat-zh">放下某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">laid down</mark> her pen and closed the notebook.</p><p class="ex-zh">她放下笔，合上了笔记本。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay down one&#x27;s arms</span><span class="col-zh">放下武器，停止战斗</span></div></div>
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　制定，规定</summary><section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">制定，规定</span></h4>
+<p class="def-en" lang="en">to state a rule or principle officially</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">The agreement <mark class="target" data-form="thirdPersonSingular">lays down</mark> clear rules for sharing costs.</p><p class="ex-zh">协议明确规定了分摊费用的规则。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay down rules</span><span class="col-zh">制定规则</span></div></div>
+</section></details></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 10　lay somebody off · lay off …</summary>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="extended" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">lay somebody off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">解雇，使下岗</span></h4>
+<p class="def-en" lang="en">to stop employing somebody because there is not enough work or money</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">The factory <mark class="target" data-form="past">laid off</mark> twenty workers when orders fell.</p><p class="ex-zh">订单减少时，工厂解雇了二十名工人。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="comparison"><b>辨析</b>通常指因经营原因裁员，而非因员工过错解雇</p></div></section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">lay off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">停止，别再烦扰</span></h4>
+<p class="def-en" lang="en">to stop doing something or bothering somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">lay off somebody</span><span class="pat-zh">别再烦扰某人</span></div><div class="pattern"><span class="pat-en" lang="en">lay off something</span><span class="pat-zh">停止做或使用某事物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Lay off</mark> and let me finish my work.</p><p class="ex-zh">别烦我，让我把工作做完。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="extended" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">lay something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">铺开，摆开</span></h4>
+<p class="def-en" lang="en">to arrange things so that they can be seen or used</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">laid out</mark> the ingredients on the kitchen counter.</p><p class="ex-zh">她把食材摆在厨房台面上。</p></div></div>
+
+</section><section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">清楚地说明</span></h4>
+<p class="def-en" lang="en">to explain a plan or an argument clearly and in detail</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">The report <mark class="target" data-form="thirdPersonSingular">lays out</mark> three options for reducing traffic.</p><p class="ex-zh">报告清楚地列出了减少交通流量的三个方案。</p></div></div>
+
+</section><section class="sense" data-sense-id="s30" data-tier="extended" id="s30">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">花费，支出（大笔钱）</span></h4>
+<p class="def-en" lang="en">to spend a large amount of money on something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">They had to <mark class="target" data-form="base">lay out</mark> a lot of money on repairs.</p><p class="ex-zh">他们不得不花一大笔钱来修理。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">lay out money on something</span><span class="col-zh">在某事上花钱</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="extended" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">lay somebody out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">击倒，打昏</span></h4>
+<p class="def-en" lang="en">to knock somebody to the ground or make them unconscious</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">One punch <mark class="target" data-form="past">laid</mark> the boxer <mark class="target" data-form="past">out</mark>.</p><p class="ex-zh">一拳就把那名拳击手打倒了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">lay somebody up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s21" data-tier="extended" id="s21">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使卧床，使无法活动</span></h4>
+<p class="def-en" lang="en">to make somebody unable to work or move around normally because of illness or injury</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">A back injury <mark class="target" data-form="past">laid</mark> her <mark class="target" data-form="past">up</mark> for weeks.</p><p class="ex-zh">背伤使她好几个星期无法正常活动。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="extended" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">lay something in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">储存，贮备</span></h4>
+<p class="def-en" lang="en">to store something for future use</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">The family <mark class="target" data-form="past">laid in</mark> enough food for the winter.</p><p class="ex-zh">这家人储备了足够过冬的食物。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="extended" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">lay claim to something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">声称拥有，宣称对……有权利</span></h4>
+<p class="def-en" lang="en">to state that you have a right to something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">Both countries <mark class="target" data-form="past">laid claim to</mark> the island.</p><p class="ex-zh">两国都声称对该岛拥有主权。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">lay hands on something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s24" data-tier="extended" id="s24">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">找到，弄到</span></h4>
+<p class="def-en" lang="en">to find or obtain something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">I read every book on the subject that I could <mark class="target" data-form="base">lay</mark> my <mark class="target" data-form="base">hands on</mark>.</p><p class="ex-zh">我读了所有能找到的关于这个主题的书。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="extended" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">lay a hand on somebody</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s25" data-tier="extended" id="s25">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">打，伤害</span></h4>
+<p class="def-en" lang="en">to touch somebody violently or hurt them</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">He promised he would never <mark class="target" data-form="base">lay a hand on</mark> his children.</p><p class="ex-zh">他保证绝不会动手打孩子。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>常用于否定句</p></div></section></section>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l1" data-tier="extended" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">lay down one&#x27;s life</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s31" data-tier="extended" id="s31">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">献出生命，牺牲</span></h4>
+<p class="def-en" lang="en">to die in order to save or defend somebody or something</p></div>
+<div class="grammar"><span class="label" data-value="formal">正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">It takes great courage to <mark class="target" data-form="base">lay down one&#x27;s life</mark> for others.</p><p class="ex-zh">为他人献出生命需要莫大的勇气。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="adjective">形容词 02</span>非专业或非神职的</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/leɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/leɪ/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s26" data-tier="core" id="s26">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">外行的，非专业的</span></h4>
+<p class="def-en" lang="en">not having professional or specialist knowledge of a subject</p></div>
+<div class="grammar"><span class="position" data-value="attributive_only">只作定语</span><span class="gradable" data-value="false">通常不分程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en">The guide explains the procedure in language a <mark class="target" data-form="default">lay</mark> person can understand.</p><p class="ex-zh">这份指南用外行也能理解的语言解释了这一程序。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a lay person</span><span class="col-zh">外行人</span></div><div class="collocation"><span class="col-en" lang="en">a lay audience</span><span class="col-zh">非专业听众</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　非神职的，世俗信徒的</summary>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">非神职的，世俗信徒的</span></h4>
+<p class="def-en" lang="en">belonging to a religious community but not being a member of the clergy</p></div>
+<div class="grammar"><span class="position" data-value="attributive_only">只作定语</span><span class="gradable" data-value="false">通常不分程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">A <mark class="target" data-form="default">lay</mark> member of the church led the meeting.</p><p class="ex-zh">教会的一位非神职成员主持了会议。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a lay member</span><span class="col-zh">非神职成员</span></div></div>
+</section>
+</details>
+</section>
+<section class="lexeme" data-lexeme-id="l3" id="l3">
+<header class="lexeme-header" data-lexeme-id="l3"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 03</span>叙事歌谣；俚语性交或性伴侣</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/leɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/leɪ/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">lays</b><small class="form-ipa" data-accent="uk-us" data-form="default">/leɪz/</small></span></div></header>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 2　叙事短诗，叙事歌谣 · 性交，性伴侣</summary>
+<section class="sense" data-sense-id="s28" data-tier="rare" id="s28">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">叙事短诗，叙事歌谣</span></h4>
+<p class="def-en" lang="en">a short narrative poem or song, especially one from an old tradition</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="literary">文学</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">The singer performed a medieval <mark class="target" data-form="singular">lay</mark> about a brave knight.</p><p class="ex-zh">歌手演唱了一首关于勇敢骑士的中世纪叙事歌谣。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s29" data-tier="rare" id="s29">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">性交，性伴侣</span></h4>
+<p class="def-en" lang="en">an act of sex or a person considered as a sexual partner</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="slang">俚语</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en">He described her as a good <mark class="target" data-form="singular">lay</mark>.</p><p class="ex-zh">他称她是个很棒的性伴侣。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>指人时粗俗且物化他人</p></div></section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

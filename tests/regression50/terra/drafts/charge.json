@@ -1,0 +1,764 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "guide": "收费、指控、充电与冲锋",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "收费，要价",
+            "en": "to ask an amount of money as the price of goods or services"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "form": "thirdPersonSingular",
+              "en": "The hotel [[charges]] guests for parking.",
+              "zh": "酒店向客人收取停车费。"
+            },
+            {
+              "form": "thirdPersonSingular",
+              "en": "The museum [[charges]] $10 for admission.",
+              "zh": "这家博物馆收取10美元门票。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge somebody for something",
+              "zh": "向某人收取某物的费用"
+            },
+            {
+              "pattern": "charge somebody an amount",
+              "zh": "向某人收取一定金额"
+            },
+            {
+              "pattern": "charge an amount for something",
+              "zh": "对某物收取一定金额"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "正式指控，起诉",
+            "en": "to accuse somebody officially of a crime"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "Police [[charged]] the driver with dangerous driving.",
+              "zh": "警方指控司机危险驾驶。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge somebody with something",
+              "zh": "指控某人犯有某罪"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示正式指控某人犯某罪时用 charge somebody with something"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "指责，控诉",
+            "en": "to say that somebody has done something wrong"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The report [[charged]] the company with misleading customers.",
+              "zh": "报告指责该公司误导顾客。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge somebody with something",
+              "zh": "指责某人做了某事"
+            },
+            {
+              "pattern": "charge that ...",
+              "zh": "指责说……"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "充电",
+            "en": "to put electrical energy into a battery or device, or to receive electrical energy"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "I [[charged]] my phone before leaving home.",
+              "zh": "出门前我给手机充了电。"
+            },
+            {
+              "form": "base",
+              "en": "The battery takes two hours to [[charge]].",
+              "zh": "这块电池需要两小时充满电。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "charge a battery",
+              "zh": "给电池充电"
+            },
+            {
+              "en": "charge a phone",
+              "zh": "给手机充电"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "猛冲，冲锋",
+            "en": "to move forward quickly and forcefully"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The bull [[charged]] at the gate.",
+              "zh": "公牛向大门猛冲过去。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge at somebody / something",
+              "zh": "向某人或某物猛冲"
+            },
+            {
+              "pattern": "charge into something",
+              "zh": "冲进某处"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "向……发起猛攻",
+            "en": "to rush towards and attack somebody or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The soldiers [[charged]] the enemy positions.",
+              "zh": "士兵们向敌军阵地发起冲锋。"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "把费用记入账，记在……账上",
+            "en": "to record an amount as money that somebody must pay"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The restaurant [[charged]] the meal to our room.",
+              "zh": "餐厅把餐费记在了我们的房间账上。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge something to something",
+              "zh": "将某项费用记在某账户上"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "用信用卡支付",
+            "en": "to pay for something using a credit card"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "She [[charged]] the tickets to her credit card.",
+              "zh": "她用信用卡支付了票款。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge something to something",
+              "zh": "用某张信用卡支付某物"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "赋予职责，委托",
+            "en": "to give somebody an official duty or responsibility"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "pastParticiple",
+              "en": "The committee was [[charged]] with reviewing the rules.",
+              "zh": "委员会受命审查这些规则。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge somebody with something",
+              "zh": "委托某人负责某事"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "使带电",
+            "en": "to give something an electrical charge"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "Rubbing the balloon [[charged]] its surface.",
+              "zh": "摩擦气球使其表面带了电。"
+            }
+          ],
+          "labels": [
+            "domain:engineering"
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "rare",
+          "definition": {
+            "zh": "指示，告诫",
+            "en": "to tell somebody formally or authoritatively to do something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The judge [[charged]] the jury to consider only the evidence presented.",
+              "zh": "法官指示陪审团只考虑庭上提出的证据。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge somebody to do something",
+              "zh": "指示某人做某事"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "使充满，使富有",
+            "en": "to fill something with an emotion or quality"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The announcement [[charged]] the room with excitement.",
+              "zh": "这则消息让整个房间充满了兴奋的气氛。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge something with something",
+              "zh": "使某物充满某种情绪或特质"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "装填",
+            "en": "to fill a device or weapon with the material needed for it to operate"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The crew [[charged]] the cannon with powder.",
+              "zh": "炮兵们给大炮装填了火药。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "charge something with something",
+              "zh": "用某物装填某设备或武器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "guide": "费用、指控、责任与电荷",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "费用，收费",
+            "en": "an amount of money that must be paid for goods or a service"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "There is a small [[charge]] for delivery.",
+              "zh": "送货要收取少量费用。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a charge for something",
+              "zh": "某项服务或物品的费用"
+            },
+            {
+              "pattern": "free of charge",
+              "zh": "免费"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a delivery charge",
+              "zh": "送货费"
+            },
+            {
+              "en": "an additional charge",
+              "zh": "额外费用"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "正式指控，罪名",
+            "en": "an official statement that somebody may be guilty of a crime"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "She faces a [[charge]] of fraud.",
+              "zh": "她面临欺诈罪的指控。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a charge of something",
+              "zh": "某项罪名"
+            },
+            {
+              "pattern": "bring a charge against somebody",
+              "zh": "对某人提出指控"
+            },
+            {
+              "pattern": "face a charge",
+              "zh": "面临指控"
+            }
+          ],
+          "labels": [
+            "domain:law"
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "core",
+          "definition": {
+            "zh": "指责，控诉",
+            "en": "a statement that somebody has done something wrong"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The manager denied the [[charge]] that she had ignored staff complaints.",
+              "zh": "经理否认了她无视员工投诉的指责。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a charge that ...",
+              "zh": "关于……的指责"
+            },
+            {
+              "pattern": "a charge of something",
+              "zh": "对某事的指责"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "core",
+          "definition": {
+            "zh": "掌管，负责，照管",
+            "en": "responsibility for managing or caring for somebody or something"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The children were left in the [[charge]] of their aunt.",
+              "zh": "孩子们被交给姑妈照看。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "in somebody's charge",
+              "zh": "由某人负责照管"
+            },
+            {
+              "pattern": "take charge of something",
+              "zh": "接管某事物"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "core",
+          "definition": {
+            "zh": "电荷，电量",
+            "en": "the electrical property of matter that can be positive or negative, or an amount of electricity stored in something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "An electron has a negative [[charge]].",
+              "zh": "电子带负电荷。"
+            },
+            {
+              "form": "singular",
+              "en": "The battery has enough [[charge]] for another hour.",
+              "zh": "电池的电量还够用一小时。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a positive charge",
+              "zh": "正电荷"
+            },
+            {
+              "en": "a negative charge",
+              "zh": "负电荷"
+            },
+            {
+              "en": "hold a charge",
+              "zh": "保持电量"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "猛冲，冲锋",
+            "en": "a sudden fast movement towards somebody or something, especially in attack"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The cavalry began a [[charge]] across the field.",
+              "zh": "骑兵开始横穿原野发起冲锋。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lead a charge",
+              "zh": "带头冲锋"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "装药，炸药量",
+            "en": "an amount of explosive placed somewhere to be detonated"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The workers set a [[charge]] to break up the rock.",
+              "zh": "工人们安放了一包炸药来炸碎岩石。"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "set a charge",
+              "zh": "安放炸药"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "受照管的人",
+            "en": "a person for whom somebody is responsible"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "plural",
+              "en": "The nurse checked that her young [[charges]] were asleep.",
+              "zh": "护士查看她照顾的孩子们是否已经睡着。"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "职责，任务",
+            "en": "a duty or task formally given to somebody"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The board gave the committee a [[charge]] to review safety procedures.",
+              "zh": "董事会委托委员会审查安全程序。"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "强烈的情绪，刺激",
+            "en": "a strong feeling of excitement or emotional energy"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The crowd felt a [[charge]] of excitement when the band appeared.",
+              "zh": "乐队一出场，人群便感到一阵兴奋。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "in charge of something",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "负责，主管",
+            "en": "having responsibility or control"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "Maya is [[in charge of]] the project.",
+              "zh": "玛雅负责这个项目。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be in charge of something",
+              "zh": "负责某事"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "in the charge of somebody",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "在……控制下，由……负责",
+            "en": "under the responsibility or control of somebody"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "The project is [[in the charge of]] an experienced engineer.",
+              "zh": "这个项目由一位经验丰富的工程师负责。"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "in charge of 表示某人负责某事；in the charge of 表示某事由某人负责"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "take charge of somebody",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "掌管，负责",
+            "en": "to take responsibility for or control of somebody or something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "An experienced nurse [[took charge of]] the ward.",
+              "zh": "一位经验丰富的护士接管了病房。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "free of charge",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "免费",
+            "en": "without requiring payment"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "form": "singular",
+              "en": "Children under five can enter [[free of charge]].",
+              "zh": "五岁以下儿童可以免费入场。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

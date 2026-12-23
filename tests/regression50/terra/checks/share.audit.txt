@@ -1,0 +1,54 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 share
+@l1 verb | 共享事物并分给他人 thirdPersonSingular:shares past:shared pastParticiple:shared presentParticiple:sharing
+  词元提示[common_mistake]: share something with somebody 表示与某人分享某物，不用 share somebody something
+  s1 [core] (transitivity=both) 共享，共用 | to use or have something jointly with others
+    句型 share something with somebody=与某人共用某物 ~ share with somebody=与某人共享
+    s1.e1(base): The two sisters [[share]] a bedroom. // 姐妹俩共用一间卧室。
+  s2 [core] (transitivity=transitive,passive=allowed) 共有，有相同的 | to have a quality, experience, interest, or opinion in common with others
+    句型 share something with somebody=与某人有共同的某种特征或经历
+    搭配 share an interest=有共同的兴趣 ~ share somebody's view=与某人观点相同
+    s2.e1(base): We [[share]] a love of music. // 我们都热爱音乐。
+  s3 [core] (transitivity=transitive,passive=allowed) 分享，透露 | to tell others about something or make information available to them
+    句型 share something with somebody=向某人分享某事
+    搭配 share information=分享信息 ~ share a post=分享帖子
+    s3.e1(past): He [[shared]] his concerns with his manager. // 他向经理说出了自己的担忧。
+  s4 [core] (transitivity=transitive,passive=allowed) 分给，分配 | to divide something between people so that each receives a part
+    句型 share something between somebody=把某物分给若干人 ~ share something among somebody=在若干人之间分配某物
+    s4.e1(past): They [[shared]] the prize money equally. // 他们平分了奖金。
+  s5 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=in) 参与，分担 | to take part in or receive part of something
+    句型 share in something=分享或分担某事
+    s5.e1(past): Everyone who worked on the project [[shared]] in its success. // 所有参与这个项目的人都分享了它的成功。
+  s6 [extended] (transitivity=transitive,passive=allowed) 共同承担 | to do part of a task or accept part of a responsibility with others
+    搭配 share responsibility=共同承担责任 ~ share the cost=分担费用
+    s6.e1(base): The parents [[share]] responsibility for their children's care. // 父母共同承担照顾孩子的责任。
+@l2 noun | 份额、股份与应尽之责 plural:shares
+  s8 [core] (countability=countable) 一份，份额 | a part of something that is divided among people or groups
+    句型 a share of something=某物的一份
+    搭配 an equal share=相等的一份 ~ a fair share=合理的一份
+    s8.e1(singular): Each child received an equal [[share]] of the cake. // 每个孩子都分到了同样大小的一份蛋糕。
+  s9 [core] (countability=countable) [domain:finance] 股份，股票 | one of the equal parts into which ownership of a company is divided
+    句型 shares in a company=一家公司的股份
+    搭配 buy shares=购买股票 ~ share price=股价
+    s9.e1(plural): She bought [[shares]] in a technology company. // 她购买了一家科技公司的股票。
+  s10 [core] (numberRestriction=usually_singular) 应尽的责任，应做的一份工作 | the part of a task or responsibility that belongs to someone
+    句型 do one's share of something=做好自己应承担的那份工作
+    s10.e1(singular): I did my [[share]] of the cleaning. // 我完成了自己该做的那份清洁工作。
+  s11 [extended] (countability=countable) 份额，占有率 | the proportion of a total amount that belongs to or is accounted for by someone or something
+    搭配 market share=市场份额 ~ share of the vote=得票率
+    s11.e1(singular): The company increased its [[share]] of the market. // 这家公司提高了市场占有率。
+  s12 [rare] (countability=countable) 犁铧 | the sharp metal blade of a plough that cuts through soil
+    s12.e1(singular): The farmer replaced the worn [[share]] on the plough. // 农民换掉了犁上磨损的犁铧。
+@x1 (l1 phrasal_verb extended) share something out
+  s7 [extended] (transitivity=transitive,passive=allowed) 分发，分配 | to divide and distribute something among a group
+    句型 share something out among somebody=把某物分发给若干人
+    s7.e1(past): The teacher [[shared out]] the pencils among the children. // 老师把铅笔分发给孩子们。
+@x2 (l2 idiom extended) have one's share of something
+  s13 [extended] (-) 已经有过不少，经历过不少 | used to say that someone has had or experienced a considerable amount of something
+    句型 have one's share of problems=遇到过不少问题
+    s13.e1(singular): She has [[had her share of]] setbacks. // 她经历过不少挫折。

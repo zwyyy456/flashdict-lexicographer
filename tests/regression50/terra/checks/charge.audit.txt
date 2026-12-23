@@ -1,0 +1,92 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 charge
+@l1 verb | 收费、指控、充电与冲锋 thirdPersonSingular:charges past:charged pastParticiple:charged presentParticiple:charging
+  s1 [core] (transitivity=both) 收费，要价 | to ask an amount of money as the price of goods or services
+    句型 charge somebody for something=向某人收取某物的费用 ~ charge somebody an amount=向某人收取一定金额 ~ charge an amount for something=对某物收取一定金额
+    s1.e1(thirdPersonSingular): The hotel [[charges]] guests for parking. // 酒店向客人收取停车费。
+    s1.e2(thirdPersonSingular): The museum [[charges]] $10 for admission. // 这家博物馆收取10美元门票。
+  s2 [core] (transitivity=transitive,passive=allowed) 正式指控，起诉 | to accuse somebody officially of a crime
+    句型 charge somebody with something=指控某人犯有某罪
+    s2.e1(past): Police [[charged]] the driver with dangerous driving. // 警方指控司机危险驾驶。
+    note[common_mistake]: 表示正式指控某人犯某罪时用 charge somebody with something
+  s3 [core] (transitivity=transitive,passive=allowed) 指责，控诉 | to say that somebody has done something wrong
+    句型 charge somebody with something=指责某人做了某事 ~ charge that ...=指责说……
+    s3.e1(past): The report [[charged]] the company with misleading customers. // 报告指责该公司误导顾客。
+  s4 [core] (transitivity=both) 充电 | to put electrical energy into a battery or device, or to receive electrical energy
+    搭配 charge a battery=给电池充电 ~ charge a phone=给手机充电
+    s4.e1(past): I [[charged]] my phone before leaving home. // 出门前我给手机充了电。
+    s4.e2(base): The battery takes two hours to [[charge]]. // 这块电池需要两小时充满电。
+  s5 [core] (transitivity=intransitive,passive=not_applicable) 猛冲，冲锋 | to move forward quickly and forcefully
+    句型 charge at somebody / something=向某人或某物猛冲 ~ charge into something=冲进某处
+    s5.e1(past): The bull [[charged]] at the gate. // 公牛向大门猛冲过去。
+  s6 [extended] (transitivity=transitive,passive=allowed) 向……发起猛攻 | to rush towards and attack somebody or something
+    s6.e1(past): The soldiers [[charged]] the enemy positions. // 士兵们向敌军阵地发起冲锋。
+  s7 [extended] (transitivity=transitive,passive=allowed) 把费用记入账，记在……账上 | to record an amount as money that somebody must pay
+    句型 charge something to something=将某项费用记在某账户上
+    s7.e1(past): The restaurant [[charged]] the meal to our room. // 餐厅把餐费记在了我们的房间账上。
+  s8 [extended] (transitivity=transitive,passive=allowed) 用信用卡支付 | to pay for something using a credit card
+    句型 charge something to something=用某张信用卡支付某物
+    s8.e1(past): She [[charged]] the tickets to her credit card. // 她用信用卡支付了票款。
+  s9 [extended] (transitivity=transitive,passive=allowed) [formal] 赋予职责，委托 | to give somebody an official duty or responsibility
+    句型 charge somebody with something=委托某人负责某事
+    s9.e1(pastParticiple): The committee was [[charged]] with reviewing the rules. // 委员会受命审查这些规则。
+  s10 [extended] (transitivity=transitive,passive=allowed) [domain:engineering] 使带电 | to give something an electrical charge
+    s10.e1(past): Rubbing the balloon [[charged]] its surface. // 摩擦气球使其表面带了电。
+  s12 [extended] (transitivity=transitive,passive=allowed) [figurative] 使充满，使富有 | to fill something with an emotion or quality
+    句型 charge something with something=使某物充满某种情绪或特质
+    s12.e1(past): The announcement [[charged]] the room with excitement. // 这则消息让整个房间充满了兴奋的气氛。
+  s13 [extended] (transitivity=transitive,passive=allowed) 装填 | to fill a device or weapon with the material needed for it to operate
+    句型 charge something with something=用某物装填某设备或武器
+    s13.e1(past): The crew [[charged]] the cannon with powder. // 炮兵们给大炮装填了火药。
+  s11 [rare] (transitivity=transitive,passive=allowed) [formal] 指示，告诫 | to tell somebody formally or authoritatively to do something
+    句型 charge somebody to do something=指示某人做某事
+    s11.e1(past): The judge [[charged]] the jury to consider only the evidence presented. // 法官指示陪审团只考虑庭上提出的证据。
+@l2 noun | 费用、指控、责任与电荷 plural:charges
+  s14 [core] (countability=countable) 费用，收费 | an amount of money that must be paid for goods or a service
+    句型 a charge for something=某项服务或物品的费用 ~ free of charge=免费
+    搭配 a delivery charge=送货费 ~ an additional charge=额外费用
+    s14.e1(singular): There is a small [[charge]] for delivery. // 送货要收取少量费用。
+  s15 [core] (countability=countable) [domain:law] 正式指控，罪名 | an official statement that somebody may be guilty of a crime
+    句型 a charge of something=某项罪名 ~ bring a charge against somebody=对某人提出指控 ~ face a charge=面临指控
+    s15.e1(singular): She faces a [[charge]] of fraud. // 她面临欺诈罪的指控。
+  s16 [core] (countability=countable) 指责，控诉 | a statement that somebody has done something wrong
+    句型 a charge that ...=关于……的指责 ~ a charge of something=对某事的指责
+    s16.e1(singular): The manager denied the [[charge]] that she had ignored staff complaints. // 经理否认了她无视员工投诉的指责。
+  s17 [core] (countability=uncountable) 掌管，负责，照管 | responsibility for managing or caring for somebody or something
+    句型 in somebody's charge=由某人负责照管 ~ take charge of something=接管某事物
+    s17.e1(singular): The children were left in the [[charge]] of their aunt. // 孩子们被交给姑妈照看。
+  s18 [core] (countability=countable) 电荷，电量 | the electrical property of matter that can be positive or negative, or an amount of electricity stored in something
+    搭配 a positive charge=正电荷 ~ a negative charge=负电荷 ~ hold a charge=保持电量
+    s18.e1(singular): An electron has a negative [[charge]]. // 电子带负电荷。
+    s18.e2(singular): The battery has enough [[charge]] for another hour. // 电池的电量还够用一小时。
+  s19 [extended] (countability=countable) 猛冲，冲锋 | a sudden fast movement towards somebody or something, especially in attack
+    搭配 lead a charge=带头冲锋
+    s19.e1(singular): The cavalry began a [[charge]] across the field. // 骑兵开始横穿原野发起冲锋。
+  s20 [extended] (countability=countable) 装药，炸药量 | an amount of explosive placed somewhere to be detonated
+    搭配 set a charge=安放炸药
+    s20.e1(singular): The workers set a [[charge]] to break up the rock. // 工人们安放了一包炸药来炸碎岩石。
+  s21 [extended] (countability=countable) 受照管的人 | a person for whom somebody is responsible
+    s21.e1(plural): The nurse checked that her young [[charges]] were asleep. // 护士查看她照顾的孩子们是否已经睡着。
+  s22 [extended] (countability=countable) [formal] 职责，任务 | a duty or task formally given to somebody
+    s22.e1(singular): The board gave the committee a [[charge]] to review safety procedures. // 董事会委托委员会审查安全程序。
+  s23 [extended] (countability=countable) 强烈的情绪，刺激 | a strong feeling of excitement or emotional energy
+    s23.e1(singular): The crowd felt a [[charge]] of excitement when the band appeared. // 乐队一出场，人群便感到一阵兴奋。
+@x1 (l2 idiom extended) in charge of something
+  s24 [extended] (-) 负责，主管 | having responsibility or control
+    句型 be in charge of something=负责某事
+    s24.e1(singular): Maya is [[in charge of]] the project. // 玛雅负责这个项目。
+@x2 (l2 idiom extended) in the charge of somebody
+  s25 [extended] (-) 在……控制下，由……负责 | under the responsibility or control of somebody
+    s25.e1(singular): The project is [[in the charge of]] an experienced engineer. // 这个项目由一位经验丰富的工程师负责。
+    note[comparison]: in charge of 表示某人负责某事；in the charge of 表示某事由某人负责
+@x3 (l2 idiom extended) take charge of somebody
+  s26 [extended] (-) 掌管，负责 | to take responsibility for or control of somebody or something
+    s26.e1(singular): An experienced nurse [[took charge of]] the ward. // 一位经验丰富的护士接管了病房。
+@x4 (l2 idiom extended) free of charge
+  s27 [extended] (-) 免费 | without requiring payment
+    s27.e1(singular): Children under five can enter [[free of charge]]. // 五岁以下儿童可以免费入场。

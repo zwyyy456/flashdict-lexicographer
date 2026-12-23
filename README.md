@@ -39,6 +39,8 @@ uv run --script scripts/word.py --work "$W" quiz record
 uv run --with 'jsonschema>=4.18,<5' python -m unittest discover -s tests
 ```
 
+上述命令同时执行单元测试和 [50 词离线回归](tests/regression50/README.md)。可直接打开 [Terra 初稿与审校报告](tests/regression50/terra/index.html) 和 [Gemini 修订对照报告](tests/regression50/gemini/index.html)。回归使用历史数据，无需调用模型。
+
 ## 参考
 
 - [事实准备与新词核验](references/facts.md)

@@ -1,0 +1,1491 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "lɪv"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "lɪv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lives",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lived",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lived",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "lɪvd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "living",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlɪvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈlɪvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "居住、生存与经历生活",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "居住",
+            "en": "to have your home in a particular place"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "My sister lives in a small town near the coast.",
+              "zh": "我姐姐住在海岸附近的一个小镇上。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "lives"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live in a place",
+              "zh": "住在某地"
+            },
+            {
+              "pattern": "live with somebody",
+              "zh": "与某人同住"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "活着，生存",
+            "en": "to be alive or remain alive"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "These birds can live for more than twenty years.",
+              "zh": "这些鸟能活二十多年。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live for a period of time",
+              "zh": "存活一段时间"
+            },
+            {
+              "pattern": "live to be a particular age",
+              "zh": "活到某个岁数"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "过生活",
+            "en": "to have a particular kind or quality of life"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Even on a modest pension, they live very comfortably.",
+              "zh": "即使退休金不高，他们也过得很舒适。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 35,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live well",
+              "zh": "过得好"
+            },
+            {
+              "pattern": "live in poverty",
+              "zh": "生活贫困"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "过着，度过",
+            "en": "to spend your life in a particular way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "She lived a life of adventure, travelling to over fifty countries.",
+              "zh": "她过着充满冒险的生活，去过五十多个国家。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "lived"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live a happy life",
+              "zh": "过幸福的生活"
+            },
+            {
+              "pattern": "live your life",
+              "zh": "过自己的生活"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "充分享受生活",
+            "en": "to enjoy life fully and do things that make it meaningful"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "He decided to travel and really live while he was young.",
+              "zh": "他决定趁年轻去旅行，真正享受生活。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 36,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "继续存在，留存",
+            "en": "to continue to exist in people's memories or in a later form"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "Her music lives in the hearts of her listeners.",
+              "zh": "她的音乐长存于听众心中。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "lives"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "动词 live 读作 /lɪv/，形容词和副词 live 通常读作 /laɪv/"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪv"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪv"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "活的、实况的与通电的",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "core",
+          "definition": {
+            "zh": "活的，活着的",
+            "en": "alive rather than dead or artificial"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "The market sells live fish in large tanks.",
+              "zh": "市场出售养在大水箱里的活鱼。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live animals",
+              "zh": "活体动物"
+            },
+            {
+              "en": "live fish",
+              "zh": "活鱼"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "live 作“活的”解时通常放在名词前；alive 通常用作表语或后置定语"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "core",
+          "definition": {
+            "zh": "现场表演的，实况转播的",
+            "en": "performed or broadcast as events happen rather than recorded earlier"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "We watched a live broadcast of the concert.",
+              "zh": "我们观看了音乐会的实况转播。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live music",
+              "zh": "现场演奏的音乐"
+            },
+            {
+              "en": "live broadcast",
+              "zh": "实况转播"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "通电的，带电的",
+            "en": "carrying an electric current"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "Do not touch the live wire.",
+              "zh": "不要触碰带电的电线。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live wire",
+              "zh": "带电电线"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "可引爆的，未爆炸的",
+            "en": "containing an explosive charge and capable of exploding"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "Workers found a live bomb at the building site.",
+              "zh": "工人在建筑工地发现了一枚未爆炸的炸弹。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live ammunition",
+              "zh": "实弹"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "仍可能喷发的",
+            "en": "still capable of erupting"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The village lies close to a live volcano.",
+              "zh": "这个村庄靠近一座活火山。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 32,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live volcano",
+              "zh": "活火山"
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "正在使用的，可立即使用的",
+            "en": "currently operating or ready to be used"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The new payment system is now live.",
+              "zh": "新的支付系统现已投入使用。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 34,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live system",
+              "zh": "运行中的系统"
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "当前仍受关注的，尚未解决的",
+            "en": "still important and being discussed or dealt with"
+          },
+          "grammar": {
+            "position": "usually_attributive"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "Funding remains a live issue for the school.",
+              "zh": "经费仍是这所学校需要解决的问题。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live issue",
+              "zh": "当前仍待解决的问题"
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "比赛进行中的，有效的",
+            "en": "in play and able to affect the result of a game"
+          },
+          "grammar": {
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "The ball was still live when the defender picked it up.",
+              "zh": "防守队员拿起球时，球仍处于比赛进行中。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live ball",
+              "zh": "比赛进行中的球"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "rare",
+          "definition": {
+            "zh": "回响强的",
+            "en": "producing a lot of reverberation"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "The hall is so live that even a whisper echoes.",
+              "zh": "大厅的回响很强，连耳语都会产生回声。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:music"
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "rare",
+          "definition": {
+            "zh": "弹性好的，弹跳力强的",
+            "en": "bouncing back readily when struck or compressed"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "The live ball bounced high off the court.",
+              "zh": "这个弹性好的球从球场地面上高高弹起。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "adverb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "laɪv"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "laɪv"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "在现场或以实况方式",
+      "senses": [
+        {
+          "id": "s28",
+          "tier": "core",
+          "definition": {
+            "zh": "在现场，以实况方式",
+            "en": "at the place and time of a performance or event, or by broadcast as it happens"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "Millions of viewers watched the debate live.",
+              "zh": "数百万观众观看了辩论的实况转播。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 39,
+                    "end": 43,
+                    "text": "live"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s28.e2",
+              "en": "I heard the band play live for the first time last night.",
+              "zh": "昨晚我第一次在现场听到这支乐队演奏。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 26,
+                    "text": "live"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "watch something live",
+              "zh": "观看某事的实况"
+            },
+            {
+              "pattern": "perform live",
+              "zh": "现场表演"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "live on",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "继续活着，继续存在",
+            "en": "to remain alive or continue to exist after an event or time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The writer died young, but her stories live on.",
+              "zh": "这位作家英年早逝，但她的故事流传了下来。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 39,
+                    "end": 46,
+                    "text": "live on"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live on in memory",
+              "zh": "留存在记忆中"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live on something",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "靠……生活，以……为食",
+            "en": "to have a particular amount of money or kind of food as what you need to survive"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "on",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "As a student, he lived on very little money.",
+              "zh": "读书时，他靠很少的钱生活。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 25,
+                    "text": "lived on"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live on a small income",
+              "zh": "靠微薄的收入生活"
+            },
+            {
+              "pattern": "live on rice",
+              "zh": "以大米为主食"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live off somebody",
+      "senses": [
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "靠……生活",
+            "en": "to use money or resources from a person or source to support yourself"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "off",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "She lived off her savings while she looked for work.",
+              "zh": "找工作期间，她靠积蓄生活。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "lived off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live off your savings",
+              "zh": "靠积蓄生活"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "live off 常强调生活资料的来源，有时暗含依赖他人；live on 也可强调赖以维生的钱或食物"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "live off something"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live through something",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "经历并挺过",
+            "en": "to experience a difficult period or event and survive it"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "through",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "My grandfather lived through two wars.",
+              "zh": "我祖父经历了两次战争，活了下来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 28,
+                    "text": "lived through"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live through a war",
+              "zh": "经历战争并活下来"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "live up to something",
+      "senses": [
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "达到，符合",
+            "en": "to be as good as a standard or expectation"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "up to",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The hotel lived up to its excellent reviews.",
+              "zh": "这家酒店确实和好评中说的一样好。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 21,
+                    "text": "lived up to"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "live up to expectations",
+              "zh": "不负期望"
+            },
+            {
+              "pattern": "live up to a promise",
+              "zh": "履行承诺"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live with something",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "接受并忍受，与……共处",
+            "en": "to accept and deal with a difficult situation or condition"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "with",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "She has learned to live with the pain in her knee.",
+              "zh": "她已经学会忍受膝盖的疼痛。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 28,
+                    "text": "live with"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "learn to live with something",
+              "zh": "学会接受并忍受某事物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "live something down",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "使被人遗忘",
+            "en": "to make people stop remembering an embarrassing or unpleasant thing you did"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "He never lived down the mistake he made on television.",
+              "zh": "他在电视上犯的那个错误一直被人记着。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 19,
+                    "text": "lived down"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常用于否定句"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live for something",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……为生活的主要乐趣或目标",
+            "en": "to consider something the most important or enjoyable part of your life"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "for",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "She lives for the weekends when she can go hiking.",
+              "zh": "她盼着周末，因为那时她可以去徒步。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "lives for"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live by something",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "按照……行事",
+            "en": "to follow a rule or principle in the way you live"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "by",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "Honesty is a principle he lives by.",
+              "zh": "诚实是他奉行的原则。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 34,
+                    "text": "lives by"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "live out something",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "实现，实践",
+            "en": "to do or experience something that you have imagined or planned"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "She lived out her dream of opening a bakery.",
+              "zh": "她实现了开一家面包店的梦想。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "lived out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live out a dream",
+              "zh": "实现梦想"
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "度过（余生、最后的岁月）",
+            "en": "to spend the rest of your life or a period of time in a particular place or way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "He lived out his final years in a quiet village by the sea.",
+              "zh": "他在海边一个宁静的村庄度过了晚年。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "text": "lived out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "live out one's life",
+              "zh": "度过余生"
+            },
+            {
+              "en": "live out one's final years",
+              "zh": "度过晚年"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "live through somebody",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "通过……的经历来满足自己",
+            "en": "to enjoy or seek fulfillment from another person's experiences rather than your own"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "through",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "He lived through his daughter and pushed her to become a musician.",
+              "zh": "他把自己的愿望寄托在女儿身上，逼她成为音乐家。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 16,
+                    "text": "lived through"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "也常说 live vicariously through somebody"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "text": "live it up",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "尽情享乐，纵情玩乐",
+            "en": "to spend a lot of money and enjoy yourself in an exciting or extravagant way"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "They went to Paris for the weekend and really lived it up.",
+              "zh": "他们周末去了巴黎，尽情享乐了一番。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 46,
+                    "end": 57,
+                    "text": "lived it up"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x13",
+      "text": "live in",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s31",
+          "tier": "extended",
+          "definition": {
+            "zh": "住在工作或学习的地方",
+            "en": "to live at the place where you work or study"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "Some hotel staff live in.",
+              "zh": "一些酒店员工住在工作地点。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "text": "live in"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常见于英式英语"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x14",
+      "text": "live out",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s32",
+          "tier": "extended",
+          "definition": {
+            "zh": "不住在工作或学习的地方，住在外面",
+            "en": "to live away from the place where you work or study"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "Most students live out after their first year.",
+              "zh": "大多数学生在第一年之后就搬到校外住了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 22,
+                    "text": "live out"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常见于英式英语"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "live",
+  "headword": "live",
+  "variants": [],
+  "schemaVersion": 3
+}

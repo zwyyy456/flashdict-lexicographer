@@ -1,0 +1,208 @@
+{
+  "add_expressions": [
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to start doing something with a particular aim",
+            "zh": "着手，开始"
+          },
+          "examples": [
+            {
+              "example": "She set out to build her own business from scratch.",
+              "form": "p",
+              "translation": "她着手白手起家创办自己的企业。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "set out to do something=着手做某事"
+          ],
+          "tier": "extended"
+        }
+      ],
+      "text": "set out",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to enter or visit a place",
+            "zh": "踏入，进入"
+          },
+          "examples": [
+            {
+              "example": "He swore never to [[set foot in]] that house again.",
+              "form": "b",
+              "translation": "他发誓再也不踏进那所房子一步。"
+            }
+          ],
+          "grammar": "-",
+          "patterns": [
+            "set foot in a place=踏入某地",
+            "set foot on something=踏上某物"
+          ],
+          "tier": "core",
+          "usageNotes": [
+            "常用于否定句或条件句"
+          ]
+        }
+      ],
+      "text": "set foot in something",
+      "type": "idiom",
+      "variants": [
+        "set foot on something"
+      ]
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to make something start burning",
+            "zh": "放火烧，使着火"
+          },
+          "examples": [
+            {
+              "example": "Someone set fire to the abandoned warehouse last night.",
+              "form": "p",
+              "translation": "昨晚有人放火烧了那座废弃的仓库。"
+            }
+          ],
+          "grammar": "-",
+          "patterns": [
+            "set fire to something=放火烧某物"
+          ],
+          "tier": "core",
+          "usageNotes": [
+            "?与 set something on fire 义近，但介词及语序不同"
+          ]
+        }
+      ],
+      "text": "set fire to something",
+      "type": "idiom"
+    }
+  ],
+  "add_senses": [
+    {
+      "definition": {
+        "en": "strongly opposed to something",
+        "zh": "坚决反对的"
+      },
+      "examples": [
+        {
+          "example": "Her parents are set against her moving abroad.",
+          "form": "d",
+          "translation": "她父母坚决反对她移居国外。"
+        }
+      ],
+      "grammar": "-,usually_predicative",
+      "parent": "l3",
+      "patterns": [
+        "be set against (doing) something=坚决反对（做）某事"
+      ],
+      "tier": "extended"
+    },
+    {
+      "definition": {
+        "en": "to arrange or display things neatly so that they can be seen or used",
+        "zh": "摆放，陈列"
+      },
+      "examples": [
+        {
+          "example": "She set out the cups and plates on the table.",
+          "form": "p",
+          "translation": "她把杯子和盘子整齐地摆放在桌子上。"
+        }
+      ],
+      "grammar": "T",
+      "parent": "x3",
+      "tier": "extended"
+    },
+    {
+      "definition": {
+        "en": "to put down something that you are holding or carrying",
+        "zh": "放下"
+      },
+      "examples": [
+        {
+          "example": "He set down his heavy suitcase by the door.",
+          "form": "p",
+          "translation": "他把沉重的手提箱放在门边。"
+        }
+      ],
+      "grammar": "T",
+      "labels": [
+        "formal"
+      ],
+      "parent": "x11",
+      "tier": "extended"
+    },
+    {
+      "collocations": [
+        "set up a meeting=安排会议",
+        "set up an appointment=预约"
+      ],
+      "definition": {
+        "en": "to arrange for a meeting, event or activity to happen",
+        "zh": "安排，筹备"
+      },
+      "examples": [
+        {
+          "example": "Could you set up a meeting with the client for Friday?",
+          "form": "b",
+          "translation": "你能安排周五和客户开个会吗？"
+        }
+      ],
+      "grammar": "T",
+      "parent": "x1",
+      "tier": "core"
+    }
+  ],
+  "delete_senses": [
+    "s22"
+  ],
+  "expression_updates": [
+    {
+      "id": "x2",
+      "variants": []
+    }
+  ],
+  "sense_updates": [
+    {
+      "grammar": "T0",
+      "id": "s17"
+    },
+    {
+      "grammar": "T0",
+      "id": "s29"
+    },
+    {
+      "id": "s49",
+      "patterns": [
+        "be set on doing something=决心做某事"
+      ]
+    },
+    {
+      "examples": [
+        {
+          "example": "The house is [[set]] among tall pine trees.",
+          "form": "d",
+          "translation": "房子坐落在高大的松树丛中。"
+        },
+        {
+          "example": "The village is set against a backdrop of snow-covered mountains.",
+          "form": "d",
+          "translation": "这个村庄坐落在雪山背景的映衬下。"
+        }
+      ],
+      "id": "s52",
+      "usageNotes": [
+        "?此处的 be set against something 指以某景物或环境为背景（主语多为地点、建筑或场景），区别于表示人“坚决反对某事”的用法"
+      ]
+    }
+  ]
+}

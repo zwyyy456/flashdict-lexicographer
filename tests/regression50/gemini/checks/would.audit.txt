@@ -1,0 +1,49 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 would
+@l1 modal | 表达假设、意愿与过去的习惯
+  s1 [core] (-) 将会，会 | used as the past form of will when reporting a future event
+    句型 would do something=将会做某事
+    s1.e1(base): Maya said she [[would]] call the next day. // 玛雅说她第二天会打电话。
+  s2 [core] (-) 会，将会 | used to describe what could happen in an imagined situation
+    句型 would do something if ...=如果……就会做某事 ~ would have done something=本来会做某事
+    s2.e1(base): I [[would]] buy the house if I had enough money. // 如果我有足够的钱，我会买下那栋房子。
+    s2.e2(base): We [[would]] have missed the train without your help. // 如果没有你的帮助，我们本来会错过火车。
+  s3 [core] (-) 愿意 | used to ask politely whether somebody is willing to do something
+    句型 would you do something?=请你做某事好吗？
+    s3.e1(base): [[Would]] you open the window, please? // 请你打开窗户好吗？
+  s4 [core] (-) 愿意，不肯，怎么也不 | used to say that somebody was willing or unwilling to do something, or that something refused to work
+    句型 would not / wouldn't do something=不愿意做某事，不肯做某事
+    s4.e1(base): The driver [[would]] not take any money for the ride. // 司机不愿意收这趟车的钱。
+    s4.e2(base): The car [[would]] not start this morning. // 今天早上汽车怎么也发动不起来。
+  s5 [core] (-) 总是，常常，老是，总要 | used to describe something that happened regularly in the past
+    句型 would often do something=过去常常做某事
+    s5.e1(base): Every summer, we [[would]] swim in the river. // 每年夏天，我们都会在河里游泳。
+    s5.e2(base): He [[would]] leave his dirty cups on my desk. // 他老是把脏杯子留在我桌上。
+    note[comparison]: 表示过去的习惯动作时可用 would；表示过去的状态通常用 used to
+    note[usage]: 用于描述过去反复发生且令人不满的行为时，常译为“老是”“总要”
+  s7 [extended] (-) [spoken] 偏要，偏偏会 | used to express irritation that somebody has behaved in a predictable way
+    s7.e1(base): You [[would]] tell her my secret! // 你偏偏把我的秘密告诉了她！
+  s8 [extended] (-) 大概，想必 | used to express a tentative opinion or guess
+    句型 would be something=大概是某事物
+    s8.e1(base): That [[would]] be the delivery driver at the door. // 门口的想必是送货员。
+  s9 [extended] (-) 愿，但愿 | used to express a wish that something were different
+    句型 wish somebody would do something=希望某人做某事
+    s9.e1(base): I wish the neighbors [[would]] turn down their music. // 但愿邻居们把音乐声调小一点。
+    note[common_mistake]: wish 后的 would 常表示希望行为或情况改变
+@x1 (l1 idiom core) would like something
+  s10 [core] (-) 想要 | used to say politely what somebody wants
+    句型 would like something=想要某物 ~ would like to do something=想做某事 ~ would like somebody to do something=想让某人做某事
+    s10.e1(base): I [[would like]] a glass of water, please. // 我想要一杯水，谢谢。
+  s12 [core] (-) 你想要……吗，要不要…… | used to politely offer something to somebody or invite somebody to do something
+    句型 Would you like something?=你想要……吗？ ~ Would you like to do something?=你要不要做某事？
+    s12.e1(base): [[Would]] you [[like]] some tea? // 你想喝点茶吗？
+@x2 (l1 idiom core) would rather
+  s11 [core] (-) 宁愿，更愿意 | used to say what somebody prefers
+    句型 would rather do something=宁愿做某事 ~ would rather do something than do something=宁愿做某事而不愿做另一事 ~ would rather somebody did something=宁愿某人做某事
+    s11.e1(base): I [[would rather]] stay home tonight. // 今晚我宁愿待在家里。
+    note[common_mistake]: 同一主语时，would rather 后直接接动词原形（不加 to）；接不同主语时，从句动词通常用过去式（would rather somebody did something）

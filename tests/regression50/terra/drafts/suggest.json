@@ -1,0 +1,204 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "guide": "提出建议，暗示或令人联想",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "建议，提议",
+            "en": "to put forward an idea or plan for people to consider"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "She [[suggested]] taking the train to avoid traffic.",
+              "zh": "她建议坐火车以避开交通堵塞。"
+            },
+            {
+              "form": "base",
+              "en": "I [[suggest]] that we leave early.",
+              "zh": "我建议我们早点出发。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest doing something",
+              "zh": "建议做某事"
+            },
+            {
+              "pattern": "suggest that somebody do something",
+              "zh": "建议某人做某事"
+            },
+            {
+              "pattern": "suggest that somebody should do something",
+              "zh": "建议某人做某事"
+            },
+            {
+              "pattern": "suggest something to somebody",
+              "zh": "向某人提议某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示建议时，不用 suggest somebody to do something"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "推荐，举荐",
+            "en": "to name someone or something as suitable for a particular purpose"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "Can you [[suggest]] a good restaurant near the station?",
+              "zh": "你能推荐一家车站附近不错的餐馆吗？"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest somebody for something",
+              "zh": "推荐某人担任某职务或参与某事"
+            },
+            {
+              "pattern": "suggest something to somebody",
+              "zh": "向某人推荐某物"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "表明，说明",
+            "en": "to give reason to think that something may be true"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "base",
+              "en": "The results [[suggest]] that the treatment is effective.",
+              "zh": "结果表明这种疗法有效。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest that something is true",
+              "zh": "表明某事可能属实"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "此义的 that 从句通常陈述可能的事实，而表示建议的从句可用动词原形或 should"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "暗示，言下之意是",
+            "en": "to communicate an idea indirectly without stating it plainly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "presentParticiple",
+              "en": "Are you [[suggesting]] that I made the mistake on purpose?",
+              "zh": "你的意思是我故意犯错的吗？"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest that somebody did something",
+              "zh": "暗示某人做了某事"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "使想到，使联想起",
+            "en": "to bring an idea or image into someone's mind"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "The shape of the cloud [[suggested]] a sleeping dragon.",
+              "zh": "那朵云的形状让人联想到一条正在睡觉的龙。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest something to somebody",
+              "zh": "使某人联想到某物"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "suggest itself",
+      "senses": [
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "被想到，浮现于脑海",
+            "en": "to come to someone's mind as a possible idea or solution"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "form": "past",
+              "en": "A simple answer [[suggested itself]] as I read the question again.",
+              "zh": "我重新读了一遍问题，一个简单的答案便浮现在脑海中。"
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "suggest itself to somebody",
+              "zh": "浮现在某人脑海中"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

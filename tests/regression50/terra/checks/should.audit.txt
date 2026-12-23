@@ -1,0 +1,34 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 should
+@l1 modal | 表达建议义务与预期
+  词元提示[usage]: should 常用于提出建议、表达预期和谈论假设情况
+  s1 [core] (-) 应该，应当 | used to say what is advisable or the right thing to do
+    句型 somebody should do something=某人应该做某事 ~ somebody should not do something=某人不应该做某事
+    s1.e1(base): You [[should]] drink more water in hot weather. // 天气炎热时，你应该多喝水。
+    note[common_mistake]: should 后接动词原形，不随主语的人称或数变化
+    note[comparison]: should 通常比 must 语气委婉，表示建议或责任而非强制要求
+  s2 [core] (-) 应该会，按理说会 | used to say that something is likely or expected to happen
+    句型 something should happen=某事应该会发生
+    s2.e1(base): The train [[should]] arrive at noon if it is on time. // 如果火车准点，应该中午到达。
+  s3 [core] (-) 本应该，本不该 | used with have and a past participle to say that a past action was advisable or expected but did not happen, or that it happened when it was not advisable
+    句型 somebody should have done something=某人本应该做某事 ~ somebody should not have done something=某人本不该做某事
+    s3.e1(base): I [[should]] have checked the address before leaving. // 我出门前本应该核对一下地址。
+    note[common_mistake]: should have 后接过去分词，常用于表示遗憾、批评或对过去情况的推测
+  s4 [extended] (-) [formal] 竟然，居然 | used to express surprise or another reaction to a fact or possibility
+    句型 it is strange that somebody should do something=某人竟然做某事，真奇怪
+    s4.e1(base): It's strange that she [[should]] know my name. // 真奇怪，她竟然知道我的名字。
+  s5 [extended] (-) [formal] 万一，假如 | used in a conditional clause to introduce a possible but uncertain event
+    句型 if somebody should do something=万一某人做某事 ~ should somebody do something=万一某人做某事
+    s5.e1(base): If you [[should]] need help, call this number. // 万一你需要帮助，就拨打这个号码。
+  s6 [extended] (-) 应该，必须 | used in a clause after a suggestion, demand or expression of importance
+    句型 recommend that somebody should do something=建议某人做某事 ~ it is important that somebody should do something=某人做某事很重要
+    s6.e1(base): The doctor recommended that he [[should]] rest for a week. // 医生建议他休息一周。
+    note[usage]: 在这类从句中，should 有时可以省略，此时动词仍用原形
+  s7 [extended] (-) [uk,formal] 会，愿意 | used with I or we to express a hypothetical result, wish or preference
+    句型 I should be grateful if ...=如果……我将不胜感激 ~ I should like something=我想要某物
+    s7.e1(base): I [[should]] be grateful if you could reply by Friday. // 如果您能在周五前回复，我将不胜感激。

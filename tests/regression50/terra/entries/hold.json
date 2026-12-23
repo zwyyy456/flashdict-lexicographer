@@ -1,0 +1,2735 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "həʊld"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "hoʊld"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "holds",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "həʊldz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "hoʊldz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "held",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "held"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "held"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "held",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "held"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "held"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "holding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈhəʊldɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈhoʊldɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "握住保持与拥有",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "拿着，握住",
+            "en": "to have something in your hand or arms"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She held the baby in her arms.",
+              "zh": "她把婴儿抱在怀里。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold somebody in your arms",
+              "zh": "把某人抱在怀里"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold hands",
+              "zh": "手拉手"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "使保持在某个位置",
+            "en": "to keep something in a particular position"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Hold the door open while I carry the boxes in.",
+              "zh": "我把箱子搬进去时，请扶着门让它开着。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "text": "Hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold something open",
+              "zh": "使某物保持打开状态"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "支撑，承受",
+            "en": "to support the weight of something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The shelf is strong enough to hold all these books.",
+              "zh": "这个架子足够结实，能承受所有这些书的重量。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 34,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold somebody's weight",
+              "zh": "承受某人的重量"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "容纳，装有",
+            "en": "to have space for or contain a particular amount"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "This bottle holds two litres of water.",
+              "zh": "这个瓶子能装两升水。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "holds"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold two litres",
+              "zh": "容纳两升"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "举办，举行",
+            "en": "to organize an event or meeting"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The school will hold a concert on Friday.",
+              "zh": "学校将在周五举行音乐会。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold a meeting",
+              "zh": "举行会议"
+            },
+            {
+              "en": "hold an election",
+              "zh": "举行选举"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "拥有，持有",
+            "en": "to have a qualification, title, position, or legal right"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "She holds a degree in biology.",
+              "zh": "她拥有生物学学位。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "holds"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold a degree",
+              "zh": "拥有学位"
+            },
+            {
+              "en": "hold office",
+              "zh": "担任公职"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "持有，拥有",
+            "en": "to own or possess something such as shares or information"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The company holds shares in several smaller firms.",
+              "zh": "这家公司持有几家较小公司的股份。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "holds"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold shares",
+              "zh": "持有股份"
+            },
+            {
+              "en": "hold information",
+              "zh": "掌握信息"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "认为，持有观点",
+            "en": "to believe that something is true or have a particular opinion"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "Many scientists hold the view that the climate is changing.",
+              "zh": "许多科学家认为气候正在变化。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold the view that ...",
+              "zh": "认为……"
+            },
+            {
+              "pattern": "hold that ...",
+              "zh": "认为……"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "使保持某种状态",
+            "en": "to keep somebody or something in a particular state"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The police held the suspect in custody overnight.",
+              "zh": "警方将嫌疑人拘留了一夜。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold somebody in custody",
+              "zh": "拘留某人"
+            },
+            {
+              "pattern": "hold something steady",
+              "zh": "使某物保持稳定"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "保留，预留",
+            "en": "to keep something available for somebody to use or obtain later"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The hotel will hold a room for us until six.",
+              "zh": "酒店会为我们保留一个房间到六点。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold something for somebody",
+              "zh": "为某人保留某物"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "关押，拘留",
+            "en": "to keep somebody in a place and prevent them from leaving"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The kidnappers held him for three days.",
+              "zh": "绑匪把他关押了三天。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold somebody prisoner",
+              "zh": "囚禁某人"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "吸引，保持",
+            "en": "to keep somebody's attention or interest"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The story held the children's attention until the end.",
+              "zh": "这个故事一直吸引着孩子们的注意力，直到结束。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold somebody's attention",
+              "zh": "吸引某人的注意力"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "有效，适用",
+            "en": "to remain true or valid"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The same rule holds for all applicants.",
+              "zh": "同一规则适用于所有申请人。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "text": "holds"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold for somebody or something",
+              "zh": "适用于某人或某事物"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "保持稳固，未断裂",
+            "en": "to remain strong or securely in place under pressure"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The rope held even when the boat pulled against it.",
+              "zh": "即使船用力拉扯，绳子也没有断。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "守住，控制",
+            "en": "to keep control of a place or position against an opponent"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The troops held the bridge throughout the night.",
+              "zh": "部队整夜守住了那座桥。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "使承担责任",
+            "en": "to consider somebody responsible for something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The court held the company responsible for the damage.",
+              "zh": "法院认定该公司应对损失负责。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold somebody responsible for something",
+              "zh": "认定某人对某事负有责任"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "判定，裁定",
+            "en": "to state an official legal judgment"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "The court held that the contract was invalid.",
+              "zh": "法院裁定该合同无效。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold that ...",
+              "zh": "裁定……"
+            }
+          ],
+          "labels": [
+            "domain:law"
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "忍住，屏住",
+            "en": "to stop yourself from releasing air, tears, or another bodily substance"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "He held his breath as he swam underwater.",
+              "zh": "他在水下游泳时屏住了呼吸。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold your breath",
+              "zh": "屏住呼吸"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "别挂断电话",
+            "en": "to wait on the telephone without ending the call"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "Please hold while I check your booking.",
+              "zh": "请别挂断，我查一下您的预订。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "推迟，暂缓",
+            "en": "to delay something until a later time"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The publisher held the story until the facts were checked.",
+              "zh": "出版方暂缓发表这篇报道，直到事实得到核实。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持，保持",
+            "en": "to maintain a particular course, speed, or position"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The pilot held the plane on course through the storm.",
+              "zh": "飞行员驾驶飞机穿过暴风雨时保持了航向。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold a course",
+              "zh": "保持航向"
+            },
+            {
+              "en": "hold a lead",
+              "zh": "保持领先"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "制止，拦住",
+            "en": "to stop somebody or something from moving forward"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The police held the crowd behind the barriers.",
+              "zh": "警察把人群拦在了路障后面。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "held"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "等待，不采取行动",
+            "en": "to wait before moving or taking action"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The rescue team was told to hold until the helicopter arrived.",
+              "zh": "救援队接到指示，等直升机到达后再行动。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 32,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "能喝酒而不易醉",
+            "en": "to drink alcohol without becoming noticeably drunk"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "He can't hold his liquor, so he rarely drinks.",
+              "zh": "他酒量不好，所以很少喝酒。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold your liquor",
+              "zh": "有酒量"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "包含，蕴藏",
+            "en": "to contain or offer something that may be discovered or experienced"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "No one knows what the future holds.",
+              "zh": "没有人知道未来会怎样。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 34,
+                    "text": "holds"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "what the future holds",
+              "zh": "未来会怎样"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "həʊld"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "hoʊld"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "holds",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "həʊldz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "hoʊldz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "抓握控制与储货空间",
+      "senses": [
+        {
+          "id": "s55",
+          "tier": "core",
+          "definition": {
+            "zh": "抓握，握法",
+            "en": "an act or way of gripping somebody or something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s55.e1",
+              "en": "She kept a firm hold on the rope.",
+              "zh": "她牢牢抓住绳子。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have a hold on something",
+              "zh": "抓住某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a firm hold",
+              "zh": "牢牢抓住"
+            }
+          ]
+        },
+        {
+          "id": "s60",
+          "tier": "core",
+          "definition": {
+            "zh": "货舱",
+            "en": "the part of a ship or aircraft where cargo is stored"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s60.e1",
+              "en": "The crew loaded the crates into the ship's hold.",
+              "zh": "船员把木箱装进了船的货舱。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 43,
+                    "end": 47,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a ship's hold",
+              "zh": "船的货舱"
+            },
+            {
+              "en": "the cargo hold",
+              "zh": "货舱"
+            }
+          ]
+        },
+        {
+          "id": "s56",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制，影响力",
+            "en": "power or influence over somebody or something"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s56.e1",
+              "en": "The company has a strong hold on the local market.",
+              "zh": "这家公司牢牢控制着当地市场。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 29,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have a hold on somebody or something",
+              "zh": "控制某人或某事物"
+            }
+          ]
+        },
+        {
+          "id": "s57",
+          "tier": "extended",
+          "definition": {
+            "zh": "理解，掌握",
+            "en": "an understanding of a subject or situation"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s57.e1",
+              "en": "She has a good hold on the basic principles.",
+              "zh": "她很好地掌握了基本原理。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have a good hold on something",
+              "zh": "很好地掌握某事物"
+            }
+          ]
+        },
+        {
+          "id": "s58",
+          "tier": "extended",
+          "definition": {
+            "zh": "抓手，支点",
+            "en": "a place or part that can be gripped, especially while climbing"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s58.e1",
+              "en": "He found a hold in the rock and pulled himself up.",
+              "zh": "他在岩石上找到一个可抓握的地方，把自己拉了上去。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s59",
+          "tier": "extended",
+          "definition": {
+            "zh": "擒拿动作，锁技",
+            "en": "a way of gripping an opponent to control their movement"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s59.e1",
+              "en": "The wrestler escaped from his opponent's hold.",
+              "zh": "摔跤手挣脱了对手的擒拿。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 41,
+                    "end": 45,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s61",
+          "tier": "extended",
+          "definition": {
+            "zh": "等待接通的状态",
+            "en": "a state in which a telephone caller waits to speak to somebody"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s61.e1",
+              "en": "I was on hold for ten minutes before an agent answered.",
+              "zh": "我在线等待了十分钟，才有客服接听。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "on hold",
+              "zh": "等待接通"
+            }
+          ]
+        },
+        {
+          "id": "s62",
+          "tier": "extended",
+          "definition": {
+            "zh": "暂缓，搁置",
+            "en": "an instruction or decision to delay an action"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s62.e1",
+              "en": "The court placed a hold on the sale of the property.",
+              "zh": "法院下令暂缓出售该房产。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "place a hold on something",
+              "zh": "暂缓某事"
+            }
+          ]
+        },
+        {
+          "id": "s63",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制权，控制地位",
+            "en": "a position of control over a place or organization"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s63.e1",
+              "en": "The party tightened its hold on power after the election.",
+              "zh": "选举之后，该党加强了对权力的掌控。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 28,
+                    "text": "hold"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a hold on power",
+              "zh": "对权力的掌控"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold on",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "core",
+          "definition": {
+            "zh": "等一下，别挂断",
+            "en": "to wait for a short time or remain on the telephone"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "Hold on, I'll get a pen.",
+              "zh": "等一下，我去拿支笔。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "Hold on"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold on a moment",
+              "zh": "等一会儿"
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "core",
+          "definition": {
+            "zh": "抓紧",
+            "en": "to keep a firm grip so that you do not fall or lose something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "Hold on tightly as the bus turns.",
+              "zh": "公共汽车转弯时要抓紧。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "Hold on"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold on to something",
+              "zh": "抓紧某物"
+            }
+          ]
+        },
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持下去",
+            "en": "to continue despite difficulty"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "The rescuers urged the injured climber to hold on until help arrived.",
+              "zh": "救援人员鼓励受伤的登山者坚持到救援到来。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 42,
+                    "end": 49,
+                    "text": "hold on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "hold on to somebody",
+      "senses": [
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "抓住不放",
+            "en": "to keep your hand firmly around somebody or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "Hold on to the rail when you go down the steps.",
+              "zh": "下台阶时要抓住扶手。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "text": "Hold on to"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "保留，不放弃",
+            "en": "to keep something rather than sell, give up, or lose it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "She held on to the letter for years.",
+              "zh": "她把那封信保留了多年。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 14,
+                    "text": "held on to"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hold on to something"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold somebody up",
+      "senses": [
+        {
+          "id": "s31",
+          "tier": "core",
+          "definition": {
+            "zh": "阻挡，阻止进展",
+            "en": "to prevent somebody or something from advancing or making progress"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "A fallen tree held up traffic for an hour.",
+              "zh": "一棵倒下的树使交通受阻一小时。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "text": "held up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "hold up traffic",
+              "zh": "阻碍交通"
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "tier": "extended",
+          "definition": {
+            "zh": "持械抢劫",
+            "en": "to rob a person or place using threats or a weapon"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "Two men held up the bank and escaped with cash.",
+              "zh": "两名男子抢劫了银行，带着现金逃走了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "text": "held up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hold something up"
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold up",
+      "senses": [
+        {
+          "id": "s33",
+          "tier": "extended",
+          "definition": {
+            "zh": "保持完好，经受住",
+            "en": "to remain in good condition despite use or difficulty"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "The old tent held up well in the storm.",
+              "zh": "那顶旧帐篷经受住了暴风雨的考验。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "text": "held up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold somebody back",
+      "senses": [
+        {
+          "id": "s34",
+          "tier": "extended",
+          "definition": {
+            "zh": "抑制，克制",
+            "en": "to prevent a feeling or reaction from being expressed"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "She held back tears when she heard the news.",
+              "zh": "听到这个消息时，她忍住了眼泪。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "held back"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s35",
+          "tier": "extended",
+          "definition": {
+            "zh": "阻碍，阻止",
+            "en": "to prevent somebody or something from making progress"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "A lack of funding held back the project.",
+              "zh": "资金不足阻碍了项目的进展。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 27,
+                    "text": "held back"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s36",
+          "tier": "extended",
+          "definition": {
+            "zh": "隐瞒",
+            "en": "to deliberately not reveal information"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "He held back some details about the accident.",
+              "zh": "他隐瞒了事故的一些细节。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "text": "held back"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hold something back"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold back",
+      "senses": [
+        {
+          "id": "s37",
+          "tier": "extended",
+          "definition": {
+            "zh": "犹豫，退缩",
+            "en": "to hesitate or choose not to do something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "She wanted to ask a question but held back.",
+              "zh": "她想提个问题，但犹豫着没有开口。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 33,
+                    "end": 42,
+                    "text": "held back"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold out",
+      "senses": [
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持抵抗，坚守",
+            "en": "to resist an attack or pressure to give in"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "The defenders held out until reinforcements arrived.",
+              "zh": "守军坚守到援军抵达。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 22,
+                    "text": "held out"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s39",
+          "tier": "extended",
+          "definition": {
+            "zh": "维持，足够用",
+            "en": "to remain available or sufficient"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "Our food supplies should hold out for another week.",
+              "zh": "我们的食物储备应该还能维持一周。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 33,
+                    "text": "hold out"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold something out",
+      "senses": [
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "伸出，递出",
+            "en": "to extend something towards somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "She held out her hand to help him up.",
+              "zh": "她伸出手扶他起来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "held out"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "hold out for something",
+      "senses": [
+        {
+          "id": "s41",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持等待，争取",
+            "en": "to refuse to accept an offer because you want something better"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "The workers held out for higher pay.",
+              "zh": "工人们坚持争取更高的工资。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 24,
+                    "text": "held out for"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold somebody down",
+      "senses": [
+        {
+          "id": "s42",
+          "tier": "extended",
+          "definition": {
+            "zh": "继续保有",
+            "en": "to keep a job or position, especially with difficulty"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "He held down two jobs while studying.",
+              "zh": "他一边学习一边同时做两份工作。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "text": "held down"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s43",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制，压低",
+            "en": "to prevent a number or level from rising"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "The government is trying to hold down food prices.",
+              "zh": "政府正努力抑制食品价格上涨。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 37,
+                    "text": "hold down"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "按住，压制",
+            "en": "to keep somebody or something from moving by pressing down"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "She held down the papers so they wouldn't blow away.",
+              "zh": "她按住那些纸，免得它们被风吹走。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "held down"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s45",
+          "tier": "extended",
+          "definition": {
+            "zh": "忍住不吐出",
+            "en": "to keep food or drink in your stomach without vomiting"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "After the illness, he could barely hold down any food.",
+              "zh": "生病之后，他吃什么几乎都会吐出来。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 44,
+                    "text": "hold down"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hold something down"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "hold to something",
+      "senses": [
+        {
+          "id": "s46",
+          "tier": "extended",
+          "definition": {
+            "zh": "遵守，坚持",
+            "en": "to continue to follow a promise, decision, or belief"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "The mayor held to her promise to publish the report.",
+              "zh": "市长信守承诺，公布了报告。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 17,
+                    "text": "held to"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold somebody to something",
+      "senses": [
+        {
+          "id": "s47",
+          "tier": "extended",
+          "definition": {
+            "zh": "要求某人遵守",
+            "en": "to make somebody keep a promise or agreement"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "I'll hold you to your promise to visit.",
+              "zh": "你答应过要来，我会等着你兑现诺言。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "hold"
+                  },
+                  {
+                    "start": 14,
+                    "end": 16,
+                    "text": "to"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold something against somebody",
+      "senses": [
+        {
+          "id": "s48",
+          "tier": "extended",
+          "definition": {
+            "zh": "归咎于，记恨",
+            "en": "to continue to blame somebody for something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "I was late once, but she still holds it against me.",
+              "zh": "我有一次迟到了，但她至今还为此记恨我。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 36,
+                    "text": "holds"
+                  },
+                  {
+                    "start": 40,
+                    "end": 47,
+                    "text": "against"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "hold somebody up as something",
+      "senses": [
+        {
+          "id": "s49",
+          "tier": "extended",
+          "definition": {
+            "zh": "提出作为榜样",
+            "en": "to present somebody or something as an example to be admired or copied"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "The teacher held her work up as an example to the class.",
+              "zh": "老师把她的作品作为范例展示给全班。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "held"
+                  },
+                  {
+                    "start": 26,
+                    "end": 31,
+                    "text": "up as"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hold something up as something"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x15",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hold your ground",
+      "senses": [
+        {
+          "id": "s50",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持自己的立场",
+            "en": "to refuse to change your position when challenged"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s50.e1",
+              "en": "Despite the criticism, she held her ground.",
+              "zh": "尽管受到批评，她仍坚持自己的立场。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 42,
+                    "text": "held her ground"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x16",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hold your own",
+      "senses": [
+        {
+          "id": "s51",
+          "tier": "extended",
+          "definition": {
+            "zh": "表现得不逊色",
+            "en": "to perform as well as others in a difficult situation"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s51.e1",
+              "en": "The young player held her own against experienced opponents.",
+              "zh": "这名年轻选手与经验丰富的对手较量时表现得毫不逊色。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 29,
+                    "text": "held her own"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x17",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hold all the cards",
+      "senses": [
+        {
+          "id": "s52",
+          "tier": "extended",
+          "definition": {
+            "zh": "掌控局面",
+            "en": "to have the power to decide how a situation develops"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s52.e1",
+              "en": "With several job offers, she held all the cards in the negotiations.",
+              "zh": "由于有好几份工作邀请，她在谈判中掌握了主动权。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 47,
+                    "text": "held all the cards"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x18",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hold your horses",
+      "senses": [
+        {
+          "id": "s53",
+          "tier": "extended",
+          "definition": {
+            "zh": "别着急，耐心点",
+            "en": "to wait and not act too quickly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s53.e1",
+              "en": "Hold your horses; we haven't decided where to go yet.",
+              "zh": "别着急，我们还没决定去哪里呢。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "text": "Hold your horses"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x19",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "hold water",
+      "senses": [
+        {
+          "id": "s54",
+          "tier": "extended",
+          "definition": {
+            "zh": "说得通，经得起检验",
+            "en": "to seem reasonable or remain valid when examined"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s54.e1",
+              "en": "His explanation doesn't hold water because the shop was closed that day.",
+              "zh": "他的解释站不住脚，因为那天商店关门了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 34,
+                    "text": "hold water"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "通常用于否定句或疑问句"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x20",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "on hold",
+      "senses": [
+        {
+          "id": "s64",
+          "tier": "extended",
+          "definition": {
+            "zh": "搁置，暂缓",
+            "en": "delayed or stopped temporarily"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s64.e1",
+              "en": "The building project is on hold until funding is available.",
+              "zh": "建筑项目暂时搁置，直到资金到位。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 31,
+                    "text": "on hold"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x21",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "no holds barred",
+      "senses": [
+        {
+          "id": "s65",
+          "tier": "extended",
+          "definition": {
+            "zh": "无限制地，毫无保留地",
+            "en": "with no restrictions on what can be done or said"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s65.e1",
+              "en": "The interview was a no-holds-barred discussion of the scandal.",
+              "zh": "这次采访对那桩丑闻进行了毫无保留的讨论。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 22,
+                    "text": "no"
+                  },
+                  {
+                    "start": 23,
+                    "end": 28,
+                    "text": "holds"
+                  },
+                  {
+                    "start": 29,
+                    "end": 35,
+                    "text": "barred"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x22",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "get hold of something",
+      "senses": [
+        {
+          "id": "s66",
+          "tier": "extended",
+          "definition": {
+            "zh": "抓住，得到",
+            "en": "used to describe obtaining or taking something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s66.e1",
+              "en": "I finally got hold of a copy of the report.",
+              "zh": "我终于拿到了一份报告。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 21,
+                    "text": "got hold of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x23",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "get hold of somebody",
+      "senses": [
+        {
+          "id": "s67",
+          "tier": "extended",
+          "definition": {
+            "zh": "联系上",
+            "en": "used to describe succeeding in contacting somebody"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s67.e1",
+              "en": "I couldn't get hold of the doctor this morning.",
+              "zh": "今天上午我没能联系上医生。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 22,
+                    "text": "get hold of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x24",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "get hold of yourself",
+      "senses": [
+        {
+          "id": "s68",
+          "tier": "extended",
+          "definition": {
+            "zh": "控制住，镇定下来",
+            "en": "used to tell somebody to control their emotions"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s68.e1",
+              "en": "Get hold of yourself and tell me what happened.",
+              "zh": "冷静下来，告诉我发生了什么事。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "text": "Get hold of yourself"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x25",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "take hold",
+      "senses": [
+        {
+          "id": "s69",
+          "tier": "extended",
+          "definition": {
+            "zh": "开始生效，开始产生影响",
+            "en": "used to describe something becoming established or effective"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s69.e1",
+              "en": "The new safety rules began to take hold across the industry.",
+              "zh": "新的安全规定开始在整个行业发挥作用。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 39,
+                    "text": "take hold"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "hold",
+  "headword": "hold",
+  "variants": [],
+  "schemaVersion": 3
+}

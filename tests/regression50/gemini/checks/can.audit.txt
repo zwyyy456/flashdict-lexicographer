@@ -1,0 +1,63 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 can
+@l1 modal | 表达能力可能许可与请求
+  词元提示[common_mistake]: can 后接动词原形，第三人称单数不加 -s
+  词元提示[common_mistake]: 表示过去的能力或许可通常用 could
+  词元提示[comparison]: can't 表示推断时意为“不可能”，与表示没有能力的 can't 要根据语境区分
+  s1 [core] (-) 能，会 | used to say that somebody has the ability or opportunity to do something
+    句型 can do something=能做某事
+    s1.e1(base): Maya [[can]] speak three languages. // 玛雅会说三种语言。
+  s2 [core] (-) 可能，会 | used to say that something is possible or sometimes happens
+    句型 can be=可能是
+    s2.e1(base): The road [[can]] be dangerous after dark. // 天黑后这条路可能很危险。
+  s3 [core] (-) 可以，允许 | used to give or ask for permission
+    句型 can do something=可以做某事
+    s3.e1(base): You [[can]] leave your bike here. // 你可以把自行车停在这里。
+  s4 [core] (-) 能否，可以 | used to ask somebody to do something or to offer help
+    句型 can you do something?=请你做某事好吗 ~ can I help?=我能帮忙吗
+    s4.e1(base): [[Can]] you open the window, please? // 请你打开窗户好吗？
+  s5 [core] (-) 不可能 | used in negative statements to say that you are sure something is not true
+    句型 can't be=不可能是 ~ can't have done something=不可能做过某事
+    s5.e1(base): That [[can]] not be Lena; she is in Paris. // 那不可能是莉娜，她在巴黎。
+  s6 [extended] (-) 究竟会，可能 | used in questions to express surprise or uncertainty about what is true
+    句型 what can it be?=那究竟会是什么
+    s6.e1(base): What [[can]] be making that noise? // 究竟是什么在发出那种声音？
+@l2 noun | 盛装食品饮料的罐及其他用法 plural:cans
+  s7 [core] (countability=countable) 罐，听 | a metal container in which food or drink is sealed
+    句型 a can of something=一罐某物
+    搭配 a can of beans=一罐豆子 ~ a can of soda=一听汽水
+    s7.e1(singular): She opened a [[can]] of beans for lunch. // 她打开一罐豆子当午饭。
+    note[comparison]: 英式英语中盛食品的金属罐也常叫 tin
+  s8 [extended] (countability=countable) 金属容器，罐 | a metal container used for holding or carrying substances
+    句型 a can of something=一罐某物
+    s8.e1(singular): He bought a [[can]] of paint for the door. // 他买了一罐油漆来刷门。
+  s9 [extended] (countability=countable) 一罐的量 | the amount contained in a can
+    s9.e1(plural): The recipe calls for two [[cans]] of tomatoes. // 这道菜需要两罐番茄。
+  s10 [extended] (countability=countable) [us,informal] 厕所，马桶 | a toilet or a room containing one
+    s10.e1(singular): Where's the [[can]] in this restaurant? // 这家餐馆的厕所在哪里？
+  s11 [extended] (countability=countable) [us,slang] 屁股 | the part of the body that you sit on
+    s11.e1(singular): He slipped and landed on his [[can]]. // 他滑了一跤，屁股着地。
+  s12 [rare] (countability=countable) [domain:nautical] 罐形浮标 | a buoy with a cylindrical shape used as a navigation mark
+    s12.e1(singular): The boat passed a red [[can]] near the channel. // 那艘船经过了航道附近的一个红色罐形浮标。
+@l3 verb | 装罐保存与停止雇用 thirdPersonSingular:cans past:canned pastParticiple:canned presentParticiple:canning
+  s15 [core] (transitivity=transitive,passive=allowed) 把……装罐保存 | to preserve food by sealing it in cans or jars
+    搭配 can fruit=把水果装罐保存 ~ can vegetables=把蔬菜装罐保存
+    s15.e1(past): They [[canned]] the peaches they picked in summer. // 他们把夏天采摘的桃子装罐保存。
+  s16 [extended] (transitivity=transitive,passive=allowed) [us,informal] 解雇，炒……的鱿鱼 | to dismiss somebody from a job
+    近义 fire,sack
+    s16.e1(past): The company [[canned]] him after he repeatedly missed deadlines. // 他多次错过截止日期后，公司把他解雇了。
+  s17 [extended] (transitivity=transitive,passive=allowed) [informal] 取消，终止 | to stop or abandon a plan or project
+    s17.e1(past): The studio [[canned]] the series after one season. // 这家制片公司在一季之后取消了这部剧。
+@x1 (l2 idiom extended) in the can
+  s13 [extended] (numberRestriction=usually_singular) [us,slang] 监狱 | prison
+    s13.e1(singular): He spent five years [[in the can]]. // 他坐了五年牢。
+  s14 [extended] (-) [informal] 已拍摄完成，已录制或制作完成 | filmed, recorded, or finished and ready to be shown, broadcast, or released
+    s14.e1(singular): The final scene is [[in the can]]. // 最后一场戏已经拍摄完成。
+@x2 (l3 idiom extended) can it
+  s18 [extended] (-) [us,informal] 闭嘴，别说了 | (used in orders) to stop talking or doing something annoying
+    s18.e1(base): [[Can it]]! I'm trying to concentrate. // 闭嘴，我正在专心呢！

@@ -1,0 +1,68 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 post
+@l1 verb | 发布寄送与派驻人员 thirdPersonSingular:posts past:posted pastParticiple:posted presentParticiple:posting
+  s1 [core] (transitivity=both) 发布，上传 | to put a message, picture or other content on a website or social media
+    句型 post something online=在网上发布某物 ~ post something on a website=在网站上发布某物 ~ post on social media=在社交媒体上发帖
+    s1.e1(past): She [[posted]] a photo of her garden online. // 她在网上发布了一张花园的照片。
+  s2 [core] (transitivity=transitive,passive=allowed) 张贴，公布 | to put a notice or information in a public place where people can see it
+    搭配 post a notice=张贴通知 ~ post the results=公布结果
+    s2.e1(past): The school [[posted]] the exam dates on the noticeboard. // 学校在布告栏上公布了考试日期。
+  s3 [core] (transitivity=transitive,passive=allowed) [uk] 邮寄 | to send a letter or parcel using the postal system
+    句型 post something to somebody=把某物寄给某人 ~ post somebody something=给某人寄某物
+    近义 mail
+    s3.e1(past): I [[posted]] the parcel to my sister yesterday. // 我昨天把包裹寄给了妹妹。
+  s4 [core] (transitivity=transitive,passive=allowed) 派驻，派遣 | to send someone to work in a particular place, especially as part of their job
+    句型 post somebody to a place=派某人到某地工作 ~ be posted abroad=被派驻国外
+    s4.e1(past): The company [[posted]] her to Singapore for two years. // 公司派她到新加坡工作两年。
+  s5 [extended] (transitivity=transitive,passive=allowed) 安排……站岗，部署 | to put a person in a particular place to guard or watch it
+    s5.e1(past): The army [[posted]] guards at the entrance. // 军队在入口处安排了卫兵。
+  s6 [extended] (transitivity=transitive,passive=allowed) 取得，公布 | to achieve and report a particular result, score or financial figure
+    搭配 post a profit=公布盈利 ~ post a loss=公布亏损 ~ post a win=赢得比赛 ~ post a record time=创下纪录时间
+    s6.e1(past): The company [[posted]] a profit of ten million dollars. // 该公司公布了一千万美元的利润。
+  s7 [extended] (transitivity=transitive,passive=allowed) [domain:finance] 过账，记入账户 | to enter a payment or other transaction in an account
+    句型 post something to an account=将某笔款项记入账户
+    s7.e1(past): The bank [[posted]] the payment to her account. // 银行把这笔款项记入了她的账户。
+  s8 [extended] (transitivity=transitive,passive=allowed) [domain:law] 缴纳，提供 | to provide money or property as a guarantee required by a court
+    搭配 post bail=缴纳保释金 ~ post a bond=提供保证金
+    s8.e1(past): His family [[posted]] bail so he could be released. // 他的家人缴纳了保释金，使他得以获释。
+  s9 [rare] (transitivity=intransitive,passive=not_applicable) 随马小跑的步伐起落 | to rise and sit in the saddle in rhythm with a horse's trot
+    s9.e1(base): She learned to [[post]] as the horse trotted around the ring. // 马绕着场地小跑时，她学着随马步在鞍上起落。
+@l2 noun | 柱子职位与邮寄信息 plural:posts
+  s11 [core] (countability=countable) 柱，桩，杆 | a strong upright piece of wood, metal or other material fixed in the ground
+    搭配 a wooden post=木柱 ~ a fence post=篱笆桩
+    s11.e1(singular): He tied the gate to a wooden [[post]]. // 他把大门系在一根木柱上。
+  s12 [core] (countability=countable) 职位，职务 | a job or position in an organization
+    搭配 hold a post=担任职务 ~ apply for a post=申请职位
+    s12.e1(singular): She accepted a teaching [[post]] at the university. // 她接受了那所大学的一个教职。
+  s13 [core] (countability=countable) 岗位，哨位 | the place where someone is ordered to work or keep watch
+    搭配 leave your post=离开岗位 ~ at your post=在岗位上
+    s13.e1(singular): The guard returned to his [[post]] at the gate. // 卫兵回到了大门口的哨位。
+  s15 [core] (countability=uncountable,numberRestriction=usually_singular) [uk] 邮政，邮递 | the official system for collecting and delivering letters and parcels
+    句型 by post=通过邮寄
+    s15.e1(singular): You can send the documents by [[post]]. // 你可以通过邮寄方式发送这些文件。
+  s16 [core] (countability=uncountable,numberRestriction=usually_singular) [uk] 邮件，邮包 | the letters and parcels that are delivered to a person or address
+    搭配 the morning post=早上送来的邮件
+    近义 mail
+    s16.e1(singular): There was a letter for you in this morning's [[post]]. // 今天早上送来的邮件里有你的一封信。
+  s17 [core] (countability=countable) 帖子，博文 | a message, picture or other piece of content published on a website or social media
+    搭配 a social media post=社交媒体帖子 ~ write a post=写帖子
+    s17.e1(singular): Her [[post]] about the local park received hundreds of comments. // 她关于当地公园的帖子收到了数百条评论。
+  s14 [extended] (countability=countable) 驻地，哨所 | a place where soldiers or other personnel are stationed
+    搭配 a military post=军事驻地
+    s14.e1(singular): The patrol returned to its remote mountain [[post]]. // 巡逻队返回了偏远的山区驻地。
+@l3 adverb | 旧时乘驿马快速旅行
+  s18 [rare] (-) [dated] 乘驿马，以驿传方式 | using horses that are changed at stations along a route
+    s18.e1(default): They travelled [[post]] to the capital, changing horses along the way. // 他们乘驿马前往首都，沿途换马。
+@x1 (l1 idiom core) keep somebody posted
+  s10 [core] (transitivity=transitive,passive=allowed) 使某人随时了解情况 | to continue to give someone the latest information about a situation
+    句型 keep somebody posted on something=使某人随时了解某事的进展
+    s10.e1(pastParticiple): I'll [[keep]] you [[posted]] on the progress of the repairs. // 我会随时告诉你维修的进展。
+@x2 (l2 collocation core) post office
+  s19 [core] (countability=countable) 邮局 | a place or building where you can buy stamps and send letters and parcels
+    搭配 go to the post office=去邮局 ~ the local post office=当地邮局
+    s19.e1(singular): I need to go to the [[post office]] to send this parcel. // 我得去邮局寄这个包裹。

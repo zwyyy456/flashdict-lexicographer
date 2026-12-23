@@ -1,0 +1,1355 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lays",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "laid",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "laid",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "laying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈleɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈleɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "放置、铺设与产卵",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "放下，搁置",
+            "en": "to put somebody or something down gently or carefully"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She laid the baby on the bed.",
+              "zh": "她把婴儿轻轻放在床上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay somebody / something on something",
+              "zh": "把某人或某物放在某物上"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "使平放，使躺下",
+            "en": "to put somebody or something in a flat position"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "He laid the ladder flat on the ground.",
+              "zh": "他把梯子平放在地上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay something flat",
+              "zh": "把某物平放"
+            },
+            {
+              "pattern": "lay somebody on their back",
+              "zh": "让某人仰卧"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "铺设，铺放",
+            "en": "to put a material or a series of things in position to cover a surface or form a path"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Workers are laying a new floor in the hall.",
+              "zh": "工人正在大厅里铺设新地板。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "laying"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay a floor",
+              "zh": "铺设地板"
+            },
+            {
+              "en": "lay bricks",
+              "zh": "砌砖"
+            },
+            {
+              "en": "lay a cable",
+              "zh": "铺设电缆"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "产卵，下蛋",
+            "en": "to produce eggs from the body"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The hen laid an egg this morning.",
+              "zh": "这只母鸡今天早上下了一个蛋。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay an egg",
+              "zh": "下蛋"
+            },
+            {
+              "en": "lay eggs",
+              "zh": "产卵"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "摆放餐具，摆好餐桌",
+            "en": "to put plates and other things needed for a meal on a table"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Mina laid the table for dinner.",
+              "zh": "米娜摆好了餐桌，准备吃晚饭。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay the table",
+              "zh": "摆好餐桌"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "设置，布设",
+            "en": "to put something in position so that it is ready to be used"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The soldiers laid mines along the road.",
+              "zh": "士兵们沿路布设了地雷。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay a trap",
+              "zh": "设下陷阱"
+            },
+            {
+              "en": "lay mines",
+              "zh": "布设地雷"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "奠定，建立",
+            "en": "to establish a basis for something that will develop later"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "Their early research laid the foundations for the new treatment.",
+              "zh": "他们早期的研究为这种新疗法奠定了基础。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay the foundations for something",
+              "zh": "为某事奠定基础"
+            },
+            {
+              "en": "lay the groundwork for something",
+              "zh": "为某事做好准备"
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "提出，提交",
+            "en": "to present a proposal or information for somebody to consider"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The minister laid the report before parliament.",
+              "zh": "部长向议会提交了报告。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay something before somebody",
+              "zh": "向某人提交某事"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "施加，强加",
+            "en": "to impose a duty, burden or punishment on somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The new law lays extra duties on employers.",
+              "zh": "新法律给雇主增加了义务。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "lays"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay something on somebody",
+              "zh": "把某事强加于某人"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "将……归咎于",
+            "en": "to say that somebody or something is responsible for a problem or mistake"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The report laid the blame for the delay on poor planning.",
+              "zh": "报告把延误归咎于规划不当。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay the blame for something on somebody / something",
+              "zh": "把某事归咎于某人或某物"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "平息，消除",
+            "en": "to stop a fear, doubt or suspicion from troubling people"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The inspection laid residents' fears about the bridge to rest.",
+              "zh": "检查消除了居民对这座桥的担忧。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay fears to rest",
+              "zh": "消除恐惧"
+            },
+            {
+              "en": "lay doubts to rest",
+              "zh": "消除疑虑"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "打赌，下赌注",
+            "en": "to risk money on the result of an event"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "He laid a bet on the final race.",
+              "zh": "他在最后一场比赛上下了赌注。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay a bet",
+              "zh": "下赌注"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "rare",
+          "definition": {
+            "zh": "与……性交",
+            "en": "to have sex with somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "He bragged that he had laid her.",
+              "zh": "他吹嘘说自己和她上过床。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "text": "laid"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "此用法粗俗，常使人感到冒犯"
+            }
+          ],
+          "labels": [
+            "slang"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "lay 的过去式和过去分词都是 laid；lay 也是 lie（躺）的过去式，lie 的过去分词是 lain"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "非专业或非神职的",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "core",
+          "definition": {
+            "zh": "外行的，非专业的",
+            "en": "not having professional or specialist knowledge of a subject"
+          },
+          "grammar": {
+            "position": "attributive_only",
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "The guide explains the procedure in language a lay person can understand.",
+              "zh": "这份指南用外行也能理解的语言解释了这一程序。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 47,
+                    "end": 50,
+                    "text": "lay"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a lay person",
+              "zh": "外行人"
+            },
+            {
+              "en": "a lay audience",
+              "zh": "非专业听众"
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "非神职的，世俗信徒的",
+            "en": "belonging to a religious community but not being a member of the clergy"
+          },
+          "grammar": {
+            "position": "attributive_only",
+            "gradable": false
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "A lay member of the church led the meeting.",
+              "zh": "教会的一位非神职成员主持了会议。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "text": "lay"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a lay member",
+              "zh": "非神职成员"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "leɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "lays",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "leɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "leɪz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "叙事歌谣与诗歌",
+      "senses": [
+        {
+          "id": "s28",
+          "tier": "rare",
+          "definition": {
+            "zh": "叙事短诗，叙事歌谣",
+            "en": "a short narrative poem or song, especially one from an old tradition"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "The singer performed a medieval lay about a brave knight.",
+              "zh": "歌手演唱了一首关于勇敢骑士的中世纪叙事歌谣。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "text": "lay"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "literary"
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "rare",
+          "definition": {
+            "zh": "性交，性伴侣",
+            "en": "an act of sex or a person considered as a sexual partner"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "He described her as a good lay.",
+              "zh": "他称她是个很棒的性伴侣。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "text": "lay"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "指人时粗俗且物化他人"
+            }
+          ],
+          "labels": [
+            "slang"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay something down",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "放下，停止使用",
+            "en": "to put something that you are holding onto a surface"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "She laid down her pen and closed the notebook.",
+              "zh": "她放下笔，合上了笔记本。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "laid down"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay something down",
+              "zh": "放下某物"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "制定，规定",
+            "en": "to state a rule or principle officially"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The agreement lays down clear rules for sharing costs.",
+              "zh": "协议明确规定了分摊费用的规则。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "text": "lays down"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "lay down rules",
+              "zh": "制定规则"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay somebody off",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "解雇，使下岗",
+            "en": "to stop employing somebody because there is not enough work or money"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The factory laid off twenty workers when orders fell.",
+              "zh": "订单减少时，工厂解雇了二十名工人。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "laid off"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "通常指因经营原因裁员，而非因员工过错解雇"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay off",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "停止，别再烦扰",
+            "en": "to stop doing something or bothering somebody"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "Lay off and let me finish my work.",
+              "zh": "别烦我，让我把工作做完。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "Lay off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lay off somebody",
+              "zh": "别再烦扰某人"
+            },
+            {
+              "pattern": "lay off something",
+              "zh": "停止做或使用某事物"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay something out",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "铺开，摆开",
+            "en": "to arrange things so that they can be seen or used"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "She laid out the ingredients on the kitchen counter.",
+              "zh": "她把食材摆在厨房台面上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "laid out"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "清楚地说明",
+            "en": "to explain a plan or an argument clearly and in detail"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "The report lays out three options for reducing traffic.",
+              "zh": "报告清楚地列出了减少交通流量的三个方案。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 19,
+                    "text": "lays out"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay somebody out",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "击倒，打昏",
+            "en": "to knock somebody to the ground or make them unconscious"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "One punch laid the boxer out.",
+              "zh": "一拳就把那名拳击手打倒了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "laid"
+                  },
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "text": "out"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay somebody up",
+      "senses": [
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "使卧床，使无法活动",
+            "en": "to make somebody unable to work or move around normally because of illness or injury"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "A back injury laid her up for weeks.",
+              "zh": "背伤使她好几个星期无法正常活动。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "laid"
+                  },
+                  {
+                    "start": 23,
+                    "end": 25,
+                    "text": "up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "lay something in",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "储存，贮备",
+            "en": "to store something for future use"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The family laid in enough food for the winter.",
+              "zh": "这家人储备了足够过冬的食物。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "text": "laid in"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "lay claim to something",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "声称拥有，宣称对……有权利",
+            "en": "to state that you have a right to something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "Both countries laid claim to the island.",
+              "zh": "两国都声称对该岛拥有主权。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 28,
+                    "text": "laid claim to"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "lay hands on something",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "找到，弄到",
+            "en": "to find or obtain something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "I read every book on the subject that I could lay my hands on.",
+              "zh": "我读了所有能找到的关于这个主题的书。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 46,
+                    "end": 49,
+                    "text": "lay"
+                  },
+                  {
+                    "start": 53,
+                    "end": 61,
+                    "text": "hands on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "lay a hand on somebody",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "打，伤害",
+            "en": "to touch somebody violently or hurt them"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "He promised he would never lay a hand on his children.",
+              "zh": "他保证绝不会动手打孩子。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 40,
+                    "text": "lay a hand on"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常用于否定句"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "lay",
+  "headword": "lay",
+  "variants": [],
+  "schemaVersion": 3
+}

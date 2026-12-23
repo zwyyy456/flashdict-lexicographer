@@ -1,0 +1,146 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 keep
+@l1 verb | 保持状态、保留或持续做事 thirdPersonSingular:keeps past:kept pastParticiple:kept presentParticiple:keeping
+  s1 [core] (transitivity=transitive,passive=allowed) 保持，使继续处于 | to make somebody or something remain in a particular state or position
+    句型 keep something closed=让某物保持关闭 ~ keep somebody or something safe=保证某人或某物安全
+    s1.e1(base): [[Keep]] the door closed while the oven is on. // 烤箱开着时请关好门。
+  s2 [core] (transitivity=intransitive,passive=not_applicable,complement=state) 保持，继续处于 | to remain in a particular state
+    句型 keep calm=保持冷静 ~ keep warm=保暖
+    s2.e1(base): [[Keep]] calm and tell me what happened. // 保持冷静，告诉我发生了什么。
+  s3 [core] (transitivity=intransitive,passive=not_applicable) 继续，反复 | to continue doing something or do it repeatedly
+    句型 keep doing something=一直做某事 ~ keep on doing something=继续做某事
+    s3.e1(past): The dog [[kept]] barking until its owner returned. // 那条狗一直叫到主人回来。
+    note[common_mistake]: 表示继续做某事时用 keep doing，不用 keep to do
+  s4 [core] (transitivity=transitive,passive=allowed) 留有，保留 | to continue to have something and not give it away or return it
+    句型 keep something for somebody=为某人留着某物
+    搭配 keep the change=不用找零钱
+    s4.e1(base): You can [[keep]] the book if you like it. // 如果你喜欢这本书，可以把它留下。
+  s5 [core] (transitivity=transitive,passive=allowed) 存放，放置 | to store something in a particular place
+    句型 keep something in something=把某物放在某处
+    s5.e1(base): We [[keep]] the spare keys in a kitchen drawer. // 我们把备用钥匙放在厨房的抽屉里。
+  s6 [core] (transitivity=transitive,passive=allowed) 养，饲养 | to own and care for animals
+    搭配 keep a pet=养宠物 ~ keep bees=养蜜蜂
+    s6.e1(base): My neighbours [[keep]] chickens in their garden. // 我的邻居在花园里养鸡。
+  s7 [core] (transitivity=transitive,passive=allowed) 遵守，信守 | to do what a promise, agreement or rule requires
+    搭配 keep a promise=信守诺言 ~ keep an agreement=遵守协议
+    s7.e1(past): She [[kept]] her promise to visit her grandfather every week. // 她遵守诺言，每周都去看望祖父。
+  s8 [core] (transitivity=transitive,passive=allowed) 记录，记载 | to regularly write down information or maintain a record
+    搭配 keep a diary=记日记 ~ keep records=保存记录
+    s8.e1(thirdPersonSingular): He [[keeps]] a diary of his travels. // 他记旅行日记。
+  s9 [core] (transitivity=transitive,passive=allowed) 耽搁，使等待 | to delay somebody or make them wait
+    句型 keep somebody waiting=让某人等候
+    s9.e1(past): I'm sorry I [[kept]] you waiting outside. // 对不起，让你在外面久等了。
+  s10 [core] (transitivity=intransitive,passive=not_applicable) 保持新鲜，不变质 | to remain fresh enough to be used or eaten
+    句型 keep for a week=可以保存一周
+    s10.e1(base): This cheese will [[keep]] for a week in the fridge. // 这种奶酪放在冰箱里可以保存一周。
+  s11 [extended] (transitivity=transitive,passive=allowed) 供养，养活 | to provide somebody with the things they need to live
+    s11.e1(base): She earns enough to [[keep]] her family. // 她挣的钱足以养家。
+  s12 [extended] (transitivity=transitive,passive=allowed) 经营，开设 | to own or manage a shop, hotel or other business
+    s12.e1(past): Her parents [[kept]] a small grocery shop. // 她的父母经营着一家小杂货店。
+  s13 [extended] (transitivity=transitive,passive=allowed) 备有，供应 | to have a supply of something available
+    s13.e1(thirdPersonSingular): The pharmacy [[keeps]] basic first aid supplies. // 这家药房备有基本的急救用品。
+  s14 [extended] (transitivity=transitive,passive=allowed) 拘留，扣留 | to prevent somebody from leaving a place
+    s14.e1(past): The police [[kept]] the suspect at the station overnight. // 警方将嫌疑人留在警察局过夜。
+  s15 [extended] (transitivity=transitive,passive=allowed) 隐瞒，保守 | to avoid telling other people something
+    搭配 keep a secret=保守秘密
+    s15.e1(base): Can you [[keep]] a secret? // 你能保守秘密吗？
+  s16 [extended] (transitivity=transitive,passive=allowed) [formal] 庆祝，遵守 | to observe a religious festival or custom
+    s16.e1(thirdPersonSingular): Her family [[keeps]] the festival with a special meal. // 她的家人以一顿特别的饭菜庆祝这个节日。
+  s17 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 可以留待以后处理 | to be suitable to deal with at a later time
+    s17.e1(base): The dishes can [[keep]] until after dinner. // 碗碟可以等晚饭后再洗。
+  s18 [extended] (transitivity=intransitive,passive=not_applicable) [domain:sports] 守门 | to play as a goalkeeper or wicketkeeper
+    s18.e1(past): She [[kept]] for the team throughout the cricket match. // 她在整场板球比赛中都为球队担任守门员。
+@l2 noun | 生计费用与城堡主塔 plural:keeps
+  s43 [core] (countability=uncountable) 生活费用，生计 | the food, housing and other things that somebody needs in order to live
+    搭配 pay for your keep=支付自己的生活费用 ~ earn your keep=挣够自己的生活费
+    s43.e1(singular): He pays his parents for his [[keep]]. // 他付钱给父母作为自己的生活费。
+  s44 [extended] (countability=countable) 城堡主塔 | the strongest central tower of a medieval castle
+    s44.e1(singular): Visitors can climb the castle [[keep]] for a view of the valley. // 游客可以登上城堡主塔，俯瞰山谷。
+@x1 (l1 phrasal_verb core) keep to something
+  s19 [core] (transitivity=intransitive,passive=not_applicable) 继续前进，保持 | to continue moving or stay in a particular direction or position
+    句型 keep to the left=靠左行
+    s19.e1(base): [[Keep to]] the left when you reach the bridge. // 到桥边时靠左走。
+  s29 [extended] (transitivity=intransitive,passive=not_applicable) 遵循，按……行事 | to follow a plan, subject or agreed limit
+    搭配 keep to a schedule=按计划进行 ~ keep to the point=切中要点
+    s29.e1(base): Please [[keep to]] the topic during the meeting. // 开会时请紧扣主题。
+@x2 (l1 phrasal_verb core) keep somebody from something
+  s20 [core] (transitivity=transitive,passive=allowed) 阻止，妨碍 | to prevent somebody or something from doing something
+    句型 keep somebody from doing something=阻止某人做某事
+    s20.e1(base): Heavy rain can [[keep]] hikers [[from]] leaving the campsite. // 大雨可能使徒步旅行者无法离开营地。
+@x3 (l1 phrasal_verb core) keep at something
+  s21 [core] (transitivity=intransitive,passive=not_applicable) 继续，坚持 | to continue doing something despite difficulty
+    句型 keep at something=坚持做某事
+    s21.e1(base): [[Keep at]] your studies and you will improve. // 坚持学习，你会进步的。
+@x4 (l1 phrasal_verb core) keep up with somebody
+  s22 [core] (transitivity=intransitive,passive=not_applicable) 跟上，不落后 | to move or progress at the same rate as somebody or something
+    句型 keep up with somebody=跟上某人 ~ keep up with the news=及时了解新闻
+    s22.e1(base): The children can [[keep up with]] their teacher on the hike. // 徒步旅行时，孩子们能跟上老师。
+@x5 (l1 phrasal_verb core) keep something up
+  s23 [core] (transitivity=transitive,passive=allowed) 保持，继续 | to maintain something at the same level or rate
+    句型 keep up the pressure=持续施压 ~ keep up the good work=继续努力
+    s23.e1(past): The team [[kept up]] the pressure until the final whistle. // 球队持续施压，直到终场哨响。
+@x6 (l1 phrasal_verb core) keep away from something
+  s24 [core] (transitivity=intransitive,passive=not_applicable) 避开，不靠近 | to stay away from somebody or something
+    句型 keep away from something=远离某物
+    s24.e1(base): [[Keep away from]] the edge of the cliff. // 不要靠近悬崖边。
+@x7 (l1 phrasal_verb core) keep somebody away from something
+  s25 [core] (transitivity=transitive,passive=allowed) 使不接近，使远离 | to prevent somebody or something from approaching a person or place
+    句型 keep somebody away from something=使某人远离某物
+    s25.e1(base): A fence can [[keep]] children [[away from]] the pond. // 围栏可以使孩子们远离池塘。
+@x8 (l1 phrasal_verb core) keep out of something
+  s26 [core] (transitivity=intransitive,passive=not_applicable) 不进入，待在外面 | to stay outside a place
+    句型 keep out of something=不要进入某处
+    s26.e1(base): [[Keep out of]] the shed while the paint dries. // 油漆未干时不要进入棚屋。
+  s28 [extended] (transitivity=intransitive,passive=not_applicable) 不卷入，避开 | to avoid becoming involved in something
+    s28.e1(base): He tried to [[keep out of]] their argument. // 他尽量不卷入他们的争吵。
+@x9 (l1 phrasal_verb extended) keep something out
+  s27 [extended] (transitivity=transitive,passive=allowed) 把……挡在外面 | to prevent somebody or something from entering a place
+    s27.e1(base): The curtains [[keep]] most of the sunlight [[out]]. // 窗帘挡住了大部分阳光。
+@x10 (l1 idiom extended) keep something to yourself
+  s30 [extended] (transitivity=transitive,passive=allowed) 隐瞒，不告诉他人 | to avoid telling other people something
+    s30.e1(past): She [[kept]] the news [[to herself]] until the deal was final. // 在交易敲定之前，她没有把消息告诉别人。
+@x11 (l1 idiom extended) keep to yourself
+  s31 [extended] (transitivity=intransitive,passive=not_applicable) 不与人交往，独处 | to avoid spending much time with other people
+    s31.e1(thirdPersonSingular): Our new neighbour mostly [[keeps to herself]]. // 我们的新邻居大多独来独往。
+@x12 (l1 phrasal_verb extended) keep something back
+  s32 [extended] (transitivity=transitive,passive=allowed) 控制，抑制 | to prevent a feeling, reaction or sound from being expressed
+    s32.e1(base): He could hardly [[keep back]] his tears during the speech. // 演讲时他几乎忍不住流泪。
+@x13 (l1 phrasal_verb extended) keep something in
+  s33 [extended] (transitivity=transitive,passive=allowed) 克制，隐瞒 | to stop yourself from expressing a feeling or telling somebody something
+    s33.e1(base): She could not [[keep]] the excitement [[in]] any longer. // 她再也无法掩饰兴奋之情。
+@x14 (l1 phrasal_verb extended) keep something down
+  s34 [extended] (transitivity=transitive,passive=allowed) 控制，压低 | to prevent the amount or level of something from rising
+    s34.e1(base): We buy in bulk to [[keep]] costs [[down]]. // 我们通过批量采购来降低成本。
+  s35 [extended] (transitivity=transitive,passive=allowed) 吃下后不吐出 | to eat or drink something without vomiting it
+    s35.e1(base): He was so ill that he could not [[keep]] any food [[down]]. // 他病得很厉害，吃什么吐什么。
+@x15 (l1 phrasal_verb extended) keep somebody up
+  s36 [extended] (transitivity=transitive,passive=allowed) 使熬夜，使不能入睡 | to prevent somebody from going to bed or sleeping
+    s36.e1(past): The noise from the party [[kept]] me [[up]] all night. // 聚会的噪声让我整夜没睡。
+@x16 (l1 idiom extended) keep in touch
+  s37 [extended] (transitivity=intransitive,passive=not_applicable) 保持联系 | to continue communicating with somebody
+    s37.e1(past): We [[kept in touch]] after she moved abroad. // 她搬到国外后，我们仍保持联系。
+@x17 (l1 idiom extended) keep an eye on something
+  s38 [extended] (transitivity=transitive,passive=allowed) 留意，照看 | to watch somebody or something carefully
+    s38.e1(base): Could you [[keep an eye on]] my bag while I buy a ticket? // 我买票时，你能帮我照看一下包吗？
+@x18 (l1 idiom extended) keep an eye out for something
+  s39 [extended] (transitivity=intransitive,passive=not_applicable) 留神，小心 | to remain alert for somebody or something
+    s39.e1(base): [[Keep an eye out for]] a blue sign near the entrance. // 留意入口附近的蓝色标志。
+@x19 (l1 idiom extended) keep something in mind
+  s40 [extended] (transitivity=transitive,passive=allowed) 记住，考虑到 | to remember or consider something when making a decision
+    s40.e1(base): [[Keep]] the budget [[in mind]] when choosing a hotel. // 选择酒店时要考虑预算。
+@x20 (l1 idiom extended) keep a straight face
+  s41 [extended] (transitivity=intransitive,passive=not_applicable) 忍住笑，不笑出声 | to avoid laughing or showing amusement
+    s41.e1(base): I could hardly [[keep a straight face]] when he wore that hat. // 他戴上那顶帽子时，我差点忍不住笑出来。
+@x21 (l1 idiom extended) keep your finger on the pulse
+  s42 [extended] (transitivity=intransitive,passive=not_applicable) 继续关注事态发展 | to remain informed about what is happening
+    s42.e1(base): She reads industry newsletters to [[keep her finger on the pulse]]. // 她阅读行业简报，以便了解最新动态。
+@x22 (l2 idiom extended) for keeps
+  s45 [extended] (-) [informal] 永久地，归自己所有 | as something that one may have permanently
+    s45.e1(plural): The prize was hers [[for keeps]]. // 这件奖品永久归她所有。
+  s46 [extended] (-) [informal] 认真地，动真格地 | in a serious way with a lasting result
+    s46.e1(plural): This time the teams are playing [[for keeps]]. // 这次两支队伍是在动真格地较量。

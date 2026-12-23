@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "main": {
+      "total": 18,
+      "correct": 17,
+      "options": 16,
+      "rate": 0.9444444444444444
+    },
+    "phrase": {
+      "total": 8,
+      "correct": 8,
+      "options": 8,
+      "rate": 1.0
+    }
+  },
+  "total": 26,
+  "correct": 25,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "main",
+      "example": "s4.e1",
+      "en": "The archer's arrow missed the bullseye by a few centimetres.",
+      "expected": "s4",
+      "predicted": "s13"
+    }
+  ]
+}

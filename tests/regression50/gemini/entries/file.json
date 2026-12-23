@@ -1,0 +1,772 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "faɪl",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "faɪl",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "files",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "faɪlz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "faɪlz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "filed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "faɪld",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "faɪld",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "filed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "faɪld",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "faɪld",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "filing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfaɪlɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfaɪlɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "归档提交与排队行进",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "把……归档，存档",
+            "en": "to put a document in a particular place so that it can be found later"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Please file the invoices under the supplier's name.",
+              "zh": "请按供应商名称将发票归档。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "file something under something",
+              "zh": "把某物归入某一类别"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "file a document",
+              "zh": "将文件归档"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "提交，提出",
+            "en": "to officially give a document or request to an authority"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The company filed its tax return in April.",
+              "zh": "这家公司在四月提交了纳税申报表。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "filed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "file a tax return",
+              "zh": "提交纳税申报表"
+            },
+            {
+              "en": "file a complaint",
+              "zh": "提出投诉"
+            },
+            {
+              "en": "file a lawsuit",
+              "zh": "提起诉讼"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "申请，请求",
+            "en": "to make an official request for something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "She filed for divorce last month.",
+              "zh": "她上个月提出了离婚申请。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "filed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "file for something",
+              "zh": "申请某事物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "file for bankruptcy",
+              "zh": "申请破产"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "排成纵队行进",
+            "en": "to walk somewhere in a line one behind another"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The children filed into the classroom.",
+              "zh": "孩子们排成一列走进教室。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "filed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "file into something",
+              "zh": "排成一列进入某处"
+            },
+            {
+              "pattern": "file out of something",
+              "zh": "排成一列走出某处"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "发送，提交",
+            "en": "to send a news report to an editor or news organization"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The reporter filed her story before the evening deadline.",
+              "zh": "记者在晚间截稿前发回了她的报道。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "filed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "file a report",
+              "zh": "提交报道"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "锉平，锉磨",
+            "en": "to smooth or shape something with a file"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "He filed the rough edge of the metal plate.",
+              "zh": "他锉平了金属板粗糙的边缘。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "filed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "file your nails",
+              "zh": "锉指甲"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "faɪl",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "faɪl",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "files",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "faɪlz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "faɪlz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "文件档案与纵队锉刀",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "文件，文档",
+            "en": "a collection of information stored on a computer under a particular name"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "Save the file before you close the program.",
+              "zh": "关闭程序前请保存文件。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "save a file",
+              "zh": "保存文件"
+            },
+            {
+              "en": "open a file",
+              "zh": "打开文件"
+            },
+            {
+              "en": "delete a file",
+              "zh": "删除文件"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "档案，卷宗",
+            "en": "a collection of documents or information about a particular person or subject"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The lawyer reviewed the client's file before the meeting.",
+              "zh": "律师在会面前查阅了客户的档案。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 33,
+                    "end": 37,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a file on somebody / something",
+              "zh": "关于某人或某事的档案"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep a file",
+              "zh": "保存档案"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "文件夹，档案夹",
+            "en": "a folder or container in which papers are kept together"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The signed contract is in the blue file on my desk.",
+              "zh": "签好的合同在我桌上的蓝色文件夹里。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 39,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "put something in a file",
+              "zh": "把某物放进文件夹"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "锉刀",
+            "en": "a tool with a rough surface used for smoothing or shaping something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "Use a file to smooth the sharp edge of the metal.",
+              "zh": "用锉刀把金属的锋利边缘锉平。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a nail file",
+              "zh": "指甲锉"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "档案柜",
+            "en": "a piece of office furniture used for storing documents in order"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The old records are kept in a locked file.",
+              "zh": "旧记录保存在一个上锁的档案柜里。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 37,
+                    "end": 41,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "synonyms": [
+            "filing cabinet"
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "纵列，纵队",
+            "en": "a line of people or things arranged one behind another"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The hikers walked along the narrow path in single file.",
+              "zh": "徒步者排成单列沿着狭窄的小路行走。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 50,
+                    "end": 54,
+                    "text": "file"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "in single file",
+              "zh": "排成单列"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "file something away",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "把……归档保存",
+            "en": "to put a document in a place where it will be kept"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "She filed away the receipts for future reference.",
+              "zh": "她把收据归档保存，以备日后查阅。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 14,
+                    "text": "filed away"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "记在心里（以备日后使用）",
+            "en": "to remember information so that you can use it later"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "He filed away the idea for future use.",
+              "zh": "他把这个想法记在心里，以备日后使用。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 13,
+                    "text": "filed away"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "text": "on file",
+      "type": "collocation",
+      "baseLexeme": "l2",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "存档，备查",
+            "en": "kept in a file so that it can be referred to when needed"
+          },
+          "grammar": {
+            "construction": "collocation"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "We will keep your application on file for six months.",
+              "zh": "我们会将你的申请存档保留六个月。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 37,
+                    "text": "on file"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep something on file",
+              "zh": "将某物存档备查"
+            },
+            {
+              "en": "have something on file",
+              "zh": "留有某物的存档"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x3",
+      "text": "the rank and file",
+      "type": "idiom",
+      "baseLexeme": "l2",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "普通成员，基层人员",
+            "en": "the ordinary members of an organization, rather than its leaders"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The new policy was unpopular with the rank and file.",
+              "zh": "这项新政策在基层成员中不受欢迎。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 51,
+                    "text": "the rank and file"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "file",
+  "headword": "file",
+  "variants": [],
+  "schemaVersion": 3
+}

@@ -1,0 +1,30 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 suggest
+@l1 verb | 提出建议，暗示或令人联想 thirdPersonSingular:suggests past:suggested pastParticiple:suggested presentParticiple:suggesting
+  s1 [core] (transitivity=transitive,passive=allowed) 建议，提议 | to put forward an idea or plan for people to consider
+    句型 suggest doing something=建议做某事 ~ suggest that somebody do something=建议某人做某事 ~ suggest that somebody should do something=建议某人做某事 ~ suggest something to somebody=向某人提议某事
+    s1.e1(past): She [[suggested]] taking the train to avoid traffic. // 她建议坐火车以避开交通堵塞。
+    s1.e2(base): I [[suggest]] that we leave early. // 我建议我们早点出发。
+    note[common_mistake]: 表示建议时，不用 suggest somebody to do something
+  s2 [core] (transitivity=transitive,passive=allowed) 推荐，举荐 | to name someone or something as suitable for a particular purpose
+    句型 suggest somebody for something=推荐某人担任某职务或参与某事 ~ suggest something to somebody=向某人推荐某物
+    s2.e1(base): Can you [[suggest]] a good restaurant near the station? // 你能推荐一家车站附近不错的餐馆吗？
+  s3 [core] (transitivity=transitive,passive=allowed) 表明，说明 | to give reason to think that something may be true
+    句型 suggest that something is true=表明某事可能属实
+    s3.e1(base): The results [[suggest]] that the treatment is effective. // 结果表明这种疗法有效。
+    note[comparison]: 此义的 that 从句通常陈述可能的事实，而表示建议的从句可用动词原形或 should
+  s4 [core] (transitivity=transitive,passive=allowed) 暗示，言下之意是 | to communicate an idea indirectly without stating it plainly
+    句型 suggest that somebody did something=暗示某人做了某事
+    s4.e1(presentParticiple): Are you [[suggesting]] that I made the mistake on purpose? // 你的意思是我故意犯错的吗？
+  s5 [extended] (transitivity=transitive,passive=allowed) 使想到，使联想起 | to bring an idea or image into someone's mind
+    句型 suggest something to somebody=使某人联想到某物
+    s5.e1(past): The shape of the cloud [[suggested]] a sleeping dragon. // 那朵云的形状让人联想到一条正在睡觉的龙。
+@x1 (l1 idiom extended) suggest itself
+  s6 [extended] (transitivity=transitive,passive=not_applicable) 被想到，浮现于脑海 | to come to someone's mind as a possible idea or solution
+    句型 suggest itself to somebody=浮现在某人脑海中
+    s6.e1(past): A simple answer [[suggested itself]] as I read the question again. // 我重新读了一遍问题，一个简单的答案便浮现在脑海中。

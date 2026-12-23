@@ -1,0 +1,263 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "əˈfɔːd"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "əˈfɔːrd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "affords",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːdz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːrdz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "afforded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːrdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "afforded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːrdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "affording",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːdɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "əˈfɔːrdɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "承担费用或后果，也指提供机会",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "买得起，付得起",
+            "en": "to have enough money to pay for something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "We cannot afford a larger apartment.",
+              "zh": "我们买不起更大的公寓。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "afford"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "afford something",
+              "zh": "买得起某物"
+            },
+            {
+              "pattern": "afford to do something",
+              "zh": "有钱做某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "afford the rent",
+              "zh": "付得起房租"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "承担得起，承受得住",
+            "en": "to be able to do or allow something without unacceptable consequences"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "We cannot afford to lose any more time.",
+              "zh": "我们不能再浪费时间了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "afford"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "afford to do something",
+              "zh": "承担得起做某事的后果"
+            },
+            {
+              "pattern": "afford something",
+              "zh": "承受得住某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "afford a mistake",
+              "zh": "承受得住一次错误"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常与 can、could、be able to 连用，尤用于否定句和疑问句"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "extended",
+          "definition": {
+            "zh": "提供，给予",
+            "en": "to provide something such as an opportunity or a view"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The balcony affords a clear view of the sea.",
+              "zh": "从阳台可以清楚地看到大海。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 19,
+                    "text": "affords"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "afford something",
+              "zh": "提供某物"
+            },
+            {
+              "pattern": "afford somebody something",
+              "zh": "给予某人某物"
+            },
+            {
+              "pattern": "afford something to somebody",
+              "zh": "向某人提供某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "afford an opportunity",
+              "zh": "提供机会"
+            },
+            {
+              "en": "afford a view",
+              "zh": "提供视野"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [],
+  "id": "afford",
+  "headword": "afford",
+  "variants": [],
+  "schemaVersion": 3
+}

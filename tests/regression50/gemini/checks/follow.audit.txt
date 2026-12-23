@@ -1,0 +1,88 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 follow
+@l1 verb | 跟随、接续与遵循 thirdPersonSingular:follows past:followed pastParticiple:followed presentParticiple:following
+  s1 [core] (transitivity=transitive,passive=allowed) 跟随，跟在……后面 | to go or come behind someone or something
+    句型 follow somebody into something=跟随某人进入某处
+    搭配 follow somebody home=跟随某人回家
+    s1.e1(base): [[Follow]] me to the meeting room. // 跟我去会议室。
+  s2 [core] (transitivity=transitive,passive=allowed) 沿着……行进 | to move along a path or route
+    搭配 follow a path=沿着小路走 ~ follow a route=沿着路线行进
+    s2.e1(base): [[Follow]] this road until you reach the bridge. // 沿着这条路走，直到你到达桥边。
+  s3 [core] (transitivity=both) 接着发生，随后出现 | to happen or come after something else
+    句型 something follows something=某事在另一事之后发生 ~ something follows=某事随后发生
+    s3.e1(past): A short discussion [[followed]] the presentation. // 报告结束后进行了一场简短的讨论。
+  s4 [core] (transitivity=transitive,passive=allowed) 接替，继任 | to take a position after someone else
+    句型 follow somebody as something=接替某人担任某职务
+    s4.e1(past): She [[followed]] her father as head of the company. // 她接替父亲担任公司负责人。
+  s5 [core] (transitivity=transitive,passive=allowed) 遵循，按照……行事 | to act according to a rule, instruction, plan or principle
+    搭配 follow the rules=遵守规则 ~ follow instructions=按照指示行事 ~ follow a plan=按计划行事 ~ follow a tradition=遵循传统
+    s5.e1(base): [[Follow]] the instructions on the packet. // 按照包装上的说明操作。
+  s6 [core] (transitivity=transitive,passive=allowed) 追随，支持 | to accept someone as a leader or be guided by their ideas
+    搭配 follow a leader=追随领袖 ~ follow a teacher=追随老师
+    s6.e1(past): Many young artists [[followed]] the teacher and adopted her methods. // 许多年轻艺术家追随这位老师，采用她的方法。
+  s7 [core] (transitivity=transitive,passive=allowed) 关注，密切留意 | to pay close attention to an event, story, or how someone or something develops
+    搭配 follow the news=关注新闻 ~ follow somebody's progress=关注某人的进展
+    s7.e1(past): We [[followed]] the match on the radio. // 我们通过广播关注这场比赛。
+  s8 [core] (transitivity=transitive,passive=allowed) 听懂，理解 | to understand what someone is saying or how an argument develops
+    搭配 follow an argument=理解论证 ~ follow an explanation=听懂解释
+    s8.e1(base): I couldn't [[follow]] the explanation because it was too technical. // 我听不懂那番解释，因为它太专业了。
+  s9 [core] (transitivity=transitive,passive=allowed) 关注，订阅……的动态 | to subscribe to a person's or account's updates on a social media platform
+    搭配 follow an account=关注账号 ~ follow somebody on social media=在社交媒体上关注某人
+    s9.e1(base): I [[follow]] the museum on Instagram for news of its exhibitions. // 我在 Instagram 上关注了这家博物馆，以便了解展览消息。
+  s10 [extended] (transitivity=intransitive,passive=not_applicable) 由此推断，必然得出 | to be a logical result of what has just been stated
+    句型 it follows that ...=由此可推断…… ~ it does not follow that ...=这并不能说明…… ~ something follows from something=某结论由某事必然得出 ~ it follows from something that ...=由某事可推断……
+    s10.e1(base): It does not [[follow]] that the treatment will work for everyone. // 这并不能说明这种治疗对每个人都会有效。
+  s11 [extended] (transitivity=transitive,passive=allowed) 注视，目送 | to watch someone or something carefully as they move
+    搭配 follow somebody with your eyes=用目光追随某人
+    s11.e1(past): Her eyes [[followed]] the bird across the sky. // 她的目光随着那只鸟掠过天空。
+  s12 [extended] (transitivity=transitive,passive=allowed) 从事，奉行 | to practise a profession, religion or way of life
+    搭配 follow a profession=从事某种职业 ~ follow a religion=信奉某种宗教
+    s12.e1(past): He [[followed]] a career in teaching for thirty years. // 他从事教学工作长达三十年。
+  s13 [extended] (transitivity=transitive,passive=allowed) 模仿，效仿 | to use someone's actions or example as a model
+    搭配 follow somebody's example=效仿某人
+    s13.e1(past): The younger players [[followed]] her example and stayed to practise. // 年轻队员效仿她，留下来练习。
+  s14 [extended] (transitivity=transitive,passive=allowed) 跟踪，尾随 | to go after someone secretly in order to watch them
+    搭配 follow a suspect=跟踪嫌疑人
+    s14.e1(past): A detective [[followed]] the suspect through the station. // 一名侦探跟踪嫌疑人穿过车站。
+  s15 [extended] (transitivity=transitive,passive=allowed) 以……接续，在……后再做 | to do or provide something after something else
+    句型 follow something with something=在某事物后接着做或提供另一事物
+    s15.e1(past): The chef [[followed]] the soup with a fish course. // 厨师在汤之后上了一道鱼菜。
+@l2 noun | 社交媒体上的关注 plural:follows
+  s23 [core] (countability=countable) [informal] 关注 | an act of subscribing to an account's updates on a social media platform
+    搭配 get a follow=获得一次关注 ~ give somebody a follow=关注某人
+    s23.e1(singular): The artist thanked each new fan for the [[follow]]. // 这位艺术家感谢每位新粉丝的关注。
+@x1 (l1 idiom extended) as follows
+  s16 [extended] (-) 如下，如下所述 | to be stated in the way shown next
+    s16.e1(thirdPersonSingular): The results were [[as follows]]: two wins and one loss. // 结果如下：两胜一负。
+    note[usage]: 无论前面的名词是单数还是复数，都用 as follows
+@x2 (l1 idiom extended) follow in somebody's footsteps
+  s17 [extended] (-) 步某人后尘，继承某人的事业 | to do the same kind of work or lead the same kind of life as someone before you
+    s17.e1(past): She [[followed in her]] mother's [[footsteps]] and became a doctor. // 她继承母亲的事业，也成了一名医生。
+@x3 (l1 idiom extended) follow suit
+  s18 [extended] (-) 跟着做，仿效 | to do the same thing that someone else has just done
+    s18.e1(past): One guest started clapping, and the others [[followed suit]]. // 一位客人开始鼓掌，其他人也跟着鼓起掌来。
+@x4 (l1 phrasal_verb extended) follow up
+  s19 [extended] (transitivity=intransitive,passive=not_applicable) 继续做，采取后续行动 | to take further action after an initial action
+    s19.e1(past): The police [[followed up]] after receiving the complaint. // 警方收到投诉后采取了后续行动。
+@x5 (l1 phrasal_verb extended) follow something up
+  s20 [extended] (transitivity=transitive,passive=allowed) 进一步调查，跟进 | to take further action about something in order to learn more or make progress
+    句型 follow something up=跟进某事
+    s20.e1(past): The journalist [[followed up]] the lead and found a witness. // 记者追查这条线索，找到了一名目击者。
+  s24 [extended] (transitivity=transitive,passive=allowed) 以……跟进，接着再做 | to do or provide something else after an earlier action in order to reinforce or continue it
+    句型 follow something up with something=在某事后以另一事跟进或延续
+    s24.e1(past): She [[followed up]] her email with a phone call. // 她发完邮件后又打了一通电话跟进。
+@x6 (l1 prepositional_verb extended) follow through on something
+  s21 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=on) 把……进行到底 | to finish doing something that you have promised or planned to do
+    s21.e1(past): The council [[followed through on]] its promise to repair the bridge. // 议会兑现承诺，修好了这座桥。
+@x7 (l1 phrasal_verb extended) follow through
+  s22 [extended] (transitivity=intransitive,passive=not_applicable) 坚持到底 | to continue an action or plan until it is complete
+    s22.e1(base): She had a good idea for a project but failed to [[follow through]]. // 她有个不错的项目构想，却没能坚持到底。
+@x8 (l1 prepositional_verb extended) follow up on something
+  s25 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=on) 跟进，进一步调查 | to take further action about something or check its progress
+    s25.e1(past): The manager [[followed up on]] the customer's complaint immediately. // 经理立即跟进处理了顾客的投诉。
+    s25.e2(pastParticiple): The complaint was [[followed up on]] by the team. // 团队对这项投诉进行了跟进处理。

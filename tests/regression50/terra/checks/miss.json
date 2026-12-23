@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "main": {
+      "total": 18,
+      "correct": 17,
+      "options": 16,
+      "rate": 0.9444444444444444
+    },
+    "phrase": {
+      "total": 7,
+      "correct": 7,
+      "options": 7,
+      "rate": 1.0
+    }
+  },
+  "total": 25,
+  "correct": 24,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "main",
+      "example": "s4.e1",
+      "en": "The arrow missed the target by a few centimetres.",
+      "expected": "s4",
+      "predicted": "s13"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 apply
+@l1 verb | 申请、应用与适用 thirdPersonSingular:applies past:applied pastParticiple:applied presentParticiple:applying
+  s1 [core] (transitivity=intransitive,passive=not_applicable) 申请，请求 | to make a formal request for something
+    句型 apply for something=申请某事物 ~ apply to somebody / something (for something)=向某人或某机构申请（某事物） ~ apply to do something=申请做某事
+    搭配 apply to a university=申请大学
+    s1.e1(past): Maya [[applied]] for a job at the library. // 玛雅申请了图书馆的一份工作。
+  s2 [core] (transitivity=intransitive,passive=not_applicable) 适用，有效 | to have an effect on or be relevant to a particular person or situation
+    句型 apply to somebody / something=适用于某人或某事物
+    s2.e1(thirdPersonSingular): The discount [[applies]] to all students. // 这项折扣适用于所有学生。
+  s3 [core] (transitivity=transitive,passive=allowed) 应用，运用 | to use a method, principle or skill in a particular situation
+    句型 apply something to something=把某事物应用于某事物
+    搭配 apply a principle=运用原则 ~ apply knowledge=运用知识
+    s3.e1(base): You can [[apply]] this technique to other problems. // 你可以把这项技巧应用于其他问题。
+  s4 [core] (transitivity=transitive,passive=allowed) 实施，执行 | to put a law, rule or policy into effect
+    搭配 apply a rule=执行规定 ~ apply the law=执行法律
+    s4.e1(thirdPersonSingular): The school [[applies]] the same rules to every student. // 学校对每个学生都执行相同的规定。
+  s5 [core] (transitivity=transitive,passive=allowed) 涂，敷，施 | to put a substance on a surface
+    句型 apply something to something=把某物涂在某物上
+    搭配 apply sunscreen=涂防晒霜 ~ apply paint=涂油漆
+    s5.e1(base): [[Apply]] the cream to clean skin twice a day. // 每天两次将乳霜涂在洁净的皮肤上。
+  s6 [extended] (transitivity=transitive,passive=allowed) 施加，施用 | to use force or pressure on something
+    搭配 apply pressure=施加压力 ~ apply force=施力
+    s6.e1(base): [[Apply]] gentle pressure to the wound with a clean cloth. // 用干净的布轻轻按压伤口。
+  s7 [extended] (transitivity=transitive,passive=allowed) 使用，踩下 | to make a device operate especially by pressing a control
+    搭配 apply the brakes=踩刹车
+    s7.e1(past): The driver [[applied]] the brakes as the child crossed the road. // 孩子过马路时，司机踩了刹车。
+  s8 [extended] (transitivity=transitive,passive=allowed) 使用，称呼 | to use a word or name to describe somebody or something
+    句型 apply something to somebody / something=用某词语称呼某人或描述某事物
+    s8.e1(pastParticiple): The label is often [[applied]] to writers with very different styles. // 这个称号常被用于风格迥异的作家。
+@x1 (l1 phrasal_verb extended) apply oneself to something
+  s9 [extended] (transitivity=transitive,passive=not_applicable) 专心致力于 | to work hard and with attention at something
+    句型 apply oneself to something=专心致力于某事
+    s9.e1(past): Nora [[applied herself to]] learning the language. // 诺拉专心学习这门语言。

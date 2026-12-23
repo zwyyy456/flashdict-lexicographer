@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "main": {
+      "total": 39,
+      "correct": 39,
+      "options": 34,
+      "rate": 1.0
+    },
+    "phrase": {
+      "total": 15,
+      "correct": 14,
+      "options": 15,
+      "rate": 0.9333333333333333
+    }
+  },
+  "total": 54,
+  "correct": 53,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "phrase",
+      "example": "s45.e1",
+      "en": "Her answer was wrong, but it was close enough for the team to guess the right one.",
+      "expected": "s45",
+      "predicted": "s33"
+    }
+  ]
+}

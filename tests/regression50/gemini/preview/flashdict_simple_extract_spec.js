@@ -1,0 +1,28 @@
+function createSpec() {
+  return {
+    name: "learner_entry",
+    specVersion: 3,
+    mode: "block",
+    entry: ".fd-dict.entry",
+    globalHeader: ".fd-dict.entry > .entry-header",
+    sectionHeader: ".lexeme > .lexeme-header",
+    topSense: {
+      selector: ".lexeme > .sense, .lexeme > .tier-panel > .sense",
+      exportAncestors: [".lexeme", ".fd-dict"],
+      exportUpTo: ".fd-dict"
+    },
+    phraseBlock: ".expression",
+    phraseHeader: {selector: ":scope > .expression-header", key: "expression"},
+    phraseSense: {
+      selector: ":scope > .sense, :scope > .tier-panel > .sense",
+      exportAncestors: [".expression", ".expressions", ".lexeme", ".fd-dict"],
+      exportUpTo: ".fd-dict"
+    },
+    classMap: {
+      ".def-en": "flashdict-def-en",
+      ".def-zh": "flashdict-def-zh-cn",
+      ".ex-en": "flashdict-example-en",
+      ".ex-zh": "flashdict-example-zh-cn"
+    }
+  };
+}

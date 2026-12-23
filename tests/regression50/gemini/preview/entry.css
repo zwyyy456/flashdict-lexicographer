@@ -1,0 +1,65 @@
+.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}

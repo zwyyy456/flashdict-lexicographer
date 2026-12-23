@@ -1,0 +1,202 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 get
+@l1 verb | 获得、到达与状态变化 thirdPersonSingular:gets past:got pastParticiple:got/gotten presentParticiple:getting
+  词元提示[usage]: 英国英语的过去分词通常用 got；美国英语表示获得、变得等时常用 gotten，但表示拥有或必须的 have got 通常不用 gotten
+  词元提示[usage]: have got 常表示现在拥有或有某种关系；have got to 表示必须，口语中常缩略为 've got to
+  s1 [core] (transitivity=transitive,passive=allowed) 获得，收到 | to receive or come to have something
+    句型 get something from somebody=从某人那里得到某物
+    搭配 get a gift=收到礼物 ~ get permission=获得许可
+    s1.e1(past): I [[got]] a letter from my brother today. // 我今天收到了哥哥的一封信。
+  s2 [core] (transitivity=transitive,passive=allowed) 取得，挣得 | to obtain something through work or effort
+    搭配 get a job=找到工作 ~ get a degree=取得学位
+    s2.e1(past): She [[got]] a high score on the exam. // 她在考试中取得了高分。
+  s3 [core] (transitivity=transitive,passive=allowed) 买到 | to buy something
+    句型 get something for somebody=给某人买某物
+    s3.e1(past): I [[got]] this jacket at a local shop. // 我在当地一家商店买了这件夹克。
+  s4 [core] (transitivity=transitive,passive=allowed) 去取来，去带来 | to go somewhere and bring someone or something back
+    句型 get somebody something=去给某人拿某物
+    s4.e1(base): I'll [[get]] a blanket for the baby. // 我去给宝宝拿条毯子。
+  s5 [core] (transitivity=intransitive,passive=not_applicable) 到达 | to arrive at a place
+    句型 get to a place=到达某地 ~ get home=到家
+    s5.e1(past): We [[got]] to the station before noon. // 我们中午之前到达了车站。
+    note[common_mistake]: home 前通常不用 to
+  s6 [core] (transitivity=intransitive,passive=not_applicable) 移动，前往 | to move or travel in a particular direction
+    句型 get from one place to another=从一处到另一处 ~ get into something=进入某处
+    s6.e1(base): How do I [[get]] from here to the museum? // 我从这里怎么去博物馆？
+  s7 [core] (transitivity=transitive,passive=allowed) 使移动，放置 | to move someone or something into a particular place or position
+    句型 get somebody / something into a place=把某人或某物弄进某处
+    s7.e1(past): We [[got]] the sofa through the narrow doorway. // 我们把沙发搬过了狭窄的门口。
+  s8 [core] (transitivity=intransitive,passive=not_applicable) 变得 | to begin to be in a particular state
+    句型 get + adjective=变得…… ~ get better=好转
+    s8.e1(thirdPersonSingular): It [[gets]] dark early in winter. // 冬天天黑得早。
+    s8.e2(past): My hands [[got]] cold while I waited. // 我等候时双手变冷了。
+  s9 [core] (transitivity=transitive,passive=allowed) 使处于某种状态 | to cause someone or something to be in a particular condition
+    句型 get somebody / something + adjective=使某人或某物变得…… ~ get something ready=把某物准备好
+    s9.e1(past): The rain [[got]] my shoes wet. // 雨把我的鞋子淋湿了。
+  s10 [core] (transitivity=transitive,passive=allowed) 让，使 | to persuade or arrange for someone to do something
+    句型 get somebody to do something=让某人做某事
+    s10.e1(past): We [[got]] a mechanic to check the brakes. // 我们请了一位技工检查刹车。
+  s11 [core] (transitivity=transitive,passive=allowed) 使某事完成 | to arrange for something to be done or succeed in doing it
+    句型 get something done=让某事得到处理或完成
+    s11.e1(past): I [[got]] my bike repaired yesterday. // 我昨天找人修好了自行车。
+  s12 [core] (transitivity=intransitive,passive=not_applicable) 受到，被 | to undergo an action or experience expressed by a past participle
+    句型 get hurt=受伤 ~ get caught=被抓住
+    s12.e1(past): He [[got]] hurt during the match. // 他在比赛中受了伤。
+    note[common_mistake]: get 加过去分词可构成被动结构，常用于口语，强调发生的事件
+  s13 [core] (transitivity=transitive,passive=not_applicable) 患上，感染 | to develop an illness or medical condition
+    搭配 get a cold=感冒 ~ get a headache=头痛
+    s13.e1(past): She [[got]] a cold after the trip. // 旅行后她感冒了。
+  s14 [core] (transitivity=transitive,passive=not_applicable) 经历，遭受 | to experience something unpleasant or receive a particular kind of treatment
+    搭配 get a shock=受到惊吓 ~ get a warm welcome=受到热烈欢迎
+    s14.e1(past): The proposal [[got]] a mixed response from residents. // 这项提议得到了居民褒贬不一的回应。
+  s15 [core] (transitivity=transitive,passive=not_applicable) 受到，遭到 | to receive a punishment or consequence
+    搭配 get a fine=被罚款 ~ get a prison sentence=被判监禁
+    s15.e1(past): He [[got]] a fine for parking there. // 他因在那里停车而被罚款。
+  s16 [core] (transitivity=transitive,passive=allowed) 理解，明白 | to understand something
+    搭配 get the idea=明白意思 ~ get the point=理解要点
+    s16.e1(base): I don't [[get]] the joke. // 我不明白这个笑话。
+  s17 [core] (transitivity=transitive,passive=allowed) 听清，看清 | to hear or notice something accurately
+    搭配 get every word=听清每一个字
+    s17.e1(base): Sorry, I didn't [[get]] your name. // 抱歉，我没听清你的名字。
+  s18 [core] (transitivity=transitive,passive=allowed) 赶上，搭乘 | to catch and travel on a bus, train, or other vehicle
+    搭配 get a bus=搭乘公共汽车 ~ get a train=搭乘火车
+    s18.e1(past): We [[got]] the last train home. // 我们赶上了回家的末班火车。
+  s19 [core] (transitivity=transitive,passive=allowed) 联系上，接通 | to reach someone by phone or another means of communication
+    搭配 get somebody on the phone=通过电话联系上某人
+    s19.e1(base): I tried calling the doctor but couldn't [[get]] her. // 我试着给医生打电话，但没联系上她。
+  s20 [extended] (transitivity=transitive,passive=allowed) 抓住，逮住 | to catch or capture someone or something
+    搭配 get the thief=抓住小偷
+    s20.e1(past): The police [[got]] the suspect near the station. // 警方在车站附近抓住了嫌疑人。
+  s21 [extended] (transitivity=transitive,passive=allowed) 击中，打中 | to hit or injure someone or something
+    句型 get somebody on the head=击中某人的头部
+    s21.e1(past): The ball [[got]] him on the shoulder. // 球打中了他的肩膀。
+  s22 [extended] (transitivity=transitive,passive=allowed) [domain:sports] 得分 | to score a point or goal
+    s22.e1(past): She [[got]] two goals in the final. // 她在决赛中进了两个球。
+  s23 [extended] (transitivity=transitive,passive=not_applicable) 算出，得出 | to reach an answer by calculation
+    s23.e1(past): I [[got]] twelve when I added the numbers. // 我把这些数相加，得出了十二。
+  s24 [extended] (transitivity=transitive,passive=allowed) 吸引，抓住 | to attract and hold someone's attention
+    搭配 get somebody's attention=吸引某人的注意
+    s24.e1(past): The opening scene [[got]] my attention immediately. // 开场一幕立刻吸引了我的注意。
+  s25 [extended] (transitivity=transitive,passive=allowed) [informal] 使恼火，使烦扰 | to annoy or upset someone
+    s25.e1(thirdPersonSingular): The constant noise really [[gets]] me. // 持续不断的噪声真让我心烦。
+  s26 [extended] (transitivity=transitive,passive=allowed) [informal] 使感动，打动 | to make someone feel a strong emotion
+    s26.e1(thirdPersonSingular): The final scene always [[gets]] me. // 最后一幕总让我感动。
+  s27 [extended] (transitivity=transitive,passive=allowed) [informal] 难住，使困惑 | to puzzle someone
+    s27.e1(pastParticiple): This clue has [[got]] me; I can't solve it. // 这条线索把我难住了，我解不出来。
+  s28 [extended] (transitivity=transitive,passive=allowed) [informal] 报复，惩治 | to punish someone or take revenge on them
+    s28.e1(base): He swore he would [[get]] the person who betrayed him. // 他发誓要报复出卖他的人。
+  s29 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 走开，离开 | to leave immediately
+    s29.e1(base): [[Get]] out of here before the storm starts! // 暴风雨来之前快离开这里！
+    note[usage]: 常用于命令句
+  s30 [extended] (transitivity=intransitive,passive=not_applicable) 有机会做 | to have the chance or opportunity to do something
+    句型 get to do something=有机会做某事
+    s30.e1(past): I finally [[got]] to meet her in person. // 我终于有机会见到她本人了。
+  s31 [extended] (transitivity=intransitive,passive=not_applicable) 开始做 | to begin doing something
+    句型 get doing something=开始做某事
+    s31.e1(past): We [[got]] talking about our school days. // 我们开始聊起了学生时代。
+  s32 [rare] (transitivity=transitive,passive=allowed) [formal] 使怀孕，生育 | to cause offspring to be conceived
+    s32.e1(past): The stallion [[got]] several healthy foals. // 这匹种公马生下了几匹健康的小马驹。
+@l2 noun | 难得的人选与救球 plural:gets
+  s57 [core] (countability=countable) [us,informal] 难得争取到的人选 | a desirable person who has been successfully recruited or secured
+    搭配 a great get=难得争取到的人选
+    s57.e1(singular): The new coach is a great [[get]] for the team. // 这位新教练是球队难得请到的人才。
+  s58 [extended] (countability=countable) [domain:sports] 精彩救球 | a successful return of a ball that was very difficult to reach
+    s58.e1(singular): Her diving [[get]] kept the rally alive. // 她鱼跃救球，让这一回合得以继续。
+@x1 (l1 phrasal_verb core) get up
+  s33 [core] (transitivity=intransitive,passive=not_applicable) 起床 | to leave your bed after sleeping
+    搭配 get up early=早起
+    s33.e1(base): I [[get up]] at six on weekdays. // 我工作日六点起床。
+  s34 [core] (transitivity=intransitive,passive=not_applicable) 站起来 | to rise to a standing position
+    句型 get up from something=从某处站起来
+    s34.e1(past): She [[got up]] from her chair to greet us. // 她从椅子上站起来迎接我们。
+@x2 (l1 phrasal_verb core) get back
+  s35 [core] (transitivity=intransitive,passive=not_applicable) 回来 | to return to a place
+    句型 get back from a place=从某地回来
+    s35.e1(base): What time did you [[get back]] from work? // 你几点下班回来的？
+@x3 (l1 phrasal_verb core) get something back
+  s36 [core] (transitivity=transitive,passive=allowed) 取回，收回 | to obtain something again after losing it or giving it to someone
+    句型 get something back from somebody=从某人那里取回某物
+    s36.e1(past): I [[got]] my deposit [[back]] when I returned the keys. // 我归还钥匙时拿回了押金。
+@x4 (l1 phrasal_verb core) get on something
+  s37 [core] (transitivity=intransitive,passive=not_applicable) 上车，上船，上飞机 | to enter a bus, train, ship, or aircraft
+    句型 get on a bus=上公共汽车
+    s37.e1(past): We [[got on]] the bus outside the library. // 我们在图书馆外上了公共汽车。
+@x5 (l1 phrasal_verb core) get off something
+  s38 [core] (transitivity=intransitive,passive=not_applicable) 下车，下船，下飞机 | to leave a bus, train, ship, or aircraft
+    句型 get off a train=下火车
+    s38.e1(base): [[Get off]] the train at the next station. // 在下一站下火车。
+@x6 (l1 phrasal_verb core) get on with somebody / get along with somebody
+  s39 [core] (transitivity=intransitive,passive=not_applicable) 相处 | to have a particular relationship with someone
+    句型 get on well with somebody=与某人相处融洽
+    s39.e1(base): I [[get on]] well [[with]] my neighbors. // 我和邻居们相处得很好。
+@x7 (l1 phrasal_verb core) get on with something
+  s40 [core] (transitivity=intransitive,passive=not_applicable) 继续做 | to continue doing something, especially after a pause
+    句型 get on with your work=继续工作
+    s40.e1(base): Let's [[get on with]] the meeting. // 我们继续开会吧。
+@x8 (l1 phrasal_verb core) get away
+  s41 [core] (transitivity=intransitive,passive=not_applicable) 逃走，离开 | to escape or leave a place
+    搭配 get away from somebody=从某人那里逃脱
+    s41.e1(past): The thief [[got away]] before the police arrived. // 警察到达前小偷逃走了。
+@x9 (l1 phrasal_verb extended) get away with something
+  s42 [extended] (transitivity=intransitive,passive=not_applicable) 侥幸逃脱惩罚 | to avoid punishment for doing something wrong
+    句型 get away with doing something=做了某事却逃过惩罚
+    s42.e1(past): He cheated on the test and [[got away with]] it. // 他考试作弊却没有受到惩罚。
+@x10 (l1 phrasal_verb core) get over something
+  s43 [core] (transitivity=transitive,passive=allowed) 克服，从……中恢复 | to recover from an illness or an upsetting experience
+    搭配 get over an illness=从疾病中恢复 ~ get over a shock=从惊吓中恢复
+    s43.e1(base): It took her weeks to [[get over]] the flu. // 她花了几个星期才从流感中恢复过来。
+@x11 (l1 phrasal_verb core) get by
+  s44 [core] (transitivity=intransitive,passive=not_applicable) 勉强应付，过得去 | to manage with the money, knowledge, or resources available
+    句型 get by on something=靠某物勉强维持
+    s44.e1(base): They [[get by]] on one income. // 他们靠一份收入勉强维持生活。
+@x12 (l1 phrasal_verb core) get through something
+  s45 [core] (transitivity=intransitive,passive=not_applicable) 通过考试，完成困难任务 | to complete or survive something difficult
+    搭配 get through an exam=通过考试 ~ get through a crisis=度过危机
+    s45.e1(past): She [[got through]] the exam despite being ill. // 她虽然生病，还是通过了考试。
+@x13 (l1 phrasal_verb extended) get through to somebody
+  s46 [extended] (transitivity=intransitive,passive=not_applicable) 打通电话，取得联系 | to succeed in making contact by phone
+    句型 get through to somebody by phone=打通某人的电话
+    s46.e1(past): I finally [[got through to]] the clinic. // 我终于打通了诊所的电话。
+@x14 (l1 phrasal_verb extended) get around to something / get round to something
+  s47 [extended] (transitivity=intransitive,passive=not_applicable) 终于抽出时间做 | to find time to do something after a delay
+    句型 get around to doing something=终于抽出时间做某事
+    s47.e1(past): I finally [[got around to]] fixing the shelf. // 我终于抽出时间修好了架子。
+@x15 (l1 phrasal_verb extended) get at something
+  s48 [extended] (transitivity=intransitive,passive=not_applicable) 暗示，意指 | to suggest or mean something indirectly
+    句型 what is somebody getting at?=某人是什么意思？
+    s48.e1(presentParticiple): What are you [[getting at]] with that question? // 你问那个问题是什么意思？
+@x16 (l1 phrasal_verb extended) get down to something
+  s49 [extended] (transitivity=intransitive,passive=not_applicable) 着手做 | to begin dealing with a task
+    句型 get down to doing something=开始认真做某事
+    s49.e1(base): We need to [[get down to]] work. // 我们得开始干活了。
+@x17 (l1 phrasal_verb extended) get somebody down
+  s50 [extended] (transitivity=transitive,passive=allowed) 使沮丧 | to make someone feel unhappy or discouraged
+    s50.e1(presentParticiple): The long winter was [[getting]] her [[down]]. // 漫长的冬天让她感到沮丧。
+@x18 (l1 phrasal_verb extended) get back to something
+  s51 [extended] (transitivity=intransitive,passive=not_applicable) 回到某话题或工作 | to return to a subject or activity
+    s51.e1(base): Let's [[get back to]] the main question. // 我们回到主要问题上来吧。
+@x19 (l1 phrasal_verb extended) get back to somebody
+  s52 [extended] (transitivity=intransitive,passive=not_applicable) 回复某人 | to respond to someone later
+    s52.e1(base): I'll [[get back to]] you after I check the dates. // 我核实日期后会回复你。
+@x20 (l1 idiom core) have got something
+  s53 [core] (transitivity=transitive,passive=not_applicable,complement=state) 有，拥有 | to have or possess something
+    句型 have got something=有某物
+    s53.e1(pastParticiple): I [[have got]] two brothers. // 我有两个兄弟。
+    note[common_mistake]: 表示现在拥有时常用 have got；一般过去时通常用 had
+@x21 (l1 idiom core) have got to
+  s54 [core] (-) 必须，不得不 | to have a duty or need to do something
+    句型 have got to do something=必须做某事
+    s54.e1(pastParticiple): I [[have got to]] leave before six. // 我必须在六点之前离开。
+    note[common_mistake]: 否定通常说 don't have to 表示不必；mustn't 表示禁止
+@x22 (l1 idiom extended) get going
+  s55 [extended] (-) 开始行动 | to start moving or doing something
+    s55.e1(base): It's late, so we'd better [[get going]]. // 时间不早了，我们最好动身了。
+@x23 (l1 idiom extended) get rid of somebody / get rid of something
+  s56 [extended] (-) 摆脱，处理掉 | to remove or become free of someone or something unwanted
+    句型 get rid of something=处理掉某物
+    s56.e1(base): We need to [[get rid of]] these broken chairs. // 我们需要处理掉这些坏椅子。

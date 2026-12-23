@@ -1,0 +1,80 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 miss
+@l1 verb | 错过、未击中与思念 thirdPersonSingular:misses past:missed pastParticiple:missed presentParticiple:missing
+  词元提示[usage]: 接动词时通常用动名词，如 miss seeing somebody
+  词元提示[usage]: 大写称谓 Miss 另见
+  s1 [core] (transitivity=transitive,passive=allowed) 错过，未赶上 | to be too late to catch or attend something
+    句型 miss a bus / train / flight=错过公交车／火车／航班 ~ miss an appointment / meeting=错过约会／会议
+    s1.e1(past): I [[missed]] the last bus and had to walk home. // 我错过了末班公交车，只好走回家。
+  s2 [core] (transitivity=transitive,passive=allowed) 未出席，未参加 | to not attend an event or activity
+    搭配 miss school / work=缺课／缺勤 ~ miss a class=缺一节课
+    s2.e1(past): She [[missed]] school for a week because she was ill. // 她因病一周没去上学。
+  s3 [core] (transitivity=transitive,passive=allowed) 错过，未体验到 | to fail to experience or take advantage of something
+    搭配 miss an opportunity / chance=错过机会
+    s3.e1(base): You'll [[miss]] the best part of the film if you leave now. // 你现在离开就会错过这部电影最精彩的部分。
+  s4 [core] (transitivity=transitive,passive=allowed) 未击中，未投中 | to fail to hit a target
+    句型 miss something by something=以某个差距未击中某物
+    s4.e1(past): The archer's arrow [[missed]] the bullseye by a few centimetres. // 弓箭手射出的箭差了几厘米没射中靶心。
+    s4.e2(past): She [[missed]] the shot from close range. // 她近距离射门未中。
+  s5 [core] (transitivity=transitive,passive=allowed) 未达到，未赶上 | to fail to reach a required level or meet a deadline
+    搭配 miss a target=未达到目标 ~ miss a deadline=未赶上截止期限
+    s5.e1(past): The company [[missed]] its sales target last year. // 这家公司去年没有达到销售目标。
+  s6 [core] (transitivity=transitive,passive=allowed) 未看到，未听到，未注意到 | to fail to see, hear or notice something
+    句型 miss something=没有注意到某事物 ~ miss what somebody says=没听清某人说的话
+    s6.e1(past): I [[missed]] the announcement because I was on the phone. // 我当时正在打电话，所以没听到通知。
+  s7 [core] (transitivity=transitive,passive=allowed) 未理解，未领会 | to fail to understand something
+    搭配 miss the point=没有领会要点
+    s7.e1(past): I [[missed]] the joke until someone explained it to me. // 直到有人给我解释，我才听懂那个笑话。
+  s8 [core] (transitivity=transitive,passive=allowed) 想念，思念 | to feel sad because someone or something is absent
+    句型 miss somebody / something=想念某人／某物 ~ miss doing something=怀念做某事
+    s8.e1(base): I [[miss]] my family when I'm away from home. // 我离家在外时会想念家人。
+    s8.e2(past): After moving inland, she [[missed]] walking by the sea. // 搬到内陆后，她很怀念在海边散步。
+  s9 [extended] (transitivity=transitive,passive=allowed) 因缺少而感到不便 | to notice the absence of something that is useful or familiar
+    s9.e1(base): I didn't think I'd [[miss]] my car, but the shops are a long walk away. // 我没想到没有车会觉得不方便，可商店走过去很远。
+  s10 [extended] (transitivity=transitive,passive=allowed) 发现……不见了，察觉……不在了 | to notice that someone or something is no longer present
+    s10.e1(past): Nobody [[missed]] the key until they tried to lock the door. // 直到大家要锁门时，才发现钥匙不见了。
+  s11 [extended] (transitivity=transitive,passive=allowed) 漏掉，遗漏 | to fail to include or deal with something
+    s11.e1(past): You [[missed]] a question on the form. // 你漏填了表格上的一个问题。
+  s12 [extended] (transitivity=transitive,passive=allowed) 避开，未碰到 | to avoid hitting or touching someone or something
+    s12.e1(past): The cyclist swerved and just [[missed]] the dog. // 骑车人猛地转向，险些撞到那只狗。
+  s13 [extended] (transitivity=intransitive,passive=not_applicable) 未命中 | to fail to hit a target
+    s13.e1(past): He fired at the target but [[missed]]. // 他朝靶子开枪，但没有打中。
+@l2 noun | 未击中、失误与年轻女子 plural:misses
+  词元提示[usage]: 大写称谓 Miss 另见
+  s20 [core] (countability=countable) 未击中，未命中 | an occasion when someone or something fails to hit a target
+    搭配 a hit or a miss=命中或脱靶
+    s20.e1(singular): The first shot was a [[miss]], but the second hit the target. // 第一枪没打中，但第二枪击中了目标。
+  s21 [extended] (countability=countable) [informal] 失败，未达到预期 | an attempt or result that fails to achieve what was intended
+    s21.e1(singular): The band's new album is a [[miss]] with critics. // 这支乐队的新专辑没有获得评论界的认可。
+  s22 [rare] (countability=countable) [dated] 年轻女子，姑娘 | a young woman or girl
+    s22.e1(singular): The young [[miss]] thanked her host for the dance. // 那位年轻姑娘感谢主人邀她跳舞。
+@x1 (l1 phrasal_verb core) miss out
+  s14 [core] (transitivity=intransitive,passive=not_applicable) 错失机会，未能受益 | to fail to get an opportunity or benefit
+    句型 miss out on something=错过某事物
+    s14.e1(base): Book early so you don't [[miss out]]. // 早点预订，以免错失机会。
+@x2 (l1 phrasal_verb extended) miss somebody/something out
+  s15 [extended] (transitivity=transitive,passive=allowed) [uk] 漏掉，省略 | to omit someone or something from a list or other group
+    s15.e1(pastParticiple): You've [[missed out]] my name from the list. // 你把我的名字从名单上漏掉了。
+@x3 (l1 phrasal_verb extended) miss somebody/something off
+  s16 [extended] (transitivity=transitive,passive=allowed) [uk] 从……中漏掉 | to fail to include someone or something in a list or other written record
+    s16.e1(past): They [[missed]] her name [[off]] the guest list. // 他们把她的名字从宾客名单上漏掉了。
+@x4 (l1 idiom extended) miss the boat
+  s17 [extended] (transitivity=transitive,passive=not_applicable) 错失良机 | to lose an opportunity by being too slow to act
+    s17.e1(pastParticiple): Tickets sold out yesterday, so we've [[missed the boat]]. // 票昨天就卖光了，所以我们错过了机会。
+@x5 (l1 idiom extended) give something a miss
+  s18 [extended] (transitivity=transitive,passive=not_applicable) [informal,uk] 放过，避开 | to decide not to do or have something
+    s18.e1(base): I'm tired, so I'll [[give]] the party [[a miss]] tonight. // 我累了，所以今晚就不去参加聚会了。
+@x6 (l1 idiom extended) not miss a beat
+  s19 [extended] (transitivity=transitive,passive=not_applicable) [informal] 照常自如地做事 | to continue doing something without pausing or showing surprise
+    s19.e1(base): When the lights go out, the pianist does [[not miss a beat]]. // 灯熄灭时，钢琴家依然自如地演奏。
+@x7 (l2 collocation extended) a near miss
+  s23 [extended] (countability=countable) 险些发生的事故，侥幸避开的碰撞 | an occasion when an accident or collision almost happens
+    s23.e1(singular): The pilot reported [[a near miss]] with another aircraft. // 飞行员报告说险些与另一架飞机相撞。
+@x8 (l2 idiom extended) hit and miss / hit or miss
+  s24 [extended] (-) 时好时坏的，效果不稳定的 | sometimes good and sometimes bad; not consistently successful
+    s24.e1(singular): The service at that restaurant is a bit [[hit and miss]]. // 那家餐厅的服务时好时坏。

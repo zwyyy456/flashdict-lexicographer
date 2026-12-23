@@ -1,0 +1,85 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 wind
+@l1 noun | 风、呼吸与管乐 plural:winds
+  s1 [core] (countability=both) 风，气流 | air moving naturally across the earth's surface
+    搭配 a strong wind=强风 ~ in the wind=在风中 ~ the wind blows=风吹
+    s1.e1(singular): A strong [[wind]] blew across the beach. // 一阵大风吹过海滩。
+  s2 [extended] (countability=uncountable) 呼吸，气息 | the air that you breathe or the ability to breathe easily
+    搭配 catch your wind=喘过气来 ~ lose your wind=喘不过气
+    s2.e1(singular): I stopped halfway up the hill to catch my [[wind]]. // 我爬到半山腰时停下来喘口气。
+  s3 [extended] (countability=uncountable) [uk] 肠胃气体 | gas in the stomach or intestines
+    s3.e1(singular): Some foods give me [[wind]]. // 有些食物会让我胀气。
+  s4 [extended] (countability=uncountable) [domain:music] 管乐器，管乐器组 | musical instruments played by blowing air into them or the players of these instruments
+    s4.e1(singular): The [[wind]] plays a gentle melody at the beginning. // 管乐器组在开头演奏了一段轻柔的旋律。
+  s5 [extended] (countability=countable) [figurative] 趋势，动向 | a force or tendency that influences events
+    搭配 the winds of change=变革之风
+    s5.e1(plural): The [[winds]] of change were beginning to affect the industry. // 变革之风开始影响这个行业。
+  s6 [rare] (countability=uncountable) [informal] 空话，大话 | words that sound impressive but have little meaning or value
+    s6.e1(singular): His promises were just [[wind]]. // 他的承诺只是空话。
+@l2 verb | 使喘不过气与拍嗝 thirdPersonSingular:winds past:winded pastParticiple:winded presentParticiple:winding
+  s10 [core] (transitivity=transitive,passive=allowed) 使喘不过气，使呼吸困难 | to make somebody unable to breathe easily for a short time
+    搭配 be badly winded=喘得很厉害
+    s10.e1(past): The blow to his stomach [[winded]] him. // 腹部受到的一击让他喘不过气来。
+    note[common_mistake]: 过去式和过去分词均为 winded
+  s11 [extended] (transitivity=transitive,passive=allowed) [uk] 给婴儿拍嗝 | to help a baby bring up air from the stomach after feeding
+    近义 burp
+    s11.e1(past): She [[winded]] the baby after his bottle. // 她在宝宝喝完奶后给他拍嗝。
+  s12 [rare] (transitivity=transitive,passive=allowed) [uncommon] 嗅出，闻到 | to detect the smell of an animal or person
+    s12.e1(past): The deer [[winded]] the hunters and ran away. // 鹿闻到了猎人的气味，跑开了。
+@l3 verb | 缠绕、蜿蜒与上发条 thirdPersonSingular:winds past:wound pastParticiple:wound presentParticiple:winding
+  s13 [core] (transitivity=both) 缠绕，绕成圈 | to wrap something around an object or form it into a series of circles
+    句型 wind something around something=把某物缠绕在某物上 ~ wind something into a ball=把某物绕成一团
+    s13.e1(past): She [[wound]] the string around the parcel. // 她把细绳绕在包裹上。
+    note[common_mistake]: 过去式和过去分词均为 wound
+  s14 [core] (transitivity=intransitive,passive=not_applicable) 蜿蜒，曲折延伸 | to follow a route with many bends and turns
+    句型 wind through something=蜿蜒穿过某处 ~ wind along something=沿着某处蜿蜒
+    s14.e1(thirdPersonSingular): The river [[winds]] through the valley. // 河流蜿蜒流过山谷。
+  s16 [core] (transitivity=transitive,passive=allowed) 给……上发条 | to turn a mechanism that stores energy to make a clock or other device work
+    搭配 wind a clock=给钟上发条 ~ wind a watch=给手表上发条
+    s16.e1(thirdPersonSingular): She [[winds]] the old clock every Sunday. // 她每个星期天都给那座老钟上发条。
+  s15 [extended] (transitivity=transitive,passive=allowed) 转动曲柄移动，摇动升降 | to move something by turning a handle or mechanism
+    句型 wind something up=摇起某物 ~ wind something down=摇下某物
+    s15.e1(past): He [[wound]] the car window down. // 他摇下了车窗。
+@l4 noun | 转动或缠绕的一圈 plural:winds
+  s26 [rare] (countability=countable) [uncommon] 转动，缠绕的一圈 | an act of turning or winding something or one complete turn of it
+    搭配 give something a wind=转动某物
+    s26.e1(singular): Give the handle another [[wind]] to raise the bucket. // 再转一圈手柄，把桶升起来。
+@x1 (l1 idiom extended) get wind of something
+  s7 [extended] (-) 听到风声，得知消息 | to hear about something that was meant to be secret
+    s7.e1(singular): The staff [[got wind of]] the planned closure. // 员工们听到了计划关闭的风声。
+@x2 (l1 idiom extended) break wind
+  s8 [extended] (-) [euphemistic] 放屁 | to release gas from your bowels
+    s8.e1(singular): The baby [[broke wind]] after her feed. // 宝宝吃完奶后放了个屁。
+@x3 (l1 idiom extended) take the wind out of somebody's sails
+  s9 [extended] (-) 使某人气馁，挫败某人的锐气 | to make somebody less confident or enthusiastic by doing or saying something unexpected
+    s9.e1(singular): Her calm reply [[took the wind out of his sails]]. // 她平静的回答挫了他的锐气。
+@x4 (l3 idiom extended) wind your way
+  s17 [extended] (transitivity=transitive,passive=allowed) 蜿蜒前行 | to move along a route with many bends or obstacles
+    s17.e1(past): We [[wound our way]] through the crowded market. // 我们穿过拥挤的市场，曲折前行。
+@x5 (l3 phrasal_verb core) wind up
+  s18 [core] (transitivity=intransitive,passive=not_applicable) 最终处于，结果落得 | to reach a particular place or situation after a series of events
+    句型 wind up doing something=结果做了某事 ~ wind up somewhere=最终到了某处
+    s18.e1(past): We missed the last bus and [[wound up]] walking home. // 我们错过了末班公交车，结果只好走回家。
+  s25 [extended] (transitivity=intransitive,passive=not_applicable) [domain:baseball] 作好投球准备 | to make the movements that prepare you to throw a ball
+    s25.e1(past): The pitcher [[wound up]] and threw the ball. // 投手摆好姿势，把球投了出去。
+@x6 (l3 phrasal_verb extended) wind something up
+  s19 [extended] (transitivity=transitive,passive=allowed) 结束，完成 | to bring an activity or discussion to an end
+    搭配 wind up a meeting=结束会议
+    s19.e1(base): Let's [[wind up]] the meeting before lunch. // 我们午饭前结束会议吧。
+  s20 [extended] (transitivity=transitive,passive=allowed) [domain:business] 清算并关闭 | to close a business by settling its affairs and distributing its assets
+    s20.e1(base): The owners decided to [[wind up]] the company. // 业主们决定清算并关闭公司。
+@x7 (l3 phrasal_verb extended) wind somebody up
+  s21 [extended] (transitivity=transitive,passive=allowed) [informal] 使紧张，使激动 | to make somebody tense or excited
+    s21.e1(presentParticiple): The constant delays were [[winding]] her [[up]]. // 一再的延误让她越来越烦躁。
+  s22 [extended] (transitivity=transitive,passive=allowed) [uk,informal] 逗弄，故意惹恼 | to tease somebody or deliberately make them annoyed
+    s22.e1(presentParticiple): Don't believe him; he's [[winding]] you [[up]]. // 别信他，他在逗你呢。
+@x8 (l3 phrasal_verb extended) wind down / wind something down
+  s23 [extended] (transitivity=intransitive,passive=not_applicable) 放松，平静下来 | to relax after a period of work or excitement
+    s23.e1(base): I read for half an hour to [[wind down]] before bed. // 我睡前读半小时书来放松。
+  s24 [extended] (transitivity=both) 逐渐减少，逐步结束 | to gradually reduce an activity or bring it to an end
+    s24.e1(presentParticiple): The factory is [[winding down]] production before it closes. // 工厂在关闭前正逐步减少生产。

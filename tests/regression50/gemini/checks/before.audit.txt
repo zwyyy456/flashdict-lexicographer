@@ -1,0 +1,46 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 before
+@l1 preposition | 表示时间或位置在前
+  s1 [core] (-) 在……以前 | earlier than a particular time or event
+    句型 before something=在某事之前 ~ before doing something=在做某事之前
+    s1.e1(default): Please finish your homework [[before]] dinner. // 请在晚饭前完成作业。
+  s2 [core] (-) [written] 在……前面 | in front of somebody or something
+    搭配 stand before somebody=站在某人面前
+    s2.e1(default): A broad valley lay [[before]] them. // 一片宽阔的山谷展现在他们眼前。
+  s3 [extended] (-) 当着……的面，在……面前 | in the presence of a person or group, especially one with authority
+    s3.e1(default): The witness appeared [[before]] the court. // 证人出庭作证。
+  s4 [extended] (-) 先于，排在……前面 | ahead of somebody or something in an order or sequence
+    s4.e1(default): The introduction comes [[before]] the first chapter. // 引言位于第一章之前。
+  s5 [extended] (-) 比……更重要，优先于 | considered more important than somebody or something
+    s5.e1(default): She puts her family's needs [[before]] her own. // 她把家人的需要放在自己的需要之前。
+@l2 conjunction | 连接先后发生的事情
+  s6 [core] (-) 在……以前 | earlier than the time when something happens
+    句型 before somebody does something=在某人做某事之前
+    s6.e1(default): Lock the door [[before]] you leave. // 离开前把门锁好。
+    note[common_mistake]: 表示将来的事情时，before 从句通常用一般现在时，不用 will
+  s7 [core] (-) 还没来得及……就 | used to say that something happens sooner than somebody can do something else
+    句型 before somebody can do something=在某人来得及做某事之前
+    s7.e1(default): The train left [[before]] I could get on. // 我还没来得及上车，火车就开走了。
+  s8 [extended] (-) 才，过了……才 | used to say how much time passes until something happens
+    句型 it is some time before something happens=过了一段时间某事才发生
+    s8.e1(default): It was two weeks [[before]] we received an answer. // 过了两周我们才收到答复。
+  s9 [extended] (-) 宁可……也不愿 | rather than allowing or doing something
+    s9.e1(default): I would resign [[before]] I agreed to deceive customers. // 我宁可辞职，也不愿同意欺骗顾客。
+@l3 adverb | 表示以前或前方的位置
+  s11 [core] (-) 以前，之前 | at an earlier time
+    搭配 never before=以前从未 ~ the day before=前一天
+    s11.e1(default): I've seen this film [[before]]. // 我以前看过这部电影。
+  s12 [extended] (-) [literary] 在前面，在前方 | in front or ahead
+    s12.e1(default): A guide walked [[before]] with a lantern, and the others followed behind. // 一名向导提着灯笼走在前面，其他人跟在后面。
+@x1 (l2 idiom extended) before you know it
+  s10 [extended] (-) 很快，转眼之间 | very soon or surprisingly quickly
+    s10.e1(default): Keep practising and, [[before you know it]], you'll be playing whole songs. // 继续练习，很快你就能弹奏完整的歌曲了。
+@x2 (l3 idiom core) before long
+  s13 [core] (-) 不久，很快 | soon after the time mentioned
+    搭配 before long=不久
+    s13.e1(default): The rain stopped, and [[before long]] the sun came out. // 雨停了，没过多久太阳就出来了。

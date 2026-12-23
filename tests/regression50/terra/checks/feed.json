@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "main": {
+      "total": 20,
+      "correct": 18,
+      "options": 20,
+      "rate": 0.9
+    },
+    "phrase": {
+      "total": 6,
+      "correct": 6,
+      "options": 6,
+      "rate": 1.0
+    }
+  },
+  "total": 26,
+  "correct": 24,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "main",
+      "example": "s6.e1",
+      "en": "Several small streams feed into the river.",
+      "expected": "s6",
+      "predicted": "s17"
+    },
+    {
+      "group": "main",
+      "example": "s3.e1",
+      "en": "The birds feed on insects near the lake.",
+      "expected": "s3",
+      "predicted": "s14"
+    }
+  ]
+}

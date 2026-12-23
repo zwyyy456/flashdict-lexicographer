@@ -1,0 +1,181 @@
+{
+  "add_expressions": [
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to give information, opinions, or results about something to someone so that it can be evaluated or improved",
+            "zh": "反馈信息或意见，提供反馈"
+          },
+          "examples": [
+            {
+              "example": "The manager promised to [[feed]] our suggestions [[back]] to the board.",
+              "form": "b",
+              "translation": "经理承诺会把我们的建议反馈给董事会。"
+            },
+            {
+              "example": "Teachers asked students to feed back on the new course.",
+              "form": "b",
+              "translation": "老师请学生们就新课程提供反馈意见。"
+            }
+          ],
+          "grammar": "TI",
+          "patterns": [
+            "feed something back to somebody=把某事反馈给某人",
+            "feed back on something=就某事给出反馈"
+          ],
+          "tier": "core"
+        },
+        {
+          "definition": {
+            "en": "to produce a loud unpleasant high-pitched noise when sound from a loudspeaker enters a microphone",
+            "zh": "产生回授啸叫，发出刺耳啸叫"
+          },
+          "examples": [
+            {
+              "example": "The microphone started to feed back as soon as she stepped onto the stage.",
+              "form": "b",
+              "translation": "她一走上舞台，麦克风就开始发出刺耳的啸叫。"
+            }
+          ],
+          "grammar": "I",
+          "tier": "extended"
+        }
+      ],
+      "text": "feed back",
+      "type": "phrasal_verb"
+    },
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to eat a particular kind of food",
+            "zh": "以……为食"
+          },
+          "examples": [
+            {
+              "example": "Small fish feed off algae growing on the rocks.",
+              "form": "b",
+              "translation": "小鱼以长在岩石上的藻类为食。"
+            }
+          ],
+          "grammar": "I",
+          "patterns": [
+            "feed off plants=以植物为食"
+          ],
+          "tier": "core"
+        },
+        {
+          "collocations": [
+            "feed off the crowd's energy=从观众的热情中汲取能量",
+            "feed off each other=相互激发，彼此借力"
+          ],
+          "definition": {
+            "en": "to get energy, ideas, or strength from someone or something, or to rely on and exploit something",
+            "zh": "从……汲取能量或灵感，依赖或利用……而增强"
+          },
+          "examples": [
+            {
+              "example": "The band seemed to feed off the crowd's energy during the concert.",
+              "form": "b",
+              "translation": "乐队在演唱会期间似乎从观众的热情中汲取了能量。"
+            }
+          ],
+          "grammar": "I",
+          "labels": [
+            "figurative"
+          ],
+          "tier": "extended"
+        }
+      ],
+      "text": "feed off something/somebody",
+      "type": "prepositional_verb"
+    }
+  ],
+  "delete_senses": [
+    "s8"
+  ],
+  "expression_updates": [
+    {
+      "id": "x3",
+      "text": "feed somebody/something up"
+    }
+  ],
+  "sense_updates": [
+    {
+      "examples": [
+        {
+          "example": "The birds usually feed near the lake at dawn.",
+          "form": "b",
+          "translation": "这些鸟通常在黎明时分在湖边觅食。"
+        }
+      ],
+      "id": "s3"
+    },
+    {
+      "examples": [
+        {
+          "example": "Water from the reservoir feeds directly to the farmland.",
+          "form": "t",
+          "translation": "水库里的水直接流入农田。"
+        }
+      ],
+      "id": "s6"
+    },
+    {
+      "collocations": [
+        "feed anxiety=加剧焦虑",
+        "feed somebody's ego=满足某人的虚荣心"
+      ],
+      "definition": {
+        "en": "to make a feeling, desire, or situation stronger, or to satisfy a need, habit, or desire",
+        "zh": "加剧，助长，满足（欲望、需求或虚荣心等）"
+      },
+      "examples": [
+        {
+          "example": "The rumor fed public anxiety about the shortage.",
+          "form": "p",
+          "translation": "这则谣言加剧了公众对短缺的担忧。"
+        },
+        {
+          "example": "The praise fed his desire for attention.",
+          "form": "p",
+          "translation": "赞扬助长了他对关注的渴望。"
+        }
+      ],
+      "id": "s7"
+    },
+    {
+      "grammar": "IP:on",
+      "id": "s14"
+    },
+    {
+      "definition": {
+        "en": "to exploit or rely on a person, feeling, or situation to sustain an activity or gain an unfair advantage",
+        "zh": "利用……牟利，靠……维持或壮大"
+      },
+      "id": "s15"
+    },
+    {
+      "definition": {
+        "en": "to give a person or animal extra food so that they gain weight or become stronger",
+        "zh": "给……多吃些以增重或恢复体力"
+      },
+      "examples": [
+        {
+          "example": "The farmer [[fed]] the calf [[up]] before winter.",
+          "form": "p",
+          "translation": "农场主在冬天来临前把小牛喂得壮实了些。"
+        },
+        {
+          "example": "His grandmother tried to [[feed]] him [[up]] with homemade soup.",
+          "form": "b",
+          "translation": "他的祖母想用自制浓汤让他多吃些，好恢复体力。"
+        }
+      ],
+      "id": "s19"
+    }
+  ]
+}

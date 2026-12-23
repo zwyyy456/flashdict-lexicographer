@@ -1,0 +1,1176 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɒləʊ",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɑːloʊ",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "follows",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɒləʊz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːloʊz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "followed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɒləʊd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːloʊd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "followed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɒləʊd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːloʊd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "following",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɒləʊɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːloʊɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "跟随、接续与遵循",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "跟随，跟在……后面",
+            "en": "to go or come behind someone or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Follow me to the meeting room.",
+              "zh": "跟我去会议室。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "text": "Follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "follow somebody into something",
+              "zh": "跟随某人进入某处"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow somebody home",
+              "zh": "跟随某人回家"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "沿着……行进",
+            "en": "to move along a path or route"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Follow this road until you reach the bridge.",
+              "zh": "沿着这条路走，直到你到达桥边。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "text": "Follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow a path",
+              "zh": "沿着小路走"
+            },
+            {
+              "en": "follow a route",
+              "zh": "沿着路线行进"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "接着发生，随后出现",
+            "en": "to happen or come after something else"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "A short discussion followed the presentation.",
+              "zh": "报告结束后进行了一场简短的讨论。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "something follows something",
+              "zh": "某事在另一事之后发生"
+            },
+            {
+              "pattern": "something follows",
+              "zh": "某事随后发生"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "接替，继任",
+            "en": "to take a position after someone else"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "She followed her father as head of the company.",
+              "zh": "她接替父亲担任公司负责人。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "follow somebody as something",
+              "zh": "接替某人担任某职务"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "遵循，按照……行事",
+            "en": "to act according to a rule, instruction, plan or principle"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Follow the instructions on the packet.",
+              "zh": "按照包装上的说明操作。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "text": "Follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow the rules",
+              "zh": "遵守规则"
+            },
+            {
+              "en": "follow instructions",
+              "zh": "按照指示行事"
+            },
+            {
+              "en": "follow a plan",
+              "zh": "按计划行事"
+            },
+            {
+              "en": "follow a tradition",
+              "zh": "遵循传统"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "追随，支持",
+            "en": "to accept someone as a leader or be guided by their ideas"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "Many young artists followed the teacher and adopted her methods.",
+              "zh": "许多年轻艺术家追随这位老师，采用她的方法。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow a leader",
+              "zh": "追随领袖"
+            },
+            {
+              "en": "follow a teacher",
+              "zh": "追随老师"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "关注，密切留意",
+            "en": "to pay close attention to an event, story, or how someone or something develops"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "We followed the match on the radio.",
+              "zh": "我们通过广播关注这场比赛。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow the news",
+              "zh": "关注新闻"
+            },
+            {
+              "en": "follow somebody's progress",
+              "zh": "关注某人的进展"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "听懂，理解",
+            "en": "to understand what someone is saying or how an argument develops"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "I couldn't follow the explanation because it was too technical.",
+              "zh": "我听不懂那番解释，因为它太专业了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "text": "follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow an argument",
+              "zh": "理解论证"
+            },
+            {
+              "en": "follow an explanation",
+              "zh": "听懂解释"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "关注，订阅……的动态",
+            "en": "to subscribe to a person's or account's updates on a social media platform"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I follow the museum on Instagram for news of its exhibitions.",
+              "zh": "我在 Instagram 上关注了这家博物馆，以便了解展览消息。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow an account",
+              "zh": "关注账号"
+            },
+            {
+              "en": "follow somebody on social media",
+              "zh": "在社交媒体上关注某人"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "由此推断，必然得出",
+            "en": "to be a logical result of what has just been stated"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "It does not follow that the treatment will work for everyone.",
+              "zh": "这并不能说明这种治疗对每个人都会有效。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it follows that ...",
+              "zh": "由此可推断……"
+            },
+            {
+              "pattern": "it does not follow that ...",
+              "zh": "这并不能说明……"
+            },
+            {
+              "pattern": "something follows from something",
+              "zh": "某结论由某事必然得出"
+            },
+            {
+              "pattern": "it follows from something that ...",
+              "zh": "由某事可推断……"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "注视，目送",
+            "en": "to watch someone or something carefully as they move"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "Her eyes followed the bird across the sky.",
+              "zh": "她的目光随着那只鸟掠过天空。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow somebody with your eyes",
+              "zh": "用目光追随某人"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "从事，奉行",
+            "en": "to practise a profession, religion or way of life"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "He followed a career in teaching for thirty years.",
+              "zh": "他从事教学工作长达三十年。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow a profession",
+              "zh": "从事某种职业"
+            },
+            {
+              "en": "follow a religion",
+              "zh": "信奉某种宗教"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "模仿，效仿",
+            "en": "to use someone's actions or example as a model"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The younger players followed her example and stayed to practise.",
+              "zh": "年轻队员效仿她，留下来练习。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 28,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow somebody's example",
+              "zh": "效仿某人"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "跟踪，尾随",
+            "en": "to go after someone secretly in order to watch them"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "A detective followed the suspect through the station.",
+              "zh": "一名侦探跟踪嫌疑人穿过车站。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "follow a suspect",
+              "zh": "跟踪嫌疑人"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……接续，在……后再做",
+            "en": "to do or provide something after something else"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The chef followed the soup with a fish course.",
+              "zh": "厨师在汤之后上了一道鱼菜。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "followed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "follow something with something",
+              "zh": "在某事物后接着做或提供另一事物"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "ˈfɒləʊ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "ˈfɑːloʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "follows",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈfɒləʊz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈfɑːloʊz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "社交媒体上的关注",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "关注",
+            "en": "an act of subscribing to an account's updates on a social media platform"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The artist thanked each new fan for the follow.",
+              "zh": "这位艺术家感谢每位新粉丝的关注。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 40,
+                    "end": 46,
+                    "text": "follow"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "get a follow",
+              "zh": "获得一次关注"
+            },
+            {
+              "en": "give somebody a follow",
+              "zh": "关注某人"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "as follows",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "如下，如下所述",
+            "en": "to be stated in the way shown next"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The results were as follows: two wins and one loss.",
+              "zh": "结果如下：两胜一负。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 27,
+                    "text": "as follows"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "无论前面的名词是单数还是复数，都用 as follows"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "follow in somebody's footsteps",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "步某人后尘，继承某人的事业",
+            "en": "to do the same kind of work or lead the same kind of life as someone before you"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "She followed in her mother's footsteps and became a doctor.",
+              "zh": "她继承母亲的事业，也成了一名医生。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 19,
+                    "text": "followed in her"
+                  },
+                  {
+                    "start": 29,
+                    "end": 38,
+                    "text": "footsteps"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "follow suit",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "跟着做，仿效",
+            "en": "to do the same thing that someone else has just done"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "One guest started clapping, and the others followed suit.",
+              "zh": "一位客人开始鼓掌，其他人也跟着鼓起掌来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 43,
+                    "end": 56,
+                    "text": "followed suit"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "follow up",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "继续做，采取后续行动",
+            "en": "to take further action after an initial action"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "The police followed up after receiving the complaint.",
+              "zh": "警方收到投诉后采取了后续行动。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 22,
+                    "text": "followed up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "follow something up",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "进一步调查，跟进",
+            "en": "to take further action about something in order to learn more or make progress"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The journalist followed up the lead and found a witness.",
+              "zh": "记者追查这条线索，找到了一名目击者。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 26,
+                    "text": "followed up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "follow something up",
+              "zh": "跟进某事"
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……跟进，接着再做",
+            "en": "to do or provide something else after an earlier action in order to reinforce or continue it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "She followed up her email with a phone call.",
+              "zh": "她发完邮件后又打了一通电话跟进。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 15,
+                    "text": "followed up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "follow something up with something",
+              "zh": "在某事后以另一事跟进或延续"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "follow through on something",
+      "senses": [
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "把……进行到底",
+            "en": "to finish doing something that you have promised or planned to do"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "on",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The council followed through on its promise to repair the bridge.",
+              "zh": "议会兑现承诺，修好了这座桥。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 31,
+                    "text": "followed through on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "follow through",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "坚持到底",
+            "en": "to continue an action or plan until it is complete"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "She had a good idea for a project but failed to follow through.",
+              "zh": "她有个不错的项目构想，却没能坚持到底。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 48,
+                    "end": 62,
+                    "text": "follow through"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "text": "follow up on something",
+      "type": "prepositional_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "跟进，进一步调查",
+            "en": "to take further action about something or check its progress"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "on",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "The manager followed up on the customer's complaint immediately.",
+              "zh": "经理立即跟进处理了顾客的投诉。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 26,
+                    "text": "followed up on"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s25.e2",
+              "en": "The complaint was followed up on by the team.",
+              "zh": "团队对这项投诉进行了跟进处理。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 32,
+                    "text": "followed up on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "follow",
+  "headword": "follow",
+  "variants": [],
+  "schemaVersion": 3
+}

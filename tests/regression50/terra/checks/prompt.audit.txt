@@ -1,0 +1,51 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 prompt
+@l1 verb | 促使行动与提供提示 thirdPersonSingular:prompts past:prompted pastParticiple:prompted presentParticiple:prompting
+  s1 [core] (transitivity=transitive,passive=allowed) 促使，推动 | to make somebody decide to do something
+    句型 prompt somebody to do something=促使某人做某事
+    s1.e1(past): The report [[prompted]] the council to review its safety rules. // 这份报告促使市议会重新审查安全规定。
+  s2 [core] (transitivity=transitive,passive=allowed) 引起，导致 | to cause a reaction or event
+    搭配 prompt a reaction=引起反应 ~ prompt a response=引发回应
+    s2.e1(past): The announcement [[prompted]] an immediate protest. // 这项公告立即引发了抗议。
+  s3 [extended] (transitivity=transitive,passive=allowed) 提示，提醒 | to help somebody remember what to say or do by giving them a clue
+    句型 prompt somebody with something=用某事物提示某人
+    s3.e1(past): The teacher [[prompted]] the child with the first letter of the word. // 老师用这个词的首字母提示了那个孩子。
+  s4 [extended] (transitivity=transitive,passive=allowed) 给演员提词 | to tell a performer the words they have forgotten
+    s4.e1(past): The actor paused until someone [[prompted]] him from offstage. // 那位演员停了下来，直到有人在台下给他提词。
+  s5 [extended] (transitivity=transitive,passive=allowed) [domain:computing] 提示用户操作 | to ask a user to provide information or take an action
+    句型 prompt somebody to do something=提示某人做某事 ~ prompt somebody for something=提示某人输入或提供某物
+    s5.e1(past): The app [[prompted]] me to enter my email address. // 应用程序提示我输入电子邮件地址。
+  s6 [extended] (transitivity=transitive,passive=allowed) [domain:computing] 向人工智能输入提示 | to give an artificial intelligence system an instruction or input to produce a response
+    句型 prompt something to do something=指示某系统做某事
+    s6.e1(past): She [[prompted]] the AI to summarize the article in plain English. // 她指示人工智能用通俗英语概括这篇文章。
+@l2 noun | 操作提示与创作线索 plural:prompts
+  s7 [core] (countability=countable) 提示，提示语 | a message or instruction that tells somebody what to do
+    搭配 follow the prompts=按照提示操作
+    s7.e1(plural): Follow the [[prompts]] on the screen to finish setting up your account. // 按照屏幕上的提示完成账户设置。
+  s8 [core] (countability=countable) 创作提示，写作题目 | a topic, question or idea that gives somebody a starting point for writing or discussion
+    搭配 a writing prompt=写作提示
+    s8.e1(singular): The writing [[prompt]] asked students to describe a memorable journey. // 这道写作题要求学生描述一次难忘的旅行。
+  s9 [core] (countability=countable) [domain:computing] 人工智能提示词，提示指令 | text or other input given to an artificial intelligence system to guide its response
+    搭配 enter a prompt=输入提示词
+    s9.e1(singular): His [[prompt]] asked the AI to create a picture of a city under the sea. // 他的提示词要求人工智能生成一幅海底城市的图片。
+  s10 [extended] (countability=countable) [domain:computing] 命令提示符 | a symbol or message showing that a computer is ready to receive a command
+    搭配 a command prompt=命令提示符
+    s10.e1(singular): Type the command at the [[prompt]] and press Enter. // 在提示符后输入命令并按回车键。
+  s11 [extended] (countability=countable) 提词 | words supplied to a performer who has forgotten what to say
+    s11.e1(singular): After a quiet [[prompt]] from backstage, the actor continued his speech. // 后台有人轻声提词后，演员继续说台词。
+@l3 adjective | 迅速行动与按时完成
+  s12 [core] (gradable=True) 迅速的，即时的 | done without delay
+    搭配 prompt action=迅速采取的行动 ~ a prompt reply=迅速的答复
+    s12.e1(default): The injured cyclist received [[prompt]] medical attention. // 受伤的骑车人及时得到了医疗救治。
+  s13 [extended] (gradable=True) 行动迅速的，及时的 | quick to act or deal with something
+    句型 prompt in doing something=迅速做某事 ~ prompt to do something=迅速做某事
+    s13.e1(default): The staff were [[prompt]] in responding to our request. // 工作人员迅速回应了我们的请求。
+@l4 adverb | 表示在约定时间准时
+  s14 [extended] (-) 准时地，整 | exactly at the stated time
+    搭配 nine o'clock prompt=九点整
+    s14.e1(default): The meeting starts at nine o'clock [[prompt]]. // 会议九点整开始。

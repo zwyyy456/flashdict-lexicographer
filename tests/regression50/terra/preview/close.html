@@ -1,0 +1,655 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>close · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/close.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　5 组</div><a href="#l1"><span>动词 01</span>关闭、结束与靠近<small>11</small></a><a href="#l2"><span>名词 02</span>结束与结尾<small>3</small></a><a href="#l3"><span>名词 03</span>住宅小街与围地<small>2</small></a><a href="#l4"><span>形容词 04</span>接近、紧密与仔细<small>14</small></a><a href="#l5"><span>副词 05</span>靠近与紧贴<small>4</small></a>
+<p class="dim">49 个用法 · 54 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="close">
+<header class="entry-header"><h1 class="headword" lang="en">close</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>关闭、结束与靠近</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kləʊz/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kloʊz/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">closes</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊzɪz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊzɪz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">closed</b><small class="form-ipa" data-accent="uk" data-form="default">英/kləʊzd/</small><small class="form-ipa" data-accent="us" data-form="default">美/kloʊzd/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">closed</b><small class="form-ipa" data-accent="uk" data-form="default">英/kləʊzd/</small><small class="form-ipa" data-accent="us" data-form="default">美/kloʊzd/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">closing</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊzɪŋ/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊzɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">关上，合上</span></h4>
+<p class="def-en" lang="en">to move something so that an opening is covered or no longer open, or to move into this position</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">Please <mark class="target" data-form="base">close</mark> the window before you leave.</p><p class="ex-zh">离开前请关上窗户。</p></div><div class="example" data-example-id="s1.e2" data-origin="generated">
+<p class="ex-en" lang="en">The door <mark class="target" data-form="past">closed</mark> behind her.</p><p class="ex-zh">门在她身后关上了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close a door</span><span class="col-zh">关门</span></div><div class="collocation"><span class="col-en" lang="en">close your eyes</span><span class="col-zh">闭上眼睛</span></div></div>
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">关闭，停止营业</span></h4>
+<p class="def-en" lang="en">to stop operating or providing a service, or to make a business or service do this</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">The library <mark class="target" data-form="thirdPersonSingular">closes</mark> at six on Fridays.</p><p class="ex-zh">图书馆周五六点关门。</p></div><div class="example" data-example-id="s2.e2" data-origin="generated">
+<p class="ex-en" lang="en">The company <mark class="target" data-form="past">closed</mark> its factory last year.</p><p class="ex-zh">公司去年关闭了工厂。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close for the day</span><span class="col-zh">当天停止营业</span></div><div class="collocation"><span class="col-en" lang="en">close a business</span><span class="col-zh">关闭一家企业</span></div></div>
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">封闭，关闭</span></h4>
+<p class="def-en" lang="en">to prevent people from using or entering a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close something to somebody</span><span class="pat-zh">对某人关闭某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">Police <mark class="target" data-form="past">closed</mark> the road after the accident.</p><p class="ex-zh">事故发生后，警方封闭了道路。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">结束，终止</span></h4>
+<p class="def-en" lang="en">to end an event or activity, or to come to an end</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close something with something</span><span class="pat-zh">以某事结束某活动</span></div><div class="pattern"><span class="pat-en" lang="en">close with something</span><span class="pat-zh">以某事结束</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">The chair <mark class="target" data-form="past">closed</mark> the meeting with a vote.</p><p class="ex-zh">主席以一场表决结束了会议。</p></div><div class="example" data-example-id="s4.e2" data-origin="generated">
+<p class="ex-en" lang="en">The concert <mark class="target" data-form="past">closed</mark> with a song everyone knew.</p><p class="ex-zh">音乐会以一首大家都熟悉的歌结束。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">关闭</span></h4>
+<p class="def-en" lang="en">to remove a document, window or application from view or stop it running</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:computing">计算机</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Close</mark> the document before turning off the computer.</p><p class="ex-zh">关闭电脑前先关闭文档。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close a window</span><span class="col-zh">关闭窗口</span></div><div class="collocation"><span class="col-en" lang="en">close an application</span><span class="col-zh">关闭应用程序</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 5　注销，结清 · 达成，做成 …</summary>
+<section class="sense" data-sense-id="s6" data-tier="extended" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">注销，结清</span></h4>
+<p class="def-en" lang="en">to end an account or a financial arrangement</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">closed</mark> her bank account after moving abroad.</p><p class="ex-zh">她搬到国外后注销了银行账户。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close an account</span><span class="col-zh">注销账户</span></div></div>
+</section>
+<section class="sense" data-sense-id="s7" data-tier="extended" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">达成，做成</span></h4>
+<p class="def-en" lang="en">to complete a business deal or agreement</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:business">商业</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">The two companies <mark class="target" data-form="past">closed</mark> the deal on Monday.</p><p class="ex-zh">两家公司周一达成了交易。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close a deal</span><span class="col-zh">达成交易</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="extended" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">收盘</span></h4>
+<p class="def-en" lang="en">to have a particular price or level at the end of trading</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="domain:finance">金融</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close at something</span><span class="pat-zh">以某价格或点位收盘</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">The shares <mark class="target" data-form="past">closed</mark> at twelve dollars.</p><p class="ex-zh">这些股票收盘时报十二美元。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s9" data-tier="extended" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">合拢，愈合</span></h4>
+<p class="def-en" lang="en">to bring the edges or parts of something together, or to come together in this way</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">The surgeon <mark class="target" data-form="past">closed</mark> the wound with stitches.</p><p class="ex-zh">外科医生用缝线缝合了伤口。</p></div><div class="example" data-example-id="s9.e2" data-origin="generated">
+<p class="ex-en" lang="en">The wound <mark class="target" data-form="past">closed</mark> without leaving a scar.</p><p class="ex-zh">伤口愈合了，没有留下疤痕。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">缩小，消除</span></h4>
+<p class="def-en" lang="en">to reduce or remove a gap or difference</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">The new policy aims to <mark class="target" data-form="base">close</mark> the gap in pay.</p><p class="ex-zh">新政策旨在缩小薪酬差距。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close a gap</span><span class="col-zh">缩小差距</span></div></div>
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　为……守住领先优势</summary>
+<section class="sense" data-sense-id="s11" data-tier="rare" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">为……守住领先优势</span></h4>
+<p class="def-en" lang="en">to finish a baseball game as a pitcher while protecting a lead</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:baseball">棒球</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">closed</mark> the game with two scoreless innings.</p><p class="ex-zh">她在最后两局投球未让对手得分，守住了比赛的领先优势。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">close down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">停止营业，永久关闭</span></h4>
+<p class="def-en" lang="en">to stop operating, especially permanently</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">The small shop <mark class="target" data-form="past">closed down</mark> after thirty years.</p><p class="ex-zh">那家小店营业三十年后关门了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close down permanently</span><span class="col-zh">永久停业</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">close something down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s13" data-tier="core" id="s13">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">关闭，使停业</span></h4>
+<p class="def-en" lang="en">to make a business or service stop operating</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close something down</span><span class="pat-zh">关闭某企业或服务</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">The owners <mark class="target" data-form="past">closed down</mark> the restaurant in June.</p><p class="ex-zh">店主六月关闭了这家餐厅。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 8　close in on somebody · close in …</summary>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">close in on somebody</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">close in on something</span></header>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">逼近，包围</span></h4>
+<p class="def-en" lang="en">to move nearer to someone or something, especially in order to catch or attack them</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close in on somebody</span><span class="pat-zh">逼近某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">The police were <mark class="target" data-form="presentParticiple">closing in on</mark> the suspect.</p><p class="ex-zh">警方正逐渐逼近嫌疑人。</p></div></div>
+
+</section><section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">逐渐靠近，使人感到压迫</span></h4>
+<p class="def-en" lang="en">to seem to surround someone more closely and restrict them</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">The dark walls seemed to <mark class="target" data-form="base">close in on</mark> her.</p><p class="ex-zh">漆黑的墙壁似乎向她逼近，让她感到压抑。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="extended" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">close in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">逐渐变暗</span></h4>
+<p class="def-en" lang="en">to become darker as night approaches</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">We reached the village as evening was <mark class="target" data-form="presentParticiple">closing in</mark>.</p><p class="ex-zh">暮色渐浓时，我们抵达了村庄。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="extended" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">close something off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">封住，封锁</span></h4>
+<p class="def-en" lang="en">to block an entrance, space or area so that people cannot use or enter it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">Workers <mark class="target" data-form="past">closed off</mark> the tunnel for repairs.</p><p class="ex-zh">工人封闭了隧道进行维修。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">close up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">不愿交流，不再表露感情</span></h4>
+<p class="def-en" lang="en">to stop communicating openly or showing feelings</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">closed up</mark> when the conversation turned to his family.</p><p class="ex-zh">谈话转到他的家人时，他便不愿再说了。</p></div></div>
+
+</section><section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">愈合，合拢</span></h4>
+<p class="def-en" lang="en">to become closed as the sides come together</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">The cut <mark class="target" data-form="past">closed up</mark> within a week.</p><p class="ex-zh">伤口一周内就愈合了。</p></div></div>
+
+</section><section class="sense" data-sense-id="s21" data-tier="extended" id="s21">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">靠拢，缩小间距</span></h4>
+<p class="def-en" lang="en">to move closer together or nearer to someone ahead</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">The runners <mark class="target" data-form="past">closed up</mark> behind the leader.</p><p class="ex-zh">跑步者们在领跑者身后逐渐靠拢。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="extended" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">close something up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">关好</span></h4>
+<p class="def-en" lang="en">to make a building secure by closing its doors and windows</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">closed up</mark> the house before leaving for the winter.</p><p class="ex-zh">她离开去别处过冬前，把房子的门窗都关好了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="extended" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">close something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">以……结束</span></h4>
+<p class="def-en" lang="en">to bring an event or activity to an end with something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="us">美式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">The band <mark class="target" data-form="past">closed out</mark> the show with its best-known song.</p><p class="ex-zh">乐队以最著名的一首歌结束了演出。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">close on something</span><span class="expression-type">动词＋介词</span></h3></header>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">达成购房交易</span></h4>
+<p class="def-en" lang="en">to complete the legal and financial steps of buying property</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="us">美式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">They expect to <mark class="target" data-form="base">close on</mark> the house next week.</p><p class="ex-zh">他们预计下周完成这栋房子的购房手续。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="extended" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">close the book on something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s24" data-tier="extended" id="s24">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">停止讨论</span></h4>
+<p class="def-en" lang="en">to stop discussing a subject, especially because a decision has been made</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">We have made our decision, so let&#x27;s <mark class="target" data-form="base">close the book on</mark> this issue.</p><p class="ex-zh">我们已经作出决定，所以就不要再讨论这个问题了。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>结束与结尾</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kləʊz/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kloʊz/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s25" data-tier="core" id="s25">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">结束，终结</span></h4>
+<p class="def-en" lang="en">the end of a period of time, event or activity</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">come to a close</span><span class="pat-zh">结束</span></div><div class="pattern"><span class="pat-en" lang="en">bring something to a close</span><span class="pat-zh">使某事结束</span></div><div class="pattern"><span class="pat-en" lang="en">at the close of something</span><span class="pat-zh">在某事结束时</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">The exhibition will come to a <mark class="target" data-form="singular">close</mark> on Sunday.</p><p class="ex-zh">展览将于周日结束。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　结尾，末尾 · 收盘</summary>
+<section class="sense" data-sense-id="s26" data-tier="extended" id="s26">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">结尾，末尾</span></h4>
+<p class="def-en" lang="en">the final part of a speech, piece of writing or performance</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en">At the <mark class="target" data-form="singular">close</mark> of her speech, she thanked the volunteers.</p><p class="ex-zh">演讲结束时，她感谢了志愿者们。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">收盘</span></h4>
+<p class="def-en" lang="en">the end of a day&#x27;s trading on a financial market</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span><span class="label" data-value="domain:finance">金融</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">The shares had risen by the <mark class="target" data-form="singular">close</mark> of trading.</p><p class="ex-zh">到收盘时，这些股票的价格已经上涨。</p></div></div>
+
+</section>
+</details>
+</section>
+<section class="lexeme" data-lexeme-id="l3" id="l3">
+<header class="lexeme-header" data-lexeme-id="l3"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 03</span>住宅小街与围地</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kləʊs/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kloʊs/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">closes</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊsɪz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊsɪz/</small></span></div></header>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　住宅小街，住宅区的死胡同</summary>
+<section class="sense" data-sense-id="s28" data-tier="extended" id="s28">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">住宅小街，住宅区的死胡同</span></h4>
+<p class="def-en" lang="en">a short residential street, often with no exit at one end</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">Their house is in a quiet <mark class="target" data-form="singular">close</mark> near the park.</p><p class="ex-zh">他们的房子在公园附近一条安静的住宅小街上。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>常用于住宅小街的街名</p></div></section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　大教堂围地</summary>
+<section class="sense" data-sense-id="s29" data-tier="rare" id="s29">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">大教堂围地</span></h4>
+<p class="def-en" lang="en">an enclosed area of land around a cathedral and its associated buildings</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en">We walked through the cathedral <mark class="target" data-form="singular">close</mark> after the service.</p><p class="ex-zh">礼拜结束后，我们穿过了大教堂围地。</p></div></div>
+
+</section>
+</details>
+</section>
+<section class="lexeme" data-lexeme-id="l4" id="l4">
+<header class="lexeme-header" data-lexeme-id="l4"><div class="lexeme-title"><h2><span class="pos" data-value="adjective">形容词 04</span>接近、紧密与仔细</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kləʊs/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kloʊs/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="comparative"><small>比较级</small> <b lang="en">closer</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊsə/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊsɚ/</small></span><span class="inflection" data-form="superlative"><small>最高级</small> <b lang="en">closest</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊsɪst/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊsɪst/</small></span></div></header>
+<section class="sense" data-sense-id="s30" data-tier="core" id="s30">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">近的，接近的</span></h4>
+<p class="def-en" lang="en">near in space or time</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close to something</span><span class="pat-zh">靠近某处或某个时间</span></div><div class="pattern"><span class="pat-en" lang="en">close together</span><span class="pat-zh">相互靠近</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">The hotel is <mark class="target" data-form="default">close</mark> to the station.</p><p class="ex-zh">酒店离车站很近。</p></div><div class="example" data-example-id="s30.e2" data-origin="generated">
+<p class="ex-en" lang="en">The deadline is getting <mark class="target" data-form="default">close</mark>.</p><p class="ex-zh">截止日期快到了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s31" data-tier="core" id="s31">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">亲密的，关系密切的</span></h4>
+<p class="def-en" lang="en">having a strong personal relationship with someone</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close to somebody</span><span class="pat-zh">与某人关系亲密</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">Maya has always been <mark class="target" data-form="default">close</mark> to her sister.</p><p class="ex-zh">玛雅一直和姐姐关系亲密。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close friend</span><span class="col-zh">密友</span></div></div>
+</section>
+<section class="sense" data-sense-id="s32" data-tier="core" id="s32">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">密切相关的，紧密的</span></h4>
+<p class="def-en" lang="en">strongly connected or related</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">There is a <mark class="target" data-form="default">close</mark> connection between sleep and memory.</p><p class="ex-zh">睡眠与记忆之间有密切联系。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close connection</span><span class="col-zh">密切联系</span></div><div class="collocation"><span class="col-en" lang="en">close cooperation</span><span class="col-zh">密切合作</span></div></div>
+</section>
+<section class="sense" data-sense-id="s33" data-tier="core" id="s33">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">几乎达到的，接近的</span></h4>
+<p class="def-en" lang="en">nearly reaching a particular amount, result or situation</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close to something</span><span class="pat-zh">接近某事物</span></div><div class="pattern"><span class="pat-en" lang="en">close to doing something</span><span class="pat-zh">几乎做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s33.e1" data-origin="generated">
+<p class="ex-en" lang="en">The team was <mark class="target" data-form="default">close</mark> to victory.</p><p class="ex-zh">球队离胜利已经很近了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s34" data-tier="core" id="s34">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">势均力敌的，比分接近的</span></h4>
+<p class="def-en" lang="en">having only a small difference between the competitors or their scores</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s34.e1" data-origin="generated">
+<p class="ex-en" lang="en">It was a <mark class="target" data-form="default">close</mark> game until the final minute.</p><p class="ex-zh">直到最后一分钟，比赛双方的比分都很接近。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close race</span><span class="col-zh">势均力敌的竞赛</span></div><div class="collocation"><span class="col-en" lang="en">a close vote</span><span class="col-zh">票数接近的表决</span></div></div>
+</section>
+<section class="sense" data-sense-id="s35" data-tier="core" id="s35">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">仔细的，周密的</span></h4>
+<p class="def-en" lang="en">careful and thorough</p></div>
+<div class="grammar"><span class="position" data-value="usually_attributive">通常作定语</span><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s35.e1" data-origin="generated">
+<p class="ex-en" lang="en">A <mark class="target" data-form="default">close</mark> examination revealed a crack in the pipe.</p><p class="ex-zh">仔细检查发现管子上有一条裂缝。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close attention</span><span class="col-zh">密切关注</span></div><div class="collocation"><span class="col-en" lang="en">close examination</span><span class="col-zh">仔细检查</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 5　相似的，忠实于原作的 · 严密的，严格的 …</summary>
+<section class="sense" data-sense-id="s36" data-tier="extended" id="s36">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">相似的，忠实于原作的</span></h4>
+<p class="def-en" lang="en">very similar to something or faithful to an original</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s36.e1" data-origin="generated">
+<p class="ex-en" lang="en">The film is a <mark class="target" data-form="default">close</mark> adaptation of the novel.</p><p class="ex-zh">这部电影忠实地改编自那部小说。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close resemblance</span><span class="col-zh">非常相似</span></div><div class="collocation"><span class="col-en" lang="en">a close translation</span><span class="col-zh">忠实的翻译</span></div></div>
+</section>
+<section class="sense" data-sense-id="s37" data-tier="extended" id="s37">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">严密的，严格的</span></h4>
+<p class="def-en" lang="en">strictly controlled or carefully watched</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s37.e1" data-origin="generated">
+<p class="ex-en" lang="en">The patient remained under <mark class="target" data-form="default">close</mark> observation overnight.</p><p class="ex-zh">病人整夜受到严密观察。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">under close supervision</span><span class="col-zh">受到严格监督</span></div></div>
+</section>
+<section class="sense" data-sense-id="s38" data-tier="extended" id="s38">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">贴身的，紧密的</span></h4>
+<p class="def-en" lang="en">fitting tightly against a surface or body</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s38.e1" data-origin="generated">
+<p class="ex-en" lang="en">The jacket has a <mark class="target" data-form="default">close</mark> fit around the waist.</p><p class="ex-zh">这件夹克的腰部很贴身。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close fit</span><span class="col-zh">贴合</span></div></div>
+</section>
+<section class="sense" data-sense-id="s39" data-tier="extended" id="s39">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">剪得很短的，贴近皮肤的</span></h4>
+<p class="def-en" lang="en">cut very short or made very near the skin</p></div>
+<div class="grammar"><span class="position" data-value="usually_attributive">通常作定语</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s39.e1" data-origin="generated">
+<p class="ex-en" lang="en">He keeps his hair in a <mark class="target" data-form="default">close</mark> cut.</p><p class="ex-zh">他把头发剪得很短。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close shave</span><span class="col-zh">贴面剃须</span></div></div>
+</section>
+<section class="sense" data-sense-id="s40" data-tier="extended" id="s40">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">闷热不通风的</span></h4>
+<p class="def-en" lang="en">unpleasantly warm and lacking fresh air</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s40.e1" data-origin="generated">
+<p class="ex-en" lang="en">The room felt <mark class="target" data-form="default">close</mark> after the windows had been shut all day.</p><p class="ex-zh">窗户关了一整天，房间里感觉闷热不通风。</p></div></div>
+
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 3　密集的，紧密排列的 · 守口如瓶的，不愿透露的 …</summary>
+<section class="sense" data-sense-id="s41" data-tier="rare" id="s41">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">密集的，紧密排列的</span></h4>
+<p class="def-en" lang="en">having parts or members packed tightly together</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s41.e1" data-origin="generated">
+<p class="ex-en" lang="en">The fabric has a <mark class="target" data-form="default">close</mark> weave that keeps out the wind.</p><p class="ex-zh">这种织物编织紧密，能够挡风。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a close weave</span><span class="col-zh">紧密的织法</span></div></div>
+</section>
+<section class="sense" data-sense-id="s42" data-tier="rare" id="s42">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">守口如瓶的，不愿透露的</span></h4>
+<p class="def-en" lang="en">unwilling to reveal information or talk about something</p></div>
+<div class="grammar"><span class="position" data-value="usually_predicative">通常作表语</span><span class="gradable" data-value="true">可表示程度</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close about something</span><span class="pat-zh">对某事守口如瓶</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s42.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is very <mark class="target" data-form="default">close</mark> about her plans for the future.</p><p class="ex-zh">她对自己未来的计划守口如瓶。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s43" data-tier="rare" id="s43">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">吝啬的</span></h4>
+<p class="def-en" lang="en">unwilling to spend or give money</p></div>
+<div class="grammar"><span class="gradable" data-value="true">可表示程度</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close with money</span><span class="pat-zh">花钱吝啬</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s43.e1" data-origin="generated">
+<p class="ex-en" lang="en">His uncle is <mark class="target" data-form="default">close</mark> with his money.</p><p class="ex-zh">他的叔叔花钱很吝啬。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　a close call · close enough</summary>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l4" data-tier="extended" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">a close call</span><span class="expression-type">固定搭配</span></h3><span class="expression-variant">a close shave</span></header>
+<section class="sense" data-sense-id="s44" data-tier="extended" id="s44">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">刚好避开的危险，侥幸脱险</span></h4>
+<p class="def-en" lang="en">a situation in which something dangerous or unpleasant is narrowly avoided</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s44.e1" data-origin="generated">
+<p class="ex-en" lang="en">The falling branch missed us by inches; that was <mark class="target" data-form="default">a close call</mark>.</p><p class="ex-zh">掉落的树枝差几英寸就砸到我们，真是险些出事。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">have a close call</span><span class="col-zh">侥幸脱险</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l4" data-tier="extended" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">close enough</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s45" data-tier="extended" id="s45">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">差一点就成功</span></h4>
+<p class="def-en" lang="en">a situation in which someone almost succeeds</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s45.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her answer was wrong, but it was <mark class="target" data-form="default">close enough</mark> for the team to guess the right one.</p><p class="ex-zh">她的答案不对，但已经足够接近，让队友猜出了正确答案。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>也可表示足够接近某个标准或数量</p></div></section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l5" id="l5">
+<header class="lexeme-header" data-lexeme-id="l5"><div class="lexeme-title"><h2><span class="pos" data-value="adverb">副词 05</span>靠近与紧贴</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/kləʊs/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/kloʊs/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="comparative"><small>比较级</small> <b lang="en">closer</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊsə/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊsɚ/</small></span><span class="inflection" data-form="superlative"><small>最高级</small> <b lang="en">closest</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈkləʊsɪst/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈkloʊsɪst/</small></span></div></header>
+<section class="sense" data-sense-id="s46" data-tier="core" id="s46">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">靠近地，在近处</span></h4>
+<p class="def-en" lang="en">near someone or something in space</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">come close</span><span class="pat-zh">走近</span></div><div class="pattern"><span class="pat-en" lang="en">stay close to somebody</span><span class="pat-zh">待在某人身边</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s46.e1" data-origin="generated">
+<p class="ex-en" lang="en">Come <mark class="target" data-form="default">close</mark> so I can show you the picture.</p><p class="ex-zh">靠近一点，我好给你看这张照片。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="comparison"><b>辨析</b>辨析 close 常表示距离近；closely 常表示仔细地或密切地</p></div></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 3　紧贴地，贴近地 · 几乎，差一点 …</summary>
+<section class="sense" data-sense-id="s47" data-tier="extended" id="s47">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">紧贴地，贴近地</span></h4>
+<p class="def-en" lang="en">with little or no space between something and a surface</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s47.e1" data-origin="generated">
+<p class="ex-en" lang="en">She held the letter <mark class="target" data-form="default">close</mark> against her chest.</p><p class="ex-zh">她把信紧贴在胸前。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">hold somebody close</span><span class="col-zh">紧紧抱住某人</span></div></div>
+</section>
+<section class="sense" data-sense-id="s48" data-tier="extended" id="s48">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">几乎，差一点</span></h4>
+<p class="def-en" lang="en">almost achieving or experiencing something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">come close to doing something</span><span class="pat-zh">差点做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s48.e1" data-origin="generated">
+<p class="ex-en" lang="en">The cyclist came <mark class="target" data-form="default">close</mark> to hitting the parked car.</p><p class="ex-zh">骑车人差点撞上那辆停着的车。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s49" data-tier="extended" id="s49">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">接近地，大约</span></h4>
+<p class="def-en" lang="en">nearly a particular amount or time</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">close to a number</span><span class="pat-zh">接近某个数量</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s49.e1" data-origin="generated">
+<p class="ex-en" lang="en">The repair cost <mark class="target" data-form="default">close</mark> to a thousand dollars.</p><p class="ex-zh">维修费接近一千美元。</p></div></div>
+
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

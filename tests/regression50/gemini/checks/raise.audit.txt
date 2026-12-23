@@ -1,0 +1,107 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 raise
+@l1 verb | 举起、提高与引发 thirdPersonSingular:raises past:raised pastParticiple:raised presentParticiple:raising
+  s1 [core] (transitivity=transitive,passive=allowed) 举起，抬起 | to move something to a higher position
+    搭配 raise your hand=举手 ~ raise your head=抬起头
+    s1.e1(past): She [[raised]] her hand to ask a question. // 她举手提问。
+  s2 [core] (transitivity=transitive,passive=allowed) 提高，增加 | to increase the level, amount or quality of something
+    搭配 raise prices=提高价格 ~ raise standards=提高标准
+    s2.e1(past): The company [[raised]] its prices in January. // 公司在一月提高了价格。
+    note[comparison]: raise通常是及物动词；表示自身上升时通常用rise
+  s3 [core] (transitivity=transitive,passive=allowed) 提出，提起 | to bring a subject or question to people's attention for discussion
+    搭配 raise a question=提出问题 ~ raise concerns=提出担忧
+    s3.e1(past): Several residents [[raised]] concerns about traffic. // 几位居民提出了对交通的担忧。
+  s4 [core] (transitivity=transitive,passive=allowed) 引起，激起 | to cause a feeling, reaction or possibility to arise
+    搭配 raise hopes=激起希望 ~ raise doubts=引起怀疑
+    s4.e1(pastParticiple): The latest results have [[raised]] hopes of a cure. // 最新结果让人们看到了治愈的希望。
+  s5 [core] (transitivity=transitive,passive=allowed) 筹集，募集 | to collect money or obtain resources for a particular purpose
+    句型 raise money for something=为某事筹款
+    搭配 raise funds=筹集资金 ~ raise capital=筹集资本
+    s5.e1(past): The concert [[raised]] money for a local hospital. // 这场音乐会为当地一家医院筹集了资金。
+  s6 [core] (transitivity=transitive,passive=allowed) 抚养，养育 | to care for a child until they become an adult
+    搭配 raise a child=抚养孩子 ~ raise a family=养育子女
+    s6.e1(past): Her grandparents [[raised]] her after her parents died. // 父母去世后，她由祖父母抚养长大。
+  s7 [core] (transitivity=transitive,passive=allowed) 饲养，种植 | to breed and care for animals or grow plants for use or sale
+    搭配 raise livestock=饲养牲畜 ~ raise crops=种植庄稼
+    s7.e1(base): They [[raise]] sheep on the hills outside town. // 他们在镇外的山上养羊。
+  s8 [extended] (transitivity=transitive,passive=allowed) 提高嗓门 | to make your voice louder
+    搭配 raise your voice=提高嗓门
+    s8.e1(past): He [[raised]] his voice so everyone could hear him. // 他提高嗓门，好让大家都能听见。
+  s9 [extended] (transitivity=transitive,passive=allowed) 使振奋，提高 | to make someone's spirits or confidence stronger
+    搭配 raise morale=鼓舞士气 ~ raise somebody's spirits=让某人振作起来
+    s9.e1(past): The victory [[raised]] the team's morale. // 这场胜利鼓舞了球队的士气。
+  s10 [extended] (transitivity=transitive,passive=allowed) 组建，召集 | to assemble a group of people for a particular purpose
+    搭配 raise an army=组建军队
+    s10.e1(past): The king [[raised]] an army to defend the border. // 国王召集了一支军队保卫边境。
+  s11 [extended] (transitivity=transitive,passive=allowed) 建造，竖立 | to build or erect a structure
+    搭配 raise a building=建造建筑物
+    s11.e1(past): The villagers [[raised]] a shelter before winter. // 村民们在冬天来临前建起了一座庇护所。
+  s12 [extended] (transitivity=both) 加注 | to increase the amount of a bet in a card game
+    句型 raise by something=加注某个金额
+    s12.e1(past): She [[raised]] the bet by ten dollars. // 她把赌注提高了十美元。
+  s13 [extended] (transitivity=transitive,passive=allowed) 呼叫并联系上 | to establish communication with somebody by radio or another communication system
+    搭配 raise somebody by radio=通过无线电联系上某人
+    s13.e1(past): The ship finally [[raised]] the coastguard by radio. // 这艘船终于通过无线电联系上了海岸警卫队。
+  s14 [extended] (transitivity=transitive,passive=allowed) 使复活 | to bring a dead person back to life
+    句型 raise somebody from the dead=使某人死而复生
+    s14.e1(past): In the story, the magician [[raised]] the dead king. // 在故事中，魔法师让死去的国王复活了。
+  s15 [extended] (transitivity=transitive,passive=allowed) 使显现，召唤出 | to cause a spirit or other supernatural being to appear
+    搭配 raise a spirit=召唤出灵魂
+    s15.e1(base): The magician claimed he could [[raise]] a spirit. // 那位魔法师声称自己能召唤出一个灵魂。
+  s16 [extended] (transitivity=transitive,passive=allowed) 使发酵膨胀 | to make dough swell by adding yeast or another substance
+    搭配 raise dough=使面团发酵膨胀
+    s16.e1(thirdPersonSingular): The yeast [[raises]] the dough as it ferments. // 酵母发酵时会使面团膨胀。
+  s17 [extended] (transitivity=transitive,passive=allowed) [formal] 解除，撤销 | to end an official restriction or a siege
+    搭配 raise a siege=解除围城
+    s17.e1(past): The army [[raised]] the siege after six months. // 六个月后，军队解除了围城。
+  s18 [extended] (transitivity=transitive,passive=allowed) [domain:academic] 使达到某个幂 | to calculate a specified power of a number, such as by multiplying it by itself a given number of times
+    句型 raise something to a power=求某数的某次幂
+    s18.e1(pastParticiple): Two [[raised]] to the third power is eight. // 二的三次方是八。
+  s23 [extended] (transitivity=transitive,passive=allowed) 扶起，使起立 | to lift or help somebody into an upright or standing position
+    句型 raise somebody from something=把某人从某处扶起来
+    s23.e1(past): He [[raised]] her from the floor after she fell. // 她摔倒后，他把她从地上扶了起来。
+  s19 [rare] (transitivity=transitive,passive=allowed) 使凸起 | to make a surface or design project above the surrounding area
+    s19.e1(past): The artist [[raised]] the pattern on the metal surface. // 艺术家使金属表面的图案凸起。
+  s20 [rare] (transitivity=transitive,passive=allowed) [formal] 提升，晋升 | to give somebody a higher rank or position
+    句型 raise somebody to something=将某人提升到某个职位或级别
+    s20.e1(pastParticiple): She was [[raised]] to the rank of captain. // 她被晋升为上尉。
+  s21 [rare] (transitivity=transitive,passive=allowed) [domain:linguistics] 抬高舌位发 | to pronounce a vowel with the tongue closer to the roof of the mouth
+    s21.e1(base): Some speakers [[raise]] the vowel in this word. // 有些人发这个词的元音时会抬高舌位。
+  s22 [rare] (transitivity=transitive,passive=allowed) 提高叫牌支持 | to make a higher bid in the suit named by your partner
+    s22.e1(past): She [[raised]] her partner's hearts to three. // 她把搭档所叫的红心提高叫到三阶。
+@l2 noun | 加薪与加注 plural:raises
+  s28 [core] (countability=countable) [us] 加薪，薪水增加额 | an increase in the amount of money somebody is paid
+    搭配 get a raise=获得加薪 ~ give somebody a raise=给某人加薪 ~ a pay raise=加薪
+    s28.e1(singular): She got a [[raise]] after her first year at the company. // 她在公司工作满一年后加了薪。
+    note[usage]: 英国英语通常用pay rise或rise
+  s29 [extended] (countability=countable) 加注，加注额 | an increase in the amount of a bet, especially in poker
+    搭配 make a raise=加注
+    s29.e1(singular): His [[raise]] made the other poker players hesitate. // 他的加注让其他扑克玩家犹豫起来。
+@x1 (l1 collocation core) raise an objection
+  s24 [core] (transitivity=transitive,passive=allowed) 提出异议，反对 | to state an objection to something
+    句型 raise an objection to something=对某事提出异议
+    s24.e1(past): No one [[raised an objection]] to the proposal. // 没有人对这项提议提出异议。
+@x2 (l1 collocation core) raise awareness
+  s25 [core] (transitivity=transitive,passive=allowed) 提高对……的认识 | to make more people aware of something
+    句型 raise awareness of something=提高对某事的认识
+    s25.e1(past): The campaign [[raised awareness]] of food waste. // 这项活动提高了人们对食物浪费的认识。
+@x3 (l1 idiom extended) raise hell
+  s26 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 大闹一场，惹出麻烦 | to make a great deal of noise or cause serious trouble
+    句型 raise hell about something=因某事大吵大闹
+    s26.e1(past): The neighbors [[raised hell]] about the noise. // 邻居们因为噪音大闹了一场。
+@x4 (l1 idiom extended) raise the alarm
+  s27 [extended] (transitivity=transitive,passive=allowed) 发出警报，拉响警报 | to warn people that there is a danger or a serious problem
+    句型 raise the alarm about something=就某事发出警报
+    s27.e1(past): The report [[raised the alarm]] about unsafe drinking water. // 这份报告就饮用水不安全的问题发出了警报。
+@x5 (l1 idiom extended) raise eyebrows
+  s30 [extended] (transitivity=intransitive,passive=not_applicable) 引起惊讶，令人不满或质疑 | to cause surprise, disapproval, or doubt
+    s30.e1(past): His sudden resignation [[raised eyebrows]] across the industry. // 他突然辞职在业内引起了一片惊讶和质疑。
+@x6 (l1 idiom extended) raise a glass
+  s31 [extended] (transitivity=intransitive,passive=not_applicable) 举杯祝酒，为……干杯 | to lift your glass and drink in honour of somebody or to celebrate something
+    句型 raise a glass to somebody/something=为某人/某事举杯祝酒
+    s31.e1(past): Everyone [[raised a glass]] to the newlyweds. // 大家举杯向新婚夫妇致敬。

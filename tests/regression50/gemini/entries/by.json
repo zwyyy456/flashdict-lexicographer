@@ -1,0 +1,1350 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "preposition",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "baɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "baɪ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示位置方式时间与依据",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "在……旁边，靠近",
+            "en": "at or near the side of somebody or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She sat by the window and read.",
+              "zh": "她坐在窗边读书。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 10,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by the window",
+              "zh": "在窗边"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "经过，沿着",
+            "en": "past or along a place or thing"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "We walked by the old church.",
+              "zh": "我们走过了那座老教堂。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 12,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "walk by something",
+              "zh": "走过某处"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "由，被",
+            "en": "used to identify the person or thing that performs an action"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The novel was written by her grandfather.",
+              "zh": "这部小说是她祖父写的。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 24,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be done by somebody",
+              "zh": "由某人做"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "通过，用，借助",
+            "en": "using a particular method, means or action"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "You can open the door by turning this handle.",
+              "zh": "转动这个把手就能打开门。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 24,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by doing something",
+              "zh": "通过做某事"
+            },
+            {
+              "pattern": "by bus",
+              "zh": "乘公共汽车"
+            },
+            {
+              "pattern": "by email",
+              "zh": "通过电子邮件"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "不迟于，在……之前",
+            "en": "at or before a particular time"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Please return the book by Friday.",
+              "zh": "请在星期五或之前还书。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 25,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by the end of something",
+              "zh": "到某事结束时为止"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "相差……，以……的幅度",
+            "en": "used to show the amount of a difference or change"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The temperature fell by five degrees overnight.",
+              "zh": "气温一夜之间下降了五度。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 23,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "increase by something",
+              "zh": "增加了某个数量"
+            },
+            {
+              "pattern": "win by something",
+              "zh": "以某个差距获胜"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "根据，按照（规则、法律或标准）",
+            "en": "according to a rule, law or standard"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "You must play by the rules.",
+              "zh": "你必须按规则行事。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 16,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by law",
+              "zh": "依法"
+            }
+          ]
+        },
+        {
+          "id": "s30",
+          "tier": "core",
+          "definition": {
+            "zh": "逐一，逐步，一个接一个地",
+            "en": "used between repeated nouns to show a gradual change or a sequence"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "The students entered the hall one by one.",
+              "zh": "学生们一个接一个地走进大厅。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 36,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "one by one",
+              "zh": "一个接一个"
+            },
+            {
+              "pattern": "day by day",
+              "zh": "逐日"
+            },
+            {
+              "pattern": "little by little",
+              "zh": "逐渐地"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……为单位，按……计算",
+            "en": "used to show the unit of measurement for paying, buying or selling"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The eggs are sold by the dozen.",
+              "zh": "这些鸡蛋按打出售。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 20,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by the dozen",
+              "zh": "按打"
+            },
+            {
+              "pattern": "by the hour",
+              "zh": "按小时"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "乘，以……为另一边长",
+            "en": "used between numbers to give dimensions or a calculation"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The room measures four metres by three metres.",
+              "zh": "这个房间长四米、宽三米。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 32,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "multiply something by something",
+              "zh": "将某数乘以某数"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "凭，抓住",
+            "en": "holding or touching a particular part of somebody or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "He took the child by the hand.",
+              "zh": "他牵住孩子的手。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 20,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take somebody by the hand",
+              "zh": "牵住某人的手"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "按（出身、职业、本性等），就……而言",
+            "en": "in terms of a person's origin, profession or nature"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "She is a teacher by profession.",
+              "zh": "她的职业是教师。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 19,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "by birth",
+              "zh": "按出身"
+            },
+            {
+              "en": "by nature",
+              "zh": "生性"
+            },
+            {
+              "en": "by profession",
+              "zh": "按职业"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "adverb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "baɪ"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "baɪ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示经过在旁保留及程度",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "经过，过去",
+            "en": "past a person or place, or passing (of time)"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "A cyclist rode by while we waited.",
+              "zh": "我们等候时，一名骑车人从旁边经过。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 17,
+                    "text": "by"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s23.e2",
+              "en": "Several years went by before we met again.",
+              "zh": "过了好几年我们才再次见面。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 21,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "go by",
+              "zh": "经过，（时间）流逝"
+            },
+            {
+              "en": "walk by",
+              "zh": "走过"
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "core",
+          "definition": {
+            "zh": "在旁边，在附近",
+            "en": "near a person or place"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "Keep a chair close by in case you need to sit down.",
+              "zh": "旁边放一把椅子，以备需要时坐下。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 21,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close by",
+              "zh": "就在附近"
+            },
+            {
+              "en": "near by",
+              "zh": "在附近"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "留存着，备用",
+            "en": "kept for use in the future"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "She kept some money by for emergencies.",
+              "zh": "她留了一些钱以备急用。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 22,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "keep something by",
+              "zh": "把某物留作备用"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by oneself",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "独自，单独",
+            "en": "alone or without help from other people"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The child learned to tie his shoes by himself.",
+              "zh": "这个孩子自己学会了系鞋带。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 45,
+                    "text": "by himself"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "do something by oneself",
+              "zh": "独自做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "oneself 随主语变化，如 by myself、by herself"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by chance",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "偶然，碰巧",
+            "en": "as a result of chance rather than a plan"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "I found the photograph by chance.",
+              "zh": "我偶然找到了这张照片。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 32,
+                    "text": "by chance"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "find something by chance",
+              "zh": "偶然发现某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by mistake",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "错误地，无意中",
+            "en": "because of an error rather than deliberately"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "I took your umbrella by mistake.",
+              "zh": "我错拿了你的伞。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 31,
+                    "text": "by mistake"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "take something by mistake",
+              "zh": "误拿某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by heart",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "凭记忆，熟记",
+            "en": "from memory without looking at the words or information"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "She knows the poem by heart.",
+              "zh": "她能把这首诗背下来。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "text": "by heart"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "know something by heart",
+              "zh": "熟记某事物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by means of something",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "core",
+          "definition": {
+            "zh": "通过，借助",
+            "en": "using a particular method or thing"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The island can be reached by means of a small ferry.",
+              "zh": "乘坐小渡船可以到达那座岛。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 37,
+                    "text": "by means of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by means of something",
+              "zh": "通过某种方法或借助某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by virtue of something",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "由于，凭借",
+            "en": "because of a particular quality, fact or position"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "She has a seat on the committee by virtue of her office.",
+              "zh": "她凭所任职务在委员会中拥有一个席位。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 44,
+                    "text": "by virtue of"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by dint of something",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "凭借，靠",
+            "en": "through a particular quality or a great deal of effort"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "He finished the course by dint of hard work.",
+              "zh": "他靠努力完成了这门课程。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 33,
+                    "text": "by dint of"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by way of something",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "作为，当作",
+            "en": "as a particular kind of action or example"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "She offered a smile by way of apology.",
+              "zh": "她报以微笑，算是道歉。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 29,
+                    "text": "by way of"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "经由，取道",
+            "en": "travelling through a particular place"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "We flew to Rome by way of Paris.",
+              "zh": "我们经巴黎飞往罗马。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 25,
+                    "text": "by way of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "collocation",
+      "text": "by special arrangement",
+      "senses": [
+        {
+          "id": "s21",
+          "tier": "core",
+          "definition": {
+            "zh": "通过特别安排",
+            "en": "as a result of a special agreement or plan"
+          },
+          "grammar": {
+            "construction": "collocation"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "Staff can buy the books by special arrangement.",
+              "zh": "员工可以通过特别安排购买这些书。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 46,
+                    "text": "by special arrangement"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by special arrangement",
+              "zh": "通过特别安排"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "表示通过特别安排，不一定涉及优惠价格"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "by the time",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "core",
+          "definition": {
+            "zh": "到……的时候",
+            "en": "at or before the time when something happens"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "By the time we arrived, the concert had begun.",
+              "zh": "我们到的时候，音乐会已经开始了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "text": "By the time"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by the time somebody does something",
+              "zh": "到某人做某事的时候"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "by the way",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "core",
+          "definition": {
+            "zh": "顺便说一下",
+            "en": "used to introduce a new or additional point in a conversation"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "By the way, your sister called this morning.",
+              "zh": "对了，你姐姐今天早上打过电话。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "text": "By the way"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by the way",
+              "zh": "顺便说一下"
+            }
+          ],
+          "labels": [
+            "spoken"
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "by and large",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "core",
+          "definition": {
+            "zh": "大体上，总的来说",
+            "en": "when all the facts are considered together"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "By and large, the new timetable works well.",
+              "zh": "总的来说，新的时间表运行得不错。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "text": "By and large"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by and large",
+              "zh": "总的来说"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "by far",
+      "senses": [
+        {
+          "id": "s28",
+          "tier": "core",
+          "definition": {
+            "zh": "……得多，显然",
+            "en": "by a very large amount"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "This is by far the best meal I've had here.",
+              "zh": "这显然是我在这里吃过的最好的一餐。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "text": "by far"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by far the best",
+              "zh": "好得多，显然是最好的"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "by and by",
+      "senses": [
+        {
+          "id": "s29",
+          "tier": "rare",
+          "definition": {
+            "zh": "不久以后，过一会儿",
+            "en": "before long or after a short time"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "By and by, the rain stopped and the children went outside.",
+              "zh": "过了一会儿，雨停了，孩子们走到了外面。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "text": "By and by"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "dated"
+          ]
+        }
+      ],
+      "tier": "rare"
+    },
+    {
+      "id": "x15",
+      "text": "by accident",
+      "type": "idiom",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s31",
+          "tier": "core",
+          "definition": {
+            "zh": "偶然地，意外地",
+            "en": "by chance and without intending to"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "I deleted the file by accident.",
+              "zh": "我不小心把文件删掉了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 30,
+                    "text": "by accident"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "do something by accident",
+              "zh": "无意中做某事"
+            }
+          ],
+          "synonyms": [
+            "by chance"
+          ],
+          "antonyms": [
+            "on purpose"
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "与 by chance 近义，与 on purpose 反义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x16",
+      "text": "by now",
+      "type": "idiom",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s32",
+          "tier": "core",
+          "definition": {
+            "zh": "到现在为止，现在应该已经",
+            "en": "at or before the present time, often showing what is expected to have happened"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "They should have arrived home by now.",
+              "zh": "他们现在应该已经到家了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 36,
+                    "text": "by now"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "by now",
+              "zh": "到现在为止"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "by",
+  "headword": "by",
+  "variants": [],
+  "schemaVersion": 3
+}

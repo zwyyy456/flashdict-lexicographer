@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "main": {
+      "total": 18,
+      "correct": 16,
+      "options": 17,
+      "rate": 0.8888888888888888
+    },
+    "phrase": {
+      "total": 11,
+      "correct": 11,
+      "options": 11,
+      "rate": 1.0
+    }
+  },
+  "total": 29,
+  "correct": 27,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "main",
+      "example": "s4.e1",
+      "en": "She lived a happy life surrounded by friends.",
+      "expected": "s4",
+      "predicted": "s3"
+    },
+    {
+      "group": "main",
+      "example": "s3.e1",
+      "en": "After retiring, they lived quietly in the countryside.",
+      "expected": "s3",
+      "predicted": "s4"
+    }
+  ]
+}

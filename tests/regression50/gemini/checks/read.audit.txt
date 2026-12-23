@@ -1,0 +1,94 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 read
+@l1 verb | 阅读文字并理解或显示信息 thirdPersonSingular:reads past:read pastParticiple:read presentParticiple:reading
+  s1 [core] (transitivity=both) 阅读，读懂 | to look at written or printed words and understand them
+    句型 read something=读某物 ~ read about something=阅读有关某事的内容
+    搭配 read a book=读书 ~ read a message=读消息
+    s1.e1(thirdPersonSingular): She [[reads]] a chapter of her novel every evening. // 她每天晚上读一章小说。
+  s2 [core] (transitivity=both) 识字，有阅读能力 | to have the ability to understand written words
+    搭配 learn to read=学习识字
+    s2.e1(base): Their daughter could [[read]] before she started school. // 他们的女儿上学前就识字了。
+  s3 [core] (transitivity=both) 读出，朗读 | to say written words aloud
+    句型 read something to somebody=给某人朗读某物 ~ read aloud=朗读
+    s3.e1(thirdPersonSingular): The teacher [[reads]] the poem to the class. // 老师给全班朗读这首诗。
+  s4 [core] (transitivity=transitive,passive=not_applicable) 写着，内容是 | to contain particular words or information
+    句型 something reads something=某物上写着某内容
+    s4.e1(thirdPersonSingular): The sign [[reads]] 'Keep the gate closed'. // 牌子上写着“请随手关门”。
+    note[common_mistake]: 表示文字内容时通常不用被动语态
+  s5 [core] (transitivity=transitive,passive=not_applicable) 显示，指示 | to show a particular measurement or number
+    句型 something reads something=仪表显示某数值
+    s5.e1(thirdPersonSingular): The thermometer [[reads]] 38 degrees. // 温度计显示三十八度。
+  s6 [core] (transitivity=transitive,passive=allowed) 读取 | to obtain information from a device, document or other source
+    搭配 read data=读取数据 ~ read a code=读取代码
+    s6.e1(thirdPersonSingular): The scanner [[reads]] the code on the ticket. // 扫描仪读取票上的代码。
+  s7 [core] (transitivity=transitive,passive=allowed) 理解，解读 | to understand the meaning or significance of something in a particular way
+    句型 read something as something=把某事理解为某事
+    s7.e1(past): She [[read]] his silence as a refusal. // 她把他的沉默理解为拒绝。
+  s8 [extended] (transitivity=transitive,passive=allowed) 看懂，辨认 | to understand information shown in signs, symbols or a visual display
+    搭配 read a map=看懂地图 ~ read music=识谱
+    s8.e1(thirdPersonSingular): She [[reads]] a map well enough to guide us through the mountains. // 她能看懂地图，带领我们穿过群山。
+  s9 [extended] (transitivity=transitive,passive=allowed) 看出，察觉 | to recognize someone's thoughts or feelings from their expression or behaviour
+    句型 read something in something=从某处看出某种情绪
+    s9.e1(base): He could [[read]] the disappointment on her face. // 他能从她脸上看出失望。
+  s10 [extended] (transitivity=intransitive,passive=not_applicable) 读起来给人某种印象 | to produce a particular impression when read
+    句型 read like something=读起来像某物 ~ read well=读起来流畅
+    s10.e1(thirdPersonSingular): The report [[reads]] like an advertisement for the company. // 这份报告读起来像是为那家公司做的广告。
+  s11 [extended] (transitivity=transitive,passive=allowed) [uk] 修读，攻读 | to study a subject at a university
+    搭配 read history=攻读历史
+    s11.e1(past): He [[read]] history at Oxford. // 他在牛津大学攻读历史。
+  s12 [extended] (transitivity=transitive,passive=allowed) 听清，听懂 | to hear and understand someone speaking over a radio
+    搭配 read somebody clearly=清楚地听到某人的无线电通话
+    s12.e1(thirdPersonSingular): The pilot [[reads]] the controller clearly over the radio. // 飞行员通过无线电清楚地听到了管制员的话。
+  s13 [extended] (transitivity=intransitive,passive=not_applicable) 试读角色台词 | to perform lines from a play or script as an audition
+    句型 read for a role=试读某个角色的台词
+    s13.e1(past): She [[read]] for the role of the detective. // 她试读了侦探这个角色的台词。
+  s14 [extended] (transitivity=transitive,passive=allowed) 占卜，推算 | to claim to discover information about someone's life or future by interpreting signs
+    搭配 read somebody's palm=给某人看手相 ~ read tarot cards=用塔罗牌占卜
+    s14.e1(past): A fortune teller [[read]] his palm at the fair yesterday. // 昨天，一位算命先生在集市上给他看了手相。
+  s15 [extended] (transitivity=intransitive,passive=not_applicable) [uk] 研读，钻研 | to spend time studying written material about a subject
+    句型 read for an exam=为考试用功读书
+    s15.e1(presentParticiple): She is [[reading]] for her final exams. // 她正在为期末考试用功读书。
+  s16 [extended] (transitivity=transitive,passive=allowed) 把……改读为 | to substitute one word or expression for another when interpreting a text
+    句型 read something for something=把某词改读为另一词
+    s16.e1(thirdPersonSingular): The editor [[reads]] 'thirty' for 'thirteen' in the last sentence. // 编辑把最后一句中的“thirteen”改读为“thirty”。
+@l2 noun | 指阅读体验或可读的作品 plural:reads
+  s24 [core] (countability=countable,numberRestriction=usually_singular) 读物，可读的作品，阅读体验 | a book, article, or other piece of writing considered in terms of how enjoyable, interesting, or easy it is to read, or the experience of reading it
+    句型 a good read=读起来很有意思的作品 ~ a quick read=很快能读完的东西
+    s24.e1(singular): The report is long, but it is an interesting [[read]]. // 这份报告虽然很长，读起来却很有意思。
+  s25 [extended] (numberRestriction=usually_singular) [informal] 一段阅读时间 | a period of time spent reading
+    句型 have a read=读一会儿
+    s25.e1(singular): I'll have a [[read]] before I go to sleep. // 我睡前要读一会儿书。
+  s26 [extended] (countability=countable) [informal] 理解，判断 | an interpretation or assessment of a situation or person
+    句型 somebody's read of something=某人对某事的判断
+    s26.e1(singular): Her [[read]] of the market was that demand would soon rise. // 她对市场的判断是需求很快会上升。
+@x1 (l1 phrasal_verb core) read something out
+  s17 [core] (transitivity=transitive,passive=allowed) 宣读 | to read something aloud so that other people can hear it
+    句型 read something out to somebody=向某人宣读某事
+    s17.e1(thirdPersonSingular): The clerk [[reads out]] the names of the winners. // 工作人员宣读获胜者的名字。
+@x2 (l1 prepositional_verb extended) read through something
+  s18 [extended] (transitivity=transitive,passive=allowed) 通读 | to read something from beginning to end, often to check it
+    s18.e1(base): Please [[read through]] the contract before you sign it. // 签字前请通读合同。
+@x3 (l1 phrasal_verb extended) read up on something
+  s19 [extended] (transitivity=intransitive,passive=prepositional_only,preposition=on) 深入了解，查阅 | to read a lot about a subject in order to learn more about it
+    s19.e1(past): I [[read up on]] local customs last month before visiting Japan. // 上个月去日本之前，我查阅了不少当地习俗的资料。
+@x4 (l1 prepositional_verb extended) read something into something
+  s20 [extended] (transitivity=transitive,passive=allowed) 对……作过多解读 | to believe that something has more significance than it actually does
+    句型 read too much into something=对某事作过多解读
+    s20.e1(base): Don't [[read]] too much [[into]] his brief reply; he was in a hurry. // 别对他简短的回复想太多；他当时赶时间。
+@x5 (l1 idiom extended) read between the lines
+  s21 [extended] (transitivity=intransitive,passive=not_applicable) 读懂言外之意 | to understand a meaning that is suggested but not stated directly
+    s21.e1(presentParticiple): [[Reading between the lines]], I think the company is planning job cuts. // 从言外之意来看，我认为公司正计划裁员。
+@x6 (l1 idiom extended) read somebody like a book
+  s22 [extended] (transitivity=transitive,passive=allowed) 轻易看透某人 | to understand someone's thoughts or feelings very easily
+    s22.e1(base): You can't hide your excitement from Mia; she can [[read]] you [[like a book]]. // 你瞒不过米娅，她能轻易看透你的兴奋心情。
+@x7 (l1 idiom extended) read the writing on the wall
+  s23 [extended] (transitivity=intransitive,passive=not_applicable) 看清形势，接受不祥的预兆 | to recognize signs that something unpleasant is likely to happen
+    s23.e1(past): After several projects were cancelled, she [[read the writing on the wall]] and looked for another job. // 几个项目被取消后，她看清了形势，开始寻找另一份工作。
+@x8 (l1 phrasal_verb extended) read something off
+  s27 [extended] (transitivity=transitive,passive=allowed) 从清单或仪表上逐一念出，读出 | to read a list of items, numbers, or measurements aloud or from a display or scale
+    s27.e1(past): She [[read off]] the names on the list. // 她逐一念出了名单上的名字。

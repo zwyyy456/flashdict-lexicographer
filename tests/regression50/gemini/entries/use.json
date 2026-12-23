@@ -1,0 +1,827 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "juːz"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "juːz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "uses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "used",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "juːzd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "juːzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "used",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "juːzd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "juːzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "using",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "使用事物与利用资源",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "使用，运用",
+            "en": "to employ something for a particular purpose"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Use a sharp knife to cut the bread.",
+              "zh": "用锋利的刀切面包。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "text": "Use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "use something to do something",
+              "zh": "用某物做某事"
+            },
+            {
+              "pattern": "use something for something / doing something",
+              "zh": "用某物做某事"
+            },
+            {
+              "pattern": "use something as something",
+              "zh": "把某物用作某物"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "利用，运用",
+            "en": "to take advantage of an opportunity, quality or situation to achieve something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "She used her experience to help new teachers.",
+              "zh": "她利用自己的经验帮助新教师。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "used"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "use something to do something",
+              "zh": "利用某事物做某事"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "利用，利用某人谋取私利",
+            "en": "to treat somebody as a means of getting an advantage for yourself"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "He used his friends to get a job.",
+              "zh": "他利用朋友找到了工作。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "used"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "use somebody to do something",
+              "zh": "利用某人做某事"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常含贬义"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "消耗，耗费",
+            "en": "to consume a supply of something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "This shower uses less water than the old one.",
+              "zh": "这个淋浴器比旧的更省水。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "uses"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "use energy",
+              "zh": "消耗能源"
+            },
+            {
+              "en": "use water",
+              "zh": "耗水"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "服用，经常使用",
+            "en": "to take a drug or substance, especially regularly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The patient uses insulin to control her diabetes.",
+              "zh": "这位患者使用胰岛素控制糖尿病。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "uses"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "use drugs",
+              "zh": "吸毒"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "吸毒",
+            "en": "to take illegal drugs regularly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "He stopped using after entering treatment.",
+              "zh": "他接受治疗后戒了毒。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "using"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "希望得到，正需要",
+            "en": "to benefit from having something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I could use a cup of coffee after that long drive.",
+              "zh": "开了那么久的车，我真想喝杯咖啡。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "text": "use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "could use something",
+              "zh": "想要或需要某物"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "used to do 表示过去经常做某事或过去的状态，含现在已改变之意，used 通常读 /juːst/"
+        },
+        {
+          "type": "common_mistake",
+          "zh": "be used to something / doing something 表示习惯于某事或做某事，used 读 /juːst/；be used to do something 则是 use 的被动结构，used 读 /juːzd/"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "juːs"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "juːs"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "uses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈjuːsɪz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "用途使用与实用价值",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "使用，运用",
+            "en": "the act of employing something for a purpose"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The use of phones is forbidden during the exam.",
+              "zh": "考试期间禁止使用手机。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "text": "use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "the use of something",
+              "zh": "某物的使用"
+            },
+            {
+              "pattern": "in use",
+              "zh": "在使用中"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "用途，用法",
+            "en": "a purpose for which something can be employed"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "This room has several uses, including meetings and classes.",
+              "zh": "这个房间有多种用途，包括开会和上课。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 26,
+                    "text": "uses"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a use for something",
+              "zh": "某物的一种用途"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "使用权，使用机会",
+            "en": "the right or opportunity to use something"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "Guests have free use of the swimming pool.",
+              "zh": "客人可以免费使用游泳池。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "text": "use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have the use of something",
+              "zh": "有权使用某物"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "用处，效用",
+            "en": "the ability to help or achieve a useful result"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "This map will be of use when we reach the town.",
+              "zh": "我们到镇上时这张地图会有用。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "text": "use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "be of use",
+              "zh": "有用"
+            },
+            {
+              "pattern": "be no use to somebody",
+              "zh": "对某人没有用"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "使用能力",
+            "en": "the ability to move or control a part of the body"
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "After the injury, he gradually regained the use of his hand.",
+              "zh": "受伤后，他逐渐恢复了手的活动能力。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 44,
+                    "end": 47,
+                    "text": "use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "lose / regain the use of something",
+              "zh": "失去／恢复身体某部位的功能"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "名词 use 通常读 /juːs/，动词 use 通常读 /juːz/"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "use something up",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "用完，耗尽",
+            "en": "to consume all of a supply of something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "We used up all the flour baking bread.",
+              "zh": "我们烤面包把面粉全用完了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "text": "used up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "use something up",
+              "zh": "用完某物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "use your head",
+      "senses": [
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "动脑筋，认真思考",
+            "en": "to think carefully about what you are doing"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "Use your head before you sign the contract.",
+              "zh": "签合同之前先动动脑筋。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "text": "Use your head"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "make use of something",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "利用",
+            "en": "the act of taking advantage of something that is available"
+          },
+          "grammar": {
+            "countability": "uncountable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "We made use of the empty room for storage.",
+              "zh": "我们利用那间空房间存放东西。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 14,
+                    "text": "made use of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "it is no use",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "做某事没有用",
+            "en": "there is no benefit in doing something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "It is no use arguing with him when he is angry.",
+              "zh": "他生气时跟他争论没有用。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "text": "It is no use"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it is no use doing something",
+              "zh": "做某事没有用"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "what's the use of something",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "有什么用",
+            "en": "used to ask what benefit an action would have"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "What's the use of complaining if you won't try to change anything?",
+              "zh": "如果你不愿意尝试改变，抱怨又有什么用？",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "text": "What's the use of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "what's the use of doing something"
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "use",
+  "headword": "use",
+  "variants": [],
+  "schemaVersion": 3
+}

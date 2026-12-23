@@ -1,0 +1,1229 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "riːd"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "riːd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "reads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "riːdz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "riːdz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "read",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "red"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "red"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "read",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "red"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "red"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "reading",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈriːdɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈriːdɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "阅读文字并理解或显示信息",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "阅读，读懂",
+            "en": "to look at written or printed words and understand them"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "She reads a chapter of her novel every evening.",
+              "zh": "她每天晚上读一章小说。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something",
+              "zh": "读某物"
+            },
+            {
+              "pattern": "read about something",
+              "zh": "阅读有关某事的内容"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read a book",
+              "zh": "读书"
+            },
+            {
+              "en": "read a message",
+              "zh": "读消息"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "识字，有阅读能力",
+            "en": "to have the ability to understand written words"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "Their daughter could read before she started school.",
+              "zh": "他们的女儿上学前就识字了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "learn to read",
+              "zh": "学习识字"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "读出，朗读",
+            "en": "to say written words aloud"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The teacher reads the poem to the class.",
+              "zh": "老师给全班朗读这首诗。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something to somebody",
+              "zh": "给某人朗读某物"
+            },
+            {
+              "pattern": "read aloud",
+              "zh": "朗读"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "写着，内容是",
+            "en": "to contain particular words or information"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The sign reads 'Keep the gate closed'.",
+              "zh": "牌子上写着“请随手关门”。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "something reads something",
+              "zh": "某物上写着某内容"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示文字内容时通常不用被动语态"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "显示，指示",
+            "en": "to show a particular measurement or number"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The thermometer reads 38 degrees.",
+              "zh": "温度计显示三十八度。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "something reads something",
+              "zh": "仪表显示某数值"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "读取",
+            "en": "to obtain information from a device, document or other source"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The scanner reads the code on the ticket.",
+              "zh": "扫描仪读取票上的代码。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read data",
+              "zh": "读取数据"
+            },
+            {
+              "en": "read a code",
+              "zh": "读取代码"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "理解，解读",
+            "en": "to understand the meaning or significance of something in a particular way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "She read his silence as a refusal.",
+              "zh": "她把他的沉默理解为拒绝。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something as something",
+              "zh": "把某事理解为某事"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "看懂，辨认",
+            "en": "to understand information shown in signs, symbols or a visual display"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "She reads a map well enough to guide us through the mountains.",
+              "zh": "她能看懂地图，带领我们穿过群山。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read a map",
+              "zh": "看懂地图"
+            },
+            {
+              "en": "read music",
+              "zh": "识谱"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "看出，察觉",
+            "en": "to recognize someone's thoughts or feelings from their expression or behaviour"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "He could read the disappointment on her face.",
+              "zh": "他能从她脸上看出失望。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something in something",
+              "zh": "从某处看出某种情绪"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "读起来给人某种印象",
+            "en": "to produce a particular impression when read"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The report reads like an advertisement for the company.",
+              "zh": "这份报告读起来像是为那家公司做的广告。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read like something",
+              "zh": "读起来像某物"
+            },
+            {
+              "pattern": "read well",
+              "zh": "读起来流畅"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "修读，攻读",
+            "en": "to study a subject at a university"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "He read history at Oxford.",
+              "zh": "他在牛津大学攻读历史。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read history",
+              "zh": "攻读历史"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "听清，听懂",
+            "en": "to hear and understand someone speaking over a radio"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The pilot reads the controller clearly over the radio.",
+              "zh": "飞行员通过无线电清楚地听到了管制员的话。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read somebody clearly",
+              "zh": "清楚地听到某人的无线电通话"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "试读角色台词",
+            "en": "to perform lines from a play or script as an audition"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "She read for the role of the detective.",
+              "zh": "她试读了侦探这个角色的台词。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read for a role",
+              "zh": "试读某个角色的台词"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "占卜，推算",
+            "en": "to claim to discover information about someone's life or future by interpreting signs"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "A fortune teller read his palm at the fair yesterday.",
+              "zh": "昨天，一位算命先生在集市上给他看了手相。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "read somebody's palm",
+              "zh": "给某人看手相"
+            },
+            {
+              "en": "read tarot cards",
+              "zh": "用塔罗牌占卜"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "研读，钻研",
+            "en": "to spend time studying written material about a subject"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "She is reading for her final exams.",
+              "zh": "她正在为期末考试用功读书。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "text": "reading"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read for an exam",
+              "zh": "为考试用功读书"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "把……改读为",
+            "en": "to substitute one word or expression for another when interpreting a text"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The editor reads 'thirty' for 'thirteen' in the last sentence.",
+              "zh": "编辑把最后一句中的“thirteen”改读为“thirty”。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "reads"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something for something",
+              "zh": "把某词改读为另一词"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "riːd"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "riːd"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "reads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "riːdz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "riːdz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "指阅读体验或可读的作品",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "core",
+          "definition": {
+            "zh": "读物，可读的作品，阅读体验",
+            "en": "a book, article, or other piece of writing considered in terms of how enjoyable, interesting, or easy it is to read, or the experience of reading it"
+          },
+          "grammar": {
+            "countability": "countable",
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "The report is long, but it is an interesting read.",
+              "zh": "这份报告虽然很长，读起来却很有意思。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 45,
+                    "end": 49,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a good read",
+              "zh": "读起来很有意思的作品"
+            },
+            {
+              "pattern": "a quick read",
+              "zh": "很快能读完的东西"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "一段阅读时间",
+            "en": "a period of time spent reading"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "I'll have a read before I go to sleep.",
+              "zh": "我睡前要读一会儿书。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have a read",
+              "zh": "读一会儿"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "理解，判断",
+            "en": "an interpretation or assessment of a situation or person"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "Her read of the market was that demand would soon rise.",
+              "zh": "她对市场的判断是需求很快会上升。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "text": "read"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "somebody's read of something",
+              "zh": "某人对某事的判断"
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "read something out",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "core",
+          "definition": {
+            "zh": "宣读",
+            "en": "to read something aloud so that other people can hear it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "The clerk reads out the names of the winners.",
+              "zh": "工作人员宣读获胜者的名字。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 19,
+                    "text": "reads out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read something out to somebody",
+              "zh": "向某人宣读某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "read through something",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "通读",
+            "en": "to read something from beginning to end, often to check it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "Please read through the contract before you sign it.",
+              "zh": "签字前请通读合同。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 19,
+                    "text": "read through"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "read up on something",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "深入了解，查阅",
+            "en": "to read a lot about a subject in order to learn more about it"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "on",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "I read up on local customs last month before visiting Japan.",
+              "zh": "上个月去日本之前，我查阅了不少当地习俗的资料。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 12,
+                    "text": "read up on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "read something into something",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "对……作过多解读",
+            "en": "to believe that something has more significance than it actually does"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "Don't read too much into his brief reply; he was in a hurry.",
+              "zh": "别对他简短的回复想太多；他当时赶时间。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "text": "read"
+                  },
+                  {
+                    "start": 20,
+                    "end": 24,
+                    "text": "into"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "read too much into something",
+              "zh": "对某事作过多解读"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "read between the lines",
+      "senses": [
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "读懂言外之意",
+            "en": "to understand a meaning that is suggested but not stated directly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "Reading between the lines, I think the company is planning job cuts.",
+              "zh": "从言外之意来看，我认为公司正计划裁员。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 25,
+                    "text": "Reading between the lines"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "read somebody like a book",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "轻易看透某人",
+            "en": "to understand someone's thoughts or feelings very easily"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "You can't hide your excitement from Mia; she can read you like a book.",
+              "zh": "你瞒不过米娅，她能轻易看透你的兴奋心情。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 49,
+                    "end": 53,
+                    "text": "read"
+                  },
+                  {
+                    "start": 58,
+                    "end": 69,
+                    "text": "like a book"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "read the writing on the wall",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "看清形势，接受不祥的预兆",
+            "en": "to recognize signs that something unpleasant is likely to happen"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "After several projects were cancelled, she read the writing on the wall and looked for another job.",
+              "zh": "几个项目被取消后，她看清了形势，开始寻找另一份工作。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 43,
+                    "end": 71,
+                    "text": "read the writing on the wall"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "text": "read something off",
+      "type": "phrasal_verb",
+      "baseLexeme": "l1",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "从清单或仪表上逐一念出，读出",
+            "en": "to read a list of items, numbers, or measurements aloud or from a display or scale"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "She read off the names on the list.",
+              "zh": "她逐一念出了名单上的名字。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "read off"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "read",
+  "headword": "read",
+  "variants": [],
+  "schemaVersion": 3
+}

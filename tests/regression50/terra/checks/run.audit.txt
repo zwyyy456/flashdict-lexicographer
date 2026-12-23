@@ -1,0 +1,204 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 run
+@l1 verb | 跑动运转及延伸用法 thirdPersonSingular:runs past:ran pastParticiple:run presentParticiple:running
+  词元提示[common_mistake]: 过去式为 ran，过去分词为 run
+  s1 [core] (transitivity=intransitive,passive=not_applicable) 跑，奔跑 | to move quickly on foot
+    句型 run across something=跑过某处 ~ run to somewhere=跑向某处
+    搭配 run fast=跑得快
+    s1.e1(past): The children [[ran]] across the field. // 孩子们跑过田野。
+  s2 [core] (transitivity=transitive,passive=allowed) 跑完，跑过 | to cover a distance or take part in a race by running
+    搭配 run a marathon=跑马拉松 ~ run a mile=跑一英里
+    s2.e1(past): She [[ran]] her first marathon last year. // 她去年跑了人生中的第一场马拉松。
+  s3 [core] (transitivity=intransitive,passive=not_applicable) 参加赛跑 | to compete in a race on foot
+    句型 run in a race=参加赛跑
+    s3.e1(presentParticiple): He is [[running]] in the school race tomorrow. // 他明天要参加学校的赛跑。
+  s4 [core] (transitivity=intransitive,passive=not_applicable) 逃跑，逃离 | to leave quickly to escape danger or an unpleasant situation
+    句型 run from something=逃离某事物 ~ run for the door=朝门口逃去
+    s4.e1(past): When the fire started, everyone [[ran]] for the door. // 火灾发生时，大家都朝门口跑去。
+  s5 [core] (transitivity=intransitive,passive=not_applicable) 运转，运行 | to operate or function
+    搭配 run smoothly=运转平稳 ~ keep running=继续运转
+    s5.e1(presentParticiple): The engine is [[running]] smoothly now. // 发动机现在运转平稳。
+  s6 [core] (transitivity=transitive,passive=allowed) 使运转，运行 | to make a machine, system or program operate
+    搭配 run a machine=操作机器 ~ run a program=运行程序
+    s6.e1(base): This battery can [[run]] the lamp for ten hours. // 这块电池能让灯运行十小时。
+  s7 [core] (transitivity=transitive,passive=allowed) 管理，经营 | to be in charge of an organization, business or activity
+    搭配 run a business=经营企业 ~ run a school=管理学校
+    s7.e1(thirdPersonSingular): Her brother [[runs]] a small hotel by the sea. // 她哥哥在海边经营一家小旅馆。
+  s8 [core] (transitivity=transitive,passive=allowed) 组织，开展 | to organize and conduct an activity or service
+    搭配 run a course=开设课程 ~ run a campaign=开展活动
+    s8.e1(thirdPersonSingular): The library [[runs]] free classes for adults. // 图书馆为成年人开办免费课程。
+  s9 [core] (transitivity=transitive,passive=allowed) 进行，实施 | to carry out a test, check or process
+    搭配 run a test=进行测试 ~ run a check=进行检查
+    s9.e1(past): The doctor [[ran]] some tests to find the cause of her fever. // 医生做了一些检查，寻找她发烧的原因。
+  s10 [core] (transitivity=intransitive,passive=not_applicable) 流动，流淌 | to flow in a particular direction
+    句型 run down something=沿某物向下流 ~ run into something=流入某处
+    s10.e1(past): Rainwater [[ran]] down the kitchen window. // 雨水沿着厨房窗户流下来。
+  s11 [core] (transitivity=intransitive,passive=not_applicable) 流出液体，淌水 | to produce or discharge a liquid
+    搭配 a running nose=流鼻涕的鼻子 ~ the tap is running=水龙头在流水
+    s11.e1(presentParticiple): His nose started [[running]] in the cold air. // 在冷空气中，他的鼻子开始流鼻涕。
+  s12 [core] (transitivity=transitive,passive=allowed) 使流出，放出 | to cause liquid to flow
+    句型 run water over something=用水冲洗某物 ~ run a bath=放洗澡水
+    s12.e1(past): She [[ran]] cold water over the burn. // 她用冷水冲洗烫伤处。
+  s13 [core] (transitivity=intransitive,passive=not_applicable) 延伸，通往 | to extend in a particular direction or between particular places
+    句型 run along something=沿某处延伸 ~ run from somewhere to somewhere=从一处延伸到另一处
+    s13.e1(thirdPersonSingular): A narrow path [[runs]] along the river. // 一条窄路沿河延伸。
+  s14 [core] (transitivity=transitive,passive=allowed) 铺设，拉设 | to put a wire, pipe or other long object along a route
+    句型 run something from somewhere to somewhere=把某物从一处铺设到另一处
+    s14.e1(past): They [[ran]] a cable from the house to the shed. // 他们从房子拉了一根电缆到棚屋。
+  s15 [core] (transitivity=intransitive,passive=not_applicable) 持续，延续 | to continue for a period of time
+    句型 run until a time=持续到某个时间 ~ run for a period=持续一段时间
+    s15.e1(thirdPersonSingular): The exhibition [[runs]] until the end of June. // 展览将持续到六月底。
+  s16 [core] (transitivity=intransitive,passive=not_applicable) 行驶，定期往返 | to travel regularly on a particular route
+    句型 run between places=在多地之间定期行驶 ~ run every hour=每小时运行一次
+    s16.e1(base): Buses [[run]] every twenty minutes from the station. // 公共汽车每二十分钟从车站发一班。
+  s18 [core] (transitivity=intransitive,passive=not_applicable) 竞选 | to compete for an elected position
+    句型 run for office=竞选公职 ~ run for mayor=竞选市长
+    s18.e1(base): She plans to [[run]] for mayor next year. // 她计划明年竞选市长。
+  s20 [core] (transitivity=both) 刊登，播出 | to publish or broadcast something or to be published or broadcast
+    搭配 run a story=刊登报道 ~ run an advertisement=刊登广告
+    s20.e1(past): The newspaper [[ran]] a story about the rescue. // 这家报纸刊登了一篇关于救援的报道。
+  s22 [core] (transitivity=intransitive,passive=not_applicable) 变化，处于某范围内 | to vary or be at a particular level
+    句型 run from something to something=在某范围内变化 ~ run high=处于高水平
+    s22.e1(base): Prices [[run]] from ten to fifty dollars. // 价格从十美元到五十美元不等。
+  s17 [extended] (transitivity=transitive,passive=allowed) 提供，开行 | to provide a regular transport service
+    搭配 run a bus service=运营公共汽车服务
+    s17.e1(thirdPersonSingular): The company [[runs]] a ferry between the islands. // 这家公司经营往返岛屿之间的渡轮。
+  s19 [extended] (transitivity=transitive,passive=allowed) [domain:politics] 推举参选 | to put forward a candidate in an election
+    搭配 run a candidate=推举候选人
+    s19.e1(past): The party [[ran]] a local teacher as its candidate. // 该党推举了一位当地教师参选。
+  s21 [extended] (transitivity=transitive,passive=allowed) 播放 | to play a recording or film
+    搭配 run a video=播放视频
+    s21.e1(past): The teacher [[ran]] the video again for the class. // 老师给全班又播放了一遍视频。
+  s23 [extended] (transitivity=intransitive,passive=not_applicable) [written] 写着，内容是 | to have particular words or content
+    s23.e1(past): The message [[ran]], 'Please call me when you arrive.' // 留言写道：“到了请给我打电话。”
+  s24 [extended] (transitivity=intransitive,passive=not_applicable) 变成，达到某种状态 | to become or reach a particular state
+    句型 run dry=干涸 ~ run wild=失控
+    s24.e1(past): The well [[ran]] dry after months without rain. // 数月无雨后，井干涸了。
+  s25 [extended] (transitivity=transitive,passive=allowed) 冒遭受……的风险 | to be exposed to the possibility of something unpleasant
+    句型 run the risk of doing something=冒做某事的风险
+    搭配 run a risk=冒险
+    s25.e1(base): Without a coat, you [[run]] the risk of getting cold. // 不穿外套，你有可能会着凉。
+  s26 [extended] (transitivity=intransitive,passive=not_applicable) 有蔓延的趋势，盛行 | to occur or spread among a group
+    句型 run in the family=在家族中遗传
+    s26.e1(thirdPersonSingular): Musical talent [[runs]] in her family. // 她家族里有音乐天赋的人不少。
+  s27 [extended] (transitivity=transitive,passive=allowed) 参加，使参加比赛 | to enter an animal or vehicle in a race
+    s27.e1(base): The owner plans to [[run]] the horse on Saturday. // 马主计划让这匹马在周六参赛。
+  s28 [extended] (transitivity=intransitive,passive=not_applicable) [domain:sports] 带球跑动 | to carry the ball while running in a sport
+    s28.e1(past): The quarterback [[ran]] with the ball toward the goal line. // 四分卫带球朝球门线跑去。
+  s29 [extended] (transitivity=intransitive,passive=not_applicable) [us] 脱线，抽丝 | to develop a line of broken stitches
+    s29.e1(past): Her tights [[ran]] when they caught on the chair. // 她的连裤袜被椅子钩住，抽了丝。
+  s30 [extended] (transitivity=intransitive,passive=not_applicable) 晕开，褪色 | to spread because of moisture or washing
+    s30.e1(past): The ink [[ran]] when a drop of water fell on the letter. // 一滴水落在信上，墨迹就晕开了。
+  s31 [extended] (transitivity=transitive,passive=allowed) 走私，非法贩运 | to transport or sell goods illegally
+    搭配 run guns=走私枪支
+    s31.e1(presentParticiple): The gang was accused of [[running]] guns across the border. // 这个团伙被控跨境走私枪支。
+  s32 [extended] (transitivity=transitive,passive=not_applicable) 闯过，违反 | to drive past a signal or barrier without stopping
+    搭配 run a red light=闯红灯
+    s32.e1(past): The driver [[ran]] a red light at the junction. // 司机在路口闯了红灯。
+  s33 [extended] (transitivity=transitive,passive=not_applicable) 达到，有 | to have a temperature or other measured level
+    搭配 run a fever=发烧
+    s33.e1(presentParticiple): The child is [[running]] a fever and needs to rest. // 孩子正在发烧，需要休息。
+@l2 noun | 跑步行程与连续时期 plural:runs
+  s47 [core] (countability=countable) 跑步，跑步活动 | an act or period of running
+    搭配 go for a run=去跑步 ~ a morning run=晨跑
+    s47.e1(singular): I go for a [[run]] before breakfast. // 我早饭前会去跑步。
+  s48 [core] (countability=countable) 赛跑，跑步比赛 | a race in which people run
+    搭配 a five-kilometre run=五公里赛跑
+    s48.e1(singular): She won the five-kilometre [[run]] at the school sports day. // 她赢得了学校运动会的五公里赛跑。
+  s49 [core] (countability=countable) 连续的一段时间，一连串 | a continuous period or series of similar events
+    句型 a run of something=一连串某事
+    搭配 a run of bad luck=一连串的坏运气
+    s49.e1(singular): The team ended a [[run]] of five defeats with a win. // 球队以一场胜利结束了五连败。
+  s50 [core] (countability=countable) 短途行程，定期行程 | a short or regularly repeated journey
+    搭配 the school run=接送孩子上下学的行程 ~ a delivery run=送货行程
+    s50.e1(singular): The morning school [[run]] takes him half an hour. // 他早上开车送孩子上学要花半小时。
+  s51 [extended] (countability=countable) 运转时间，运行期 | a period during which a machine or process operates
+    搭配 a production run=一轮生产
+    s51.e1(singular): The machine uses less fuel during a long [[run]]. // 这台机器长时间运转时耗油较少。
+  s52 [extended] (countability=countable) [domain:publishing] 一次生产量，一次印数 | the quantity of goods produced or copies printed at one time
+    搭配 a print run=一次印数
+    s52.e1(singular): The first print [[run]] was limited to a thousand copies. // 首印数量限为一千册。
+  s53 [extended] (countability=countable) 演出期，放映期 | a period during which a play or film is presented
+    搭配 a six-week run=六周的演出期
+    s53.e1(singular): The play begins a six-week [[run]] in London tonight. // 这部戏今晚开始在伦敦上演，为期六周。
+  s54 [extended] (countability=countable) 试验，试运行 | an occasion when a process, machine or performance is tested
+    搭配 a test run=试运行 ~ a trial run=试验
+    s54.e1(singular): We did a test [[run]] of the new system before opening. // 开放之前，我们对新系统进行了一次试运行。
+  s55 [extended] (countability=countable) [domain:sports] 得分 | a point scored by a player in baseball or cricket
+    搭配 score a run=得一分
+    s55.e1(plural): She hit the ball far enough for two [[runs]] to score. // 她把球击得很远，使球队得了两分。
+  s56 [extended] (countability=countable) [domain:politics,us] 竞选 | an attempt to win an elected position
+    句型 a run for office=竞选公职
+    s56.e1(singular): Her [[run]] for mayor attracted many young volunteers. // 她竞选市长吸引了许多年轻志愿者。
+  s57 [extended] (countability=countable) 挤兑，争购 | a sudden demand for money or goods by many people
+    句型 a run on something=对某物的挤兑或争购
+    s57.e1(singular): The news caused a [[run]] on the bank. // 这则消息引发了银行挤兑。
+  s58 [extended] (countability=countable) [us] 抽丝，脱线 | a line of broken stitches in a stocking or tights
+    s58.e1(singular): She noticed a [[run]] in her tights before the interview. // 面试前，她发现自己的连裤袜抽丝了。
+  s59 [extended] (countability=countable) 围栏，活动场 | an enclosed area where animals can move around
+    搭配 a chicken run=养鸡围栏
+    s59.e1(singular): The chickens spend the day in an outdoor [[run]]. // 鸡群白天待在户外围栏里。
+  s60 [extended] (countability=countable) 滑道，滑雪道 | a track or slope used for a particular sport
+    搭配 a ski run=滑雪道
+    s60.e1(singular): The beginners practised on an easy ski [[run]]. // 初学者在一条简单的滑雪道上练习。
+  s61 [rare] (countability=countable) [us] 小溪 | a small stream
+    s61.e1(singular): A narrow [[run]] flows behind the farmhouse. // 农舍后面流着一条小溪。
+@x1 (l1 phrasal_verb core) run out of something
+  s34 [core] (transitivity=intransitive,passive=not_applicable) 用完，耗尽 | to have no more of a supply
+    句型 run out of time=时间用完 ~ run out of money=钱花光
+    s34.e1(past): We [[ran out of]] milk this morning. // 今天早上我们的牛奶用完了。
+@x2 (l1 phrasal_verb core) run out
+  s35 [core] (transitivity=intransitive,passive=not_applicable) 用完，耗尽 | to be used up
+    搭配 time runs out=时间耗尽
+    s35.e1(pastParticiple): The printer stopped because the paper had [[run out]]. // 打印机停了，因为纸用完了。
+@x3 (l1 prepositional_verb core) run into somebody
+  s36 [core] (transitivity=transitive,passive=not_applicable) 偶然遇见 | to meet somebody unexpectedly
+    句型 run into somebody=偶然遇见某人
+    s36.e1(past): I [[ran into]] an old friend at the station. // 我在车站偶然遇到了一位老朋友。
+@x4 (l1 prepositional_verb core) run into something
+  s37 [core] (transitivity=transitive,passive=not_applicable) 遇到，遭遇 | to experience a difficulty or problem
+    搭配 run into trouble=遇到麻烦
+    s37.e1(past): The builders [[ran into]] unexpected delays. // 施工人员遇到了意想不到的延误。
+  s38 [extended] (transitivity=transitive,passive=not_applicable) 撞上 | to hit something while moving
+    s38.e1(past): The cyclist [[ran into]] a parked car. // 骑车人撞上了一辆停着的汽车。
+@x5 (l1 phrasal_verb extended) run somebody over / v:run something over
+  s39 [extended] (transitivity=transitive,passive=allowed) 撞倒，碾过 | to hit somebody or something with a vehicle and pass over them
+    s39.e1(past): A car [[ran over]] the cyclist's bag. // 一辆汽车碾过了骑车人的包。
+@x6 (l1 prepositional_verb extended) run through something
+  s40 [extended] (transitivity=transitive,passive=allowed) 快速复习，简要讨论 | to review or discuss something quickly
+    s40.e1(pastParticiple): Let's [[run through]] the plan before the meeting. // 开会前我们快速过一遍计划吧。
+@x7 (l1 phrasal_verb extended) run away
+  s41 [extended] (transitivity=intransitive,passive=not_applicable) 逃走，离家出走 | to leave a place or person secretly or suddenly
+    s41.e1(past): The frightened dog [[ran away]] during the storm. // 那只受惊的狗在暴风雨中跑走了。
+@x8 (l1 phrasal_verb extended) run something up
+  s42 [extended] (transitivity=transitive,passive=allowed) 积欠，累积 | to allow a bill, debt or cost to increase
+    s42.e1(past): He [[ran up]] a large phone bill while travelling. // 他旅行时积下了一大笔电话费。
+@x9 (l1 phrasal_verb extended) run somebody down / v:run something down
+  s43 [extended] (transitivity=transitive,passive=allowed) [informal] 贬低，批评 | to criticize somebody or something unfairly
+    s43.e1(presentParticiple): She keeps [[running down]] her colleagues in meetings. // 她在会上不断贬低同事。
+@x10 (l1 phrasal_verb extended) run down
+  s44 [extended] (transitivity=intransitive,passive=not_applicable) 逐渐停止运转，逐渐减少 | to lose power or gradually become smaller
+    s44.e1(past): The clock [[ran down]] because nobody wound it. // 没人给钟上发条，所以它慢慢停了。
+@x11 (l1 phrasal_verb extended) run something by somebody / v:run something past somebody
+  s45 [extended] (transitivity=transitive,passive=allowed) [informal] 向某人征求对某事的意见 | to tell somebody an idea in order to get their opinion
+    s45.e1(base): I'll [[run]] the proposal [[by]] my manager before we decide. // 决定之前，我会先让经理看看这项提议。
+@x12 (l1 prepositional_verb extended) run across something
+  s46 [extended] (transitivity=intransitive,passive=not_applicable) 偶然发现 | to find something unexpectedly
+    s46.e1(past): I [[ran across]] this photograph while clearing the attic. // 我清理阁楼时偶然发现了这张照片。
+@x13 (l2 idiom extended) have the run of something
+  s62 [extended] (numberRestriction=usually_singular) 自由使用权 | freedom to use or move around a place
+    s62.e1(singular): Guests [[have the run of]] the garden during their stay. // 客人入住期间可以自由使用花园。
+@x14 (l2 idiom core) in the long run
+  s63 [core] (-) 从长远来看 | over a long period of time in the future
+    搭配 pay off in the long run=从长远看会有回报
+    s63.e1(singular): The repairs will save money [[in the long run]]. // 从长远来看，这些维修会省钱。
+@x15 (l2 idiom extended) on the run
+  s64 [extended] (-) 在逃，逃亡中 | trying to escape from somebody
+    s64.e1(singular): The suspect has been [[on the run]] for three days. // 嫌疑人已经在逃三天了。
+  s65 [extended] (-) 忙个不停，奔波着 | very busy and moving from one activity to another
+    s65.e1(singular): I've been [[on the run]] all day and haven't eaten lunch. // 我一整天都在忙，连午饭都没吃。

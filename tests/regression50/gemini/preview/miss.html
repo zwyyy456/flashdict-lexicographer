@@ -1,0 +1,400 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>miss · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/miss.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>动词 01</span>错过、未击中与思念<small>13</small></a><a href="#l2"><span>名词 02</span>未击中、失误与年轻女子<small>3</small></a>
+<p class="dim">24 个用法 · 26 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="miss">
+<header class="entry-header"><h1 class="headword" lang="en">miss</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>错过、未击中与思念</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/mɪs/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/mɪs/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">misses</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈmɪsɪz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈmɪsəz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈmɪsɪz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">missed</b><small class="form-ipa" data-accent="uk-us" data-form="default">/mɪst/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">missed</b><small class="form-ipa" data-accent="uk-us" data-form="default">/mɪst/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">missing</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈmɪsɪŋ/</small></span></div><div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>接动词时通常用动名词，如 miss seeing somebody</p><p class="usage-note" data-type="usage"><b>用法</b>大写称谓 Miss 另见</p></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">错过，未赶上</span></h4>
+<p class="def-en" lang="en">to be too late to catch or attend something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">miss a bus / train / flight</span><span class="pat-zh">错过公交车／火车／航班</span></div><div class="pattern"><span class="pat-en" lang="en">miss an appointment / meeting</span><span class="pat-zh">错过约会／会议</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">missed</mark> the last bus and had to walk home.</p><p class="ex-zh">我错过了末班公交车，只好走回家。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">未出席，未参加</span></h4>
+<p class="def-en" lang="en">to not attend an event or activity</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">missed</mark> school for a week because she was ill.</p><p class="ex-zh">她因病一周没去上学。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">miss school / work</span><span class="col-zh">缺课／缺勤</span></div><div class="collocation"><span class="col-en" lang="en">miss a class</span><span class="col-zh">缺一节课</span></div></div>
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">错过，未体验到</span></h4>
+<p class="def-en" lang="en">to fail to experience or take advantage of something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">You&#x27;ll <mark class="target" data-form="base">miss</mark> the best part of the film if you leave now.</p><p class="ex-zh">你现在离开就会错过这部电影最精彩的部分。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">miss an opportunity / chance</span><span class="col-zh">错过机会</span></div></div>
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">未击中，未投中</span></h4>
+<p class="def-en" lang="en">to fail to hit a target</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">miss something by something</span><span class="pat-zh">以某个差距未击中某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">The archer&#x27;s arrow <mark class="target" data-form="past">missed</mark> the bullseye by a few centimetres.</p><p class="ex-zh">弓箭手射出的箭差了几厘米没射中靶心。</p></div><div class="example" data-example-id="s4.e2" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">missed</mark> the shot from close range.</p><p class="ex-zh">她近距离射门未中。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">未达到，未赶上</span></h4>
+<p class="def-en" lang="en">to fail to reach a required level or meet a deadline</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">The company <mark class="target" data-form="past">missed</mark> its sales target last year.</p><p class="ex-zh">这家公司去年没有达到销售目标。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">miss a target</span><span class="col-zh">未达到目标</span></div><div class="collocation"><span class="col-en" lang="en">miss a deadline</span><span class="col-zh">未赶上截止期限</span></div></div>
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">未看到，未听到，未注意到</span></h4>
+<p class="def-en" lang="en">to fail to see, hear or notice something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">miss something</span><span class="pat-zh">没有注意到某事物</span></div><div class="pattern"><span class="pat-en" lang="en">miss what somebody says</span><span class="pat-zh">没听清某人说的话</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">missed</mark> the announcement because I was on the phone.</p><p class="ex-zh">我当时正在打电话，所以没听到通知。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">未理解，未领会</span></h4>
+<p class="def-en" lang="en">to fail to understand something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">missed</mark> the joke until someone explained it to me.</p><p class="ex-zh">直到有人给我解释，我才听懂那个笑话。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">miss the point</span><span class="col-zh">没有领会要点</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">想念，思念</span></h4>
+<p class="def-en" lang="en">to feel sad because someone or something is absent</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">miss somebody / something</span><span class="pat-zh">想念某人／某物</span></div><div class="pattern"><span class="pat-en" lang="en">miss doing something</span><span class="pat-zh">怀念做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="base">miss</mark> my family when I&#x27;m away from home.</p><p class="ex-zh">我离家在外时会想念家人。</p></div><div class="example" data-example-id="s8.e2" data-origin="generated">
+<p class="ex-en" lang="en">After moving inland, she <mark class="target" data-form="past">missed</mark> walking by the sea.</p><p class="ex-zh">搬到内陆后，她很怀念在海边散步。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 5　因缺少而感到不便 · 发现……不见了，察觉……不在了 …</summary>
+<section class="sense" data-sense-id="s9" data-tier="extended" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">因缺少而感到不便</span></h4>
+<p class="def-en" lang="en">to notice the absence of something that is useful or familiar</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">I didn&#x27;t think I&#x27;d <mark class="target" data-form="base">miss</mark> my car, but the shops are a long walk away.</p><p class="ex-zh">我没想到没有车会觉得不方便，可商店走过去很远。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">发现……不见了，察觉……不在了</span></h4>
+<p class="def-en" lang="en">to notice that someone or something is no longer present</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">Nobody <mark class="target" data-form="past">missed</mark> the key until they tried to lock the door.</p><p class="ex-zh">直到大家要锁门时，才发现钥匙不见了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">漏掉，遗漏</span></h4>
+<p class="def-en" lang="en">to fail to include or deal with something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">You <mark class="target" data-form="past">missed</mark> a question on the form.</p><p class="ex-zh">你漏填了表格上的一个问题。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s12" data-tier="extended" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">避开，未碰到</span></h4>
+<p class="def-en" lang="en">to avoid hitting or touching someone or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">The cyclist swerved and just <mark class="target" data-form="past">missed</mark> the dog.</p><p class="ex-zh">骑车人猛地转向，险些撞到那只狗。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">未命中</span></h4>
+<p class="def-en" lang="en">to fail to hit a target</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">He fired at the target but <mark class="target" data-form="past">missed</mark>.</p><p class="ex-zh">他朝靶子开枪，但没有打中。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">miss out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s14" data-tier="core" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">错失机会，未能受益</span></h4>
+<p class="def-en" lang="en">to fail to get an opportunity or benefit</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">miss out on something</span><span class="pat-zh">错过某事物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">Book early so you don&#x27;t <mark class="target" data-form="base">miss out</mark>.</p><p class="ex-zh">早点预订，以免错失机会。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 5　miss somebody/something out · miss somebody/something off …</summary>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="extended" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">miss somebody/something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">漏掉，省略</span></h4>
+<p class="def-en" lang="en">to omit someone or something from a list or other group</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">You&#x27;ve <mark class="target" data-form="pastParticiple">missed out</mark> my name from the list.</p><p class="ex-zh">你把我的名字从名单上漏掉了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">miss somebody/something off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">从……中漏掉</span></h4>
+<p class="def-en" lang="en">to fail to include someone or something in a list or other written record</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="past">missed</mark> her name <mark class="target" data-form="past">off</mark> the guest list.</p><p class="ex-zh">他们把她的名字从宾客名单上漏掉了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="extended" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">miss the boat</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">错失良机</span></h4>
+<p class="def-en" lang="en">to lose an opportunity by being too slow to act</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">Tickets sold out yesterday, so we&#x27;ve <mark class="target" data-form="pastParticiple">missed the boat</mark>.</p><p class="ex-zh">票昨天就卖光了，所以我们错过了机会。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="extended" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">give something a miss</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">放过，避开</span></h4>
+<p class="def-en" lang="en">to decide not to do or have something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;m tired, so I&#x27;ll <mark class="target" data-form="base">give</mark> the party <mark class="target" data-form="base">a miss</mark> tonight.</p><p class="ex-zh">我累了，所以今晚就不去参加聚会了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">not miss a beat</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">照常自如地做事</span></h4>
+<p class="def-en" lang="en">to continue doing something without pausing or showing surprise</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">When the lights go out, the pianist does <mark class="target" data-form="base">not miss a beat</mark>.</p><p class="ex-zh">灯熄灭时，钢琴家依然自如地演奏。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>未击中、失误与年轻女子</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/mɪs/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/mɪs/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">misses</b><small class="form-ipa" data-accent="uk" data-form="default">英/ˈmɪsɪz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈmɪsəz/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈmɪsɪz/</small></span></div><div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>大写称谓 Miss 另见</p></div></header>
+<section class="sense" data-sense-id="s20" data-tier="core" id="s20">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">未击中，未命中</span></h4>
+<p class="def-en" lang="en">an occasion when someone or something fails to hit a target</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">The first shot was a <mark class="target" data-form="singular">miss</mark>, but the second hit the target.</p><p class="ex-zh">第一枪没打中，但第二枪击中了目标。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a hit or a miss</span><span class="col-zh">命中或脱靶</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　失败，未达到预期</summary>
+<section class="sense" data-sense-id="s21" data-tier="extended" id="s21">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">失败，未达到预期</span></h4>
+<p class="def-en" lang="en">an attempt or result that fails to achieve what was intended</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">The band&#x27;s new album is a <mark class="target" data-form="singular">miss</mark> with critics.</p><p class="ex-zh">这支乐队的新专辑没有获得评论界的认可。</p></div></div>
+
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　年轻女子，姑娘</summary>
+<section class="sense" data-sense-id="s22" data-tier="rare" id="s22">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">年轻女子，姑娘</span></h4>
+<p class="def-en" lang="en">a young woman or girl</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="dated">旧式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">The young <mark class="target" data-form="singular">miss</mark> thanked her host for the dance.</p><p class="ex-zh">那位年轻姑娘感谢主人邀她跳舞。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　a near miss · hit and miss</summary>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l2" data-tier="extended" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">a near miss</span><span class="expression-type">固定搭配</span></h3></header>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">险些发生的事故，侥幸避开的碰撞</span></h4>
+<p class="def-en" lang="en">an occasion when an accident or collision almost happens</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">The pilot reported <mark class="target" data-form="singular">a near miss</mark> with another aircraft.</p><p class="ex-zh">飞行员报告说险些与另一架飞机相撞。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l2" data-tier="extended" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">hit and miss</span><span class="expression-type">习语</span></h3><span class="expression-variant">hit or miss</span></header>
+<section class="sense" data-sense-id="s24" data-tier="extended" id="s24">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">时好时坏的，效果不稳定的</span></h4>
+<p class="def-en" lang="en">sometimes good and sometimes bad; not consistently successful</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">The service at that restaurant is a bit <mark class="target" data-form="singular">hit and miss</mark>.</p><p class="ex-zh">那家餐厅的服务时好时坏。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

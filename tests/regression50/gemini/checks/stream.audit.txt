@@ -1,0 +1,53 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 stream
+@l1 verb | 流动涌出与实时播放 thirdPersonSingular:streams past:streamed pastParticiple:streamed presentParticiple:streaming
+  s1 [core] (transitivity=intransitive,passive=not_applicable) 流，流淌 | to flow continuously in a particular direction
+    句型 stream down something=顺着某物流下 ~ stream from something=从某处流出
+    s1.e1(past): Tears [[streamed]] down her face as she spoke. // 她说话时泪水顺着脸颊流下来。
+  s2 [core] (transitivity=intransitive,passive=not_applicable) 大量涌出，涌动 | to move somewhere continuously in large numbers
+    句型 stream into something=涌入某处 ~ stream out of something=从某处涌出
+    s2.e1(past): People [[streamed]] out of the stadium after the match. // 比赛结束后，人们不断涌出体育场。
+  s3 [core] (transitivity=both) [domain:computing] 在线播放，流式传输 | to send or receive video or audio over the internet so that it can be played while it is arriving
+    搭配 stream a video=在线播放视频 ~ stream live=进行实时流媒体播放
+    s3.e1(past): We [[streamed]] the concert on our television. // 我们在电视上在线观看了这场音乐会。
+  s4 [extended] (transitivity=intransitive,passive=not_applicable) 飘扬，飘动 | to extend and move freely in the wind
+    s4.e1(past): Her scarf [[streamed]] behind her as she rode. // 她骑行时，围巾在身后飘扬。
+  s5 [extended] (transitivity=intransitive,passive=not_applicable) 流出大量液体 | to have liquid flowing from a part of your body
+    句型 somebody's eyes are streaming=某人的眼睛直流泪 ~ somebody's nose is streaming=某人的鼻涕直流
+    s5.e1(presentParticiple): His eyes were [[streaming]] because of the smoke. // 他的眼睛被烟熏得直流泪。
+  s6 [extended] (transitivity=transitive,passive=allowed) [uk] 按能力分班 | to put students into groups according to their academic ability
+    句型 stream somebody by ability=按能力给某人分班
+    s6.e1(thirdPersonSingular): The school [[streams]] pupils by ability in mathematics. // 这所学校按数学能力给学生分班。
+  s7 [extended] (transitivity=intransitive,passive=not_applicable) [uk,informal] 下大雨 | to rain heavily
+    句型 it is streaming with rain=正下着倾盆大雨
+    s7.e1(presentParticiple): It was [[streaming]] with rain when we left the station. // 我们离开车站时正下着倾盆大雨。
+@l2 noun | 溪流及连续涌现的人事物 plural:streams
+  s8 [core] (countability=countable) 小河，溪流 | a small narrow river
+    搭配 cross a stream=穿过小溪 ~ a mountain stream=山涧
+    s8.e1(singular): A clear [[stream]] runs through the village. // 一条清澈的小溪流经村庄。
+  s9 [core] (countability=countable) 连续流动的一股液体或气体 | a continuous flow of liquid or gas moving in one direction
+    句型 a stream of water=一股水流 ~ a stream of air=一股气流
+    s9.e1(singular): A [[stream]] of water poured from the broken pipe. // 一股水从破裂的管道里涌出。
+  s10 [core] (countability=countable) 接连不断的人或事物 | a continuous succession of people, things, or events
+    句型 a stream of somebody/something=接连不断的某人或某事物
+    搭配 a steady stream of visitors=络绎不绝的访客
+    s10.e1(singular): The hotel receives a steady [[stream]] of complaints about noise. // 这家酒店接连不断地收到关于噪声的投诉。
+  s11 [extended] (countability=countable) 思潮，倾向 | a dominant or continuing direction of ideas or events
+    搭配 a stream of thought=一种思潮
+    s11.e1(singular): Her work belongs to a [[stream]] of thought that values practical experience. // 她的作品属于重视实践经验的一股思潮。
+  s12 [extended] (countability=countable) [domain:computing] 数据流，音视频流 | a continuous flow of data sent over a network or processed by a system
+    搭配 a live stream=直播流 ~ a data stream=数据流
+    s12.e1(singular): The live [[stream]] stopped when our internet connection failed. // 我们的网络连接中断时，直播也停了。
+  s13 [extended] (countability=countable) [uk] 按能力划分的班组 | a group of students taught together according to their academic ability
+    s13.e1(singular): She moved into a higher mathematics [[stream]] this year. // 她今年进入了程度更高的数学班组。
+  s14 [extended] (countability=countable) 方向，领域 | one of several separate parts of an activity or course of study
+    搭配 a work stream=工作方向
+    s14.e1(singular): The project has a separate [[stream]] for training new staff. // 这个项目设有一个专门培训新员工的方向。
+@x1 (l2 collocation extended) stream of consciousness
+  s15 [extended] (-) 意识流，连续不断的思绪或表现这种思绪的文学手法 | a continuous flow of thoughts and feelings in a person's mind, or a style of writing that represents this
+    s15.e1(singular): James Joyce is famous for his use of [[stream of consciousness]] in his novels. // 詹姆斯·乔伊斯以在小说中运用意识流手法而闻名。

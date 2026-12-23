@@ -1,0 +1,2583 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "breɪk"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "breɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "breaks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "breɪks"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "breɪks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "broke",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "brəʊk"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "broʊk"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "broken",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈbrəʊkən"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈbroʊkən"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "breaking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈbreɪkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈbreɪkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "打破、终止与突然变化",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "打破，弄断，破碎",
+            "en": "to separate into pieces or make something separate into pieces"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The glass broke when it fell onto the floor.",
+              "zh": "玻璃杯掉到地板上摔碎了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "broke"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s1.e2",
+              "en": "He broke the chocolate in half.",
+              "zh": "他把巧克力掰成两半。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break something into pieces",
+              "zh": "把某物打碎"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "使骨折",
+            "en": "to fracture a bone or a part of the body"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "She broke her wrist in a fall.",
+              "zh": "她摔了一跤，手腕骨折了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break your arm / break your leg",
+              "zh": "手臂／腿骨折"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "弄坏，损坏",
+            "en": "to stop working or make something stop working"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The printer broke just before the meeting.",
+              "zh": "打印机恰好在会议前坏了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "broke"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s3.e2",
+              "en": "I broke my phone when I dropped it.",
+              "zh": "我把手机掉在地上摔坏了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break a machine",
+              "zh": "弄坏机器"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "违反",
+            "en": "to fail to obey a law, rule, agreement or promise"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "Drivers who break the speed limit can be fined.",
+              "zh": "超速驾驶的人可能被罚款。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break the law",
+              "zh": "违法"
+            },
+            {
+              "en": "break a rule",
+              "zh": "违反规定"
+            },
+            {
+              "en": "break a promise",
+              "zh": "违背诺言"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "中断，打断",
+            "en": "to interrupt an activity, sound or state"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "A sudden shout broke the silence.",
+              "zh": "一声突如其来的喊叫打破了寂静。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 20,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break the silence",
+              "zh": "打破沉默"
+            },
+            {
+              "en": "break the sequence",
+              "zh": "打断顺序"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "结束，摆脱",
+            "en": "to end a habit, pattern or connection"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "He finally broke the habit of checking his phone at night.",
+              "zh": "他终于改掉了晚上查看手机的习惯。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break a habit",
+              "zh": "改掉习惯"
+            },
+            {
+              "en": "break a cycle",
+              "zh": "打破循环"
+            },
+            {
+              "en": "break ties with somebody",
+              "zh": "与某人断绝关系"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "打破，超过",
+            "en": "to achieve a better result than an existing record"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "She broke the world record in the final.",
+              "zh": "她在决赛中打破了世界纪录。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break a record",
+              "zh": "打破纪录"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "突然传出，被披露",
+            "en": "to become publicly known for the first time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The news broke while we were on the train.",
+              "zh": "消息传出时我们正在火车上。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "news breaks",
+              "zh": "消息传出"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "告知，透露",
+            "en": "to tell somebody news, especially unpleasant news"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The doctor broke the news to the family gently.",
+              "zh": "医生委婉地把消息告诉了家属。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break the news to somebody",
+              "zh": "把消息告诉某人"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "制服，使屈服",
+            "en": "to destroy somebody's strength, confidence or resistance"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "Years of hardship did not break her spirit.",
+              "zh": "多年的艰难生活没有摧垮她的意志。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 31,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break somebody's spirit",
+              "zh": "摧垮某人的意志"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "驯服",
+            "en": "to train an animal to accept a rider or human control"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "They broke the young horse to ride.",
+              "zh": "他们把那匹小马驯得可以骑乘了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break a horse to ride",
+              "zh": "把马驯得可以骑乘"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "破裂，变哑",
+            "en": "to change suddenly in tone because of emotion or physical development"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "His voice broke as he spoke about his friend.",
+              "zh": "他谈到朋友时声音哽咽了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "somebody's voice breaks",
+              "zh": "某人的声音变哑"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "破晓",
+            "en": "to begin to appear as daylight"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "Dawn was breaking as the hikers reached the top.",
+              "zh": "徒步者到达山顶时天正破晓。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "breaking"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "dawn breaks",
+              "zh": "天破晓"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "拍岸，碎成浪花",
+            "en": "to curl over and fall into foam"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "Waves broke against the rocks below.",
+              "zh": "海浪拍打着下面的岩石。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "waves break against something",
+              "zh": "海浪拍打某物"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "破开，刺破",
+            "en": "to make an opening in a surface"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The thorn broke the skin on her finger.",
+              "zh": "刺扎破了她手指上的皮肤。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break the skin",
+              "zh": "刺破皮肤"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然结束，消散",
+            "en": "to end suddenly or become less intense"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "The fever broke during the night.",
+              "zh": "夜里烧退了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a fever breaks",
+              "zh": "烧退了"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "兑换，换开",
+            "en": "to exchange a banknote for smaller units of money"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "Can you break a twenty-dollar bill?",
+              "zh": "你能把一张二十美元的钞票换开吗？",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break a bill",
+              "zh": "把钞票换开"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "破解，解开",
+            "en": "to find the answer to a difficult puzzle or problem"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "The detective broke the puzzle after finding the missing clue.",
+              "zh": "侦探找到缺失的线索后解开了谜题。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break a puzzle",
+              "zh": "解开谜题"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "开球",
+            "en": "to take the first shot in a game of pool or billiards"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "Maya broke and sent two balls into the pockets.",
+              "zh": "玛雅开球，打进了两个球。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "text": "broke"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "过去式是 broke，过去分词是 broken"
+        },
+        {
+          "type": "comparison",
+          "zh": "break into 后接进入的地点；break in 不直接接地点宾语"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "breɪk"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "breɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "breaks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "breɪks"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "breɪks"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "间歇、破损与关键机会",
+      "senses": [
+        {
+          "id": "s45",
+          "tier": "core",
+          "definition": {
+            "zh": "休息，间歇",
+            "en": "a short period when you stop working or doing an activity"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "Let's take a break after this exercise.",
+              "zh": "做完这个练习后我们休息一下吧。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "take a break",
+              "zh": "休息一下"
+            },
+            {
+              "en": "a lunch break",
+              "zh": "午休"
+            }
+          ]
+        },
+        {
+          "id": "s46",
+          "tier": "core",
+          "definition": {
+            "zh": "短假",
+            "en": "a short holiday or period away from your usual activities"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "We booked a weekend break by the sea.",
+              "zh": "我们预订了一次海边周末短假。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 25,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a weekend break",
+              "zh": "周末短假"
+            },
+            {
+              "en": "a short break",
+              "zh": "短假"
+            }
+          ]
+        },
+        {
+          "id": "s47",
+          "tier": "core",
+          "definition": {
+            "zh": "中断，间断",
+            "en": "a period or point at which something continuous stops"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "There was a break in the rain, so we went outside.",
+              "zh": "雨停了一阵，所以我们出去了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a break in something",
+              "zh": "某事物的中断"
+            }
+          ]
+        },
+        {
+          "id": "s48",
+          "tier": "core",
+          "definition": {
+            "zh": "破裂处，断口",
+            "en": "a place where something has cracked or separated"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "The break in the pipe caused water to leak into the basement.",
+              "zh": "管道的破裂处导致水漏进地下室。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a break in something",
+              "zh": "某物的破裂处"
+            }
+          ]
+        },
+        {
+          "id": "s49",
+          "tier": "core",
+          "definition": {
+            "zh": "骨折",
+            "en": "a fracture in a bone"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "The X-ray showed a clean break in her ankle.",
+              "zh": "X 光片显示她的脚踝骨折断面整齐。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 30,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a clean break",
+              "zh": "断面整齐的骨折"
+            }
+          ]
+        },
+        {
+          "id": "s50",
+          "tier": "extended",
+          "definition": {
+            "zh": "决裂，断绝",
+            "en": "an ending of a relationship or connection"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s50.e1",
+              "en": "The dispute caused a break between the two families.",
+              "zh": "这场争执导致两个家庭关系破裂。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a break between people",
+              "zh": "人与人之间的决裂"
+            },
+            {
+              "pattern": "a break with somebody / a break with something",
+              "zh": "与某人断绝关系／与某事物决裂"
+            }
+          ]
+        },
+        {
+          "id": "s51",
+          "tier": "extended",
+          "definition": {
+            "zh": "机会，转机",
+            "en": "an opportunity, especially one that helps somebody succeed"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s51.e1",
+              "en": "Her first major role gave her the break she needed.",
+              "zh": "她的第一个重要角色给了她需要的成名机会。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 34,
+                    "end": 39,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "get a break",
+              "zh": "得到机会"
+            },
+            {
+              "en": "a big break",
+              "zh": "重大机遇"
+            }
+          ]
+        },
+        {
+          "id": "s52",
+          "tier": "extended",
+          "definition": {
+            "zh": "好运，幸运的转机",
+            "en": "a piece of good luck"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s52.e1",
+              "en": "Finding a hotel room at the last minute was a lucky break.",
+              "zh": "最后一刻找到酒店房间真是运气好。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 52,
+                    "end": 57,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a lucky break",
+              "zh": "幸运的转机"
+            }
+          ]
+        },
+        {
+          "id": "s53",
+          "tier": "extended",
+          "definition": {
+            "zh": "减免，优惠",
+            "en": "a reduction in the amount somebody has to pay"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s53.e1",
+              "en": "The new law gives small businesses a tax break.",
+              "zh": "新法律给小企业提供税收优惠。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 41,
+                    "end": 46,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a tax break",
+              "zh": "税收优惠"
+            }
+          ],
+          "labels": [
+            "domain:finance"
+          ]
+        },
+        {
+          "id": "s54",
+          "tier": "extended",
+          "definition": {
+            "zh": "逃脱，越狱",
+            "en": "an attempt to escape, especially from prison"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s54.e1",
+              "en": "The prisoners made a break for the gate.",
+              "zh": "囚犯们向大门冲去，试图逃跑。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "make a break for something",
+              "zh": "向某处冲去以求逃脱"
+            }
+          ]
+        },
+        {
+          "id": "s55",
+          "tier": "extended",
+          "definition": {
+            "zh": "开球",
+            "en": "the first shot in a game of pool or billiards"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s55.e1",
+              "en": "She sank a ball on the break.",
+              "zh": "她开球时打进了一个球。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 28,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "on the break",
+              "zh": "在开球时"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s56",
+          "tier": "extended",
+          "definition": {
+            "zh": "破发",
+            "en": "a game won against an opponent's serve in tennis"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s56.e1",
+              "en": "The player gained a break in the final set.",
+              "zh": "这名选手在决胜盘中取得了一次破发。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 25,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a break of serve",
+              "zh": "破发"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s57",
+          "tier": "extended",
+          "definition": {
+            "zh": "声音突变",
+            "en": "a sudden change in the tone or pitch of a voice"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s57.e1",
+              "en": "There was a break in his voice as he thanked the crowd.",
+              "zh": "他感谢人群时声音突然哽咽了一下。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a break in somebody's voice",
+              "zh": "某人声音的突变"
+            }
+          ]
+        },
+        {
+          "id": "s58",
+          "tier": "extended",
+          "definition": {
+            "zh": "间隙，空隙",
+            "en": "an opening in something that otherwise forms a continuous line or surface"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s58.e1",
+              "en": "We saw the mountains through a break in the clouds.",
+              "zh": "我们透过云层的空隙看到了群山。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 31,
+                    "end": 36,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a break in something",
+              "zh": "某物中的空隙"
+            }
+          ]
+        },
+        {
+          "id": "s59",
+          "tier": "extended",
+          "definition": {
+            "zh": "间奏，器乐段",
+            "en": "a passage in a piece of music featuring a particular instrument or rhythm"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s59.e1",
+              "en": "The drummer played a short break before the final chorus.",
+              "zh": "鼓手在最后一段副歌前演奏了一小段间奏。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 32,
+                    "text": "break"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a drum break",
+              "zh": "鼓间奏"
+            }
+          ],
+          "labels": [
+            "domain:music"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break down",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "损坏，出故障",
+            "en": "to stop working because of a fault"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "Our car broke down on the way home.",
+              "zh": "我们的车在回家路上抛锚了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 18,
+                    "text": "broke down"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a car breaks down",
+              "zh": "汽车抛锚"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "core",
+          "definition": {
+            "zh": "失败，破裂",
+            "en": "to fail because agreement or progress is no longer possible"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The talks broke down over the price.",
+              "zh": "谈判因价格问题破裂了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 20,
+                    "text": "broke down"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "talks break down",
+              "zh": "谈判破裂"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "core",
+          "definition": {
+            "zh": "情绪失控，崩溃",
+            "en": "to lose control of your feelings and start to cry"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "She broke down when she heard the verdict.",
+              "zh": "她听到裁决时情绪崩溃了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 14,
+                    "text": "broke down"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break down in tears",
+              "zh": "忍不住哭起来"
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "分解，拆分",
+            "en": "to separate into smaller parts or make something do this"
+          },
+          "grammar": {
+            "transitivity": "both",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The report breaks down costs by department.",
+              "zh": "报告按部门细分了成本。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 22,
+                    "text": "breaks down"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s23.e2",
+              "en": "Food breaks down in the stomach.",
+              "zh": "食物在胃里分解。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 16,
+                    "text": "breaks down"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break something down into something",
+              "zh": "把某物分解成若干部分"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break in",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "core",
+          "definition": {
+            "zh": "强行进入，闯入",
+            "en": "to enter a building by force, especially to steal"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "Someone broke in through the kitchen window.",
+              "zh": "有人从厨房窗户闯了进来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "text": "broke in"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break in through something",
+              "zh": "从某处闯入"
+            }
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "打断，插话",
+            "en": "to interrupt somebody who is speaking"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "She broke in to correct the speaker's mistake.",
+              "zh": "她插话纠正了发言人的错误。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "broke in"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break in to do something",
+              "zh": "插话做某事"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "break into something",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "core",
+          "definition": {
+            "zh": "强行闯入",
+            "en": "to enter a building or vehicle by force"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "into",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "Thieves broke into the shop overnight.",
+              "zh": "窃贼夜间闯入了商店。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 18,
+                    "text": "broke into"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s25.e2",
+              "en": "The shop was broken into overnight.",
+              "zh": "那家商店夜间遭人闯入。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 24,
+                    "text": "broken into"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break into a house",
+              "zh": "闯入房屋"
+            }
+          ]
+        },
+        {
+          "id": "s37",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然开始",
+            "en": "to suddenly begin to do something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "into",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "The audience broke into applause.",
+              "zh": "观众突然鼓起掌来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 23,
+                    "text": "broke into"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break into applause",
+              "zh": "突然鼓起掌"
+            },
+            {
+              "en": "break into a run",
+              "zh": "突然跑起来"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break something in",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "磨合，使逐渐舒适",
+            "en": "to make new shoes or equipment more comfortable or ready to use through use"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "Wear the boots indoors to break them in.",
+              "zh": "在室内穿穿这双靴子，让它们逐渐合脚。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 31,
+                    "text": "break"
+                  },
+                  {
+                    "start": 37,
+                    "end": 39,
+                    "text": "in"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break in new shoes",
+              "zh": "把新鞋穿得合脚"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break out",
+      "senses": [
+        {
+          "id": "s28",
+          "tier": "core",
+          "definition": {
+            "zh": "爆发，突然发生",
+            "en": "to begin suddenly, especially when unpleasant or dangerous"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "A fire broke out in the kitchen.",
+              "zh": "厨房突然起火了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 16,
+                    "text": "broke out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "war breaks out",
+              "zh": "战争爆发"
+            },
+            {
+              "en": "a fire breaks out",
+              "zh": "火灾发生"
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "逃脱，越狱",
+            "en": "to escape from a place where you are confined"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "Two prisoners broke out of the jail.",
+              "zh": "两名囚犯从监狱逃脱了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "text": "broke out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break out of somewhere",
+              "zh": "从某处逃脱"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "break out in something",
+      "senses": [
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然长出",
+            "en": "to suddenly develop spots or a rash on your skin"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "in",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "He broke out in a rash after eating shrimp.",
+              "zh": "他吃了虾之后突然起了皮疹。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 15,
+                    "text": "broke out in"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break out in a rash",
+              "zh": "突然起皮疹"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break up",
+      "senses": [
+        {
+          "id": "s31",
+          "tier": "core",
+          "definition": {
+            "zh": "分手，结束关系",
+            "en": "to end a romantic relationship"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "They broke up after three years together.",
+              "zh": "他们交往三年后分手了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "text": "broke up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break up with somebody",
+              "zh": "与某人分手"
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "tier": "core",
+          "definition": {
+            "zh": "解散，结束",
+            "en": "to separate or make a group separate"
+          },
+          "grammar": {
+            "transitivity": "both",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "The police broke up the crowd outside the station.",
+              "zh": "警察驱散了车站外的人群。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 19,
+                    "text": "broke up"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s32.e2",
+              "en": "The band broke up last year.",
+              "zh": "那支乐队去年解散了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "broke up"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break up a crowd",
+              "zh": "驱散人群"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break something up",
+      "senses": [
+        {
+          "id": "s33",
+          "tier": "extended",
+          "definition": {
+            "zh": "弄碎，拆开",
+            "en": "to separate something into smaller pieces"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "Break up the chocolate before adding it to the bowl.",
+              "zh": "先把巧克力掰碎再放进碗里。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "text": "Break up"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break something up into pieces",
+              "zh": "把某物弄成碎块"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break away",
+      "senses": [
+        {
+          "id": "s34",
+          "tier": "extended",
+          "definition": {
+            "zh": "挣脱，脱离",
+            "en": "to escape from somebody or leave a group or organization"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "The child broke away from her father's hand.",
+              "zh": "孩子挣脱了父亲的手。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 20,
+                    "text": "broke away"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break away from somebody / break away from something",
+              "zh": "挣脱某人／脱离某事物"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break through",
+      "senses": [
+        {
+          "id": "s35",
+          "tier": "extended",
+          "definition": {
+            "zh": "取得突破",
+            "en": "to make progress past a barrier or difficulty"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "Researchers have broken through in the search for a treatment.",
+              "zh": "研究人员在寻找治疗方法方面取得了突破。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 31,
+                    "text": "broken through"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break through in something",
+              "zh": "在某方面取得突破"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "break through something",
+      "senses": [
+        {
+          "id": "s36",
+          "tier": "extended",
+          "definition": {
+            "zh": "突破，冲破",
+            "en": "to force a way through a barrier"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "through",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "Protesters broke through the gate.",
+              "zh": "抗议者冲破了大门。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 24,
+                    "text": "broke through"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break through a barrier",
+              "zh": "冲破障碍"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "break into a smile",
+      "senses": [
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "突然笑起来",
+            "en": "to suddenly begin to smile"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "He broke into a smile when he saw his daughter.",
+              "zh": "他看到女儿时突然笑了起来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 21,
+                    "text": "broke into a smile"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "break somebody's heart",
+      "senses": [
+        {
+          "id": "s39",
+          "tier": "core",
+          "definition": {
+            "zh": "使心碎，使极度伤心",
+            "en": "to make somebody feel extremely sad"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "Leaving the dog behind broke her heart.",
+              "zh": "把狗留下让她心碎了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 38,
+                    "text": "broke her heart"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break somebody's heart",
+              "zh": "使某人心碎"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "break the ice",
+      "senses": [
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "打破僵局，消除隔阂",
+            "en": "to make people feel more relaxed when they first meet"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "A simple game helped break the ice at the party.",
+              "zh": "一个简单的游戏帮助大家在聚会上打破了拘谨。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 34,
+                    "text": "break the ice"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x15",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "break with something",
+      "senses": [
+        {
+          "id": "s41",
+          "tier": "extended",
+          "definition": {
+            "zh": "违背，打破",
+            "en": "to do something different from an established pattern"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "The new policy breaks with tradition.",
+              "zh": "这项新政策打破了传统。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 26,
+                    "text": "breaks with"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break with tradition",
+              "zh": "打破传统"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x16",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break something off",
+      "senses": [
+        {
+          "id": "s42",
+          "tier": "extended",
+          "definition": {
+            "zh": "中断，断绝",
+            "en": "to end a relationship or connection with somebody"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "The organization broke off contact with the supplier.",
+              "zh": "该组织中断了与供应商的联系。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "text": "broke off"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "break off contact",
+              "zh": "中断联系"
+            },
+            {
+              "en": "break off negotiations",
+              "zh": "中断谈判"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x17",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "break off",
+      "senses": [
+        {
+          "id": "s43",
+          "tier": "extended",
+          "definition": {
+            "zh": "折断，脱落",
+            "en": "to become detached or detach something by breaking it"
+          },
+          "grammar": {
+            "transitivity": "both",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "A branch broke off in the storm.",
+              "zh": "一根树枝在暴风雨中折断了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "text": "broke off"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "break something off something",
+              "zh": "把某物从另一物上折断"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x18",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "break even",
+      "senses": [
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "收支平衡",
+            "en": "to have income equal to costs"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "The cafe expects to break even next year.",
+              "zh": "这家咖啡馆预计明年实现收支平衡。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 30,
+                    "text": "break even"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:business"
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "break",
+  "headword": "break",
+  "variants": [],
+  "schemaVersion": 3
+}

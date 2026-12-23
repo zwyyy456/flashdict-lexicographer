@@ -1,0 +1,104 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 lead
+@l1 verb | 带领引导，居先或通向某处 thirdPersonSingular:leads past:led pastParticiple:led presentParticiple:leading
+  s1 [core] (transitivity=transitive,passive=allowed) 带领，领路 | to take somebody somewhere by going with or in front of them
+    句型 lead somebody to something=带领某人到某处 ~ lead somebody through something=带领某人穿过某处
+    s1.e1(past): The guide [[led]] us through the forest. // 向导带领我们穿过森林。
+  s2 [core] (transitivity=transitive,passive=allowed) 领导，率领 | to be in charge of a group or activity
+    搭配 lead a team=领导团队 ~ lead an investigation=主持调查
+    s2.e1(thirdPersonSingular): Maya [[leads]] a team of six researchers. // 玛雅领导一个由六名研究人员组成的团队。
+  s3 [core] (transitivity=both) 领先，居首位 | to be ahead of others in a competition or comparison
+    句型 lead by something=领先某个差距
+    s3.e1(thirdPersonSingular): Our team [[leads]] by two points. // 我们队领先两分。
+    s3.e2(thirdPersonSingular): The survey shows that this candidate [[leads]] her rival. // 调查显示这位候选人领先于她的对手。
+  s4 [core] (transitivity=intransitive,passive=not_applicable) 通向，通往 | to go in a particular direction or provide a way to a place
+    句型 lead to something=通往某处
+    s4.e1(thirdPersonSingular): This path [[leads]] to the lake. // 这条小路通往湖边。
+  s5 [core] (transitivity=intransitive,passive=not_applicable) 导致，造成 | to cause a particular result or situation
+    句型 lead to something=导致某事
+    s5.e1(past): A mistake in the design [[led]] to a delay. // 设计上的一个错误导致了延误。
+    note[common_mistake]: lead to 中的 to 是介词，后接名词或动名词
+  s6 [core] (transitivity=transitive,passive=allowed) 使得，促使 | to cause somebody to do or believe something
+    句型 lead somebody to do something=使某人做某事
+    s6.e1(past): The evidence [[led]] the jury to doubt his story. // 证据使陪审团对他的说法产生了怀疑。
+  s7 [core] (transitivity=transitive,passive=allowed) 过，度过 | to live a particular kind of life
+    搭配 lead a quiet life=过平静的生活
+    s7.e1(past): After retiring, she [[led]] a quiet life by the sea. // 退休后，她在海边过着平静的生活。
+  s8 [extended] (transitivity=transitive,passive=allowed) 把……引向，使……伸向 | to direct or guide something along a route to a place
+    句型 lead something through something=使某物穿过某处
+    s8.e1(past): The installer [[led]] the cable through a hole in the wall. // 安装人员把电缆从墙上的孔中穿了过去。
+  s9 [extended] (transitivity=both) [domain:music] 领唱，领奏 | to direct or begin a musical performance for others to follow
+    s9.e1(past): A violinist [[led]] the orchestra in the opening piece. // 一位小提琴手带领管弦乐队演奏了开场曲。
+  s10 [extended] (transitivity=intransitive,passive=not_applicable) 从……开始，首先处理 | to begin a report or broadcast with a particular subject
+    句型 lead with something=以某事开头
+    s10.e1(past): The evening news [[led]] with the election results. // 晚间新闻首先报道了选举结果。
+  s11 [extended] (transitivity=both) 首先出牌 | to play the first card in a round of a card game
+    句型 lead with something=首先打出某张牌
+    s11.e1(past): I [[led]] with the ace of hearts. // 我首先打出了红桃 A。
+@l2 noun | 领先优势、线索和引导 plural:leads
+  s17 [core] (countability=countable,numberRestriction=usually_singular) 领先地位，领先优势 | a position ahead of others in a competition or comparison
+    搭配 take the lead=取得领先 ~ hold the lead=保持领先 ~ lose the lead=失去领先
+    s17.e1(singular): The runner held the [[lead]] until the final lap. // 这名赛跑选手一直领先到最后一圈。
+  s18 [core] (countability=countable) 领先的距离，领先的分数 | the amount by which a competitor is ahead
+    句型 a lead of something=领先的距离或分数
+    搭配 a three-point lead=三分的领先优势
+    s18.e1(singular): The home team has a three-point [[lead]]. // 主队领先三分。
+  s19 [core] (countability=countable) 线索 | a piece of information that may help solve a problem or find somebody
+    搭配 follow a lead=追查线索 ~ a promising lead=有希望的线索
+    s19.e1(singular): Police are following a [[lead]] in the missing person's case. // 警方正在追查这起失踪案的一条线索。
+  s20 [core] (numberRestriction=usually_singular) 带头，示范 | an example or action that others can follow
+    句型 take the lead in doing something=带头做某事 ~ follow somebody's lead=效仿某人
+    s20.e1(singular): The school took the [[lead]] in reducing food waste. // 这所学校带头减少食物浪费。
+  s21 [core] (countability=countable) 主角，主演 | the main part in a play or film or the actor who plays it
+    搭配 play the lead=担任主角 ~ the male lead=男主角
+    s21.e1(singular): She played the [[lead]] in the school musical. // 她在学校音乐剧中担任主角。
+  s22 [extended] (countability=countable) [uk] 导线，电线 | a wire that connects a piece of electrical equipment to a power supply or another device
+    搭配 a power lead=电源线 ~ an electrical lead=电线
+    s22.e1(singular): The lamp's [[lead]] is too short to reach the socket. // 这盏灯的电线太短，够不到插座。
+  s23 [extended] (countability=countable) [uk] 牵狗绳，牵引绳 | a rope or strap used to control an animal
+    句型 on a lead=拴着牵引绳
+    s23.e1(singular): Please keep your dog on a [[lead]] in the park. // 在公园里请用牵引绳拴住你的狗。
+  s24 [extended] (countability=countable) [domain:business] 潜在客户，商机 | a person or opportunity that may result in a sale or other business
+    搭配 a sales lead=潜在客户
+    s24.e1(plural): The trade fair gave the company several promising sales [[leads]]. // 这次交易会为公司带来了几个有希望的潜在客户。
+  s25 [extended] (countability=countable) 头条新闻，重要新闻 | the most important story in a newspaper or news broadcast
+    s25.e1(singular): The storm was the [[lead]] in the evening news. // 这场暴风雨是晚间新闻的头条。
+  s26 [extended] (countability=countable) [domain:publishing] 导语 | the opening part of a news story that presents its main point
+    s26.e1(singular): The [[lead]] tells readers where and when the fire occurred. // 导语告诉读者火灾发生的地点和时间。
+  s27 [extended] (countability=countable) 首次出牌 | the act of playing the first card in a round of a card game
+    s27.e1(singular): Her [[lead]] forced the other players to play hearts. // 她首出的牌迫使其他玩家打出红桃。
+  s28 [rare] (countability=countable) [domain:baseball] 离垒距离 | the distance a base runner moves away from a base before attempting to advance
+    s28.e1(singular): The runner took a short [[lead]] off first base. // 跑垒员从一垒稍稍离垒。
+@l3 adjective | 表示主要的或居首的
+  s29 [core] (position=attributive_only,gradable=False) 主要的，首要的 | most important or having the main responsibility
+    搭配 the lead researcher=首席研究员 ~ the lead role=主要角色 ~ the lead story=头条新闻
+    s29.e1(default): The [[lead]] researcher presented the team's findings. // 首席研究员介绍了团队的研究结果。
+@l4 noun | 金属铅与铅笔笔芯 plural:leads
+  s30 [core] (countability=uncountable) 铅 | a soft heavy poisonous metal used in batteries and other products
+    搭配 lead poisoning=铅中毒 ~ lead paint=含铅油漆
+    s30.e1(singular): The old paint contains [[lead]]. // 这层旧油漆含铅。
+  s31 [core] (countability=both) 铅笔芯，活动铅笔芯 | the dark material in a pencil used for writing or drawing or a thin piece of it
+    搭配 pencil lead=铅笔芯
+    s31.e1(singular): The [[lead]] in my pencil broke. // 我的铅笔芯断了。
+    note[usage]: 铅笔芯通常由石墨和黏土制成，并不含金属铅
+@x1 (l1 phrasal_verb core) lead up to something
+  s12 [core] (transitivity=intransitive,passive=not_applicable) 通向，最终导致 | to develop into a particular situation or result
+    句型 lead up to something=逐渐发展到某事
+    s12.e1(past): Their first meeting [[led up to]] a lasting friendship. // 他们的初次见面最终发展成了一段长久的友谊。
+  s13 [extended] (transitivity=intransitive,passive=not_applicable) 在……之前发生 | to happen in the period before an event
+    s13.e1(presentParticiple): Sales rose in the weeks [[leading up to]] the festival. // 节日前的几个星期里，销售额有所上升。
+@x2 (l1 phrasal_verb extended) lead somebody on
+  s14 [extended] (transitivity=transitive,passive=allowed) 引诱，使误以为有希望 | to make somebody believe something that is not true especially that a romantic relationship is possible
+    s14.e1(pastParticiple): He felt she had [[led]] him [[on]] by pretending to be interested in him. // 他觉得她假装对他有意，让他误以为有希望。
+@x3 (l1 phrasal_verb extended) lead off
+  s15 [extended] (transitivity=intransitive,passive=not_applicable) 以……作为开始 | to begin an activity or event with something
+    句型 lead off with something=以某事开头
+    s15.e1(past): The presenter [[led off]] with a brief introduction. // 主持人先作了简短介绍。
+@x4 (l1 prepositional_verb extended) lead off something
+  s16 [extended] (transitivity=intransitive,passive=not_applicable) 从旁岔出，与……相通 | to open or extend from a larger room or passage
+    s16.e1(base): Two bedrooms [[lead off]] the hallway. // 两间卧室都通向这条走廊。

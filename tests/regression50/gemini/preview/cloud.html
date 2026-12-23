@@ -1,0 +1,324 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cloud · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/cloud.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>动词 01</span>使模糊、蒙阴或变浑浊<small>7</small></a><a href="#l2"><span>名词 02</span>天空中的云与遮蔽物<small>5</small></a>
+<p class="dim">17 个用法 · 17 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="cloud">
+<header class="entry-header"><h1 class="headword" lang="en">cloud</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>使模糊、蒙阴或变浑浊</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/klaʊd/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/klaʊd/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">clouds</b><small class="form-ipa" data-accent="uk-us" data-form="default">/klaʊdz/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">clouded</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈklaʊdɪd/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">clouded</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈklaʊdɪd/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">clouding</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈklaʊdɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使模糊，使难以看清</span></h4>
+<p class="def-en" lang="en">to make something difficult to see clearly</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">Steam <mark class="target" data-form="past">clouded</mark> the bathroom mirror.</p><p class="ex-zh">水蒸气使浴室的镜子变得模糊。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">cloud a mirror</span><span class="col-zh">使镜子变模糊</span></div></div>
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">使不清晰，影响</span></h4>
+<p class="def-en" lang="en">to make a thought, judgment or situation less clear</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">Anger <mark class="target" data-form="past">clouded</mark> her judgment during the argument.</p><p class="ex-zh">争吵时，愤怒影响了她的判断力。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">cloud somebody&#x27;s judgment</span><span class="col-zh">影响某人的判断力</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 5　使变浑浊，变浑浊 · 使蒙上阴影，使忧愁 …</summary>
+<section class="sense" data-sense-id="s3" data-tier="extended" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">使变浑浊，变浑浊</span></h4>
+<p class="def-en" lang="en">to make a liquid or transparent substance less clear or to become less clear</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">cloud with something</span><span class="pat-zh">因某物而变浑浊</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">The water <mark class="target" data-form="past">clouded</mark> when I added the powder.</p><p class="ex-zh">我加入粉末后，水变浑浊了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s4" data-tier="extended" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">使蒙上阴影，使忧愁</span></h4>
+<p class="def-en" lang="en">to make a person, event or period less happy</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">News of the accident <mark class="target" data-form="past">clouded</mark> their celebration.</p><p class="ex-zh">事故的消息给他们的庆祝活动蒙上了一层阴影。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="extended" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">使受到怀疑，使名誉受损</span></h4>
+<p class="def-en" lang="en">to cause people to doubt the honesty or reputation of someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">The allegations <mark class="target" data-form="past">clouded</mark> the minister&#x27;s reputation.</p><p class="ex-zh">这些指控使部长的声誉蒙上了阴影。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s6" data-tier="extended" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">布满云，使布满云</span></h4>
+<p class="def-en" lang="en">to cover the sky with clouds or become covered with clouds</p></div>
+<div class="grammar"><span class="transitivity" data-value="both">及物或不及物</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">The sky <mark class="target" data-form="past">clouded</mark> as the storm approached.</p><p class="ex-zh">暴风雨逼近时，天空布满了云。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="extended" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">变得阴沉，流露出忧愁</span></h4>
+<p class="def-en" lang="en">to begin to show worry, sadness or anger</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">His face <mark class="target" data-form="past">clouded</mark> when he heard the news.</p><p class="ex-zh">听到这个消息，他的脸色阴沉下来。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">somebody&#x27;s face clouds</span><span class="col-zh">某人脸色阴沉下来</span></div></div>
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　cloud over</summary>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="extended" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">cloud over</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s8" data-tier="extended" id="s8">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">变得阴沉，布满云</span></h4>
+<p class="def-en" lang="en">to become covered with clouds</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">It <mark class="target" data-form="past">clouded over</mark> just before the picnic.</p><p class="ex-zh">野餐刚要开始，天就阴了下来。</p></div></div>
+
+</section><section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">突然变得阴沉，流露出忧愁或愤怒</span></h4>
+<p class="def-en" lang="en">(of someone&#x27;s face or eyes) to suddenly look sad, worried or angry</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="figurative">比喻</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her face <mark class="target" data-form="past">clouded over</mark> when she heard the bad news.</p><p class="ex-zh">听到这个坏消息，她的脸色顿时阴沉下来。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">somebody&#x27;s face/eyes cloud over</span><span class="col-zh">某人脸色/眼神阴沉下来</span></div></div>
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>天空中的云与遮蔽物</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/klaʊd/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/klaʊd/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">clouds</b><small class="form-ipa" data-accent="uk-us" data-form="default">/klaʊdz/</small></span></div></header>
+<section class="sense" data-sense-id="s9" data-tier="core" id="s9">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">云，云朵</span></h4>
+<p class="def-en" lang="en">a visible mass of very small drops of water or pieces of ice in the sky</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">A dark <mark class="target" data-form="singular">cloud</mark> passed over the mountain.</p><p class="ex-zh">一片乌云飘过山顶。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a dark cloud</span><span class="col-zh">乌云</span></div><div class="collocation"><span class="col-en" lang="en">cloud cover</span><span class="col-zh">云层覆盖</span></div></div>
+</section>
+<section class="sense" data-sense-id="s10" data-tier="core" id="s10">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">一团，一大片</span></h4>
+<p class="def-en" lang="en">a mass of dust, smoke, insects or other small things moving or floating together</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a cloud of something</span><span class="pat-zh">一团某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">A <mark class="target" data-form="singular">cloud</mark> of dust rose behind the truck.</p><p class="ex-zh">卡车后面扬起了一团尘土。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="core" id="s11">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">云，云端</span></h4>
+<p class="def-en" lang="en">remote computers accessed over the internet for storing data or running software</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span><span class="label" data-value="domain:computing">计算机</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">Your photos are stored in the <mark class="target" data-form="singular">cloud</mark>.</p><p class="ex-zh">你的照片存储在云端。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">in the cloud</span><span class="col-zh">在云端</span></div><div class="collocation"><span class="col-en" lang="en">cloud storage</span><span class="col-zh">云存储</span></div></div>
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>通常与 the 连用</p></div></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　阴影，忧虑 · 疑云，嫌疑</summary>
+<section class="sense" data-sense-id="s12" data-tier="extended" id="s12">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">阴影，忧虑</span></h4>
+<p class="def-en" lang="en">something that causes worry or makes a situation seem less hopeful</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="figurative">比喻</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a cloud over something</span><span class="pat-zh">笼罩在某事上的阴影</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">The threat of closure hung like a <mark class="target" data-form="singular">cloud</mark> over the factory.</p><p class="ex-zh">关闭的威胁像阴云一样笼罩着这家工厂。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">疑云，嫌疑</span></h4>
+<p class="def-en" lang="en">a feeling of suspicion that damages someone&#x27;s reputation</p></div>
+<div class="grammar"><span class="numberRestriction" data-value="usually_singular">通常用单数</span><span class="label" data-value="figurative">比喻</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">under a cloud</span><span class="pat-zh">受到怀疑，名誉受损</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">The official left office under a <mark class="target" data-form="singular">cloud</mark> after the inquiry.</p><p class="ex-zh">调查结束后，那名官员在疑云笼罩下离任。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 3　be on cloud nine · have your head in the clouds …</summary>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l2" data-tier="extended" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">be on cloud nine</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">极其快乐，欣喜若狂</span></h4>
+<p class="def-en" lang="en">extremely happy</p></div>
+<div class="grammar"><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">Maya <mark class="target" data-form="singular">was on cloud nine</mark> after hearing that she had won.</p><p class="ex-zh">玛雅听说自己获胜后欣喜若狂。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l2" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">have your head in the clouds</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">不切实际，想入非非</span></h4>
+<p class="def-en" lang="en">thinking about ideas or dreams instead of dealing with what is happening</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">Leo <mark class="target" data-form="plural">has his head in the clouds</mark> if he thinks the work will finish itself.</p><p class="ex-zh">利奥要是以为工作会自己完成，那他就是在想入非非。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l2" data-tier="extended" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">every cloud has a silver lining</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">黑暗中总有一线希望</span></h4>
+<p class="def-en" lang="en">every difficult situation has some positive aspect</p></div>
+<div class="grammar"><span class="label" data-value="proverb">谚语</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="singular">Every cloud has a silver lining</mark>: losing that job gave me time to retrain.</p><p class="ex-zh">黑暗中总有一线希望：失去那份工作让我有时间重新学习技能。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

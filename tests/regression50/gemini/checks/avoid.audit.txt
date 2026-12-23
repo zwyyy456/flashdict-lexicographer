@@ -1,0 +1,21 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 avoid
+@l1 verb | 避开人事并防止不良结果 thirdPersonSingular:avoids past:avoided pastParticiple:avoided presentParticiple:avoiding
+  s1 [core] (transitivity=transitive,passive=allowed) 避开，躲避 | to stay away from someone or something
+    句型 avoid somebody / something=避开某人或某物
+    搭配 avoid contact=避免接触
+    s1.e1(past): She [[avoided]] the crowded streets on her way home. // 她回家时避开了拥挤的街道。
+  s2 [core] (transitivity=transitive,passive=allowed) 避免，防止 | to prevent something unpleasant from happening
+    搭配 avoid a mistake=避免犯错 ~ avoid an accident=避免事故
+    s2.e1(base): Leave early to [[avoid]] delays at the airport. // 早点出发，以免在机场耽搁。
+  s3 [core] (transitivity=transitive,passive=allowed) 避免做，避而不做 | to deliberately not do something
+    句型 avoid doing something=避免做某事
+    s3.e1(past): He [[avoided]] answering the question directly. // 他避而不直接回答这个问题。
+    note[common_mistake]: avoid 后接动词时用动词的 -ing 形式，不用带 to 的不定式
+  s4 [rare] (transitivity=transitive,passive=allowed) [domain:law] 使无效，撤销 | to make a legal agreement or transaction invalid
+    s4.e1(past): The court [[avoided]] the contract because of fraud. // 法院因欺诈而撤销了该合同。

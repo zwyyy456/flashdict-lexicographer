@@ -1,0 +1,2229 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kləʊz"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kloʊz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "closes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "closed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kləʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kloʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "closed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "kləʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "kloʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "closing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "关闭、结束与靠近",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "关上，合上",
+            "en": "to move something so that an opening is covered or no longer open, or to move into this position"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Please close the window before you leave.",
+              "zh": "离开前请关上窗户。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "text": "close"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s1.e2",
+              "en": "The door closed behind her.",
+              "zh": "门在她身后关上了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close a door",
+              "zh": "关门"
+            },
+            {
+              "en": "close your eyes",
+              "zh": "闭上眼睛"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "关闭，停止营业",
+            "en": "to stop operating or providing a service, or to make a business or service do this"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "The library closes at six on Fridays.",
+              "zh": "图书馆周五六点关门。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "closes"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s2.e2",
+              "en": "The company closed its factory last year.",
+              "zh": "公司去年关闭了工厂。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close for the day",
+              "zh": "当天停止营业"
+            },
+            {
+              "en": "close a business",
+              "zh": "关闭一家企业"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "封闭，关闭",
+            "en": "to prevent people from using or entering a place"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Police closed the road after the accident.",
+              "zh": "事故发生后，警方封闭了道路。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close something to somebody",
+              "zh": "对某人关闭某处"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "结束，终止",
+            "en": "to end an event or activity, or to come to an end"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The chair closed the meeting with a vote.",
+              "zh": "主席以一场表决结束了会议。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "closed"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s4.e2",
+              "en": "The concert closed with a song everyone knew.",
+              "zh": "音乐会以一首大家都熟悉的歌结束。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close something with something",
+              "zh": "以某事结束某活动"
+            },
+            {
+              "pattern": "close with something",
+              "zh": "以某事结束"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "关闭",
+            "en": "to remove a document, window or application from view or stop it running"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Close the document before turning off the computer.",
+              "zh": "关闭电脑前先关闭文档。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "Close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close a window",
+              "zh": "关闭窗口"
+            },
+            {
+              "en": "close an application",
+              "zh": "关闭应用程序"
+            }
+          ],
+          "labels": [
+            "domain:computing"
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "注销，结清",
+            "en": "to end an account or a financial arrangement"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "She closed her bank account after moving abroad.",
+              "zh": "她搬到国外后注销了银行账户。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close an account",
+              "zh": "注销账户"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "达成，做成",
+            "en": "to complete a business deal or agreement"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The two companies closed the deal on Monday.",
+              "zh": "两家公司周一达成了交易。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close a deal",
+              "zh": "达成交易"
+            }
+          ],
+          "labels": [
+            "domain:business"
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "收盘",
+            "en": "to have a particular price or level at the end of trading"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The shares closed at twelve dollars.",
+              "zh": "这些股票收盘时报十二美元。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close at something",
+              "zh": "以某价格或点位收盘"
+            }
+          ],
+          "labels": [
+            "domain:finance"
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "合拢，愈合",
+            "en": "to bring the edges or parts of something together, or to come together in this way"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The surgeon closed the wound with stitches.",
+              "zh": "外科医生用缝线缝合了伤口。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "closed"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s9.e2",
+              "en": "The wound closed without leaving a scar.",
+              "zh": "伤口愈合了，没有留下疤痕。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "缩小，消除",
+            "en": "to reduce or remove a gap or difference"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The new policy aims to close the gap in pay.",
+              "zh": "新政策旨在缩小薪酬差距。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 28,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close a gap",
+              "zh": "缩小差距"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "rare",
+          "definition": {
+            "zh": "为……守住领先优势",
+            "en": "to finish a baseball game as a pitcher while protecting a lead"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "She closed the game with two scoreless innings.",
+              "zh": "她在最后两局投球未让对手得分，守住了比赛的领先优势。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "closed"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:baseball"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kləʊz"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kloʊz"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "结束与结尾",
+      "senses": [
+        {
+          "id": "s25",
+          "tier": "core",
+          "definition": {
+            "zh": "结束，终结",
+            "en": "the end of a period of time, event or activity"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "The exhibition will come to a close on Sunday.",
+              "zh": "展览将于周日结束。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 30,
+                    "end": 35,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "come to a close",
+              "zh": "结束"
+            },
+            {
+              "pattern": "bring something to a close",
+              "zh": "使某事结束"
+            },
+            {
+              "pattern": "at the close of something",
+              "zh": "在某事结束时"
+            }
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "结尾，末尾",
+            "en": "the final part of a speech, piece of writing or performance"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "At the close of her speech, she thanked the volunteers.",
+              "zh": "演讲结束时，她感谢了志愿者们。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "收盘",
+            "en": "the end of a day's trading on a financial market"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "The shares had risen by the close of trading.",
+              "zh": "到收盘时，这些股票的价格已经上涨。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 33,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:finance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kləʊs"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kloʊs"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "closes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊsɪz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "住宅小街与围地",
+      "senses": [
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "住宅小街，住宅区的死胡同",
+            "en": "a short residential street, often with no exit at one end"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "Their house is in a quiet close near the park.",
+              "zh": "他们的房子在公园附近一条安静的住宅小街上。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 31,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "常用于住宅小街的街名"
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "rare",
+          "definition": {
+            "zh": "大教堂围地",
+            "en": "an enclosed area of land around a cathedral and its associated buildings"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "We walked through the cathedral close after the service.",
+              "zh": "礼拜结束后，我们穿过了大教堂围地。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 37,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kləʊs"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kloʊs"
+          }
+        ]
+      },
+      "inflections": {
+        "comparative": [
+          {
+            "text": "closer",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊsə"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊsɚ"
+                }
+              ]
+            }
+          }
+        ],
+        "superlative": [
+          {
+            "text": "closest",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊsɪst"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊsɪst"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "接近、紧密与仔细",
+      "senses": [
+        {
+          "id": "s30",
+          "tier": "core",
+          "definition": {
+            "zh": "近的，接近的",
+            "en": "near in space or time"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "The hotel is close to the station.",
+              "zh": "酒店离车站很近。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "close"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s30.e2",
+              "en": "The deadline is getting close.",
+              "zh": "截止日期快到了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 29,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close to something",
+              "zh": "靠近某处或某个时间"
+            },
+            {
+              "pattern": "close together",
+              "zh": "相互靠近"
+            }
+          ]
+        },
+        {
+          "id": "s31",
+          "tier": "core",
+          "definition": {
+            "zh": "亲密的，关系密切的",
+            "en": "having a strong personal relationship with someone"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "Maya has always been close to her sister.",
+              "zh": "玛雅一直和姐姐关系亲密。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close to somebody",
+              "zh": "与某人关系亲密"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close friend",
+              "zh": "密友"
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "tier": "core",
+          "definition": {
+            "zh": "密切相关的，紧密的",
+            "en": "strongly connected or related"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "There is a close connection between sleep and memory.",
+              "zh": "睡眠与记忆之间有密切联系。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close connection",
+              "zh": "密切联系"
+            },
+            {
+              "en": "close cooperation",
+              "zh": "密切合作"
+            }
+          ]
+        },
+        {
+          "id": "s33",
+          "tier": "core",
+          "definition": {
+            "zh": "几乎达到的，接近的",
+            "en": "nearly reaching a particular amount, result or situation"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "The team was close to victory.",
+              "zh": "球队离胜利已经很近了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close to something",
+              "zh": "接近某事物"
+            },
+            {
+              "pattern": "close to doing something",
+              "zh": "几乎做某事"
+            }
+          ]
+        },
+        {
+          "id": "s34",
+          "tier": "core",
+          "definition": {
+            "zh": "势均力敌的，比分接近的",
+            "en": "having only a small difference between the competitors or their scores"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "It was a close game until the final minute.",
+              "zh": "直到最后一分钟，比赛双方的比分都很接近。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close race",
+              "zh": "势均力敌的竞赛"
+            },
+            {
+              "en": "a close vote",
+              "zh": "票数接近的表决"
+            }
+          ]
+        },
+        {
+          "id": "s35",
+          "tier": "core",
+          "definition": {
+            "zh": "仔细的，周密的",
+            "en": "careful and thorough"
+          },
+          "grammar": {
+            "position": "usually_attributive",
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "A close examination revealed a crack in the pipe.",
+              "zh": "仔细检查发现管子上有一条裂缝。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close attention",
+              "zh": "密切关注"
+            },
+            {
+              "en": "close examination",
+              "zh": "仔细检查"
+            }
+          ]
+        },
+        {
+          "id": "s36",
+          "tier": "extended",
+          "definition": {
+            "zh": "相似的，忠实于原作的",
+            "en": "very similar to something or faithful to an original"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "The film is a close adaptation of the novel.",
+              "zh": "这部电影忠实地改编自那部小说。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close resemblance",
+              "zh": "非常相似"
+            },
+            {
+              "en": "a close translation",
+              "zh": "忠实的翻译"
+            }
+          ]
+        },
+        {
+          "id": "s37",
+          "tier": "extended",
+          "definition": {
+            "zh": "严密的，严格的",
+            "en": "strictly controlled or carefully watched"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "The patient remained under close observation overnight.",
+              "zh": "病人整夜受到严密观察。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 32,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "under close supervision",
+              "zh": "受到严格监督"
+            }
+          ]
+        },
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "贴身的，紧密的",
+            "en": "fitting tightly against a surface or body"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "The jacket has a close fit around the waist.",
+              "zh": "这件夹克的腰部很贴身。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close fit",
+              "zh": "贴合"
+            }
+          ]
+        },
+        {
+          "id": "s39",
+          "tier": "extended",
+          "definition": {
+            "zh": "剪得很短的，贴近皮肤的",
+            "en": "cut very short or made very near the skin"
+          },
+          "grammar": {
+            "position": "usually_attributive"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "He keeps his hair in a close cut.",
+              "zh": "他把头发剪得很短。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 28,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close shave",
+              "zh": "贴面剃须"
+            }
+          ]
+        },
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "闷热不通风的",
+            "en": "unpleasantly warm and lacking fresh air"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "The room felt close after the windows had been shut all day.",
+              "zh": "窗户关了一整天，房间里感觉闷热不通风。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s41",
+          "tier": "rare",
+          "definition": {
+            "zh": "密集的，紧密排列的",
+            "en": "having parts or members packed tightly together"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "The fabric has a close weave that keeps out the wind.",
+              "zh": "这种织物编织紧密，能够挡风。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a close weave",
+              "zh": "紧密的织法"
+            }
+          ]
+        },
+        {
+          "id": "s42",
+          "tier": "rare",
+          "definition": {
+            "zh": "守口如瓶的，不愿透露的",
+            "en": "unwilling to reveal information or talk about something"
+          },
+          "grammar": {
+            "position": "usually_predicative",
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "She is very close about her plans for the future.",
+              "zh": "她对自己未来的计划守口如瓶。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close about something",
+              "zh": "对某事守口如瓶"
+            }
+          ]
+        },
+        {
+          "id": "s43",
+          "tier": "rare",
+          "definition": {
+            "zh": "吝啬的",
+            "en": "unwilling to spend or give money"
+          },
+          "grammar": {
+            "gradable": true
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "His uncle is close with his money.",
+              "zh": "他的叔叔花钱很吝啬。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close with money",
+              "zh": "花钱吝啬"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "pos": "adverb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "kləʊs"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "kloʊs"
+          }
+        ]
+      },
+      "inflections": {
+        "comparative": [
+          {
+            "text": "closer",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊsə"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊsɚ"
+                }
+              ]
+            }
+          }
+        ],
+        "superlative": [
+          {
+            "text": "closest",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkləʊsɪst"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈkloʊsɪst"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "靠近与紧贴",
+      "senses": [
+        {
+          "id": "s46",
+          "tier": "core",
+          "definition": {
+            "zh": "靠近地，在近处",
+            "en": "near someone or something in space"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "Come close so I can show you the picture.",
+              "zh": "靠近一点，我好给你看这张照片。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "come close",
+              "zh": "走近"
+            },
+            {
+              "pattern": "stay close to somebody",
+              "zh": "待在某人身边"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "comparison",
+              "zh": "辨析 close 常表示距离近；closely 常表示仔细地或密切地"
+            }
+          ]
+        },
+        {
+          "id": "s47",
+          "tier": "extended",
+          "definition": {
+            "zh": "紧贴地，贴近地",
+            "en": "with little or no space between something and a surface"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "She held the letter close against her chest.",
+              "zh": "她把信紧贴在胸前。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 25,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "hold somebody close",
+              "zh": "紧紧抱住某人"
+            }
+          ]
+        },
+        {
+          "id": "s48",
+          "tier": "extended",
+          "definition": {
+            "zh": "几乎，差一点",
+            "en": "almost achieving or experiencing something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "The cyclist came close to hitting the parked car.",
+              "zh": "骑车人差点撞上那辆停着的车。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "come close to doing something",
+              "zh": "差点做某事"
+            }
+          ]
+        },
+        {
+          "id": "s49",
+          "tier": "extended",
+          "definition": {
+            "zh": "接近地，大约",
+            "en": "nearly a particular amount or time"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "The repair cost close to a thousand dollars.",
+              "zh": "维修费接近一千美元。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "text": "close"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close to a number",
+              "zh": "接近某个数量"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close down",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "停止营业，永久关闭",
+            "en": "to stop operating, especially permanently"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The small shop closed down after thirty years.",
+              "zh": "那家小店营业三十年后关门了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 26,
+                    "text": "closed down"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "close down permanently",
+              "zh": "永久停业"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close something down",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "关闭，使停业",
+            "en": "to make a business or service stop operating"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The owners closed down the restaurant in June.",
+              "zh": "店主六月关闭了这家餐厅。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 22,
+                    "text": "closed down"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close something down",
+              "zh": "关闭某企业或服务"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close in on somebody",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "逼近，包围",
+            "en": "to move nearer to someone or something, especially in order to catch or attack them"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The police were closing in on the suspect.",
+              "zh": "警方正逐渐逼近嫌疑人。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 29,
+                    "text": "closing in on"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "close in on somebody",
+              "zh": "逼近某人"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "逐渐靠近，使人感到压迫",
+            "en": "to seem to surround someone more closely and restrict them"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The dark walls seemed to close in on her.",
+              "zh": "漆黑的墙壁似乎向她逼近，让她感到压抑。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 36,
+                    "text": "close in on"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "figurative"
+          ]
+        }
+      ],
+      "variants": [
+        "close in on something"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close in",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "逐渐变暗",
+            "en": "to become darker as night approaches"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "We reached the village as evening was closing in.",
+              "zh": "暮色渐浓时，我们抵达了村庄。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 38,
+                    "end": 48,
+                    "text": "closing in"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close something off",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "封住，封锁",
+            "en": "to block an entrance, space or area so that people cannot use or enter it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "Workers closed off the tunnel for repairs.",
+              "zh": "工人封闭了隧道进行维修。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 18,
+                    "text": "closed off"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close up",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "不愿交流，不再表露感情",
+            "en": "to stop communicating openly or showing feelings"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "He closed up when the conversation turned to his family.",
+              "zh": "谈话转到他的家人时，他便不愿再说了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "text": "closed up"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "extended",
+          "definition": {
+            "zh": "愈合，合拢",
+            "en": "to become closed as the sides come together"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The cut closed up within a week.",
+              "zh": "伤口一周内就愈合了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 17,
+                    "text": "closed up"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "靠拢，缩小间距",
+            "en": "to move closer together or nearer to someone ahead"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The runners closed up behind the leader.",
+              "zh": "跑步者们在领跑者身后逐渐靠拢。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "closed up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close something up",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "关好",
+            "en": "to make a building secure by closing its doors and windows"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "She closed up the house before leaving for the winter.",
+              "zh": "她离开去别处过冬前，把房子的门窗都关好了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "closed up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "close something out",
+      "senses": [
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "以……结束",
+            "en": "to bring an event or activity to an end with something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The band closed out the show with its best-known song.",
+              "zh": "乐队以最著名的一首歌结束了演出。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 19,
+                    "text": "closed out"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "us"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "close on something",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "达成购房交易",
+            "en": "to complete the legal and financial steps of buying property"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "They expect to close on the house next week.",
+              "zh": "他们预计下周完成这栋房子的购房手续。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 23,
+                    "text": "close on"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "us"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "close the book on something",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "停止讨论",
+            "en": "to stop discussing a subject, especially because a decision has been made"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "We have made our decision, so let's close the book on this issue.",
+              "zh": "我们已经作出决定，所以就不要再讨论这个问题了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 36,
+                    "end": 53,
+                    "text": "close the book on"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l4",
+      "type": "collocation",
+      "text": "a close call",
+      "senses": [
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "刚好避开的危险，侥幸脱险",
+            "en": "a situation in which something dangerous or unpleasant is narrowly avoided"
+          },
+          "grammar": {
+            "construction": "collocation"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "The falling branch missed us by inches; that was a close call.",
+              "zh": "掉落的树枝差几英寸就砸到我们，真是险些出事。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 49,
+                    "end": 61,
+                    "text": "a close call"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "have a close call",
+              "zh": "侥幸脱险"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "a close shave"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l4",
+      "type": "idiom",
+      "text": "close enough",
+      "senses": [
+        {
+          "id": "s45",
+          "tier": "extended",
+          "definition": {
+            "zh": "差一点就成功",
+            "en": "a situation in which someone almost succeeds"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "Her answer was wrong, but it was close enough for the team to guess the right one.",
+              "zh": "她的答案不对，但已经足够接近，让队友猜出了正确答案。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 33,
+                    "end": 45,
+                    "text": "close enough"
+                  }
+                ]
+              }
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "usage",
+              "zh": "也可表示足够接近某个标准或数量"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "close",
+  "headword": "close",
+  "variants": [],
+  "schemaVersion": 3
+}

@@ -1,0 +1,56 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 for
+@l1 preposition | 表示对象、目的、时间等
+  词元提示[common_mistake]: 表示目的时，for 后可接名词或动名词；表示某人做某事的目的通常用 for somebody to do something
+  词元提示[comparison]: for 表示持续的时间，since 表示起始时间
+  s1 [core] (-) 给，对，供 | used to indicate the person or thing that receives or benefits from something
+    句型 something for somebody=给某人的某物 ~ do something for somebody=为某人做某事
+    s1.e1(default): I bought a book [[for]] my sister. // 我给妹妹买了一本书。
+  s2 [core] (-) 为了，以便 | used to indicate the purpose of an action or the use of something
+    句型 for doing something=用于做某事 ~ for a purpose=为了某个目的
+    s2.e1(default): These shoes are [[for]] running. // 这双鞋是跑步用的。
+  s3 [core] (-) 为了，因为 | used to give the reason for a feeling, action or event
+    句型 thank somebody for something=因某事感谢某人 ~ be famous for something=因某事出名
+    s3.e1(default): Thank you [[for]] your help. // 谢谢你的帮助。
+  s4 [core] (-) 持续，达 | used to indicate how long something lasts
+    句型 for a long time=很长时间 ~ for two hours=持续两小时
+    s4.e1(default): We waited [[for]] two hours. // 我们等了两个小时。
+  s5 [core] (-) 去，往 | used to indicate the place someone or something is going to
+    搭配 leave for somewhere=动身去某地 ~ head for somewhere=朝某地前进
+    s5.e1(default): The train leaves [[for]] London at noon. // 这趟火车中午开往伦敦。
+  s6 [core] (-) 以，换取 | used to indicate what is paid or given in exchange for something
+    句型 pay for something=为某物付款 ~ sell something for an amount=以某个价格出售某物
+    s6.e1(default): She sold her bike [[for]] fifty dollars. // 她以五十美元卖掉了自行车。
+  s7 [core] (-) 支持，赞成 | used to indicate support for a person, proposal or action
+    句型 vote for somebody / vote for something=投票支持某人或某事 ~ be for something=赞成某事
+    s7.e1(default): Most members voted [[for]] the proposal. // 大多数成员投票赞成这项提议。
+  s8 [core] (-) 对于，就……而言 | used to indicate the person or thing being considered
+    句型 adjective for somebody=对某人来说…… ~ for somebody to do something=对某人来说做某事
+    s8.e1(default): The bag is too heavy [[for]] a child. // 这个包对孩子来说太重了。
+  s9 [core] (-) 作为，当作 | used to indicate the role or function of someone or something
+    搭配 have something for breakfast=早餐吃某物 ~ use something for a purpose=把某物用于某个目的
+    s9.e1(default): We had soup [[for]] lunch. // 我们午饭喝了汤。
+  s10 [extended] (-) 代表，代替 | used to indicate the person or organization represented by someone
+    搭配 speak for somebody=代表某人发言 ~ act for somebody=代表某人行事
+    s10.e1(default): I am speaking [[for]] the whole team. // 我代表整个团队发言。
+  s11 [extended] (-) 预定于，安排在 | used to indicate the intended time of an event or arrangement
+    搭配 be scheduled for a time=定于某个时间 ~ book something for a time=预订某个时间的某物
+    s11.e1(default): The meeting is scheduled [[for]] Monday. // 会议定在星期一。
+  s14 [extended] (-) [literary,uncommon] 因为，由于 | used to say that something is prevented by a particular person or thing
+    s14.e1(default): The path was hidden [[for]] the snow. // 小路被雪遮住了。
+@l2 conjunction | 引出对前句的原因说明
+  s15 [extended] (-) [formal,written] 因为，由于 | used to introduce an explanation or reason for what has just been said
+    句型 clause, for clause=前一分句，因后一分句所述的原因
+    s15.e1(default): We stayed indoors, [[for]] the rain was getting heavier. // 我们待在室内，因为雨越下越大。
+    note[common_mistake]: 连词 for 通常连接两个分句，引出的原因放在前一分句之后
+@x1 (l1 idiom extended) for all something
+  s12 [extended] (-) 尽管，虽然 | used to introduce a fact that makes what follows surprising
+    s12.e1(default): [[For all]] his experience, he made a basic mistake. // 他尽管经验丰富，却犯了一个基本错误。
+@x2 (l1 idiom extended) as for somebody / as for something
+  s13 [extended] (-) 至于，说到 | used to introduce a person or thing that is being considered separately
+    s13.e1(default): [[As for]] dinner, we can eat at home. // 至于晚饭，我们可以在家吃。

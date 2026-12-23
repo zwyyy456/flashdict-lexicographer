@@ -1,0 +1,30 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 since
+@l1 preposition | 表示从过去某时起
+  s1 [core] (-) 自从，从……以来 | from a particular time in the past until a later time, usually the present
+    句型 since a particular time=自从某个时间
+    s1.e1(default): Maya has lived here [[since]] 2020. // 玛雅从2020年起就住在这里。
+    note[common_mistake]: 表示持续到现在时，主句通常用现在完成时；since 后接时间点，而不是时间段
+@l2 conjunction | 引出时间或原因
+  s2 [core] (-) 自从 | from the time when something happened until a later time, usually the present
+    句型 since somebody did something=自从某人做了某事
+    s2.e1(default): I have known Leo [[since]] we were children. // 我和利奥从小就认识。
+    note[common_mistake]: 表示持续到现在时，主句通常用现在完成时，since 从句通常用一般过去时
+  s3 [core] (-) 因为，既然 | because something is true or already known
+    句型 since something is true=因为某事属实
+    s3.e1(default): [[Since]] the shop is closed, we can come back tomorrow. // 既然商店关门了，我们可以明天再来。
+@l3 adverb | 表示从那时到后来
+  s4 [core] (-) 此后，从那时以来 | from a particular time in the past until a later time
+    搭配 ever since=从那以后一直 ~ since then=从那时起
+    s4.e1(default): Nina moved away in June, and I haven't seen her [[since]]. // 尼娜六月搬走了，此后我就没见过她。
+  s5 [extended] (-) 在那以后 | at a time after a particular past event
+    搭配 has since become=后来成了
+    s5.e1(default): The old station closed in 1998 and has [[since]] become a museum. // 老车站于1998年关闭，后来成了一座博物馆。
+  s6 [extended] (-) 很久以前 | a long time before now or before a particular past time
+    搭配 long since=早已
+    s6.e1(default): The wooden bridge has long [[since]] disappeared. // 那座木桥早已不复存在。

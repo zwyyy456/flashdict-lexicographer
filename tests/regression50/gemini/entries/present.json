@@ -1,0 +1,1227 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "prɪˈzent"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "prɪˈzent"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "presents",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzents"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzents"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "presented",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "presented",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪd"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "presenting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "prɪˈzentɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "呈现、提出与正式给予",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "展示，呈现",
+            "en": "to show something or make it available for people to see"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The report presents the results in a clear chart.",
+              "zh": "报告用一张清晰的图表展示了结果。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 19,
+                    "text": "presents"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present something in something",
+              "zh": "以某种形式呈现某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present the results",
+              "zh": "展示结果"
+            },
+            {
+              "en": "present information",
+              "zh": "呈现信息"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "提出，提交",
+            "en": "to put forward an idea, argument or document for others to consider"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "She presented her proposal to the committee.",
+              "zh": "她向委员会提交了自己的提案。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present something to somebody",
+              "zh": "向某人提出或提交某事物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a proposal",
+              "zh": "提出提案"
+            },
+            {
+              "en": "present evidence",
+              "zh": "提交证据"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "颁发，赠送",
+            "en": "to formally give someone something such as a prize or gift"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The mayor presented the winner with a medal.",
+              "zh": "市长向获胜者颁发了一枚奖章。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 19,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present somebody with something",
+              "zh": "向某人颁发或赠送某物"
+            },
+            {
+              "pattern": "present something to somebody",
+              "zh": "向某人颁发或赠送某物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present an award",
+              "zh": "颁奖"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "引起，带来",
+            "en": "to cause a problem, opportunity or situation to exist"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The steep path presents a challenge for inexperienced walkers.",
+              "zh": "这条陡峭的小路对缺乏经验的徒步者来说是个挑战。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 23,
+                    "text": "presents"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present something to somebody",
+              "zh": "给某人带来某事物"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a challenge",
+              "zh": "带来挑战"
+            },
+            {
+              "en": "present an opportunity",
+              "zh": "提供机会"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "描述，表现",
+            "en": "to describe or portray someone or something in a particular way"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The film presents the scientist as a determined outsider.",
+              "zh": "这部电影把那位科学家描绘成一个坚定的局外人。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "text": "presents"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s5.e2",
+              "en": "He presented himself as an experienced adviser.",
+              "zh": "他把自己表现成一位经验丰富的顾问。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present somebody as something",
+              "zh": "把某人描绘成某种人"
+            },
+            {
+              "pattern": "present something as something",
+              "zh": "把某事物描述为某事物"
+            },
+            {
+              "pattern": "present yourself as something",
+              "zh": "把自己表现为某种人"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "主持，播报",
+            "en": "to introduce and appear in a television or radio programme"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "She presents the evening news on local television.",
+              "zh": "她在当地电视台主持晚间新闻。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "text": "presents"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a programme",
+              "zh": "主持节目"
+            },
+            {
+              "en": "present the news",
+              "zh": "播报新闻"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "上演，演出",
+            "en": "to produce or perform a play or other entertainment for an audience"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The theatre will present a new play next month.",
+              "zh": "这家剧院下个月将上演一部新剧。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a play",
+              "zh": "上演戏剧"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "出示",
+            "en": "to show an official document or ticket to someone who needs to check it"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "Please present your passport at the desk.",
+              "zh": "请在柜台出示护照。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a passport",
+              "zh": "出示护照"
+            },
+            {
+              "en": "present a ticket",
+              "zh": "出示票证"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "介绍，引见",
+            "en": "to formally introduce someone to another person or group"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The ambassador presented the new delegates to the president.",
+              "zh": "大使向总统介绍了新来的代表。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 24,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present somebody to somebody",
+              "zh": "把某人介绍给某人"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "就诊，出现症状",
+            "en": "to come for medical treatment or have particular symptoms when examined"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "The patient presented with a persistent cough.",
+              "zh": "患者就诊时有持续咳嗽的症状。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present with something",
+              "zh": "就诊时出现某种症状"
+            }
+          ],
+          "labels": [
+            "domain:medicine"
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "使面对，使处理",
+            "en": "to make someone deal with something difficult or unexpected"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The manager presented the team with an impossible deadline.",
+              "zh": "经理给团队定了一个不可能完成的期限。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present somebody with something",
+              "zh": "使某人面对某事物"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "表现出，显示出",
+            "en": "to have or show a particular appearance or symptom"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The patient presented signs of dehydration.",
+              "zh": "患者出现了脱水的迹象。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 21,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:medicine",
+            "formal"
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "作，发表",
+            "en": "to give a speech or other formal talk"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The researcher presented a paper at the conference.",
+              "zh": "研究人员在会上宣读了一篇论文。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 24,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present a paper",
+              "zh": "宣读论文"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "展现出",
+            "en": "to have a particular appearance or aspect when seen"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The old house presents a charming appearance from the road.",
+              "zh": "从路上看，这座老房子显得很迷人。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 22,
+                    "text": "presents"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present an appearance",
+              "zh": "呈现某种外观"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        },
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "出现，来到",
+            "en": "to arrive or appear somewhere, especially formally or unexpectedly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "All candidates must present themselves at the office by nine.",
+              "zh": "所有候选人必须在九点前到办公室报到。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 27,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "formal"
+          ],
+          "patterns": [
+            {
+              "pattern": "present yourself at something",
+              "zh": "到某处报到"
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "出现",
+            "en": "to become available or possible"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "She accepted the job when the opportunity presented itself.",
+              "zh": "机会出现时，她接受了那份工作。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 42,
+                    "end": 51,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "an opportunity presents itself",
+              "zh": "机会出现"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "rare",
+          "definition": {
+            "zh": "举枪致敬",
+            "en": "to hold a weapon in the prescribed position as a military salute"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The soldiers presented arms as the officer passed.",
+              "zh": "军官经过时，士兵们举枪致敬。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "text": "presented"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "present arms",
+              "zh": "举枪致敬"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "adjective",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "ˈprezənt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "ˈprezənt"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "当前的与在场的",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "core",
+          "definition": {
+            "zh": "现在的，当前的",
+            "en": "existing or happening now"
+          },
+          "grammar": {
+            "position": "attributive_only"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "The present system needs to be updated.",
+              "zh": "现行制度需要更新。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the present situation",
+              "zh": "目前的情况"
+            },
+            {
+              "en": "the present system",
+              "zh": "现行制度"
+            }
+          ],
+          "synonyms": [
+            "current=当前的"
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "在场的，出席的",
+            "en": "being in a particular place, especially at an event"
+          },
+          "grammar": {
+            "position": "usually_predicative"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "All committee members were present at the meeting.",
+              "zh": "所有委员会成员都出席了会议。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 34,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present at something",
+              "zh": "出席某活动"
+            }
+          ],
+          "antonyms": [
+            "absent=缺席的"
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "存在的，含有的",
+            "en": "existing in a particular place or substance"
+          },
+          "grammar": {
+            "position": "usually_predicative"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "Small amounts of salt are naturally present in the water.",
+              "zh": "水中天然含有少量盐分。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 36,
+                    "end": 43,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "present in something",
+              "zh": "存在于某物中"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "extended",
+          "definition": {
+            "zh": "本次的，本篇的",
+            "en": "being the particular document, discussion or matter being considered"
+          },
+          "grammar": {
+            "position": "attributive_only"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The present study examines how children learn new words.",
+              "zh": "本研究考察儿童如何学习新词。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the present study",
+              "zh": "本研究"
+            },
+            {
+              "en": "the present case",
+              "zh": "本案"
+            }
+          ],
+          "labels": [
+            "formal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "ˈprezənt"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "ˈprezənt"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "presents",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈprezənts"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈprezənts"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "礼物、现在与现在时",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "core",
+          "definition": {
+            "zh": "礼物，礼品",
+            "en": "something that you give someone to show affection or mark an occasion"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "My sister gave me a book as a birthday present.",
+              "zh": "姐姐送了我一本书作为生日礼物。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 39,
+                    "end": 46,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a birthday present",
+              "zh": "生日礼物"
+            },
+            {
+              "en": "give somebody a present",
+              "zh": "送某人礼物"
+            }
+          ],
+          "synonyms": [
+            "gift=礼物"
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "core",
+          "definition": {
+            "zh": "现在，目前",
+            "en": "the period of time happening now"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "We cannot change the past, but we can act in the present.",
+              "zh": "我们无法改变过去，但可以在当下采取行动。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 49,
+                    "end": 56,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the past and the present",
+              "zh": "过去和现在"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "现在时",
+            "en": "a verb tense used for actions or states connected with the present"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "Use the present to describe a habit, as in 'She walks to work.'",
+              "zh": "描述习惯时用现在时，例如“She walks to work.”。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "text": "present"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the present tense",
+              "zh": "现在时"
+            }
+          ],
+          "labels": [
+            "domain:linguistics"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x4",
+      "baseLexeme": "l3",
+      "type": "idiom",
+      "text": "for the present",
+      "senses": [
+        {
+          "id": "s26",
+          "tier": "core",
+          "definition": {
+            "zh": "目前，暂时",
+            "en": "now or for the time being"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "For the present, the library will remain open on Sundays.",
+              "zh": "目前，图书馆星期天仍会开放。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "text": "For the present"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "for the present",
+              "zh": "目前，暂时"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l3",
+      "type": "idiom",
+      "text": "at present",
+      "senses": [
+        {
+          "id": "s27",
+          "tier": "core",
+          "definition": {
+            "zh": "目前，现在",
+            "en": "at the present time"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "The museum is closed at present for repairs.",
+              "zh": "博物馆目前因维修而关闭。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 31,
+                    "text": "at present"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "at present",
+              "zh": "目前"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    }
+  ],
+  "id": "present",
+  "headword": "present",
+  "variants": [],
+  "schemaVersion": 3
+}

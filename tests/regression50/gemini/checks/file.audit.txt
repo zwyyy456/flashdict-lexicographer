@@ -1,0 +1,60 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 file
+@l1 verb | 归档提交与排队行进 thirdPersonSingular:files past:filed pastParticiple:filed presentParticiple:filing
+  s1 [core] (transitivity=transitive,passive=allowed) 把……归档，存档 | to put a document in a particular place so that it can be found later
+    句型 file something under something=把某物归入某一类别
+    搭配 file a document=将文件归档
+    s1.e1(base): Please [[file]] the invoices under the supplier's name. // 请按供应商名称将发票归档。
+  s2 [core] (transitivity=transitive,passive=allowed) 提交，提出 | to officially give a document or request to an authority
+    搭配 file a tax return=提交纳税申报表 ~ file a complaint=提出投诉 ~ file a lawsuit=提起诉讼
+    s2.e1(past): The company [[filed]] its tax return in April. // 这家公司在四月提交了纳税申报表。
+  s3 [core] (transitivity=intransitive,passive=not_applicable) 申请，请求 | to make an official request for something
+    句型 file for something=申请某事物
+    搭配 file for bankruptcy=申请破产
+    s3.e1(past): She [[filed]] for divorce last month. // 她上个月提出了离婚申请。
+  s5 [core] (transitivity=intransitive,passive=not_applicable) 排成纵队行进 | to walk somewhere in a line one behind another
+    句型 file into something=排成一列进入某处 ~ file out of something=排成一列走出某处
+    s5.e1(past): The children [[filed]] into the classroom. // 孩子们排成一列走进教室。
+  s4 [extended] (transitivity=transitive,passive=allowed) 发送，提交 | to send a news report to an editor or news organization
+    搭配 file a report=提交报道
+    s4.e1(past): The reporter [[filed]] her story before the evening deadline. // 记者在晚间截稿前发回了她的报道。
+  s6 [extended] (transitivity=transitive,passive=allowed) 锉平，锉磨 | to smooth or shape something with a file
+    搭配 file your nails=锉指甲
+    s6.e1(past): He [[filed]] the rough edge of the metal plate. // 他锉平了金属板粗糙的边缘。
+@l2 noun | 文件档案与纵队锉刀 plural:files
+  s8 [core] (countability=countable) [domain:computing] 文件，文档 | a collection of information stored on a computer under a particular name
+    搭配 save a file=保存文件 ~ open a file=打开文件 ~ delete a file=删除文件
+    s8.e1(singular): Save the [[file]] before you close the program. // 关闭程序前请保存文件。
+  s9 [core] (countability=countable) 档案，卷宗 | a collection of documents or information about a particular person or subject
+    句型 a file on somebody / something=关于某人或某事的档案
+    搭配 keep a file=保存档案
+    s9.e1(singular): The lawyer reviewed the client's [[file]] before the meeting. // 律师在会面前查阅了客户的档案。
+  s10 [core] (countability=countable) 文件夹，档案夹 | a folder or container in which papers are kept together
+    搭配 put something in a file=把某物放进文件夹
+    s10.e1(singular): The signed contract is in the blue [[file]] on my desk. // 签好的合同在我桌上的蓝色文件夹里。
+  s13 [core] (countability=countable) 锉刀 | a tool with a rough surface used for smoothing or shaping something
+    搭配 a nail file=指甲锉
+    s13.e1(singular): Use a [[file]] to smooth the sharp edge of the metal. // 用锉刀把金属的锋利边缘锉平。
+  s11 [extended] (countability=countable) 档案柜 | a piece of office furniture used for storing documents in order
+    近义 filing cabinet
+    s11.e1(singular): The old records are kept in a locked [[file]]. // 旧记录保存在一个上锁的档案柜里。
+  s12 [extended] (countability=countable) 纵列，纵队 | a line of people or things arranged one behind another
+    搭配 in single file=排成单列
+    s12.e1(singular): The hikers walked along the narrow path in single [[file]]. // 徒步者排成单列沿着狭窄的小路行走。
+@x1 (l1 phrasal_verb extended) file something away
+  s7 [extended] (transitivity=transitive,passive=allowed) 把……归档保存 | to put a document in a place where it will be kept
+    s7.e1(past): She [[filed away]] the receipts for future reference. // 她把收据归档保存，以备日后查阅。
+  s14 [extended] (transitivity=transitive,passive=allowed) 记在心里（以备日后使用） | to remember information so that you can use it later
+    s14.e1(past): He [[filed away]] the idea for future use. // 他把这个想法记在心里，以备日后使用。
+@x2 (l2 collocation core) on file
+  s15 [core] (-) 存档，备查 | kept in a file so that it can be referred to when needed
+    搭配 keep something on file=将某物存档备查 ~ have something on file=留有某物的存档
+    s15.e1(singular): We will keep your application [[on file]] for six months. // 我们会将你的申请存档保留六个月。
+@x3 (l2 idiom extended) the rank and file
+  s16 [extended] (-) 普通成员，基层人员 | the ordinary members of an organization, rather than its leaders
+    s16.e1(singular): The new policy was unpopular with [[the rank and file]]. // 这项新政策在基层成员中不受欢迎。

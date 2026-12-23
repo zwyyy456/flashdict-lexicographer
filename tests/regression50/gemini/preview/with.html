@@ -1,0 +1,348 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>with · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/with.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　1 组</div><a href="#l1"><span>介词 01</span>表示伴随、使用及关系等<small>22</small></a>
+<p class="dim">22 个用法 · 22 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="with">
+<header class="entry-header"><h1 class="headword" lang="en">with</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="preposition">介词 01</span>表示伴随、使用及关系等</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/wɪð/</span></span><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/wɪθ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/wɪð/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/wɪθ/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">和……一起，跟</span></h4>
+<p class="def-en" lang="en">in the company of somebody</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">with somebody</span><span class="pat-zh">和某人一起</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">I went to the cinema <mark class="target" data-form="default">with</mark> my sister.</p><p class="ex-zh">我和姐姐一起去了电影院。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">带着，携带</span></h4>
+<p class="def-en" lang="en">having or carrying something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">with something</span><span class="pat-zh">带着某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">A woman <mark class="target" data-form="default">with</mark> an umbrella waited outside.</p><p class="ex-zh">一位带着伞的女士在外面等候。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">具有，带有</span></h4>
+<p class="def-en" lang="en">having a particular feature or quality</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">They live in a house <mark class="target" data-form="default">with</mark> a red door.</p><p class="ex-zh">他们住在一所带红门的房子里。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a person with experience</span><span class="col-zh">有经验的人</span></div></div>
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">用，以</span></h4>
+<p class="def-en" lang="en">using a tool, substance or method</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">do something with something</span><span class="pat-zh">用某物做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">He cut the bread <mark class="target" data-form="default">with</mark> a knife.</p><p class="ex-zh">他用刀切面包。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">以，怀着，用……方式</span></h4>
+<p class="def-en" lang="en">in a particular manner, or showing a particular emotion or attitude</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">She accepted the award <mark class="target" data-form="default">with</mark> pride.</p><p class="ex-zh">她自豪地接受了这个奖项。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">with confidence</span><span class="col-zh">自信地</span></div><div class="collocation"><span class="col-en" lang="en">with care</span><span class="col-zh">小心地</span></div></div>
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">由于，因为</span></h4>
+<p class="def-en" lang="en">because of a feeling, illness or condition</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">His hands were shaking <mark class="target" data-form="default">with</mark> fear.</p><p class="ex-zh">他的双手因恐惧而颤抖。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">tremble with fear</span><span class="col-zh">吓得发抖</span></div><div class="collocation"><span class="col-en" lang="en">red with embarrassment</span><span class="col-zh">窘得脸红</span></div><div class="collocation"><span class="col-en" lang="en">in bed with the flu</span><span class="col-zh">因流感卧床</span></div></div>
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">对，关于</span></h4>
+<p class="def-en" lang="en">concerning somebody or something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">what is wrong with something</span><span class="pat-zh">某物出了什么问题</span></div><div class="pattern"><span class="pat-en" lang="en">the problem with something</span><span class="pat-zh">某事物的问题</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">What is wrong <mark class="target" data-form="default">with</mark> the printer?</p><p class="ex-zh">这台打印机出了什么问题？</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">与……有关系，与……交往</span></h4>
+<p class="def-en" lang="en">having a particular relationship or interaction with somebody</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is very patient <mark class="target" data-form="default">with</mark> young children.</p><p class="ex-zh">她对幼儿很有耐心。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">agree with somebody</span><span class="col-zh">同意某人的看法</span></div><div class="collocation"><span class="col-en" lang="en">be patient with somebody</span><span class="col-zh">对某人有耐心</span></div></div>
+</section>
+<section class="sense" data-sense-id="s9" data-tier="core" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">支持，赞同</span></h4>
+<p class="def-en" lang="en">supporting somebody or sharing their opinion</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be with somebody on something</span><span class="pat-zh">在某事上赞同某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;m <mark class="target" data-form="default">with</mark> you on that proposal.</p><p class="ex-zh">我赞同你的那项提议。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="core" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">与……相对抗</span></h4>
+<p class="def-en" lang="en">against somebody in a fight, argument or competition</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">The two neighbours argued <mark class="target" data-form="default">with</mark> each other about the fence.</p><p class="ex-zh">两位邻居为篱笆争吵起来。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">fight with somebody</span><span class="col-zh">与某人打斗</span></div><div class="collocation"><span class="col-en" lang="en">compete with somebody</span><span class="col-zh">与某人竞争</span></div></div>
+</section>
+<section class="sense" data-sense-id="s11" data-tier="core" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">随着，与……同时</span></h4>
+<p class="def-en" lang="en">at the same time as something or as a result of its development</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">The pain should ease <mark class="target" data-form="default">with</mark> time.</p><p class="ex-zh">疼痛应该会随着时间推移而减轻。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">with age</span><span class="col-zh">随着年龄增长</span></div><div class="collocation"><span class="col-en" lang="en">with time</span><span class="col-zh">随着时间推移</span></div></div>
+</section>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">在……情况下，随着</span></h4>
+<p class="def-en" lang="en">used to describe a situation that exists while something else happens</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">with something open</span><span class="pat-zh">在某物打开的情况下</span></div><div class="pattern"><span class="pat-en" lang="en">with somebody doing something</span><span class="pat-zh">在某人做某事的情况下</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">With</mark> the windows open, the room felt cooler.</p><p class="ex-zh">窗户开着，房间感觉凉快了些。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>with 后可接名词及其补足语，构成表示伴随情况的结构</p></div></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 10　由……负责，由……保管 · 受雇于，为……工作 …</summary>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">由……负责，由……保管</span></h4>
+<p class="def-en" lang="en">in the care or possession of somebody</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">leave something with somebody</span><span class="pat-zh">把某物留给某人保管</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">I left the keys <mark class="target" data-form="default">with</mark> the receptionist.</p><p class="ex-zh">我把钥匙留给了前台接待员保管。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">受雇于，为……工作</span></h4>
+<p class="def-en" lang="en">employed by an organization</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be with a company</span><span class="pat-zh">在一家公司工作</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">She has been <mark class="target" data-form="default">with</mark> the company for ten years.</p><p class="ex-zh">她在这家公司工作了十年。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">15</span><span class="def-zh">用……填满，用……覆盖</span></h4>
+<p class="def-en" lang="en">used to say what fills or covers something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">fill something with something</span><span class="pat-zh">用某物填满某物</span></div><div class="pattern"><span class="pat-en" lang="en">cover something with something</span><span class="pat-zh">用某物覆盖某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">The garden was covered <mark class="target" data-form="default">with</mark> snow.</p><p class="ex-zh">花园被雪覆盖了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">16</span><span class="def-zh">顺着，沿着</span></h4>
+<p class="def-en" lang="en">in the same direction as something</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">The boat drifted <mark class="target" data-form="default">with</mark> the current.</p><p class="ex-zh">小船顺流漂去。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">with the wind</span><span class="col-zh">顺风</span></div><div class="collocation"><span class="col-en" lang="en">with the current</span><span class="col-zh">顺流</span></div></div>
+</section>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">17</span><span class="def-zh">由……作出决定，由……负责</span></h4>
+<p class="def-en" lang="en">used to say who is responsible for making a decision</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">rest with somebody</span><span class="pat-zh">由某人决定</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">The final decision rests <mark class="target" data-form="default">with</mark> the director.</p><p class="ex-zh">最终决定权在主管手中。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">18</span><span class="def-zh">尽管有，虽然</span></h4>
+<p class="def-en" lang="en">despite a particular fact or condition</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">with all something</span><span class="pat-zh">尽管有某事物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">With</mark> all his experience, he still made a mistake.</p><p class="ex-zh">尽管他经验丰富，还是犯了一个错误。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">19</span><span class="def-zh">在……方面，以……来看</span></h4>
+<p class="def-en" lang="en">in relation to a particular person or group</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">This dish is popular <mark class="target" data-form="default">with</mark> children.</p><p class="ex-zh">这道菜很受孩子们欢迎。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">popular with somebody</span><span class="col-zh">受某人欢迎</span></div></div>
+</section>
+<section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">20</span><span class="def-zh">与……一致，与……相比</span></h4>
+<p class="def-en" lang="en">in comparison or agreement with something</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her account of the meeting agrees <mark class="target" data-form="default">with</mark> mine.</p><p class="ex-zh">她对会议的描述与我的一致。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">in common with somebody</span><span class="col-zh">与某人一样</span></div><div class="collocation"><span class="col-en" lang="en">agree with something</span><span class="col-zh">与某事物一致</span></div><div class="collocation"><span class="col-en" lang="en">compare something with something</span><span class="col-zh">将某物与某物相比</span></div></div>
+</section>
+<section class="sense" data-sense-id="s21" data-tier="extended" id="s21">
+<div class="definition"><h4><span class="sense-number">21</span><span class="def-zh">对于……来说，在……身上</span></h4>
+<p class="def-en" lang="en">used to identify who experiences a condition or situation</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">It&#x27;s different <mark class="target" data-form="default">with</mark> my brother; he enjoys working at night.</p><p class="ex-zh">我弟弟的情况不同，他喜欢晚上工作。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">22</span><span class="def-zh">跟着，理解</span></h4>
+<p class="def-en" lang="en">following or understanding what somebody is saying</p></div>
+<div class="grammar"><span class="label" data-value="spoken">口语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be with somebody</span><span class="pat-zh">跟上某人的思路</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">Are you still <mark class="target" data-form="default">with</mark> me, or should I explain that again?</p><p class="ex-zh">你还跟得上吗，还是我应该再解释一遍？</p></div></div>
+
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

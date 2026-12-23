@@ -1,0 +1,31 @@
+独立编写下列一个词头的英汉学习词典。只用本题，不查询网页、旧稿、其它词或历史。候选只查漏，禁止照抄。覆盖现代常用义、重要短语、易混点，避免重复。事实冲突只返回 !FACT 加问题。
+只输出合法 JSON 对象，顶层按给定词元 ID 分组。每组含 guide（约12字中文导语，不带句号）、senses 数组、可选 notes。每词元至少一个非短语义。例示结构：
+{"l1":{"guide":"录制与记录","senses":[{"tier":"c","grammar":"T","zh":"录制","en":"to store sound or images for later use","example":"We recorded the concert.","form":"p","translation":"我们录下了音乐会。","patterns":["record something=录下某事物"]}]}}
+每义填 tier、grammar、zh、en、example、translation。c 核心、e 扩展、r 少见。核心义至少一项实用 patterns 或 collocations，各项为英文=中译。只在有教学价值时写 notes（!易错、?辨析或普通提示）。这些字段及 labels、synonyms、antonyms 均为字符串数组，可选字段无内容省略。extra 为补充例句对象数组，每条独立填写 example、translation、必要时 form。
+短语义加 phrase，前缀 v:短语动词 p:介词动词 i:习语 c:搭配。用 somebody/something 占位。变体用空格 / 空格隔开并写完整形式，同短语各义保持一致。句型、搭配和句中对象须符合词义。
+例句原创、独立可懂，清楚体现目标义。按本词元匹配实际拼写，有多个同形槽位必须给 form 短码，包括 extra。例：recorded 过去式填 p，过去分词填 pp。看词头自身，短语中其他词的形态不填。唯一时省略。默认纯英文；目标多次出现或固定成分有多种匹配时用 [[...]] 指定完整目标，如 I waited for you [[for]] an hour. 或 She [[ran]] the battery [[down]]. 不圈可替换宾语。
+近义译法用中文逗号，简释不用前置括号、分号或句末标点。动词英文简释以 to 开头。缩写用直撇号。grammar 不适用填 -，状态补语加 ,state。不要回写词性、音标、屈折表、义项编号或位置。
+I不及物 T及物可被动 T0及物无被动 TI两用 IP:on等表示介词被动。已有直接宾语且可被动的结构用 T。C可数 U不可数 CU两用 S通常单数 PL通常复数（可用 C,S 或 U,S）。
+形态 b=base s=singular t=thirdPersonSingular p=past pp=pastParticiple ing=presentParticiple pl=plural
+labels 数组可选值：figurative us written domain:law domain:sports spoken formal euphemistic domain:nautical domain:golf uk extended uncommon informal declining domain:procedure dated proverb solemn domain:computing domain:business domain:politics domain:music domain:academic domain:printing domain:engineering domain:finance domain:linguistics domain:medicine domain:publishing domain:cricket domain:baseball literary slang
+当前词元（只按标识引用）
+l1 noun s=wind pl=winds
+l2 verb b=wind t=winds p=winded pp=winded ing=winding winded 必填form=p/pp
+l3 verb b=wind t=winds p=wound pp=wound ing=winding wound 必填form=p/pp
+l4 noun s=wind pl=winds
+OEWN 查漏线索，可能过细或有误
+n-1 air moving (sometimes with considerable force) from an area of high pressure to an area of low pressure
+n-1 a tendency or force that influences events
+n-1 breath
+n-1 empty rhetoric or insincere or exaggerated talk
+n-1 an indication of potential opportunity
+n-1 a musical instrument in which the sound is produced by an enclosed column of air that is moved by bellows or the human breath
+n-1 a reflex that expels intestinal gas through the anus
+n-2 the act of winding or twisting
+v-1 to move or cause to move in a sinuous, spiral, or circular course
+v-1 extend in curves and turns
+v-1 arrange or coil around
+v-1 coil the spring of (some mechanical device) by turning a stem
+v-1 form into a wreath
+v-1 raise or haul up with or as if with mechanical help
+v-2 catch the scent of; get wind of

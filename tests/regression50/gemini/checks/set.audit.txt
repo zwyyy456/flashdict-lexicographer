@@ -1,0 +1,204 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 set
+@l1 verb | 放置设定及进入某种状态 thirdPersonSingular:sets past:set pastParticiple:set presentParticiple:setting
+  s1 [core] (transitivity=transitive,passive=allowed) 放，搁 | to put something in a particular place or position
+    句型 set something on something=把某物放在某物上 ~ set something beside something=把某物放在某物旁边
+    s1.e1(past): She [[set]] the tray on the kitchen table. // 她把托盘放在厨房桌上。
+  s2 [core] (transitivity=transitive,passive=allowed) 设定，调整 | to adjust a device or control to a particular level, time or position
+    句型 set something to something=把某物调到某个数值 ~ set something for a time=把某物设定在某个时间
+    搭配 set an alarm=设定闹钟 ~ set a timer=设定计时器
+    s2.e1(base): [[Set]] the oven to 180 degrees before baking. // 烘烤前把烤箱调到180度。
+  s3 [core] (transitivity=transitive,passive=allowed) 确定，规定 | to decide officially or firmly on a value, date, limit or rule
+    搭配 set a date=确定日期 ~ set a price=定价 ~ set a limit=设定限额 ~ set a standard=制定标准
+    s3.e1(pastParticiple): The school has [[set]] a deadline for applications. // 学校已经确定了申请截止日期。
+  s4 [core] (transitivity=transitive,passive=allowed) 设立，确立 | to establish a goal, record or example for others
+    搭配 set a goal=设立目标 ~ set a record=创造纪录 ~ set an example=树立榜样
+    s4.e1(past): The runner [[set]] a world record in the final yesterday. // 这名赛跑选手昨天在决赛中创造了世界纪录。
+  s5 [core] (transitivity=transitive,passive=allowed) 使处于，使变成 | to cause someone or something to be in a particular state or to start doing something
+    句型 set somebody doing something=使某人开始做某事 ~ set something free=释放某物 ~ set something on fire=使某物着火
+    s5.e1(past): The news [[set]] everyone talking yesterday. // 昨天这条消息让大家议论起来。
+  s6 [core] (transitivity=transitive,passive=allowed) 设置，安排 | to place a story or event in a particular time or place
+    句型 set something in a place or time=把某事的背景设在某地或某时 ~ be set in a place or time=以某地或某时为背景
+    s6.e1(past): The director [[set]] the film in 1920s Shanghai when she made it last year. // 导演去年拍摄这部影片时，将背景设定在20世纪20年代的上海。
+  s7 [core] (transitivity=transitive,passive=allowed) 布置餐桌 | to put plates, knives, forks and other things on a table ready for a meal
+    搭配 set the table=摆放餐具
+    s7.e1(thirdPersonSingular): She [[sets]] the table for dinner every evening. // 她每天晚上都摆好餐具准备吃晚饭。
+  s8 [core] (transitivity=intransitive,passive=not_applicable) 落下 | to disappear below the horizon
+    搭配 the sun sets=太阳落下
+    反义 rise
+    s8.e1(thirdPersonSingular): The sun [[sets]] behind the hills in winter. // 冬天太阳从山后落下。
+  s9 [core] (transitivity=intransitive,passive=not_applicable) 凝固，变硬 | to become firm or solid after being liquid or soft
+    搭配 jelly sets=果冻凝固
+    s9.e1(thirdPersonSingular): Leave the jelly in the fridge until it [[sets]]. // 把果冻放在冰箱里，直到它凝固。
+  s10 [extended] (transitivity=transitive,passive=allowed) 给……布置，给……出 | to give someone a task, question or piece of work to do
+    句型 set somebody something=给某人布置某事 ~ set something for somebody=给某人布置某事
+    s10.e1(past): The teacher [[set]] the class an essay on climate change yesterday. // 老师昨天给全班布置了一篇关于气候变化的作文。
+  s11 [extended] (transitivity=transitive,passive=allowed) 镶嵌 | to fix a stone or other decorative object firmly into a surface
+    句型 set something in something=把某物镶在某物中 ~ be set with something=镶嵌着某物
+    s11.e1(past): The jeweller [[set]] the diamond in a gold ring last week. // 珠宝匠上周把钻石镶在了一枚金戒指上。
+  s12 [extended] (transitivity=transitive,passive=allowed) [domain:medicine] 接合，使复位 | to put a broken bone into the correct position so that it can heal
+    搭配 set a broken bone=使骨折的骨头复位
+    s12.e1(past): The doctor [[set]] her broken arm yesterday before putting it in a cast. // 昨天医生先将她骨折的手臂复位，然后打上石膏。
+  s13 [extended] (transitivity=transitive,passive=allowed) [domain:music] 为……谱曲 | to write music for words so that they can be sung
+    句型 set something to music=为文字谱曲
+    s13.e1(past): The composer [[set]] the poem to music last year. // 作曲家去年为这首诗谱了曲。
+  s14 [extended] (transitivity=transitive,passive=allowed) [domain:printing] 排，排印 | to arrange text in type ready for printing
+    句型 set something in type=为某物排字
+    s14.e1(past): The printer [[set]] the title in large letters yesterday. // 印刷工昨天用大号字体排了标题。
+  s15 [extended] (transitivity=transitive,passive=allowed) 使发型固定，给……做造型 | to arrange someone's hair so that it keeps a particular shape
+    搭配 have one's hair set=做头发
+    s15.e1(pastParticiple): She had her hair [[set]] for the wedding yesterday. // 她昨天为婚礼做了头发。
+  s16 [extended] (transitivity=transitive,passive=allowed) 放置，设置 | to put a trap or other device in position ready to work
+    搭配 set a trap=设陷阱
+    s16.e1(past): The farmer [[set]] a trap near the fence yesterday. // 农场主昨天在篱笆附近设了一个陷阱。
+  s17 [extended] (transitivity=transitive,passive=not_applicable) 结果 | to begin to produce fruit after flowering
+    搭配 set fruit=结果
+    s17.e1(base): The tomato plants failed to [[set]] fruit in the cold weather. // 天气寒冷，番茄植株没有结果。
+    note[usage]: 此义中 fruit 通常作固定搭配的一部分
+  s18 [extended] (transitivity=transitive,passive=allowed) 让……攻击 | to cause an animal or person to attack someone
+    句型 set somebody or something on somebody=让某人或某动物攻击某人
+    s18.e1(past): The guard [[set]] his dog on the intruder last night. // 昨晚警卫放狗攻击闯入者。
+@l2 noun | 成套物品集合及比赛单元 plural:sets
+  s35 [core] (countability=countable) 一套，一组 | a group of similar or related things that belong together or are used together
+    句型 a set of something=一套某物
+    搭配 a set of keys=一串钥匙 ~ a set of rules=一套规则
+    s35.e1(singular): She bought a [[set]] of six glasses. // 她买了一套六只玻璃杯。
+  s36 [core] (countability=countable) 一群人，圈子 | a group of people who share a social position, interests or way of life
+    句型 a set of people=一群人
+    搭配 the literary set=文学圈
+    s36.e1(singular): The club attracts a wealthy [[set]] of regular visitors. // 这家俱乐部吸引了一群富有的常客。
+  s37 [core] (countability=countable) 电视机，收音机 | a piece of equipment that receives television or radio signals
+    搭配 a television set=一台电视机 ~ a radio set=一台收音机
+    s37.e1(singular): They watched the match on an old television [[set]]. // 他们用一台旧电视机观看了比赛。
+  s38 [core] (countability=countable) 布景，拍摄场地 | the scenery and surroundings used for a film, television programme or play
+    搭配 a film set=电影拍摄场地 ~ on set=在拍摄现场
+    s38.e1(singular): The actors returned to the [[set]] after lunch. // 演员们午饭后回到了拍摄现场。
+  s39 [core] (countability=countable) [domain:sports] 盘 | a division of a tennis or similar match consisting of a number of games
+    搭配 win a set=赢得一盘 ~ the first set=第一盘
+    s39.e1(singular): She won the first [[set]] six games to four. // 她以六局比四局赢得了第一盘。
+  s40 [core] (countability=countable) 集合 | a collection of distinct objects considered as a single group in mathematics
+    搭配 a set of numbers=一个数集 ~ an empty set=空集
+    s40.e1(singular): The [[set]] contains all the even numbers between one and ten. // 这个集合包含一到十之间的所有偶数。
+  s41 [extended] (countability=countable) 一组练习 | a series of repeated exercises performed together
+    句型 a set of exercises=一组练习
+    s41.e1(plural): He completed three [[sets]] of ten squats. // 他完成了三组深蹲，每组十次。
+  s42 [extended] (countability=countable) [domain:music] 一组演奏曲目，一场表演 | a series of songs or pieces played by a musician or group during a performance
+    搭配 play a set=演出一组曲目
+    s42.e1(singular): The band opened its [[set]] with a new song. // 乐队以一首新歌开始了这场演出。
+  s43 [extended] (countability=countable) [uk] 按能力分的班组 | a group of students taught together because they have similar ability in a subject
+    s43.e1(singular): She is in the top [[set]] for maths. // 她在数学程度最高的班组。
+  s44 [extended] (countability=uncountable) 凝固，硬化 | the process or state of becoming firm or solid
+    s44.e1(singular): The cement needs several hours to achieve a firm [[set]]. // 水泥需要几个小时才能充分硬化。
+  s45 [rare] (countability=countable,numberRestriction=usually_singular) 神态，姿态 | the fixed way in which a part of someone's body is held
+    句型 the set of somebody's jaw=某人下巴的姿态
+    s45.e1(singular): The [[set]] of his jaw showed his determination. // 他紧绷的下巴显示出他的决心。
+  s46 [rare] (countability=countable) [domain:academic] 心理倾向，心态 | a tendency or readiness to think or respond in a particular way
+    搭配 a mental set=思维定势
+    s46.e1(singular): Her mental [[set]] made the familiar solution seem like the only option. // 她的思维定势使那个熟悉的解决办法看起来像是唯一的选择。
+@l3 adjective | 固定不变或准备就绪的
+  s47 [core] (gradable=False) 固定的，规定的 | fixed or established and not normally changed
+    搭配 set hours=固定时间 ~ a set price=固定价格 ~ a set date=确定的日期
+    s47.e1(default): The museum has [[set]] opening hours throughout the year. // 这家博物馆全年都有固定的开放时间。
+  s48 [core] (position=usually_predicative) 准备好的，即将发生的 | ready or likely to do something or for something to happen
+    句型 be set to do something=准备做某事，即将做某事 ~ be set for something=为某事做好准备
+    s48.e1(default): The team is [[set]] to begin work next week. // 团队准备下周开始工作。
+  s49 [core] (position=usually_predicative) 决心已定的 | determined to do or have something
+    句型 be set on doing something=决心做某事
+    s49.e1(default): She is [[set]] on studying medicine despite the long training. // 尽管医学培训时间很长，她仍决心学医。
+  s50 [extended] (gradable=False) [uk] 指定的，规定必读的 | chosen officially for people to study, read or complete
+    搭配 a set text=指定课文 ~ a set book=指定读物
+    s50.e1(default): Students must answer questions on the [[set]] texts. // 学生必须回答有关指定课文的问题。
+  s51 [extended] (-) 僵硬不变的，固定的 | held in a fixed position or expression
+    搭配 a set expression=僵硬的表情 ~ a set smile=僵硬的微笑
+    s51.e1(default): He listened with a [[set]] expression on his face. // 他听着，脸上的表情一动不动。
+  s52 [extended] (position=usually_predicative) 位于……的，坐落在……的 | located in a particular place or surrounded by something
+    句型 be set among something=坐落在某物之中 ~ be set against something=以某物为背景
+    s52.e1(default): The house is [[set]] among tall pine trees. // 房子坐落在高大的松树丛中。
+    s52.e2(default): The village is [[set]] against a backdrop of snow-covered mountains. // 这个村庄坐落在雪山背景的映衬下。
+    note[comparison]: 此处的 be set against something 指以某景物或环境为背景（主语多为地点、建筑或场景），区别于表示人“坚决反对某事”的用法
+  s53 [extended] (position=usually_predicative,gradable=False) 凝固的，硬化的 | firm or solid after being liquid or soft
+    s53.e1(default): The icing is [[set]], so you can cover the cake. // 糖霜已经凝固，你可以把蛋糕盖起来了。
+  s55 [extended] (position=usually_predicative) 坚决反对的 | strongly opposed to something
+    句型 be set against (doing) something=坚决反对（做）某事
+    s55.e1(default): Her parents are [[set]] against her moving abroad. // 她父母坚决反对她移居国外。
+@x1 (l1 phrasal_verb core) set something up
+  s19 [core] (transitivity=transitive,passive=allowed) 建立，创办 | to start an organization, business or system
+    句型 set up an organization=建立组织 ~ set up a business=创办企业
+    s19.e1(past): They [[set up]] a charity last year to support young carers. // 他们去年创办了一家慈善机构，帮助年少的照护者。
+  s20 [core] (transitivity=transitive,passive=allowed) 安装，准备好 | to put equipment or a system in place and make it ready to use
+    搭配 set up a computer=安装好电脑 ~ set up an account=建立账户
+    s20.e1(past): I [[set up]] the printer yesterday before the meeting. // 昨天开会前我安装好了打印机。
+  s58 [core] (transitivity=transitive,passive=allowed) 安排，筹备 | to arrange for a meeting, event or activity to happen
+    搭配 set up a meeting=安排会议 ~ set up an appointment=预约
+    s58.e1(base): Could you [[set up]] a meeting with the client for Friday? // 你能安排周五和客户开个会吗？
+@x2 (l1 phrasal_verb core) set off
+  s21 [core] (transitivity=intransitive,passive=not_applicable) 出发，动身 | to begin a journey
+    句型 set off for a place=动身前往某地 ~ set out on a journey=踏上旅程
+    s21.e1(past): We [[set off]] before dawn yesterday to avoid traffic. // 我们昨天黎明前出发，以避开交通拥堵。
+@x3 (l1 phrasal_verb extended) set something out
+  s23 [extended] (transitivity=transitive,passive=allowed) 清楚说明，列出 | to explain or present facts, ideas or plans clearly
+    s23.e1(thirdPersonSingular): The report [[sets out]] the reasons for the decision. // 报告列出了作出这一决定的理由。
+  s56 [extended] (transitivity=transitive,passive=allowed) 摆放，陈列 | to arrange or display things neatly so that they can be seen or used
+    s56.e1(past): She [[set out]] the cups and plates on the table. // 她把杯子和盘子整齐地摆放在桌子上。
+@x4 (l1 phrasal_verb core) set something off
+  s24 [core] (transitivity=transitive,passive=allowed) 引发，激起 | to cause an event or reaction to begin
+    搭配 set off an alarm=触发警报 ~ set off a reaction=引起反应
+    s24.e1(past): The announcement [[set off]] a wave of protests last week. // 这项公告上周引发了一波抗议。
+@x5 (l1 phrasal_verb extended) set something aside
+  s25 [extended] (transitivity=transitive,passive=allowed) 留出，拨出 | to keep something for a particular purpose
+    句型 set aside something for something=为某事留出某物
+    s25.e1(thirdPersonSingular): She [[sets aside]] some money each month for repairs. // 她每个月留出一些钱用于维修。
+  s26 [extended] (transitivity=transitive,passive=allowed) 暂时不考虑 | to stop thinking about or dealing with something for a time
+    s26.e1(past): They [[set aside]] their differences and worked together last year. // 去年他们暂时搁置分歧，共同合作。
+@x6 (l1 phrasal_verb extended) set in
+  s27 [extended] (transitivity=intransitive,passive=not_applicable) 开始并可能持续 | to begin and seem likely to continue for some time
+    搭配 winter sets in=冬天来临 ~ panic sets in=恐慌开始蔓延
+    s27.e1(past): Rain [[set in]] yesterday afternoon and lasted all night. // 昨天下午开始下雨，一直下了一夜。
+@x7 (l1 phrasal_verb extended) set somebody back
+  s28 [extended] (transitivity=transitive,passive=allowed) 使受挫，使延误 | to delay the progress of someone or something
+    s28.e1(past): The fire [[set back]] construction by several months last year. // 去年的火灾使施工延误了几个月。
+  s29 [extended] (transitivity=transitive,passive=not_applicable) [informal] 使损失，使花费 | to cost someone a particular amount of money
+    s29.e1(past): The repairs [[set]] us [[back]] nearly a thousand dollars last month. // 上个月的维修花了我们将近一千美元。
+@x8 (l1 phrasal_verb extended) set somebody to work
+  s30 [extended] (transitivity=transitive,passive=allowed) 使开始做 | to cause someone to begin working on a task
+    句型 set somebody to work on something=让某人着手做某事
+    s30.e1(past): The coach [[set]] the players [[to work]] on their passing yesterday. // 教练昨天让队员们开始练习传球。
+@x9 (l1 prepositional_verb extended) set about something
+  s31 [extended] (transitivity=intransitive,passive=not_applicable) 认真着手 | to begin dealing with a task with energy and determination
+    句型 set about doing something=着手做某事
+    s31.e1(past): We [[set about]] cleaning the kitchen after the party last night. // 昨晚聚会结束后，我们开始认真打扫厨房。
+@x10 (l1 phrasal_verb extended) set somebody apart
+  s32 [extended] (transitivity=transitive,passive=allowed) 区分，使显得突出 | to make someone or something different from others
+    句型 set somebody apart from somebody=使某人有别于某人
+    s32.e1(past): Her clear explanations [[set]] her [[apart]] from other teachers when she taught at the school last year. // 去年她在这所学校任教时，清晰的讲解使她有别于其他老师。
+@x11 (l1 phrasal_verb extended) set something down
+  s33 [extended] (transitivity=transitive,passive=allowed) 写下，记录 | to write something down in a clear or permanent form
+    s33.e1(past): She [[set down]] her memories of the journey in a notebook. // 她把旅途中的记忆写在笔记本上。
+  s57 [extended] (transitivity=transitive,passive=allowed) [formal] 放下 | to put down something that you are holding or carrying
+    s57.e1(past): He [[set down]] his heavy suitcase by the door. // 他把沉重的手提箱放在门边。
+@x12 (l1 phrasal_verb extended) set somebody up
+  s34 [extended] (transitivity=transitive,passive=allowed) [informal] 诬陷，陷害 | to make someone appear guilty of something they did not do
+    s34.e1(pastParticiple): He claimed that someone had [[set]] him [[up]] for the theft. // 他声称有人设局诬陷他偷窃。
+@x13 (l3 idiom extended) set in one's ways
+  s54 [extended] (-) 积习难改的，固执的 | unwilling to change established habits or opinions
+    s54.e1(default): My grandfather has become quite [[set in his ways]]. // 我祖父的生活习惯已经相当固定，不愿改变。
+    note[usage]: 常用于 be 或 become 之后
+@x14 (l1 phrasal_verb extended) set out
+  s59 [extended] (transitivity=intransitive,passive=not_applicable) 着手，开始 | to start doing something with a particular aim
+    句型 set out to do something=着手做某事
+    s59.e1(past): She [[set out]] to build her own business from scratch. // 她着手白手起家创办自己的企业。
+@x15 (l1 idiom core) set foot in something / set foot on something
+  s60 [core] (-) 踏入，进入 | to enter or visit a place
+    句型 set foot in a place=踏入某地 ~ set foot on something=踏上某物
+    s60.e1(base): He swore never to [[set foot in]] that house again. // 他发誓再也不踏进那所房子一步。
+    note[usage]: 常用于否定句或条件句
+@x16 (l1 idiom core) set fire to something
+  s61 [core] (-) 放火烧，使着火 | to make something start burning
+    句型 set fire to something=放火烧某物
+    s61.e1(past): Someone [[set fire to]] the abandoned warehouse last night. // 昨晚有人放火烧了那座废弃的仓库。
+    note[comparison]: 与 set something on fire 义近，但介词及语序不同

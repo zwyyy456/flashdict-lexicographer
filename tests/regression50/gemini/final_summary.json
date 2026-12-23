@@ -1,0 +1,190 @@
+{
+  "before_counts": {
+    "words": 50,
+    "senses": 1192,
+    "examples": 1219,
+    "forms": 6,
+    "flags": 243,
+    "flagWords": 48,
+    "main": 856,
+    "mainOK": 846,
+    "phrase": 363,
+    "phraseOK": 360
+  },
+  "before_kinds": {
+    "grammar": 46,
+    "usage": 31,
+    "missing": 77,
+    "meaning": 59,
+    "overlap": 24,
+    "tier": 6
+  },
+  "before_usage": {
+    "audit": {
+      "n": 50,
+      "seconds": 1093.78,
+      "input_tokens": 1088136,
+      "cached_input_tokens": 848640,
+      "output_tokens": 14578,
+      "reasoning_output_tokens": 5899,
+      "usd": 0.354818
+    },
+    "quiz": {
+      "n": 50,
+      "seconds": 903.21,
+      "input_tokens": 1003065,
+      "cached_input_tokens": 847360,
+      "output_tokens": 2878,
+      "reasoning_output_tokens": 166,
+      "usd": 0.212463
+    },
+    "all": {
+      "n": 100,
+      "seconds": 1996.99,
+      "input_tokens": 2091201,
+      "cached_input_tokens": 1696000,
+      "output_tokens": 17456,
+      "reasoning_output_tokens": 6065,
+      "usd": 0.567281
+    }
+  },
+  "before_content": {
+    "lexemes": 113,
+    "expressions": 303,
+    "main_senses": 832,
+    "phrase_senses": 360,
+    "senses": 1192,
+    "examples": 1219,
+    "patterns": 635,
+    "collocations": 673,
+    "notes": 87
+  },
+  "after_content": {
+    "lexemes": 113,
+    "expressions": 340,
+    "main_senses": 829,
+    "phrase_senses": 428,
+    "senses": 1257,
+    "examples": 1304,
+    "patterns": 672,
+    "collocations": 739,
+    "notes": 100
+  },
+  "triage": {
+    "counts": {
+      "confirmed": 132,
+      "minor": 80,
+      "false_positive": 31
+    },
+    "by_kind": {
+      "grammar": {
+        "confirmed": 28,
+        "minor": 6,
+        "false_positive": 12
+      },
+      "usage": {
+        "confirmed": 20,
+        "minor": 10,
+        "false_positive": 1
+      },
+      "missing": {
+        "confirmed": 34,
+        "minor": 38,
+        "false_positive": 5
+      },
+      "meaning": {
+        "confirmed": 34,
+        "minor": 20,
+        "false_positive": 5
+      },
+      "overlap": {
+        "confirmed": 13,
+        "minor": 4,
+        "false_positive": 7
+      },
+      "tier": {
+        "confirmed": 3,
+        "minor": 2,
+        "false_positive": 1
+      }
+    },
+    "wall_seconds": 414.42,
+    "cum_seconds": 3979.78,
+    "tokens": {
+      "input_tokens": 830166,
+      "output_tokens": 526666,
+      "cache_read_tokens": 20568,
+      "total_tokens": 1377400
+    }
+  },
+  "revise": {
+    "model": "Gemini Hydrogen (Medium)",
+    "wall_seconds": 133.52,
+    "cum_seconds": 847.84,
+    "tokens": {
+      "input_tokens": 1014374,
+      "output_tokens": 183531,
+      "cache_read_tokens": 462643,
+      "total_tokens": 1660548
+    },
+    "usd": 2.9327,
+    "ok_words": 50,
+    "revised_words": 48,
+    "skipped_clean": 2,
+    "first_pass_revised": 38,
+    "total_rework_calls": 17
+  },
+  "verify": {
+    "model": "Gemini Hydrogen (Medium)",
+    "wall_seconds": 144.22,
+    "audit_cum_seconds": 1208.35,
+    "quiz_cum_seconds": 430.15,
+    "audit_tokens": {
+      "input_tokens": 861723,
+      "output_tokens": 280783,
+      "cache_read_tokens": 12779,
+      "total_tokens": 1155285
+    },
+    "quiz_tokens": {
+      "input_tokens": 755625,
+      "output_tokens": 99071,
+      "cache_read_tokens": 38438,
+      "total_tokens": 893134
+    },
+    "total_tokens": {
+      "input_tokens": 1617348,
+      "output_tokens": 379854,
+      "cache_read_tokens": 51217,
+      "total_tokens": 2048419
+    },
+    "audit_usd": 3.3994,
+    "quiz_usd": 1.8794,
+    "total_usd": 5.2788,
+    "counts": {
+      "words": 50,
+      "flags": 111,
+      "flagWords": 34,
+      "main": 867,
+      "mainOK": 864,
+      "phrase": 437,
+      "phraseOK": 437,
+      "totalExamples": 1304,
+      "totalOK": 1301,
+      "misses": 3
+    },
+    "kinds": {
+      "overlap": 10,
+      "usage": 22,
+      "tier": 12,
+      "meaning": 11,
+      "grammar": 46,
+      "missing": 10
+    },
+    "ok_zero_flag_words": 16
+  },
+  "hydrogen_pricing": {
+    "input_per_1m": 1.5,
+    "cache_read_per_1m": 0.075,
+    "output_per_1m": 7.5
+  }
+}

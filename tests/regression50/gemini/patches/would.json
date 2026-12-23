@@ -1,0 +1,86 @@
+{
+  "add_senses": [
+    {
+      "definition": {
+        "en": "used to politely offer something to somebody or invite somebody to do something",
+        "zh": "你想要……吗，要不要……"
+      },
+      "examples": [
+        {
+          "example": "[[Would]] you [[like]] some tea?",
+          "form": "b",
+          "translation": "你想喝点茶吗？"
+        }
+      ],
+      "grammar": "-",
+      "parent": "x1",
+      "patterns": [
+        "Would you like something?=你想要……吗？",
+        "Would you like to do something?=你要不要做某事？"
+      ],
+      "tier": "core"
+    }
+  ],
+  "delete_senses": [
+    "s6"
+  ],
+  "expression_updates": [
+    {
+      "id": "x1",
+      "type": "idiom"
+    }
+  ],
+  "sense_updates": [
+    {
+      "definition": {
+        "en": "used to say that somebody was willing or unwilling to do something, or that something refused to work",
+        "zh": "愿意，不肯，怎么也不"
+      },
+      "examples": [
+        {
+          "example": "The driver [[would]] not take any money for the ride.",
+          "form": "b",
+          "translation": "司机不愿意收这趟车的钱。"
+        },
+        {
+          "example": "The car [[would]] not start this morning.",
+          "form": "b",
+          "translation": "今天早上汽车怎么也发动不起来。"
+        }
+      ],
+      "id": "s4",
+      "patterns": [
+        "would not / wouldn't do something=不愿意做某事，不肯做某事"
+      ]
+    },
+    {
+      "definition": {
+        "en": "used to describe something that happened regularly in the past",
+        "zh": "总是，常常，老是，总要"
+      },
+      "examples": [
+        {
+          "example": "Every summer, we [[would]] swim in the river.",
+          "form": "b",
+          "translation": "每年夏天，我们都会在河里游泳。"
+        },
+        {
+          "example": "He [[would]] leave his dirty cups on my desk.",
+          "form": "b",
+          "translation": "他老是把脏杯子留在我桌上。"
+        }
+      ],
+      "id": "s5",
+      "usageNotes": [
+        "?表示过去的习惯动作时可用 would；表示过去的状态通常用 used to",
+        "用于描述过去反复发生且令人不满的行为时，常译为“老是”“总要”"
+      ]
+    },
+    {
+      "id": "s11",
+      "usageNotes": [
+        "!同一主语时，would rather 后直接接动词原形（不加 to）；接不同主语时，从句动词通常用过去式（would rather somebody did something）"
+      ]
+    }
+  ]
+}

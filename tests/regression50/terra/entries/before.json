@@ -1,0 +1,511 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "preposition",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔː"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔːr"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示时间或位置在前",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "在……以前",
+            "en": "earlier than a particular time or event"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "Please finish your homework before dinner.",
+              "zh": "请在晚饭前完成作业。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 34,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "before something",
+              "zh": "在某事之前"
+            },
+            {
+              "pattern": "before doing something",
+              "zh": "在做某事之前"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "在……前面",
+            "en": "in front of somebody or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "A broad valley lay before them.",
+              "zh": "一片宽阔的山谷展现在他们眼前。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 25,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "stand before somebody",
+              "zh": "站在某人面前"
+            }
+          ],
+          "labels": [
+            "written"
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "extended",
+          "definition": {
+            "zh": "当着……的面，在……面前",
+            "en": "in the presence of a person or group, especially one with authority"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "The witness appeared before the court.",
+              "zh": "证人出庭作证。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 27,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "extended",
+          "definition": {
+            "zh": "先于，排在……前面",
+            "en": "ahead of somebody or something in an order or sequence"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The introduction comes before the first chapter.",
+              "zh": "引言位于第一章之前。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 23,
+                    "end": 29,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "比……更重要，优先于",
+            "en": "considered more important than somebody or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "She puts her family's needs before her own.",
+              "zh": "她把家人的需要放在自己的需要之前。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 34,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "conjunction",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔː"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔːr"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "连接先后发生的事情",
+      "senses": [
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "在……以前",
+            "en": "earlier than the time when something happens"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "Lock the door before you leave.",
+              "zh": "离开前把门锁好。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "before somebody does something",
+              "zh": "在某人做某事之前"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示将来的事情时，before 从句通常用一般现在时，不用 will"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "还没来得及……就",
+            "en": "used to say that something happens sooner than somebody can do something else"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The train left before I could get on.",
+              "zh": "我还没来得及上车，火车就开走了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 21,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "before somebody can do something",
+              "zh": "在某人来得及做某事之前"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "extended",
+          "definition": {
+            "zh": "才，过了……才",
+            "en": "used to say how much time passes until something happens"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "It was two weeks before we received an answer.",
+              "zh": "过了两周我们才收到答复。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 23,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "it is some time before something happens",
+              "zh": "过了一段时间某事才发生"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "宁可……也不愿",
+            "en": "rather than allowing or doing something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I would resign before I agreed to deceive customers.",
+              "zh": "我宁可辞职，也不愿同意欺骗顾客。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 21,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "pos": "adverb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔː"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "bɪˈfɔːr"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示以前或前方的位置",
+      "senses": [
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "以前，之前",
+            "en": "at an earlier time"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "I've seen this film before.",
+              "zh": "我以前看过这部电影。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 26,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "never before",
+              "zh": "以前从未"
+            },
+            {
+              "en": "the day before",
+              "zh": "前一天"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "在前面，在前方",
+            "en": "in front or ahead"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The path curved away, and a lake appeared before.",
+              "zh": "小路蜿蜒伸向远方，前面出现了一个湖。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 42,
+                    "end": 48,
+                    "text": "before"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "literary"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "before you know it",
+      "senses": [
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "很快，转眼之间",
+            "en": "very soon or surprisingly quickly"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "Keep practising and, before you know it, you'll be playing whole songs.",
+              "zh": "继续练习，很快你就能弹奏完整的歌曲了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 39,
+                    "text": "before you know it"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l3",
+      "type": "idiom",
+      "text": "before long",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "不久，很快",
+            "en": "soon after the time mentioned"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "The rain stopped, and before long the sun came out.",
+              "zh": "雨停了，没过多久太阳就出来了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 22,
+                    "end": 33,
+                    "text": "before long"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "before long",
+              "zh": "不久"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    }
+  ],
+  "id": "before",
+  "headword": "before",
+  "variants": [],
+  "schemaVersion": 3
+}

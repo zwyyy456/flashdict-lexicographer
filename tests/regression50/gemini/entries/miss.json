@@ -1,0 +1,1113 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mɪs",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mɪs",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "misses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɪsɪz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɪsəz",
+                  "form": "default"
+                },
+                {
+                  "ipa": "ˈmɪsɪz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "missed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mɪst",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mɪst",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "missed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mɪst",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mɪst",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "missing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɪsɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɪsɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "错过、未击中与思念",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "错过，未赶上",
+            "en": "to be too late to catch or attend something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "I missed the last bus and had to walk home.",
+              "zh": "我错过了末班公交车，只好走回家。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "miss a bus / train / flight",
+              "zh": "错过公交车／火车／航班"
+            },
+            {
+              "pattern": "miss an appointment / meeting",
+              "zh": "错过约会／会议"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "未出席，未参加",
+            "en": "to not attend an event or activity"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "She missed school for a week because she was ill.",
+              "zh": "她因病一周没去上学。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "miss school / work",
+              "zh": "缺课／缺勤"
+            },
+            {
+              "en": "miss a class",
+              "zh": "缺一节课"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "错过，未体验到",
+            "en": "to fail to experience or take advantage of something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "You'll miss the best part of the film if you leave now.",
+              "zh": "你现在离开就会错过这部电影最精彩的部分。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "text": "miss"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "miss an opportunity / chance",
+              "zh": "错过机会"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "未击中，未投中",
+            "en": "to fail to hit a target"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "The archer's arrow missed the bullseye by a few centimetres.",
+              "zh": "弓箭手射出的箭差了几厘米没射中靶心。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 25,
+                    "text": "missed"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s4.e2",
+              "en": "She missed the shot from close range.",
+              "zh": "她近距离射门未中。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "miss something by something",
+              "zh": "以某个差距未击中某物"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "未达到，未赶上",
+            "en": "to fail to reach a required level or meet a deadline"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The company missed its sales target last year.",
+              "zh": "这家公司去年没有达到销售目标。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "miss a target",
+              "zh": "未达到目标"
+            },
+            {
+              "en": "miss a deadline",
+              "zh": "未赶上截止期限"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "未看到，未听到，未注意到",
+            "en": "to fail to see, hear or notice something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "I missed the announcement because I was on the phone.",
+              "zh": "我当时正在打电话，所以没听到通知。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "miss something",
+              "zh": "没有注意到某事物"
+            },
+            {
+              "pattern": "miss what somebody says",
+              "zh": "没听清某人说的话"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "未理解，未领会",
+            "en": "to fail to understand something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "I missed the joke until someone explained it to me.",
+              "zh": "直到有人给我解释，我才听懂那个笑话。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "miss the point",
+              "zh": "没有领会要点"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "想念，思念",
+            "en": "to feel sad because someone or something is absent"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "I miss my family when I'm away from home.",
+              "zh": "我离家在外时会想念家人。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "text": "miss"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "s8.e2",
+              "en": "After moving inland, she missed walking by the sea.",
+              "zh": "搬到内陆后，她很怀念在海边散步。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 31,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "miss somebody / something",
+              "zh": "想念某人／某物"
+            },
+            {
+              "pattern": "miss doing something",
+              "zh": "怀念做某事"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "extended",
+          "definition": {
+            "zh": "因缺少而感到不便",
+            "en": "to notice the absence of something that is useful or familiar"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "I didn't think I'd miss my car, but the shops are a long walk away.",
+              "zh": "我没想到没有车会觉得不方便，可商店走过去很远。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "text": "miss"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "发现……不见了，察觉……不在了",
+            "en": "to notice that someone or something is no longer present"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "Nobody missed the key until they tried to lock the door.",
+              "zh": "直到大家要锁门时，才发现钥匙不见了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "漏掉，遗漏",
+            "en": "to fail to include or deal with something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "You missed a question on the form.",
+              "zh": "你漏填了表格上的一个问题。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "避开，未碰到",
+            "en": "to avoid hitting or touching someone or something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The cyclist swerved and just missed the dog.",
+              "zh": "骑车人猛地转向，险些撞到那只狗。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 35,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "未命中",
+            "en": "to fail to hit a target"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "He fired at the target but missed.",
+              "zh": "他朝靶子开枪，但没有打中。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 33,
+                    "text": "missed"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "接动词时通常用动名词，如 miss seeing somebody"
+        },
+        {
+          "type": "usage",
+          "zh": "大写称谓 Miss 另见"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mɪs",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mɪs",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "misses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɪsɪz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɪsəz",
+                  "form": "default"
+                },
+                {
+                  "ipa": "ˈmɪsɪz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "未击中、失误与年轻女子",
+      "senses": [
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "未击中，未命中",
+            "en": "an occasion when someone or something fails to hit a target"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The first shot was a miss, but the second hit the target.",
+              "zh": "第一枪没打中，但第二枪击中了目标。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "text": "miss"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a hit or a miss",
+              "zh": "命中或脱靶"
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "失败，未达到预期",
+            "en": "an attempt or result that fails to achieve what was intended"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The band's new album is a miss with critics.",
+              "zh": "这支乐队的新专辑没有获得评论界的认可。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 30,
+                    "text": "miss"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "rare",
+          "definition": {
+            "zh": "年轻女子，姑娘",
+            "en": "a young woman or girl"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "The young miss thanked her host for the dance.",
+              "zh": "那位年轻姑娘感谢主人邀她跳舞。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "text": "miss"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "dated"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "usage",
+          "zh": "大写称谓 Miss 另见"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "miss out",
+      "senses": [
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "错失机会，未能受益",
+            "en": "to fail to get an opportunity or benefit"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "Book early so you don't miss out.",
+              "zh": "早点预订，以免错失机会。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 32,
+                    "text": "miss out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "miss out on something",
+              "zh": "错过某事物"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "miss somebody/something out",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "漏掉，省略",
+            "en": "to omit someone or something from a list or other group"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "You've missed out my name from the list.",
+              "zh": "你把我的名字从名单上漏掉了。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 17,
+                    "text": "missed out"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "miss somebody/something off",
+      "senses": [
+        {
+          "id": "s16",
+          "tier": "extended",
+          "definition": {
+            "zh": "从……中漏掉",
+            "en": "to fail to include someone or something in a list or other written record"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "They missed her name off the guest list.",
+              "zh": "他们把她的名字从宾客名单上漏掉了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "text": "missed"
+                  },
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "text": "off"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "uk"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "miss the boat",
+      "senses": [
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "错失良机",
+            "en": "to lose an opportunity by being too slow to act"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "Tickets sold out yesterday, so we've missed the boat.",
+              "zh": "票昨天就卖光了，所以我们错过了机会。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 37,
+                    "end": 52,
+                    "text": "missed the boat"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "give something a miss",
+      "senses": [
+        {
+          "id": "s18",
+          "tier": "extended",
+          "definition": {
+            "zh": "放过，避开",
+            "en": "to decide not to do or have something"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "I'm tired, so I'll give the party a miss tonight.",
+              "zh": "我累了，所以今晚就不去参加聚会了。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "text": "give"
+                  },
+                  {
+                    "start": 34,
+                    "end": 40,
+                    "text": "a miss"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal",
+            "uk"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "not miss a beat",
+      "senses": [
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "照常自如地做事",
+            "en": "to continue doing something without pausing or showing surprise"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "When the lights go out, the pianist does not miss a beat.",
+              "zh": "灯熄灭时，钢琴家依然自如地演奏。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 41,
+                    "end": 56,
+                    "text": "not miss a beat"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l2",
+      "type": "collocation",
+      "text": "a near miss",
+      "senses": [
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "险些发生的事故，侥幸避开的碰撞",
+            "en": "an occasion when an accident or collision almost happens"
+          },
+          "grammar": {
+            "countability": "countable",
+            "construction": "collocation"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The pilot reported a near miss with another aircraft.",
+              "zh": "飞行员报告说险些与另一架飞机相撞。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 30,
+                    "text": "a near miss"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "text": "hit and miss",
+      "type": "idiom",
+      "baseLexeme": "l2",
+      "tier": "extended",
+      "senses": [
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "时好时坏的，效果不稳定的",
+            "en": "sometimes good and sometimes bad; not consistently successful"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "The service at that restaurant is a bit hit and miss.",
+              "zh": "那家餐厅的服务时好时坏。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 40,
+                    "end": 52,
+                    "text": "hit and miss"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "hit or miss"
+      ]
+    }
+  ],
+  "id": "miss",
+  "headword": "miss",
+  "variants": [],
+  "schemaVersion": 3
+}

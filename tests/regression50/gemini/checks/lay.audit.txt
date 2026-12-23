@@ -1,0 +1,107 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 lay
+@l1 verb | 放置、铺设与产卵 thirdPersonSingular:lays past:laid pastParticiple:laid presentParticiple:laying
+  词元提示[common_mistake]: lay 的过去式和过去分词都是 laid；lay 也是 lie（躺）的过去式，lie 的过去分词是 lain
+  s1 [core] (transitivity=transitive,passive=allowed) 放下，搁置 | to put somebody or something down gently or carefully
+    句型 lay somebody / something on something=把某人或某物放在某物上
+    s1.e1(past): She [[laid]] the baby on the bed. // 她把婴儿轻轻放在床上。
+  s2 [core] (transitivity=transitive,passive=allowed) 使平放，使躺下 | to put somebody or something in a flat position
+    句型 lay something flat=把某物平放 ~ lay somebody on their back=让某人仰卧
+    s2.e1(past): He [[laid]] the ladder flat on the ground. // 他把梯子平放在地上。
+  s3 [core] (transitivity=transitive,passive=allowed) 铺设，铺放 | to put a material or a series of things in position to cover a surface or form a path
+    搭配 lay a floor=铺设地板 ~ lay bricks=砌砖 ~ lay a cable=铺设电缆
+    s3.e1(presentParticiple): Workers are [[laying]] a new floor in the hall. // 工人正在大厅里铺设新地板。
+  s4 [core] (transitivity=both) 产卵，下蛋 | to produce eggs from the body
+    搭配 lay an egg=下蛋 ~ lay eggs=产卵
+    s4.e1(past): The hen [[laid]] an egg this morning. // 这只母鸡今天早上下了一个蛋。
+  s5 [extended] (transitivity=transitive,passive=allowed) [uk] 摆放餐具，摆好餐桌 | to put plates and other things needed for a meal on a table
+    搭配 lay the table=摆好餐桌
+    s5.e1(past): Mina [[laid]] the table for dinner. // 米娜摆好了餐桌，准备吃晚饭。
+  s6 [extended] (transitivity=transitive,passive=allowed) 设置，布设 | to put something in position so that it is ready to be used
+    搭配 lay a trap=设下陷阱 ~ lay mines=布设地雷
+    s6.e1(past): The soldiers [[laid]] mines along the road. // 士兵们沿路布设了地雷。
+  s7 [extended] (transitivity=transitive,passive=allowed) [figurative] 奠定，建立 | to establish a basis for something that will develop later
+    搭配 lay the foundations for something=为某事奠定基础 ~ lay the groundwork for something=为某事做好准备
+    s7.e1(past): Their early research [[laid]] the foundations for the new treatment. // 他们早期的研究为这种新疗法奠定了基础。
+  s8 [extended] (transitivity=transitive,passive=allowed) [formal] 提出，提交 | to present a proposal or information for somebody to consider
+    句型 lay something before somebody=向某人提交某事
+    s8.e1(past): The minister [[laid]] the report before parliament. // 部长向议会提交了报告。
+  s9 [extended] (transitivity=transitive,passive=allowed) [formal] 施加，强加 | to impose a duty, burden or punishment on somebody
+    句型 lay something on somebody=把某事强加于某人
+    s9.e1(thirdPersonSingular): The new law [[lays]] extra duties on employers. // 新法律给雇主增加了义务。
+  s10 [extended] (transitivity=transitive,passive=allowed) 将……归咎于 | to say that somebody or something is responsible for a problem or mistake
+    句型 lay the blame for something on somebody / something=把某事归咎于某人或某物
+    s10.e1(past): The report [[laid]] the blame for the delay on poor planning. // 报告把延误归咎于规划不当。
+  s11 [extended] (transitivity=transitive,passive=allowed) 平息，消除 | to stop a fear, doubt or suspicion from troubling people
+    搭配 lay fears to rest=消除恐惧 ~ lay doubts to rest=消除疑虑
+    s11.e1(past): The inspection [[laid]] residents' fears about the bridge to rest. // 检查消除了居民对这座桥的担忧。
+  s12 [extended] (transitivity=transitive,passive=not_applicable) [uk] 打赌，下赌注 | to risk money on the result of an event
+    搭配 lay a bet=下赌注
+    s12.e1(past): He [[laid]] a bet on the final race. // 他在最后一场比赛上下了赌注。
+  s13 [rare] (transitivity=transitive,passive=allowed) [slang] 与……性交 | to have sex with somebody
+    s13.e1(pastParticiple): He bragged that he had [[laid]] her. // 他吹嘘说自己和她上过床。
+    note[common_mistake]: 此用法粗俗，常使人感到冒犯
+@l2 adjective | 非专业或非神职的
+  s26 [core] (position=attributive_only,gradable=False) 外行的，非专业的 | not having professional or specialist knowledge of a subject
+    搭配 a lay person=外行人 ~ a lay audience=非专业听众
+    s26.e1(default): The guide explains the procedure in language a [[lay]] person can understand. // 这份指南用外行也能理解的语言解释了这一程序。
+  s27 [extended] (position=attributive_only,gradable=False) 非神职的，世俗信徒的 | belonging to a religious community but not being a member of the clergy
+    搭配 a lay member=非神职成员
+    s27.e1(default): A [[lay]] member of the church led the meeting. // 教会的一位非神职成员主持了会议。
+@l3 noun | 叙事歌谣；俚语性交或性伴侣 plural:lays
+  s28 [rare] (countability=countable) [literary] 叙事短诗，叙事歌谣 | a short narrative poem or song, especially one from an old tradition
+    s28.e1(singular): The singer performed a medieval [[lay]] about a brave knight. // 歌手演唱了一首关于勇敢骑士的中世纪叙事歌谣。
+  s29 [rare] (countability=countable) [slang] 性交，性伴侣 | an act of sex or a person considered as a sexual partner
+    s29.e1(singular): He described her as a good [[lay]]. // 他称她是个很棒的性伴侣。
+    note[common_mistake]: 指人时粗俗且物化他人
+@x1 (l1 phrasal_verb core) lay something down
+  s14 [core] (transitivity=transitive,passive=allowed) 放下，停止使用 | to put something that you are holding onto a surface, or to stop using something
+    句型 lay something down=放下某物
+    搭配 lay down one's arms=放下武器，停止战斗
+    s14.e1(past): She [[laid down]] her pen and closed the notebook. // 她放下笔，合上了笔记本。
+  s15 [extended] (transitivity=transitive,passive=allowed) 制定，规定 | to state a rule or principle officially
+    搭配 lay down rules=制定规则
+    s15.e1(thirdPersonSingular): The agreement [[lays down]] clear rules for sharing costs. // 协议明确规定了分摊费用的规则。
+@x2 (l1 phrasal_verb extended) lay somebody off
+  s16 [extended] (transitivity=transitive,passive=allowed) 解雇，使下岗 | to stop employing somebody because there is not enough work or money
+    s16.e1(past): The factory [[laid off]] twenty workers when orders fell. // 订单减少时，工厂解雇了二十名工人。
+    note[comparison]: 通常指因经营原因裁员，而非因员工过错解雇
+@x3 (l1 phrasal_verb extended) lay off
+  s17 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 停止，别再烦扰 | to stop doing something or bothering somebody
+    句型 lay off somebody=别再烦扰某人 ~ lay off something=停止做或使用某事物
+    s17.e1(base): [[Lay off]] and let me finish my work. // 别烦我，让我把工作做完。
+@x4 (l1 phrasal_verb extended) lay something out
+  s18 [extended] (transitivity=transitive,passive=allowed) 铺开，摆开 | to arrange things so that they can be seen or used
+    s18.e1(past): She [[laid out]] the ingredients on the kitchen counter. // 她把食材摆在厨房台面上。
+  s19 [extended] (transitivity=transitive,passive=allowed) 清楚地说明 | to explain a plan or an argument clearly and in detail
+    s19.e1(thirdPersonSingular): The report [[lays out]] three options for reducing traffic. // 报告清楚地列出了减少交通流量的三个方案。
+  s30 [extended] (transitivity=transitive,passive=allowed) [informal] 花费，支出（大笔钱） | to spend a large amount of money on something
+    搭配 lay out money on something=在某事上花钱
+    s30.e1(base): They had to [[lay out]] a lot of money on repairs. // 他们不得不花一大笔钱来修理。
+@x5 (l1 phrasal_verb extended) lay somebody out
+  s20 [extended] (transitivity=transitive,passive=allowed) [informal] 击倒，打昏 | to knock somebody to the ground or make them unconscious
+    s20.e1(past): One punch [[laid]] the boxer [[out]]. // 一拳就把那名拳击手打倒了。
+@x6 (l1 phrasal_verb extended) lay somebody up
+  s21 [extended] (transitivity=transitive,passive=allowed) 使卧床，使无法活动 | to make somebody unable to work or move around normally because of illness or injury
+    s21.e1(past): A back injury [[laid]] her [[up]] for weeks. // 背伤使她好几个星期无法正常活动。
+@x7 (l1 phrasal_verb extended) lay something in
+  s22 [extended] (transitivity=transitive,passive=allowed) 储存，贮备 | to store something for future use
+    s22.e1(past): The family [[laid in]] enough food for the winter. // 这家人储备了足够过冬的食物。
+@x8 (l1 idiom extended) lay claim to something
+  s23 [extended] (transitivity=transitive,passive=allowed) 声称拥有，宣称对……有权利 | to state that you have a right to something
+    s23.e1(past): Both countries [[laid claim to]] the island. // 两国都声称对该岛拥有主权。
+@x9 (l1 idiom extended) lay hands on something
+  s24 [extended] (transitivity=transitive,passive=allowed) 找到，弄到 | to find or obtain something
+    s24.e1(base): I read every book on the subject that I could [[lay]] my [[hands on]]. // 我读了所有能找到的关于这个主题的书。
+@x10 (l1 idiom extended) lay a hand on somebody
+  s25 [extended] (transitivity=transitive,passive=allowed) 打，伤害 | to touch somebody violently or hurt them
+    s25.e1(base): He promised he would never [[lay a hand on]] his children. // 他保证绝不会动手打孩子。
+    note[usage]: 常用于否定句
+@x11 (l1 idiom extended) lay down one's life
+  s31 [extended] (-) [formal] 献出生命，牺牲 | to die in order to save or defend somebody or something
+    s31.e1(base): It takes great courage to [[lay down one's life]] for others. // 为他人献出生命需要莫大的勇气。

@@ -1,0 +1,985 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>take · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/take.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>动词 01</span>拿取、接受与经历<small>38</small></a><a href="#l2"><span>名词 02</span>看法、拍摄与收入<small>3</small></a>
+<p class="dim">86 个用法 · 87 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="take">
+<header class="entry-header"><h1 class="headword" lang="en">take</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>拿取、接受与经历</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/teɪk/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/teɪk/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">takes</b><small class="form-ipa" data-accent="uk-us" data-form="default">/teɪks/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">took</b><small class="form-ipa" data-accent="uk-us" data-form="default">/tʊk/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">taken</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈteɪkən/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">taking</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈteɪkɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">拿，取</span></h4>
+<p class="def-en" lang="en">to get something into your hands or possession</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something from something</span><span class="pat-zh">从某处拿取某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took</mark> a pen from the drawer.</p><p class="ex-zh">她从抽屉里拿了一支笔。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">带去，带走</span></h4>
+<p class="def-en" lang="en">to carry something or accompany somebody to a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take somebody to a place</span><span class="pat-zh">带某人去某处</span></div><div class="pattern"><span class="pat-en" lang="en">take something with you</span><span class="pat-zh">随身带上某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">took</mark> my daughter to school.</p><p class="ex-zh">我送女儿去了学校。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">拿走，移走</span></h4>
+<p class="def-en" lang="en">to remove something from a place or person</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something from somebody</span><span class="pat-zh">从某人那里拿走某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">Someone has <mark class="target" data-form="pastParticiple">taken</mark> my bag from the chair.</p><p class="ex-zh">有人把我的包从椅子上拿走了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">接受，收下</span></h4>
+<p class="def-en" lang="en">to accept something that is offered or given</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">took</mark> the gift with a smile.</p><p class="ex-zh">他微笑着收下了礼物。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take an offer</span><span class="col-zh">接受提议</span></div><div class="collocation"><span class="col-en" lang="en">take advice</span><span class="col-zh">接受建议</span></div></div>
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">乘坐，搭乘</span></h4>
+<p class="def-en" lang="en">to travel by a particular vehicle or form of transport</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">took</mark> the train to Bristol.</p><p class="ex-zh">我们乘火车去了布里斯托尔。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a bus</span><span class="col-zh">乘公共汽车</span></div><div class="collocation"><span class="col-en" lang="en">take a taxi</span><span class="col-zh">乘出租车</span></div></div>
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">走，经由</span></h4>
+<p class="def-en" lang="en">to use a particular road or route to reach a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take</mark> the first road on the left.</p><p class="ex-zh">走左边第一条路。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a route</span><span class="col-zh">走某条路线</span></div><div class="collocation"><span class="col-en" lang="en">take a shortcut</span><span class="col-zh">抄近路</span></div></div>
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">选择，选用</span></h4>
+<p class="def-en" lang="en">to choose somebody or something from the available options</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;ll <mark class="target" data-form="base">take</mark> the blue one, please.</p><p class="ex-zh">我要蓝色的那个，谢谢。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take your pick</span><span class="col-zh">任意挑选</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">需要，花费</span></h4>
+<p class="def-en" lang="en">to need a particular amount of time, effort, resources or a particular quality</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">it takes time to do something</span><span class="pat-zh">做某事需要时间</span></div><div class="pattern"><span class="pat-en" lang="en">it takes somebody time to do something</span><span class="pat-zh">某人做某事需要多长时间</span></div><div class="pattern"><span class="pat-en" lang="en">it takes something to do something</span><span class="pat-zh">做某事需要某种条件</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">It <mark class="target" data-form="thirdPersonSingular">takes</mark> about an hour to cook the beans.</p><p class="ex-zh">煮这些豆子大约需要一小时。</p></div><div class="example" data-example-id="s8.e2" data-origin="generated">
+<p class="ex-en" lang="en">It <mark class="target" data-form="thirdPersonSingular">takes</mark> patience to teach young children.</p><p class="ex-zh">教年幼的孩子需要耐心。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>表示某人花时间做某事时，常用 it takes somebody time to do something</p></div></section>
+<section class="sense" data-sense-id="s10" data-tier="core" id="s10">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">进行，从事</span></h4>
+<p class="def-en" lang="en">to perform an action or carry out an activity</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">took</mark> a short walk after lunch.</p><p class="ex-zh">午饭后我们散了一会儿步。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a walk</span><span class="col-zh">散步</span></div><div class="collocation"><span class="col-en" lang="en">take a break</span><span class="col-zh">休息一下</span></div><div class="collocation"><span class="col-en" lang="en">take a shower</span><span class="col-zh">淋浴</span></div></div>
+</section>
+<section class="sense" data-sense-id="s11" data-tier="core" id="s11">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">采取，实施</span></h4>
+<p class="def-en" lang="en">to do something in order to achieve a result</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">The school <mark class="target" data-form="past">took</mark> steps to reduce noise.</p><p class="ex-zh">学校采取了措施来降低噪音。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take action</span><span class="col-zh">采取行动</span></div><div class="collocation"><span class="col-en" lang="en">take steps</span><span class="col-zh">采取措施</span></div></div>
+</section>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">服用，摄入</span></h4>
+<p class="def-en" lang="en">to swallow or otherwise use a medicine or drug</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take</mark> this medicine after food.</p><p class="ex-zh">饭后服用这种药。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take medicine</span><span class="col-zh">服药</span></div><div class="collocation"><span class="col-en" lang="en">take a pill</span><span class="col-zh">吃药片</span></div></div>
+</section>
+<section class="sense" data-sense-id="s14" data-tier="core" id="s14">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">拍摄</span></h4>
+<p class="def-en" lang="en">to produce a photograph using a camera</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took</mark> a photograph of the bridge.</p><p class="ex-zh">她给那座桥拍了张照片。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a photo</span><span class="col-zh">拍照</span></div><div class="collocation"><span class="col-en" lang="en">take a picture</span><span class="col-zh">拍照</span></div></div>
+</section>
+<section class="sense" data-sense-id="s15" data-tier="core" id="s15">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">测量，记录</span></h4>
+<p class="def-en" lang="en">to find and record a measurement or a piece of information</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">The nurse <mark class="target" data-form="past">took</mark> his temperature.</p><p class="ex-zh">护士给他量了体温。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take somebody&#x27;s temperature</span><span class="col-zh">量某人的体温</span></div><div class="collocation"><span class="col-en" lang="en">take a measurement</span><span class="col-zh">测量</span></div></div>
+</section>
+<section class="sense" data-sense-id="s16" data-tier="core" id="s16">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">记下，记录</span></h4>
+<p class="def-en" lang="en">to write down information as it is given</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">Please <mark class="target" data-form="base">take</mark> notes during the meeting.</p><p class="ex-zh">请在会议期间做笔记。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take notes</span><span class="col-zh">做笔记</span></div><div class="collocation"><span class="col-en" lang="en">take a message</span><span class="col-zh">捎口信</span></div></div>
+</section>
+<section class="sense" data-sense-id="s17" data-tier="core" id="s17">
+<div class="definition"><h4><span class="sense-number">15</span><span class="def-zh">参加，接受</span></h4>
+<p class="def-en" lang="en">to do an examination, course or lesson</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is <mark class="target" data-form="presentParticiple">taking</mark> a biology course.</p><p class="ex-zh">她正在修一门生物课程。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take an exam</span><span class="col-zh">参加考试</span></div><div class="collocation"><span class="col-en" lang="en">take a course</span><span class="col-zh">修一门课</span></div></div>
+</section>
+<section class="sense" data-sense-id="s18" data-tier="core" id="s18">
+<div class="definition"><h4><span class="sense-number">16</span><span class="def-zh">承担，担任</span></h4>
+<p class="def-en" lang="en">to accept a duty, position or role</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">took</mark> the role of team leader.</p><p class="ex-zh">他担任了组长。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take responsibility</span><span class="col-zh">承担责任</span></div><div class="collocation"><span class="col-en" lang="en">take a role</span><span class="col-zh">担任角色</span></div></div>
+</section>
+<section class="sense" data-sense-id="s19" data-tier="core" id="s19">
+<div class="definition"><h4><span class="sense-number">17</span><span class="def-zh">理解，领会</span></h4>
+<p class="def-en" lang="en">to understand words or actions in a particular way</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something as something</span><span class="pat-zh">把某事理解为某事</span></div><div class="pattern"><span class="pat-en" lang="en">take something to mean something</span><span class="pat-zh">认为某事意味着某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">took</mark> her silence as agreement.</p><p class="ex-zh">我把她的沉默理解为同意。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s20" data-tier="core" id="s20">
+<div class="definition"><h4><span class="sense-number">18</span><span class="def-zh">忍受，承受</span></h4>
+<p class="def-en" lang="en">to endure something unpleasant or difficult</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">I can&#x27;t <mark class="target" data-form="base">take</mark> this noise any longer.</p><p class="ex-zh">我再也受不了这种噪音了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take criticism</span><span class="col-zh">承受批评</span></div><div class="collocation"><span class="col-en" lang="en">take the pain</span><span class="col-zh">忍受疼痛</span></div></div>
+</section>
+<section class="sense" data-sense-id="s21" data-tier="core" id="s21">
+<div class="definition"><h4><span class="sense-number">19</span><span class="def-zh">容纳，装得下</span></h4>
+<p class="def-en" lang="en">to have enough space for a particular number or amount</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">The lift <mark class="target" data-form="thirdPersonSingular">takes</mark> six people.</p><p class="ex-zh">这部电梯可容纳六人。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take passengers</span><span class="col-zh">容纳乘客</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 18　吃，喝 · 使用，适用 …</summary>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">20</span><span class="def-zh">吃，喝</span></h4>
+<p class="def-en" lang="en">to consume food or drink</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">Do you <mark class="target" data-form="base">take</mark> milk in your coffee?</p><p class="ex-zh">你喝咖啡加牛奶吗？</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take sugar</span><span class="col-zh">加糖</span></div></div>
+</section>
+<section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">21</span><span class="def-zh">使用，适用</span></h4>
+<p class="def-en" lang="en">to be designed to use or work with a particular thing</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">This camera <mark class="target" data-form="thirdPersonSingular">takes</mark> standard batteries.</p><p class="ex-zh">这台相机使用标准电池。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take batteries</span><span class="col-zh">使用电池</span></div></div>
+</section>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">22</span><span class="def-zh">攻占，夺取</span></h4>
+<p class="def-en" lang="en">to gain control of a place by force</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">The army <mark class="target" data-form="past">took</mark> the town after a long battle.</p><p class="ex-zh">经过一场漫长的战斗，军队攻占了这座城镇。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a city</span><span class="col-zh">攻占城市</span></div></div>
+</section>
+<section class="sense" data-sense-id="s24" data-tier="extended" id="s24">
+<div class="definition"><h4><span class="sense-number">23</span><span class="def-zh">获得，赢得</span></h4>
+<p class="def-en" lang="en">to win a prize, title or victory</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her team <mark class="target" data-form="past">took</mark> first prize in the contest.</p><p class="ex-zh">她的队伍在比赛中获得了一等奖。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take first place</span><span class="col-zh">获得第一名</span></div><div class="collocation"><span class="col-en" lang="en">take a title</span><span class="col-zh">赢得冠军</span></div></div>
+</section>
+<section class="sense" data-sense-id="s25" data-tier="extended" id="s25">
+<div class="definition"><h4><span class="sense-number">24</span><span class="def-zh">接收，招收</span></h4>
+<p class="def-en" lang="en">to admit somebody into a school, group or institution</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">The school <mark class="target" data-form="thirdPersonSingular">takes</mark> children from the age of four.</p><p class="ex-zh">这所学校招收四岁起的儿童。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take students</span><span class="col-zh">招收学生</span></div><div class="collocation"><span class="col-en" lang="en">take patients</span><span class="col-zh">接收病人</span></div></div>
+</section>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">25</span><span class="def-zh">租用，订购</span></h4>
+<p class="def-en" lang="en">to rent or regularly pay for something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="past">took</mark> a flat near the station.</p><p class="ex-zh">他们在车站附近租了一套公寓。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a room</span><span class="col-zh">租一个房间</span></div><div class="collocation"><span class="col-en" lang="en">take a newspaper</span><span class="col-zh">订阅报纸</span></div></div>
+</section>
+<section class="sense" data-sense-id="s28" data-tier="extended" id="s28">
+<div class="definition"><h4><span class="sense-number">26</span><span class="def-zh">以……为例</span></h4>
+<p class="def-en" lang="en">to consider somebody or something as an example</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take</mark> Maria: she learned to swim at sixty.</p><p class="ex-zh">以玛丽亚为例：她六十岁才学会游泳。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s29" data-tier="extended" id="s29">
+<div class="definition"><h4><span class="sense-number">27</span><span class="def-zh">呈现，具有</span></h4>
+<p class="def-en" lang="en">to develop or have a particular form or quality</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en">The discussion <mark class="target" data-form="past">took</mark> a surprising turn.</p><p class="ex-zh">讨论出现了出人意料的转折。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take shape</span><span class="col-zh">成形</span></div><div class="collocation"><span class="col-en" lang="en">take a turn</span><span class="col-zh">发生转变</span></div></div>
+</section>
+<section class="sense" data-sense-id="s30" data-tier="extended" id="s30">
+<div class="definition"><h4><span class="sense-number">28</span><span class="def-zh">占据，进入</span></h4>
+<p class="def-en" lang="en">to move into or occupy a particular position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">The players <mark class="target" data-form="past">took</mark> their places on the field.</p><p class="ex-zh">球员们在场上各就各位。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take your place</span><span class="col-zh">就位</span></div><div class="collocation"><span class="col-en" lang="en">take a seat</span><span class="col-zh">坐下</span></div></div>
+</section>
+<section class="sense" data-sense-id="s31" data-tier="extended" id="s31">
+<div class="definition"><h4><span class="sense-number">29</span><span class="def-zh">记录下，获取</span></h4>
+<p class="def-en" lang="en">to obtain information or a sample from somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">The doctor <mark class="target" data-form="past">took</mark> a blood sample.</p><p class="ex-zh">医生采集了一份血样。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a sample</span><span class="col-zh">采集样本</span></div></div>
+</section>
+<section class="sense" data-sense-id="s32" data-tier="extended" id="s32">
+<div class="definition"><h4><span class="sense-number">30</span><span class="def-zh">选用，搭配</span></h4>
+<p class="def-en" lang="en">to be used with a particular grammatical form</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:linguistics">语言学</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">This verb <mark class="target" data-form="thirdPersonSingular">takes</mark> a direct object.</p><p class="ex-zh">这个动词带直接宾语。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take an object</span><span class="col-zh">带宾语</span></div></div>
+</section>
+<section class="sense" data-sense-id="s33" data-tier="extended" id="s33">
+<div class="definition"><h4><span class="sense-number">31</span><span class="def-zh">认作，误以为</span></h4>
+<p class="def-en" lang="en">to believe somebody or something to be a particular person or thing</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take somebody for somebody</span><span class="pat-zh">把某人误认作某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s33.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">took</mark> him for his brother.</p><p class="ex-zh">我把他误认成了他的兄弟。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s34" data-tier="extended" id="s34">
+<div class="definition"><h4><span class="sense-number">32</span><span class="def-zh">接受</span></h4>
+<p class="def-en" lang="en">to react to news or an event in a particular way</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something well</span><span class="pat-zh">欣然接受某事</span></div><div class="pattern"><span class="pat-en" lang="en">take something badly</span><span class="pat-zh">对某事反应强烈</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s34.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took</mark> the news calmly.</p><p class="ex-zh">她平静地接受了这个消息。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s35" data-tier="extended" id="s35">
+<div class="definition"><h4><span class="sense-number">33</span><span class="def-zh">扣除，减去</span></h4>
+<p class="def-en" lang="en">to subtract one number or amount from another</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something from something</span><span class="pat-zh">从某数中减去某数</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s35.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take</mark> three from ten and you get seven.</p><p class="ex-zh">十减三等于七。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s37" data-tier="extended" id="s37">
+<div class="definition"><h4><span class="sense-number">34</span><span class="def-zh">承受，遭受</span></h4>
+<p class="def-en" lang="en">to suffer damage, a loss or a blow</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s37.e1" data-origin="generated">
+<p class="ex-en" lang="en">The company <mark class="target" data-form="past">took</mark> a heavy loss last year.</p><p class="ex-zh">这家公司去年遭受了重大损失。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a loss</span><span class="col-zh">遭受损失</span></div><div class="collocation"><span class="col-en" lang="en">take a blow</span><span class="col-zh">受到打击</span></div></div>
+</section>
+<section class="sense" data-sense-id="s38" data-tier="extended" id="s38">
+<div class="definition"><h4><span class="sense-number">35</span><span class="def-zh">转弯，转向</span></h4>
+<p class="def-en" lang="en">to turn in a particular direction or onto a particular side road while travelling</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s38.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take</mark> the next left after the bridge.</p><p class="ex-zh">过桥后在下一个路口左转。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a left</span><span class="col-zh">左转</span></div><div class="collocation"><span class="col-en" lang="en">take a right</span><span class="col-zh">右转</span></div></div>
+</section>
+<section class="sense" data-sense-id="s39" data-tier="extended" id="s39">
+<div class="definition"><h4><span class="sense-number">36</span><span class="def-zh">开出，执行</span></h4>
+<p class="def-en" lang="en">to perform a particular action in a game or sport</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:sports">体育</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s39.e1" data-origin="generated">
+<p class="ex-en" lang="en">Maya <mark class="target" data-form="past">took</mark> the penalty and scored.</p><p class="ex-zh">玛雅主罚点球并得分。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a penalty</span><span class="col-zh">主罚点球</span></div></div>
+</section>
+<section class="sense" data-sense-id="s40" data-tier="extended" id="s40">
+<div class="definition"><h4><span class="sense-number">37</span><span class="def-zh">主持，负责</span></h4>
+<p class="def-en" lang="en">to lead or be responsible for a class, meeting or service</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s40.e1" data-origin="generated">
+<p class="ex-en" lang="en">Mr Lee will <mark class="target" data-form="base">take</mark> the class tomorrow.</p><p class="ex-zh">李老师明天将给这个班上课。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a class</span><span class="col-zh">给班级上课</span></div></div>
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　突然侵袭</summary>
+<section class="sense" data-sense-id="s41" data-tier="rare" id="s41">
+<div class="definition"><h4><span class="sense-number">38</span><span class="def-zh">突然侵袭</span></h4>
+<p class="def-en" lang="en">to suddenly affect somebody with an illness or strong feeling</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="literary">文学</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s41.e1" data-origin="generated">
+<p class="ex-en" lang="en">A sudden fear <mark class="target" data-form="past">took</mark> him as the lights went out.</p><p class="ex-zh">灯熄灭时，一阵突如其来的恐惧攫住了他。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">take something off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s42" data-tier="core" id="s42">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">脱下</span></h4>
+<p class="def-en" lang="en">to remove a piece of clothing from your body</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take off your coat</span><span class="pat-zh">脱下外套</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s42.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">took off</mark> his coat when he came inside.</p><p class="ex-zh">他进屋后脱下了外套。</p></div></div>
+
+</section><section class="sense" data-sense-id="s83" data-tier="core" id="s83">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">休假，请假</span></h4>
+<p class="def-en" lang="en">to spend a period of time away from work or school</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s83.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;m going to <mark class="target" data-form="base">take</mark> a few days <mark class="target" data-form="base">off</mark> next month.</p><p class="ex-zh">我打算下个月休几天假。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a day off</span><span class="col-zh">休一天假</span></div><div class="collocation"><span class="col-en" lang="en">take time off</span><span class="col-zh">请假休息</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">take off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s43" data-tier="core" id="s43">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">起飞</span></h4>
+<p class="def-en" lang="en">to leave the ground and begin to fly</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s43.e1" data-origin="generated">
+<p class="ex-en" lang="en">The plane <mark class="target" data-form="past">took off</mark> on time.</p><p class="ex-zh">飞机准时起飞了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take off from an airport</span><span class="col-zh">从机场起飞</span></div></div>
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　突然成功，迅速流行</summary><section class="sense" data-sense-id="s44" data-tier="extended" id="s44">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">突然成功，迅速流行</span></h4>
+<p class="def-en" lang="en">to suddenly become successful or popular</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s44.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her business <mark class="target" data-form="past">took off</mark> after the video went viral.</p><p class="ex-zh">视频走红后，她的生意迅速发展起来。</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="core" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">take something away</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">v:take somebody away</span></header>
+<section class="sense" data-sense-id="s45" data-tier="core" id="s45">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">拿走，带走</span></h4>
+<p class="def-en" lang="en">to remove something or somebody from a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something away from somewhere</span><span class="pat-zh">从某处拿走某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s45.e1" data-origin="generated">
+<p class="ex-en" lang="en">The waiter <mark class="target" data-form="past">took away</mark> our empty plates.</p><p class="ex-zh">服务员拿走了我们的空盘子。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 2　使消失，消除 · 从经历中获得，领悟</summary><section class="sense" data-sense-id="s46" data-tier="extended" id="s46">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">使消失，消除</span></h4>
+<p class="def-en" lang="en">to remove a feeling, pain or problem</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s46.e1" data-origin="generated">
+<p class="ex-en" lang="en">The medicine <mark class="target" data-form="past">took away</mark> the pain.</p><p class="ex-zh">药物缓解了疼痛。</p></div></div>
+
+</section><section class="sense" data-sense-id="s84" data-tier="extended" id="s84">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">从经历中获得，领悟</span></h4>
+<p class="def-en" lang="en">to learn or remember a particular idea, message or feeling from an experience</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something away from something</span><span class="pat-zh">从某经历中领悟到某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s84.e1" data-origin="generated">
+<p class="ex-en" lang="en">What did you <mark class="target" data-form="base">take away</mark> from the workshop?</p><p class="ex-zh">你从这次研讨会中收获了什么？</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="core" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">take something back</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s47" data-tier="core" id="s47">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">拿回，收回</span></h4>
+<p class="def-en" lang="en">to return something to the person or place it came from</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something back to somewhere</span><span class="pat-zh">把某物拿回某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s47.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">took</mark> the faulty lamp <mark class="target" data-form="past">back</mark> to the shop.</p><p class="ex-zh">我把有问题的灯拿回了商店。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　收回说过的话</summary><section class="sense" data-sense-id="s48" data-tier="extended" id="s48">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">收回说过的话</span></h4>
+<p class="def-en" lang="en">to admit that something you said was wrong</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s48.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="base">take back</mark> what I said about your cooking.</p><p class="ex-zh">我收回之前对你厨艺的评价。</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="core" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">take something over</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s49" data-tier="core" id="s49">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">接管，接任</span></h4>
+<p class="def-en" lang="en">to gain control of something or responsibility for it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s49.e1" data-origin="generated">
+<p class="ex-en" lang="en">A new manager <mark class="target" data-form="past">took over</mark> the store.</p><p class="ex-zh">一位新经理接管了这家商店。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take over a business</span><span class="col-zh">接管企业</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="core" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">take over</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s50" data-tier="core" id="s50">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">接手，接任</span></h4>
+<p class="def-en" lang="en">to begin to have control or responsibility</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take over from somebody</span><span class="pat-zh">接替某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s50.e1" data-origin="generated">
+<p class="ex-en" lang="en">When the director retired, her deputy <mark class="target" data-form="past">took over</mark>.</p><p class="ex-zh">主任退休后，她的副手接任了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="core" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">take something up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s51" data-tier="core" id="s51">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">开始从事</span></h4>
+<p class="def-en" lang="en">to begin a hobby, activity or occupation</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s51.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">took up</mark> gardening after he retired.</p><p class="ex-zh">退休后他开始从事园艺。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take up a hobby</span><span class="col-zh">开始一项爱好</span></div></div>
+</section><section class="sense" data-sense-id="s52" data-tier="core" id="s52">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">占用</span></h4>
+<p class="def-en" lang="en">to use an amount of space or time</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s52.e1" data-origin="generated">
+<p class="ex-en" lang="en">The desk <mark class="target" data-form="thirdPersonSingular">takes up</mark> too much space.</p><p class="ex-zh">这张桌子占了太多空间。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take up space</span><span class="col-zh">占用空间</span></div><div class="collocation"><span class="col-en" lang="en">take up time</span><span class="col-zh">占用时间</span></div></div>
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 2　接受，采纳 · 着手处理，提出讨论</summary><section class="sense" data-sense-id="s53" data-tier="extended" id="s53">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">接受，采纳</span></h4>
+<p class="def-en" lang="en">to accept an offer or opportunity</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s53.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took up</mark> the offer of a free lesson.</p><p class="ex-zh">她接受了一节免费课程的邀约。</p></div></div>
+
+</section><section class="sense" data-sense-id="s54" data-tier="extended" id="s54">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">着手处理，提出讨论</span></h4>
+<p class="def-en" lang="en">to start dealing with or discussing a matter</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something up with somebody</span><span class="pat-zh">与某人交涉某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s54.e1" data-origin="generated">
+<p class="ex-en" lang="en">I will <mark class="target" data-form="base">take up</mark> the problem with the landlord.</p><p class="ex-zh">我会和房东交涉这个问题。</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="core" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">take something in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s55" data-tier="core" id="s55">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">理解，吸收</span></h4>
+<p class="def-en" lang="en">to understand and remember information</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s55.e1" data-origin="generated">
+<p class="ex-en" lang="en">I was too tired to <mark class="target" data-form="base">take in</mark> the instructions.</p><p class="ex-zh">我太累了，没能理解那些说明。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take in information</span><span class="col-zh">理解并记住信息</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="core" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">take something on</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s58" data-tier="core" id="s58">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">承担，接受</span></h4>
+<p class="def-en" lang="en">to accept work or responsibility</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s58.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took on</mark> too many projects at once.</p><p class="ex-zh">她一下子承担了太多项目。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take on responsibility</span><span class="col-zh">承担责任</span></div></div>
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　呈现，开始具有</summary><section class="sense" data-sense-id="s59" data-tier="extended" id="s59">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">呈现，开始具有</span></h4>
+<p class="def-en" lang="en">to develop a particular appearance or quality</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s59.e1" data-origin="generated">
+<p class="ex-en" lang="en">The sky <mark class="target" data-form="past">took on</mark> a pink colour at sunset.</p><p class="ex-zh">日落时天空呈现出粉红色。</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l1" data-tier="core" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">take something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s62" data-tier="core" id="s62">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">取出，拿出</span></h4>
+<p class="def-en" lang="en">to remove something from inside a place or container</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something out of something</span><span class="pat-zh">从某物中取出某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s62.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">took out</mark> her keys and opened the door.</p><p class="ex-zh">她拿出钥匙打开了门。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　取得，办理</summary><section class="sense" data-sense-id="s63" data-tier="extended" id="s63">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">取得，办理</span></h4>
+<p class="def-en" lang="en">to obtain an official document or financial arrangement</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s63.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="past">took out</mark> a loan to buy a car.</p><p class="ex-zh">他们贷款买了一辆车。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take out a loan</span><span class="col-zh">办理贷款</span></div><div class="collocation"><span class="col-en" lang="en">take out insurance</span><span class="col-zh">购买保险</span></div></div>
+</section></details></section>
+<section class="expression" data-expression-id="x14" data-base-lexeme="l1" data-tier="core" id="x14">
+<header class="expression-header" data-expression-id="x14"><h3><span class="expression-text" lang="en">take to somebody</span><span class="expression-type">动词＋介词</span></h3><span class="expression-variant">p:take to something</span></header>
+<section class="sense" data-sense-id="s65" data-tier="core" id="s65">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">喜欢上</span></h4>
+<p class="def-en" lang="en">to begin to like somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="prepositional_only">可用介词被动式</span><span class="preposition" data-value="to">保留 to</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take to somebody immediately</span><span class="pat-zh">立刻喜欢上某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s65.e1" data-origin="generated">
+<p class="ex-en" lang="en">The children <mark class="target" data-form="past">took to</mark> their new teacher immediately.</p><p class="ex-zh">孩子们立刻喜欢上了新老师。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x16" data-base-lexeme="l1" data-tier="core" id="x16">
+<header class="expression-header" data-expression-id="x16"><h3><span class="expression-text" lang="en">take care of somebody</span><span class="expression-type">习语</span></h3><span class="expression-variant">i:take care of something</span></header>
+<section class="sense" data-sense-id="s67" data-tier="core" id="s67">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">照顾，照料</span></h4>
+<p class="def-en" lang="en">to look after somebody or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take care of a child</span><span class="pat-zh">照顾孩子</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s67.e1" data-origin="generated">
+<p class="ex-en" lang="en">Can you <mark class="target" data-form="base">take care of</mark> the dog this weekend?</p><p class="ex-zh">这个周末你能照顾一下狗吗？</p></div></div>
+
+</section><section class="sense" data-sense-id="s82" data-tier="core" id="s82">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">处理，负责</span></h4>
+<p class="def-en" lang="en">to deal with or be responsible for something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s82.e1" data-origin="generated">
+<p class="ex-en" lang="en">Don&#x27;t worry, I&#x27;ll <mark class="target" data-form="base">take care of</mark> the paperwork.</p><p class="ex-zh">别担心，我会处理这些文书工作。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take care of a problem</span><span class="col-zh">处理问题</span></div><div class="collocation"><span class="col-en" lang="en">take care of the details</span><span class="col-zh">负责细节</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x17" data-base-lexeme="l1" data-tier="core" id="x17">
+<header class="expression-header" data-expression-id="x17"><h3><span class="expression-text" lang="en">take care</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s68" data-tier="core" id="s68">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">当心，小心</span></h4>
+<p class="def-en" lang="en">to be careful to avoid harm or mistakes</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take care when doing something</span><span class="pat-zh">做某事时小心</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s68.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take care</mark> when you cross the road.</p><p class="ex-zh">过马路时要小心。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x18" data-base-lexeme="l1" data-tier="core" id="x18">
+<header class="expression-header" data-expression-id="x18"><h3><span class="expression-text" lang="en">take place</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s69" data-tier="core" id="s69">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">发生，举行</span></h4>
+<p class="def-en" lang="en">to happen or be held</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take place on a date</span><span class="pat-zh">在某日举行</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s69.e1" data-origin="generated">
+<p class="ex-en" lang="en">The meeting will <mark class="target" data-form="base">take place</mark> on Monday.</p><p class="ex-zh">会议将在星期一举行。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x19" data-base-lexeme="l1" data-tier="core" id="x19">
+<header class="expression-header" data-expression-id="x19"><h3><span class="expression-text" lang="en">take part in something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s70" data-tier="core" id="s70">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">参加，参与</span></h4>
+<p class="def-en" lang="en">to participate in an activity</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take part in an event</span><span class="pat-zh">参加活动</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s70.e1" data-origin="generated">
+<p class="ex-en" lang="en">More than fifty students <mark class="target" data-form="past">took part in</mark> the race.</p><p class="ex-zh">五十多名学生参加了比赛。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x20" data-base-lexeme="l1" data-tier="core" id="x20">
+<header class="expression-header" data-expression-id="x20"><h3><span class="expression-text" lang="en">take advantage of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s71" data-tier="core" id="s71">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">利用</span></h4>
+<p class="def-en" lang="en">to use an opportunity or situation to gain a benefit</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take advantage of an opportunity</span><span class="pat-zh">利用机会</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s71.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">took advantage of</mark> the sunshine and ate outside.</p><p class="ex-zh">我们趁着阳光明媚在户外吃了饭。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x22" data-base-lexeme="l1" data-tier="core" id="x22">
+<header class="expression-header" data-expression-id="x22"><h3><span class="expression-text" lang="en">take something for granted</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s73" data-tier="core" id="s73">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">认为……理所当然</span></h4>
+<p class="def-en" lang="en">to assume something is true or will always be available without thinking about it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take it for granted that something</span><span class="pat-zh">想当然地认为某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s73.e1" data-origin="generated">
+<p class="ex-en" lang="en">We often <mark class="target" data-form="base">take</mark> clean water <mark class="target" data-form="base">for granted</mark>.</p><p class="ex-zh">我们常常把洁净的水视为理所当然。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x23" data-base-lexeme="l1" data-tier="core" id="x23">
+<header class="expression-header" data-expression-id="x23"><h3><span class="expression-text" lang="en">take the place of somebody</span><span class="expression-type">习语</span></h3><span class="expression-variant">i:take the place of something</span></header>
+<section class="sense" data-sense-id="s74" data-tier="core" id="s74">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">代替</span></h4>
+<p class="def-en" lang="en">to do a job or serve a purpose instead of somebody or something else</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s74.e1" data-origin="generated">
+<p class="ex-en" lang="en">Nothing can <mark class="target" data-form="base">take the place of</mark> regular practice.</p><p class="ex-zh">没有什么能代替经常练习。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take the place of a person</span><span class="col-zh">代替某人</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x28" data-base-lexeme="l1" data-tier="core" id="x28">
+<header class="expression-header" data-expression-id="x28"><h3><span class="expression-text" lang="en">take after somebody</span><span class="expression-type">动词＋介词</span></h3></header>
+<section class="sense" data-sense-id="s85" data-tier="core" id="s85">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">长相或性格像某位长辈</span></h4>
+<p class="def-en" lang="en">to look or behave like an older member of your family</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s85.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="thirdPersonSingular">takes after</mark> her mother.</p><p class="ex-zh">她像她妈妈。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take after your mother</span><span class="col-zh">像妈妈</span></div><div class="collocation"><span class="col-en" lang="en">take after a parent</span><span class="col-zh">像父母</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x29" data-base-lexeme="l1" data-tier="core" id="x29">
+<header class="expression-header" data-expression-id="x29"><h3><span class="expression-text" lang="en">take something apart</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s86" data-tier="core" id="s86">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">拆开，拆卸</span></h4>
+<p class="def-en" lang="en">to separate a machine or object into its parts</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s86.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">took</mark> the clock <mark class="target" data-form="past">apart</mark> to repair it.</p><p class="ex-zh">他把钟拆开来修理。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take a machine apart</span><span class="col-zh">拆开机器</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x30" data-base-lexeme="l1" data-tier="core" id="x30">
+<header class="expression-header" data-expression-id="x30"><h3><span class="expression-text" lang="en">take something down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s87" data-tier="core" id="s87">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">记下，写下</span></h4>
+<p class="def-en" lang="en">to write down something spoken or displayed</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s87.e1" data-origin="generated">
+<p class="ex-en" lang="en">The officer <mark class="target" data-form="past">took down</mark> my name and address.</p><p class="ex-zh">警官记下了我的姓名和地址。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take down a name</span><span class="col-zh">记下名字</span></div><div class="collocation"><span class="col-en" lang="en">take down an address</span><span class="col-zh">记下地址</span></div></div>
+</section><section class="sense" data-sense-id="s88" data-tier="core" id="s88">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">拆除，取下</span></h4>
+<p class="def-en" lang="en">to remove a structure or something hanging</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s88.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">took down</mark> the decorations after the party.</p><p class="ex-zh">聚会后我们拆下了装饰物。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">take down decorations</span><span class="col-zh">拆下装饰物</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x31" data-base-lexeme="l1" data-tier="core" id="x31">
+<header class="expression-header" data-expression-id="x31"><h3><span class="expression-text" lang="en">take something into account</span><span class="expression-type">习语</span></h3><span class="expression-variant">i:take something into consideration</span></header>
+<section class="sense" data-sense-id="s89" data-tier="core" id="s89">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">把……考虑在内</span></h4>
+<p class="def-en" lang="en">to consider particular facts or circumstances when making a decision or judgement</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something into account</span><span class="pat-zh">把某事考虑在内</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s89.e1" data-origin="generated">
+<p class="ex-en" lang="en">We must <mark class="target" data-form="base">take</mark> the weather <mark class="target" data-form="base">into account</mark> when planning the trip.</p><p class="ex-zh">计划旅行时我们必须把天气考虑在内。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 9　take somebody in · take somebody on …</summary>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">take somebody in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s56" data-tier="extended" id="s56">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">欺骗，蒙骗</span></h4>
+<p class="def-en" lang="en">to deceive somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s56.e1" data-origin="generated">
+<p class="ex-en" lang="en">She was <mark class="target" data-form="pastParticiple">taken in</mark> by the fake advertisement.</p><p class="ex-zh">她被虚假广告骗了。</p></div></div>
+
+</section><section class="sense" data-sense-id="s57" data-tier="extended" id="s57">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">收留</span></h4>
+<p class="def-en" lang="en">to allow somebody to stay in your home</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s57.e1" data-origin="generated">
+<p class="ex-en" lang="en">The family <mark class="target" data-form="past">took in</mark> a neighbour after the flood.</p><p class="ex-zh">洪水过后，这家人收留了一位邻居。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l1" data-tier="extended" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">take somebody on</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s60" data-tier="extended" id="s60">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">雇用</span></h4>
+<p class="def-en" lang="en">to employ somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s60.e1" data-origin="generated">
+<p class="ex-en" lang="en">The café <mark class="target" data-form="past">took on</mark> two new servers.</p><p class="ex-zh">这家咖啡馆雇用了两名新服务员。</p></div></div>
+
+</section><section class="sense" data-sense-id="s61" data-tier="extended" id="s61">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">与……较量，挑战</span></h4>
+<p class="def-en" lang="en">to compete or fight against somebody</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s61.e1" data-origin="generated">
+<p class="ex-en" lang="en">Our team will <mark class="target" data-form="base">take on</mark> the champions tomorrow.</p><p class="ex-zh">我们队明天将挑战冠军队。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x13" data-base-lexeme="l1" data-tier="extended" id="x13">
+<header class="expression-header" data-expression-id="x13"><h3><span class="expression-text" lang="en">take somebody out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s64" data-tier="extended" id="s64">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">带某人外出</span></h4>
+<p class="def-en" lang="en">to go somewhere with somebody as a guest and usually pay for them</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take somebody out for dinner</span><span class="pat-zh">带某人出去吃晚饭</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s64.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">took</mark> my parents <mark class="target" data-form="past">out</mark> for dinner.</p><p class="ex-zh">我带父母出去吃了晚饭。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x15" data-base-lexeme="l1" data-tier="extended" id="x15">
+<header class="expression-header" data-expression-id="x15"><h3><span class="expression-text" lang="en">take to something</span><span class="expression-type">动词＋介词</span></h3></header>
+<section class="sense" data-sense-id="s66" data-tier="extended" id="s66">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">开始养成……的习惯</span></h4>
+<p class="def-en" lang="en">to begin doing something regularly</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="prepositional_only">可用介词被动式</span><span class="preposition" data-value="to">保留 to</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take to doing something</span><span class="pat-zh">开始习惯做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s66.e1" data-origin="generated">
+<p class="ex-en" lang="en">He has <mark class="target" data-form="pastParticiple">taken to</mark> walking before breakfast.</p><p class="ex-zh">他养成了早饭前散步的习惯。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x21" data-base-lexeme="l1" data-tier="extended" id="x21">
+<header class="expression-header" data-expression-id="x21"><h3><span class="expression-text" lang="en">take advantage of somebody</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s72" data-tier="extended" id="s72">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">占……的便宜，利用</span></h4>
+<p class="def-en" lang="en">to treat somebody unfairly for your own benefit</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s72.e1" data-origin="generated">
+<p class="ex-en" lang="en">Don&#x27;t let them <mark class="target" data-form="base">take advantage of</mark> you.</p><p class="ex-zh">别让他们占你的便宜。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x24" data-base-lexeme="l1" data-tier="extended" id="x24">
+<header class="expression-header" data-expression-id="x24"><h3><span class="expression-text" lang="en">take your time</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s75" data-tier="extended" id="s75">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">慢慢来，不着急</span></h4>
+<p class="def-en" lang="en">to use as much time as you need</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="spoken">口语</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s75.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take your time</mark> and read the question carefully.</p><p class="ex-zh">别着急，仔细读题。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x25" data-base-lexeme="l1" data-tier="extended" id="x25">
+<header class="expression-header" data-expression-id="x25"><h3><span class="expression-text" lang="en">take it easy</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s76" data-tier="extended" id="s76">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">别紧张，放轻松</span></h4>
+<p class="def-en" lang="en">to relax or avoid working too hard</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s76.e1" data-origin="generated">
+<p class="ex-en" lang="en">The doctor told him to <mark class="target" data-form="base">take it easy</mark> for a few days.</p><p class="ex-zh">医生让他放松休息几天。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x26" data-base-lexeme="l1" data-tier="extended" id="x26">
+<header class="expression-header" data-expression-id="x26"><h3><span class="expression-text" lang="en">take turns</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s77" data-tier="extended" id="s77">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">轮流</span></h4>
+<p class="def-en" lang="en">to do something one after another rather than at the same time</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take turns doing something</span><span class="pat-zh">轮流做某事</span></div><div class="pattern"><span class="pat-en" lang="en">take turns to do something</span><span class="pat-zh">轮流做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s77.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">took turns</mark> driving on the long journey.</p><p class="ex-zh">长途旅行中我们轮流开车。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x27" data-base-lexeme="l1" data-tier="extended" id="x27">
+<header class="expression-header" data-expression-id="x27"><h3><span class="expression-text" lang="en">take note of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s78" data-tier="extended" id="s78">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">记住，注意</span></h4>
+<p class="def-en" lang="en">to notice and remember something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s78.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Take note of</mark> the emergency exits.</p><p class="ex-zh">请留意紧急出口。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>看法、拍摄与收入</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/teɪk/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/teɪk/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">takes</b><small class="form-ipa" data-accent="uk-us" data-form="default">/teɪks/</small></span></div></header>
+<section class="sense" data-sense-id="s79" data-tier="core" id="s79">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">看法，见解</span></h4>
+<p class="def-en" lang="en">an opinion or interpretation of something</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="informal">非正式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">somebody&#x27;s take on something</span><span class="pat-zh">某人对某事的看法</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s79.e1" data-origin="generated">
+<p class="ex-en" lang="en">What&#x27;s your <mark class="target" data-form="singular">take</mark> on the new proposal?</p><p class="ex-zh">你对这项新提议有什么看法？</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s80" data-tier="core" id="s80">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">一次拍摄，镜头</span></h4>
+<p class="def-en" lang="en">one continuous recording of a scene or part of a scene</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s80.e1" data-origin="generated">
+<p class="ex-en" lang="en">The actor got the scene right on the third <mark class="target" data-form="singular">take</mark>.</p><p class="ex-zh">演员第三次拍摄时把这场戏演好了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the first take</span><span class="col-zh">第一次拍摄</span></div><div class="collocation"><span class="col-en" lang="en">do another take</span><span class="col-zh">再拍一遍</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　收入，进款</summary>
+<section class="sense" data-sense-id="s81" data-tier="extended" id="s81">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">收入，进款</span></h4>
+<p class="def-en" lang="en">the amount of money received from a business or activity</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="numberRestriction" data-value="usually_singular">通常用单数</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s81.e1" data-origin="generated">
+<p class="ex-en" lang="en">The café&#x27;s <mark class="target" data-form="singular">take</mark> was higher than usual on Saturday.</p><p class="ex-zh">这家咖啡馆星期六的收入比平时高。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the day&#x27;s take</span><span class="col-zh">一天的收入</span></div></div>
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

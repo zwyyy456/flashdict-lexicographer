@@ -1,0 +1,781 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>get · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/get.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>动词 01</span>获得、到达与状态变化<small>31</small></a><a href="#l2"><span>名词 02</span>难得的人选与救球<small>2</small></a>
+<p class="dim">63 个用法 · 64 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="get">
+<header class="entry-header"><h1 class="headword" lang="en">get</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>获得、到达与状态变化</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/ɡet/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/ɡet/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">gets</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ɡets/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">got</b><small class="form-ipa" data-accent="uk" data-form="default">英/ɡɒt/</small><small class="form-ipa" data-accent="us" data-form="default">美/ɡɑːt/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">got</b><small class="form-ipa" data-accent="uk" data-form="default">英/ɡɒt/</small><small class="form-ipa" data-accent="us" data-form="default">美/ɡɑːt/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">gotten</b><small class="region" data-region="mainly_us">多见于美式</small><small class="form-ipa" data-accent="uk" data-form="default">英/ˈɡɒtən/</small><small class="form-ipa" data-accent="us" data-form="default">美/ˈɡɑːtən/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">getting</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈɡetɪŋ/</small></span></div><div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>英国英语的过去分词通常用 got；美国英语表示获得、变得等时常用 gotten，但表示拥有或必须的 have got 通常不用 gotten</p><p class="usage-note" data-type="usage"><b>用法</b>have got 常表示现在拥有或有某种关系；have got to 表示必须，口语中常缩略为 &#x27;ve got to</p></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">获得，收到</span></h4>
+<p class="def-en" lang="en">to receive or come to have something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get something from somebody</span><span class="pat-zh">从某人那里得到某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">got</mark> a letter from my brother today.</p><p class="ex-zh">我今天收到了哥哥的一封信。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a gift</span><span class="col-zh">收到礼物</span></div><div class="collocation"><span class="col-en" lang="en">get permission</span><span class="col-zh">获得许可</span></div></div>
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">取得，挣得</span></h4>
+<p class="def-en" lang="en">to obtain something through work or effort</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">got</mark> a high score on the exam.</p><p class="ex-zh">她在考试中取得了高分。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a job</span><span class="col-zh">找到工作</span></div><div class="collocation"><span class="col-en" lang="en">get a degree</span><span class="col-zh">取得学位</span></div></div>
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">买到</span></h4>
+<p class="def-en" lang="en">to buy something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get something for somebody</span><span class="pat-zh">给某人买某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">got</mark> this jacket at a local shop.</p><p class="ex-zh">我在当地一家商店买了这件夹克。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">去取来，去带来</span></h4>
+<p class="def-en" lang="en">to go somewhere and bring someone or something back</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get somebody something</span><span class="pat-zh">去给某人拿某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;ll <mark class="target" data-form="base">get</mark> a blanket for the baby.</p><p class="ex-zh">我去给宝宝拿条毯子。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">到达</span></h4>
+<p class="def-en" lang="en">to arrive at a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get to a place</span><span class="pat-zh">到达某地</span></div><div class="pattern"><span class="pat-en" lang="en">get home</span><span class="pat-zh">到家</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got</mark> to the station before noon.</p><p class="ex-zh">我们中午之前到达了车站。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>home 前通常不用 to</p></div></section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">移动，前往</span></h4>
+<p class="def-en" lang="en">to move or travel in a particular direction</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get from one place to another</span><span class="pat-zh">从一处到另一处</span></div><div class="pattern"><span class="pat-en" lang="en">get into something</span><span class="pat-zh">进入某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">How do I <mark class="target" data-form="base">get</mark> from here to the museum?</p><p class="ex-zh">我从这里怎么去博物馆？</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">使移动，放置</span></h4>
+<p class="def-en" lang="en">to move someone or something into a particular place or position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get somebody / something into a place</span><span class="pat-zh">把某人或某物弄进某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got</mark> the sofa through the narrow doorway.</p><p class="ex-zh">我们把沙发搬过了狭窄的门口。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">变得</span></h4>
+<p class="def-en" lang="en">to begin to be in a particular state</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get + adjective</span><span class="pat-zh">变得……</span></div><div class="pattern"><span class="pat-en" lang="en">get better</span><span class="pat-zh">好转</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">It <mark class="target" data-form="thirdPersonSingular">gets</mark> dark early in winter.</p><p class="ex-zh">冬天天黑得早。</p></div><div class="example" data-example-id="s8.e2" data-origin="generated">
+<p class="ex-en" lang="en">My hands <mark class="target" data-form="past">got</mark> cold while I waited.</p><p class="ex-zh">我等候时双手变冷了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s9" data-tier="core" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">使处于某种状态</span></h4>
+<p class="def-en" lang="en">to cause someone or something to be in a particular condition</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get somebody / something + adjective</span><span class="pat-zh">使某人或某物变得……</span></div><div class="pattern"><span class="pat-en" lang="en">get something ready</span><span class="pat-zh">把某物准备好</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">The rain <mark class="target" data-form="past">got</mark> my shoes wet.</p><p class="ex-zh">雨把我的鞋子淋湿了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="core" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">让，使</span></h4>
+<p class="def-en" lang="en">to persuade or arrange for someone to do something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get somebody to do something</span><span class="pat-zh">让某人做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got</mark> a mechanic to check the brakes.</p><p class="ex-zh">我们请了一位技工检查刹车。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="core" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">使某事完成</span></h4>
+<p class="def-en" lang="en">to arrange for something to be done or succeed in doing it</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get something done</span><span class="pat-zh">让某事得到处理或完成</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">got</mark> my bike repaired yesterday.</p><p class="ex-zh">我昨天找人修好了自行车。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">受到，被</span></h4>
+<p class="def-en" lang="en">to undergo an action or experience expressed by a past participle</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get hurt</span><span class="pat-zh">受伤</span></div><div class="pattern"><span class="pat-en" lang="en">get caught</span><span class="pat-zh">被抓住</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">got</mark> hurt during the match.</p><p class="ex-zh">他在比赛中受了伤。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>get 加过去分词可构成被动结构，常用于口语，强调发生的事件</p></div></section>
+<section class="sense" data-sense-id="s13" data-tier="core" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">患上，感染</span></h4>
+<p class="def-en" lang="en">to develop an illness or medical condition</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">got</mark> a cold after the trip.</p><p class="ex-zh">旅行后她感冒了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a cold</span><span class="col-zh">感冒</span></div><div class="collocation"><span class="col-en" lang="en">get a headache</span><span class="col-zh">头痛</span></div></div>
+</section>
+<section class="sense" data-sense-id="s14" data-tier="core" id="s14">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">经历，受到（某种对待或回应）</span></h4>
+<p class="def-en" lang="en">to experience something or receive a particular kind of treatment or response</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">The proposal <mark class="target" data-form="past">got</mark> a mixed response from residents.</p><p class="ex-zh">这项提议得到了居民褒贬不一的回应。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a shock</span><span class="col-zh">受到惊吓</span></div><div class="collocation"><span class="col-en" lang="en">get a warm welcome</span><span class="col-zh">受到热烈欢迎</span></div></div>
+</section>
+<section class="sense" data-sense-id="s15" data-tier="core" id="s15">
+<div class="definition"><h4><span class="sense-number">15</span><span class="def-zh">受到，遭到</span></h4>
+<p class="def-en" lang="en">to receive a punishment or consequence</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">got</mark> a fine for parking there.</p><p class="ex-zh">他因在那里停车而被罚款。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a fine</span><span class="col-zh">被罚款</span></div><div class="collocation"><span class="col-en" lang="en">get a prison sentence</span><span class="col-zh">被判监禁</span></div></div>
+</section>
+<section class="sense" data-sense-id="s16" data-tier="core" id="s16">
+<div class="definition"><h4><span class="sense-number">16</span><span class="def-zh">理解，明白</span></h4>
+<p class="def-en" lang="en">to understand something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">I don&#x27;t <mark class="target" data-form="base">get</mark> the joke.</p><p class="ex-zh">我不明白这个笑话。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get the idea</span><span class="col-zh">明白意思</span></div><div class="collocation"><span class="col-en" lang="en">get the point</span><span class="col-zh">理解要点</span></div></div>
+</section>
+<section class="sense" data-sense-id="s17" data-tier="core" id="s17">
+<div class="definition"><h4><span class="sense-number">17</span><span class="def-zh">听清，看清</span></h4>
+<p class="def-en" lang="en">to hear or notice something accurately</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">Sorry, I didn&#x27;t <mark class="target" data-form="base">get</mark> your name.</p><p class="ex-zh">抱歉，我没听清你的名字。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get every word</span><span class="col-zh">听清每一个字</span></div></div>
+</section>
+<section class="sense" data-sense-id="s18" data-tier="core" id="s18">
+<div class="definition"><h4><span class="sense-number">18</span><span class="def-zh">赶上，搭乘</span></h4>
+<p class="def-en" lang="en">to catch and travel on a bus, train, or other vehicle</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got</mark> the last train home.</p><p class="ex-zh">我们赶上了回家的末班火车。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get a bus</span><span class="col-zh">搭乘公共汽车</span></div><div class="collocation"><span class="col-en" lang="en">get a train</span><span class="col-zh">搭乘火车</span></div></div>
+</section>
+<section class="sense" data-sense-id="s19" data-tier="core" id="s19">
+<div class="definition"><h4><span class="sense-number">19</span><span class="def-zh">联系上，接通</span></h4>
+<p class="def-en" lang="en">to reach someone by phone or another means of communication</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">I tried calling the doctor but couldn&#x27;t <mark class="target" data-form="base">get</mark> her.</p><p class="ex-zh">我试着给医生打电话，但没联系上她。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get somebody on the phone</span><span class="col-zh">通过电话联系上某人</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 11　抓住，逮住 · 击中，打中 …</summary>
+<section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">20</span><span class="def-zh">抓住，逮住</span></h4>
+<p class="def-en" lang="en">to catch or capture someone or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">The police <mark class="target" data-form="past">got</mark> the suspect near the station.</p><p class="ex-zh">警方在车站附近抓住了嫌疑人。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get the thief</span><span class="col-zh">抓住小偷</span></div></div>
+</section>
+<section class="sense" data-sense-id="s21" data-tier="extended" id="s21">
+<div class="definition"><h4><span class="sense-number">21</span><span class="def-zh">击中，打中</span></h4>
+<p class="def-en" lang="en">to hit or injure someone or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get somebody on the head</span><span class="pat-zh">击中某人的头部</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">The ball <mark class="target" data-form="past">got</mark> him on the shoulder.</p><p class="ex-zh">球打中了他的肩膀。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">22</span><span class="def-zh">得分</span></h4>
+<p class="def-en" lang="en">to score a point or goal</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:sports">体育</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">got</mark> two goals in the final.</p><p class="ex-zh">她在决赛中进了两个球。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">23</span><span class="def-zh">算出，得出</span></h4>
+<p class="def-en" lang="en">to reach an answer by calculation</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">got</mark> twelve when I added the numbers.</p><p class="ex-zh">我把这些数相加，得出了十二。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s24" data-tier="extended" id="s24">
+<div class="definition"><h4><span class="sense-number">24</span><span class="def-zh">吸引，抓住</span></h4>
+<p class="def-en" lang="en">to attract and hold someone&#x27;s attention</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">The opening scene <mark class="target" data-form="past">got</mark> my attention immediately.</p><p class="ex-zh">开场一幕立刻吸引了我的注意。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get somebody&#x27;s attention</span><span class="col-zh">吸引某人的注意</span></div></div>
+</section>
+<section class="sense" data-sense-id="s25" data-tier="extended" id="s25">
+<div class="definition"><h4><span class="sense-number">25</span><span class="def-zh">使恼火，使烦扰</span></h4>
+<p class="def-en" lang="en">to annoy or upset someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">The constant noise really <mark class="target" data-form="thirdPersonSingular">gets</mark> me.</p><p class="ex-zh">持续不断的噪声真让我心烦。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s26" data-tier="extended" id="s26">
+<div class="definition"><h4><span class="sense-number">26</span><span class="def-zh">使感动，打动</span></h4>
+<p class="def-en" lang="en">to make someone feel a strong emotion</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en">The final scene always <mark class="target" data-form="thirdPersonSingular">gets</mark> me.</p><p class="ex-zh">最后一幕总让我感动。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">27</span><span class="def-zh">难住，使困惑</span></h4>
+<p class="def-en" lang="en">to puzzle someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">This clue has <mark class="target" data-form="pastParticiple">got</mark> me; I can&#x27;t solve it.</p><p class="ex-zh">这条线索把我难住了，我解不出来。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s28" data-tier="extended" id="s28">
+<div class="definition"><h4><span class="sense-number">28</span><span class="def-zh">报复，惩治</span></h4>
+<p class="def-en" lang="en">to punish someone or take revenge on them</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">He swore he would <mark class="target" data-form="base">get</mark> the person who betrayed him.</p><p class="ex-zh">他发誓要报复出卖他的人。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s30" data-tier="extended" id="s30">
+<div class="definition"><h4><span class="sense-number">29</span><span class="def-zh">有机会做</span></h4>
+<p class="def-en" lang="en">to have the chance or opportunity to do something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get to do something</span><span class="pat-zh">有机会做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">I finally <mark class="target" data-form="past">got</mark> to meet her in person.</p><p class="ex-zh">我终于有机会见到她本人了。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s31" data-tier="extended" id="s31">
+<div class="definition"><h4><span class="sense-number">30</span><span class="def-zh">开始做</span></h4>
+<p class="def-en" lang="en">to begin doing something</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get doing something</span><span class="pat-zh">开始做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got</mark> talking about our school days.</p><p class="ex-zh">我们开始聊起了学生时代。</p></div></div>
+
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　使受孕，繁育（后代）</summary>
+<section class="sense" data-sense-id="s32" data-tier="rare" id="s32">
+<div class="definition"><h4><span class="sense-number">31</span><span class="def-zh">使受孕，繁育（后代）</span></h4>
+<p class="def-en" lang="en">to cause offspring to be conceived</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="formal">正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">The stallion <mark class="target" data-form="past">got</mark> several healthy foals.</p><p class="ex-zh">这匹种公马繁育出了几匹健康的小马驹。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">get up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s33" data-tier="core" id="s33">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">起床</span></h4>
+<p class="def-en" lang="en">to leave your bed after sleeping</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s33.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="base">get up</mark> at six on weekdays.</p><p class="ex-zh">我工作日六点起床。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get up early</span><span class="col-zh">早起</span></div></div>
+</section><section class="sense" data-sense-id="s34" data-tier="core" id="s34">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">站起来</span></h4>
+<p class="def-en" lang="en">to rise to a standing position</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get up from something</span><span class="pat-zh">从某处站起来</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s34.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">got up</mark> from her chair to greet us.</p><p class="ex-zh">她从椅子上站起来迎接我们。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">get back</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s35" data-tier="core" id="s35">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">回来</span></h4>
+<p class="def-en" lang="en">to return to a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get back from a place</span><span class="pat-zh">从某地回来</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s35.e1" data-origin="generated">
+<p class="ex-en" lang="en">What time did you <mark class="target" data-form="base">get back</mark> from work?</p><p class="ex-zh">你几点下班回来的？</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="core" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">get something back</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s36" data-tier="core" id="s36">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">取回，收回</span></h4>
+<p class="def-en" lang="en">to obtain something again after losing it or giving it to someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get something back from somebody</span><span class="pat-zh">从某人那里取回某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s36.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">got</mark> my deposit <mark class="target" data-form="past">back</mark> when I returned the keys.</p><p class="ex-zh">我归还钥匙时拿回了押金。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="core" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">get on something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s37" data-tier="core" id="s37">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">上车，上船，上飞机</span></h4>
+<p class="def-en" lang="en">to enter a bus, train, ship, or aircraft</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get on a bus</span><span class="pat-zh">上公共汽车</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s37.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">got on</mark> the bus outside the library.</p><p class="ex-zh">我们在图书馆外上了公共汽车。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="core" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">get off something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s38" data-tier="core" id="s38">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">下车，下船，下飞机</span></h4>
+<p class="def-en" lang="en">to leave a bus, train, ship, or aircraft</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get off a train</span><span class="pat-zh">下火车</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s38.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Get off</mark> the train at the next station.</p><p class="ex-zh">在下一站下火车。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="core" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">get on with somebody</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">get along with somebody</span></header>
+<section class="sense" data-sense-id="s39" data-tier="core" id="s39">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">相处</span></h4>
+<p class="def-en" lang="en">to have a particular relationship with someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get on well with somebody</span><span class="pat-zh">与某人相处融洽</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s39.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="base">get on</mark> well <mark class="target" data-form="base">with</mark> my neighbors.</p><p class="ex-zh">我和邻居们相处得很好。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="core" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">get on with something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s40" data-tier="core" id="s40">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">继续做</span></h4>
+<p class="def-en" lang="en">to continue doing something, especially after a pause</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get on with your work</span><span class="pat-zh">继续工作</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s40.e1" data-origin="generated">
+<p class="ex-en" lang="en">Let&#x27;s <mark class="target" data-form="base">get on with</mark> the meeting.</p><p class="ex-zh">我们继续开会吧。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="core" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">get away</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s41" data-tier="core" id="s41">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">逃走，离开</span></h4>
+<p class="def-en" lang="en">to escape or leave a place</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s41.e1" data-origin="generated">
+<p class="ex-en" lang="en">The thief <mark class="target" data-form="past">got away</mark> before the police arrived.</p><p class="ex-zh">警察到达前小偷逃走了。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get away from somebody</span><span class="col-zh">从某人那里逃脱</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="core" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">get over something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s43" data-tier="core" id="s43">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">克服，从……中恢复</span></h4>
+<p class="def-en" lang="en">to recover from an illness or an upsetting experience</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s43.e1" data-origin="generated">
+<p class="ex-en" lang="en">It took her weeks to <mark class="target" data-form="base">get over</mark> the flu.</p><p class="ex-zh">她花了几个星期才从流感中恢复过来。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get over an illness</span><span class="col-zh">从疾病中恢复</span></div><div class="collocation"><span class="col-en" lang="en">get over a shock</span><span class="col-zh">从惊吓中恢复</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l1" data-tier="core" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">get by</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s44" data-tier="core" id="s44">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">勉强应付，过得去</span></h4>
+<p class="def-en" lang="en">to manage with the money, knowledge, or resources available</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get by on something</span><span class="pat-zh">靠某物勉强维持</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s44.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="base">get by</mark> on one income.</p><p class="ex-zh">他们靠一份收入勉强维持生活。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l1" data-tier="core" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">get through something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s45" data-tier="core" id="s45">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">通过考试，完成困难任务</span></h4>
+<p class="def-en" lang="en">to pass an exam, or to complete or survive something difficult</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s45.e1" data-origin="generated">
+<p class="ex-en" lang="en">She studied hard and <mark class="target" data-form="past">got through</mark> the final exam.</p><p class="ex-zh">她努力学习，通过了期末考试。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get through an exam</span><span class="col-zh">通过考试</span></div><div class="collocation"><span class="col-en" lang="en">get through a crisis</span><span class="col-zh">度过危机</span></div></div>
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>既可用于表示“通过考试”，也可用于表示“熬过或完成困难的事务”</p></div></section></section>
+<section class="expression" data-expression-id="x20" data-base-lexeme="l1" data-tier="core" id="x20">
+<header class="expression-header" data-expression-id="x20"><h3><span class="expression-text" lang="en">have got something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s53" data-tier="core" id="s53">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">有，拥有</span></h4>
+<p class="def-en" lang="en">to have or possess something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="complement" data-value="state">接状态补语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">have got something</span><span class="pat-zh">有某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s53.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="pastParticiple">have got</mark> two brothers.</p><p class="ex-zh">我有两个兄弟。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>表示现在拥有时常用 have got；一般过去时通常用 had</p></div></section></section>
+<section class="expression" data-expression-id="x21" data-base-lexeme="l1" data-tier="core" id="x21">
+<header class="expression-header" data-expression-id="x21"><h3><span class="expression-text" lang="en">have got to</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s54" data-tier="core" id="s54">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">必须，不得不</span></h4>
+<p class="def-en" lang="en">to have a duty or need to do something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">have got to do something</span><span class="pat-zh">必须做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s54.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="pastParticiple">have got to</mark> leave before six.</p><p class="ex-zh">我必须在六点之前离开。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>否定通常说 don&#x27;t have to 表示不必；mustn&#x27;t 表示禁止</p></div></section></section>
+<section class="expression" data-expression-id="x24" data-base-lexeme="l1" data-tier="core" id="x24">
+<header class="expression-header" data-expression-id="x24"><h3><span class="expression-text" lang="en">get out of something</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">get out</span></header>
+<section class="sense" data-sense-id="s60" data-tier="core" id="s60">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">下（小汽车、出租车等）</span></h4>
+<p class="def-en" lang="en">to leave a car, taxi, or small vehicle</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get out of a car</span><span class="pat-zh">下小汽车</span></div><div class="pattern"><span class="pat-en" lang="en">get out of a taxi</span><span class="pat-zh">下出租车</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s60.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">got out of</mark> the taxi and paid the driver.</p><p class="ex-zh">她下了出租车，付了车费。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>下小汽车、出租车等小型封闭车辆用 get out of / get out；下公共汽车、火车、飞机等大型公共交通工具用 get off</p></div></section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　离开，出去</summary><section class="sense" data-sense-id="s61" data-tier="extended" id="s61">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">离开，出去</span></h4>
+<p class="def-en" lang="en">to leave a place or go outside, especially quickly or immediately</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span><span class="label" data-value="informal">非正式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get out of a place</span><span class="pat-zh">离开某地</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s61.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Get out</mark> of here before the storm starts!</p><p class="ex-zh">暴风雨来之前快离开这里！</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>常用于命令句</p></div></section></details></section>
+<section class="expression" data-expression-id="x25" data-base-lexeme="l1" data-tier="core" id="x25">
+<header class="expression-header" data-expression-id="x25"><h3><span class="expression-text" lang="en">get into something</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">get in</span></header>
+<section class="sense" data-sense-id="s62" data-tier="core" id="s62">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">上（小汽车、出租车等）</span></h4>
+<p class="def-en" lang="en">to enter a car, taxi, or small vehicle</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get into a car</span><span class="pat-zh">上小汽车</span></div><div class="pattern"><span class="pat-en" lang="en">get in a taxi</span><span class="pat-zh">上出租车</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s62.e1" data-origin="generated">
+<p class="ex-en" lang="en">He <mark class="target" data-form="past">got into</mark> the car and drove away.</p><p class="ex-zh">他上了小汽车，开车离开了。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>上小汽车、出租车等小型封闭车辆用 get into / get in；上公共汽车、火车、飞机等大型公共交通工具用 get on</p></div></section></section>
+<section class="expression" data-expression-id="x26" data-base-lexeme="l1" data-tier="core" id="x26">
+<header class="expression-header" data-expression-id="x26"><h3><span class="expression-text" lang="en">get used to something</span><span class="expression-type">习语</span></h3><span class="expression-variant">get used to doing something</span></header>
+<section class="sense" data-sense-id="s63" data-tier="core" id="s63">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">习惯于，适应</span></h4>
+<p class="def-en" lang="en">to become familiar with something so that it no longer seems strange or difficult</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get used to something</span><span class="pat-zh">习惯于某事</span></div><div class="pattern"><span class="pat-en" lang="en">get used to doing something</span><span class="pat-zh">习惯于做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s63.e1" data-origin="generated">
+<p class="ex-en" lang="en">It took me a while to <mark class="target" data-form="base">get used to</mark> living alone.</p><p class="ex-zh">我过了一段时间才习惯独自生活。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>get used to 后接名词、代词或动名词（-ing），表示“逐渐习惯于……”；不要与表示“过去常常做某事”的 used to do 混淆</p></div></section></section>
+<section class="expression" data-expression-id="x27" data-base-lexeme="l1" data-tier="core" id="x27">
+<header class="expression-header" data-expression-id="x27"><h3><span class="expression-text" lang="en">get together</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s64" data-tier="core" id="s64">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">聚会，相聚</span></h4>
+<p class="def-en" lang="en">to meet someone socially or for a particular purpose</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s64.e1" data-origin="generated">
+<p class="ex-en" lang="en">Let&#x27;s <mark class="target" data-form="base">get together</mark> for lunch next week.</p><p class="ex-zh">我们下周聚在一起吃午饭吧。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">get together with friends</span><span class="col-zh">和朋友聚会</span></div></div>
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 10　get away with something · get through to somebody …</summary>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">get away with something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s42" data-tier="extended" id="s42">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">侥幸逃脱惩罚</span></h4>
+<p class="def-en" lang="en">to avoid punishment for doing something wrong</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get away with doing something</span><span class="pat-zh">做了某事却逃过惩罚</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s42.e1" data-origin="generated">
+<p class="ex-en" lang="en">He cheated on the test and <mark class="target" data-form="past">got away with</mark> it.</p><p class="ex-zh">他考试作弊却没有受到惩罚。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x13" data-base-lexeme="l1" data-tier="extended" id="x13">
+<header class="expression-header" data-expression-id="x13"><h3><span class="expression-text" lang="en">get through to somebody</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s46" data-tier="extended" id="s46">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">打通电话，取得联系</span></h4>
+<p class="def-en" lang="en">to succeed in making contact by phone</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get through to somebody by phone</span><span class="pat-zh">打通某人的电话</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s46.e1" data-origin="generated">
+<p class="ex-en" lang="en">I finally <mark class="target" data-form="past">got through to</mark> the clinic.</p><p class="ex-zh">我终于打通了诊所的电话。</p></div></div>
+
+</section><section class="sense" data-sense-id="s59" data-tier="extended" id="s59">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">使理解，说通</span></h4>
+<p class="def-en" lang="en">to succeed in making someone understand or accept what you are saying</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s59.e1" data-origin="generated">
+<p class="ex-en" lang="en">I tried to warn him, but I couldn&#x27;t <mark class="target" data-form="base">get through to</mark> him.</p><p class="ex-zh">我试着警告他，但没能说通他。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x14" data-base-lexeme="l1" data-tier="extended" id="x14">
+<header class="expression-header" data-expression-id="x14"><h3><span class="expression-text" lang="en">get around to something</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">get round to something</span></header>
+<section class="sense" data-sense-id="s47" data-tier="extended" id="s47">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">终于抽出时间做</span></h4>
+<p class="def-en" lang="en">to find time to do something after a delay</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get around to doing something</span><span class="pat-zh">终于抽出时间做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s47.e1" data-origin="generated">
+<p class="ex-en" lang="en">I finally <mark class="target" data-form="past">got around to</mark> fixing the shelf.</p><p class="ex-zh">我终于抽出时间修好了架子。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x15" data-base-lexeme="l1" data-tier="extended" id="x15">
+<header class="expression-header" data-expression-id="x15"><h3><span class="expression-text" lang="en">get at something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s48" data-tier="extended" id="s48">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">暗示，意指</span></h4>
+<p class="def-en" lang="en">to suggest or mean something indirectly</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">what is somebody getting at?</span><span class="pat-zh">某人是什么意思？</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s48.e1" data-origin="generated">
+<p class="ex-en" lang="en">What are you <mark class="target" data-form="presentParticiple">getting at</mark> with that question?</p><p class="ex-zh">你问那个问题是什么意思？</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x16" data-base-lexeme="l1" data-tier="extended" id="x16">
+<header class="expression-header" data-expression-id="x16"><h3><span class="expression-text" lang="en">get down to something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s49" data-tier="extended" id="s49">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">着手做</span></h4>
+<p class="def-en" lang="en">to begin dealing with a task</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get down to doing something</span><span class="pat-zh">开始认真做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s49.e1" data-origin="generated">
+<p class="ex-en" lang="en">We need to <mark class="target" data-form="base">get down to</mark> work.</p><p class="ex-zh">我们得开始干活了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x17" data-base-lexeme="l1" data-tier="extended" id="x17">
+<header class="expression-header" data-expression-id="x17"><h3><span class="expression-text" lang="en">get somebody down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s50" data-tier="extended" id="s50">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使沮丧</span></h4>
+<p class="def-en" lang="en">to make someone feel unhappy or discouraged</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s50.e1" data-origin="generated">
+<p class="ex-en" lang="en">The long winter was <mark class="target" data-form="presentParticiple">getting</mark> her <mark class="target" data-form="presentParticiple">down</mark>.</p><p class="ex-zh">漫长的冬天让她感到沮丧。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x18" data-base-lexeme="l1" data-tier="extended" id="x18">
+<header class="expression-header" data-expression-id="x18"><h3><span class="expression-text" lang="en">get back to something</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s51" data-tier="extended" id="s51">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">回到某话题或工作</span></h4>
+<p class="def-en" lang="en">to return to a subject or activity</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s51.e1" data-origin="generated">
+<p class="ex-en" lang="en">Let&#x27;s <mark class="target" data-form="base">get back to</mark> the main question.</p><p class="ex-zh">我们回到主要问题上来吧。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x19" data-base-lexeme="l1" data-tier="extended" id="x19">
+<header class="expression-header" data-expression-id="x19"><h3><span class="expression-text" lang="en">get back to somebody</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s52" data-tier="extended" id="s52">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">回复某人</span></h4>
+<p class="def-en" lang="en">to respond to someone later</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s52.e1" data-origin="generated">
+<p class="ex-en" lang="en">I&#x27;ll <mark class="target" data-form="base">get back to</mark> you after I check the dates.</p><p class="ex-zh">我核实日期后会回复你。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x22" data-base-lexeme="l1" data-tier="extended" id="x22">
+<header class="expression-header" data-expression-id="x22"><h3><span class="expression-text" lang="en">get going</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s55" data-tier="extended" id="s55">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">开始行动</span></h4>
+<p class="def-en" lang="en">to start moving or doing something</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s55.e1" data-origin="generated">
+<p class="ex-en" lang="en">It&#x27;s late, so we&#x27;d better <mark class="target" data-form="base">get going</mark>.</p><p class="ex-zh">时间不早了，我们最好动身了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x23" data-base-lexeme="l1" data-tier="extended" id="x23">
+<header class="expression-header" data-expression-id="x23"><h3><span class="expression-text" lang="en">get rid of somebody</span><span class="expression-type">习语</span></h3><span class="expression-variant">get rid of something</span></header>
+<section class="sense" data-sense-id="s56" data-tier="extended" id="s56">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">摆脱，处理掉</span></h4>
+<p class="def-en" lang="en">to remove or become free of someone or something unwanted</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">get rid of something</span><span class="pat-zh">处理掉某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s56.e1" data-origin="generated">
+<p class="ex-en" lang="en">We need to <mark class="target" data-form="base">get rid of</mark> these broken chairs.</p><p class="ex-zh">我们需要处理掉这些坏椅子。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>难得的人选与救球</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/ɡet/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/ɡet/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">gets</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ɡets/</small></span></div></header>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 2　难得争取到的人选 · 精彩救球</summary>
+<section class="sense" data-sense-id="s57" data-tier="extended" id="s57">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">难得争取到的人选</span></h4>
+<p class="def-en" lang="en">a desirable person who has been successfully recruited or secured</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="us">美式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s57.e1" data-origin="generated">
+<p class="ex-en" lang="en">The new coach is a great <mark class="target" data-form="singular">get</mark> for the team.</p><p class="ex-zh">这位新教练是球队难得请到的人才。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a great get</span><span class="col-zh">难得争取到的人选</span></div></div>
+</section>
+<section class="sense" data-sense-id="s58" data-tier="extended" id="s58">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">精彩救球</span></h4>
+<p class="def-en" lang="en">a successful return of a ball that was very difficult to reach</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="domain:sports">体育</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s58.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her diving <mark class="target" data-form="singular">get</mark> kept the rally alive.</p><p class="ex-zh">她鱼跃救球，让这一回合得以继续。</p></div></div>
+
+</section>
+</details>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

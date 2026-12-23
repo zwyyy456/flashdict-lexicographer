@@ -1,0 +1,102 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 present
+@l1 verb | 呈现、提出与正式给予 thirdPersonSingular:presents past:presented pastParticiple:presented presentParticiple:presenting
+  s1 [core] (transitivity=transitive,passive=allowed) 展示，呈现 | to show something or make it available for people to see
+    句型 present something in something=以某种形式呈现某物
+    搭配 present the results=展示结果 ~ present information=呈现信息
+    s1.e1(thirdPersonSingular): The report [[presents]] the results in a clear chart. // 报告用一张清晰的图表展示了结果。
+  s2 [core] (transitivity=transitive,passive=allowed) 提出，提交 | to put forward an idea, argument or document for others to consider
+    句型 present something to somebody=向某人提出或提交某事物
+    搭配 present a proposal=提出提案 ~ present evidence=提交证据
+    s2.e1(past): She [[presented]] her proposal to the committee. // 她向委员会提交了自己的提案。
+  s3 [core] (transitivity=transitive,passive=allowed) 颁发，赠送 | to formally give someone something such as a prize or gift
+    句型 present somebody with something=向某人颁发或赠送某物 ~ present something to somebody=向某人颁发或赠送某物
+    搭配 present an award=颁奖
+    s3.e1(past): The mayor [[presented]] the winner with a medal. // 市长向获胜者颁发了一枚奖章。
+  s4 [core] (transitivity=transitive,passive=allowed) 引起，带来 | to cause a problem, opportunity or situation to exist
+    句型 present something to somebody=给某人带来某事物
+    搭配 present a challenge=带来挑战 ~ present an opportunity=提供机会
+    s4.e1(thirdPersonSingular): The steep path [[presents]] a challenge for inexperienced walkers. // 这条陡峭的小路对缺乏经验的徒步者来说是个挑战。
+  s5 [core] (transitivity=transitive,passive=allowed) 描述，表现 | to describe or portray someone or something in a particular way
+    句型 present somebody as something=把某人描绘成某种人 ~ present something as something=把某事物描述为某事物
+    s5.e1(thirdPersonSingular): The film [[presents]] the scientist as a determined outsider. // 这部电影把那位科学家描绘成一个坚定的局外人。
+  s6 [core] (transitivity=transitive,passive=allowed) 主持，播报 | to introduce and appear in a television or radio programme
+    搭配 present a programme=主持节目 ~ present the news=播报新闻
+    s6.e1(thirdPersonSingular): She [[presents]] the evening news on local television. // 她在当地电视台主持晚间新闻。
+  s7 [extended] (transitivity=transitive,passive=allowed) 上演，演出 | to produce or perform a play or other entertainment for an audience
+    搭配 present a play=上演戏剧
+    s7.e1(base): The theatre will [[present]] a new play next month. // 这家剧院下个月将上演一部新剧。
+  s8 [extended] (transitivity=transitive,passive=allowed) 出示 | to show an official document or ticket to someone who needs to check it
+    搭配 present a passport=出示护照 ~ present a ticket=出示票证
+    s8.e1(base): Please [[present]] your passport at the desk. // 请在柜台出示护照。
+  s9 [extended] (transitivity=transitive,passive=allowed) [formal] 介绍，引见 | to formally introduce someone to another person or group
+    句型 present somebody to somebody=把某人介绍给某人
+    s9.e1(past): The ambassador [[presented]] the new delegates to the president. // 大使向总统介绍了新来的代表。
+  s10 [extended] (transitivity=intransitive,passive=not_applicable) [domain:medicine] 就诊，出现症状 | to come for medical treatment or have particular symptoms when examined
+    句型 present with something=就诊时出现某种症状
+    s10.e1(past): The patient [[presented]] with a persistent cough. // 患者就诊时有持续咳嗽的症状。
+  s11 [extended] (transitivity=transitive,passive=allowed) 使面对，使处理 | to make someone deal with something difficult or unexpected
+    句型 present somebody with something=使某人面对某事物
+    s11.e1(past): The manager [[presented]] the team with an impossible deadline. // 经理给团队定了一个不可能完成的期限。
+  s12 [extended] (transitivity=transitive,passive=not_applicable) [domain:medicine,formal] 表现出，显示出 | to have or show a particular appearance or symptom
+    s12.e1(past): The patient [[presented]] signs of dehydration. // 患者出现了脱水的迹象。
+  s13 [extended] (transitivity=transitive,passive=allowed) 作，发表 | to give a speech or other formal talk
+    搭配 present a paper=宣读论文
+    s13.e1(past): The researcher [[presented]] a paper at the conference. // 研究人员在会上宣读了一篇论文。
+  s14 [extended] (transitivity=transitive,passive=not_applicable) [formal] 展现出 | to have a particular appearance or aspect when seen
+    搭配 present an appearance=呈现某种外观
+    s14.e1(thirdPersonSingular): The old house [[presents]] a charming appearance from the road. // 从路上看，这座老房子显得很迷人。
+  s15 [rare] (transitivity=transitive,passive=allowed) 举枪致敬 | to hold a weapon in the prescribed position as a military salute
+    搭配 present arms=举枪致敬
+    s15.e1(past): The soldiers [[presented]] arms as the officer passed. // 军官经过时，士兵们举枪致敬。
+@l2 adjective | 当前的与在场的
+  s19 [core] (position=attributive_only) 现在的，当前的 | existing or happening now
+    搭配 the present situation=目前的情况 ~ the present system=现行制度
+    近义 current=当前的
+    s19.e1(default): The [[present]] system needs to be updated. // 现行制度需要更新。
+  s20 [core] (position=usually_predicative) 在场的，出席的 | being in a particular place, especially at an event
+    句型 present at something=出席某活动
+    反义 absent=缺席的
+    s20.e1(default): All committee members were [[present]] at the meeting. // 所有委员会成员都出席了会议。
+  s21 [extended] (position=usually_predicative) 存在的，含有的 | existing in a particular place or substance
+    句型 present in something=存在于某物中
+    s21.e1(default): Small amounts of salt are naturally [[present]] in the water. // 水中天然含有少量盐分。
+  s22 [extended] (position=attributive_only) [formal] 本次的，本篇的 | being the particular document, discussion or matter being considered
+    搭配 the present study=本研究 ~ the present case=本案
+    s22.e1(default): The [[present]] study examines how children learn new words. // 本研究考察儿童如何学习新词。
+@l3 noun | 礼物、现在与现在时 plural:presents
+  s23 [core] (countability=countable) 礼物，礼品 | something that you give someone to show affection or mark an occasion
+    搭配 a birthday present=生日礼物 ~ give somebody a present=送某人礼物
+    近义 gift=礼物
+    s23.e1(singular): My sister gave me a book as a birthday [[present]]. // 姐姐送了我一本书作为生日礼物。
+  s24 [core] (numberRestriction=usually_singular) 现在，目前 | the period of time happening now
+    搭配 the past and the present=过去和现在
+    s24.e1(singular): We cannot change the past, but we can act in the [[present]]. // 我们无法改变过去，但可以在当下采取行动。
+  s25 [extended] (numberRestriction=usually_singular) [domain:linguistics] 现在时 | a verb tense used for actions or states connected with the present
+    搭配 the present tense=现在时
+    s25.e1(singular): Use the [[present]] to describe a habit, as in 'She walks to work.' // 描述习惯时用现在时，例如“She walks to work.”。
+@x1 (l1 phrasal_verb extended) present yourself as something
+  s16 [extended] (transitivity=transitive,passive=allowed) 把自己表现为 | to deliberately give others a particular impression of yourself
+    句型 present yourself as something=把自己表现为某种人
+    s16.e1(past): He [[presented himself as]] an experienced adviser. // 他把自己表现成一位经验丰富的顾问。
+@x2 (l1 phrasal_verb extended) present yourself
+  s17 [extended] (transitivity=intransitive,passive=not_applicable) [formal] 出现，来到 | to arrive or appear somewhere, especially formally or unexpectedly
+    句型 present yourself at something=到某处报到
+    s17.e1(base): All candidates must [[present themselves]] at the office by nine. // 所有候选人必须在九点前到办公室报到。
+@x3 (l1 phrasal_verb extended) present itself
+  s18 [extended] (transitivity=intransitive,passive=not_applicable) 出现 | to become available or possible
+    搭配 an opportunity presents itself=机会出现
+    s18.e1(past): She accepted the job when the opportunity [[presented itself]]. // 机会出现时，她接受了那份工作。
+@x4 (l3 idiom core) for the present
+  s26 [core] (-) 目前，暂时 | now or for the time being
+    句型 for the present=目前，暂时
+    s26.e1(singular): [[For the present]], the library will remain open on Sundays. // 目前，图书馆星期天仍会开放。
+@x5 (l3 idiom core) at present
+  s27 [core] (-) 目前，现在 | at the present time
+    句型 at present=目前
+    s27.e1(singular): The museum is closed [[at present]] for repairs. // 博物馆目前因维修而关闭。

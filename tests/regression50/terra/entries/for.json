@@ -1,0 +1,640 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "preposition",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "strong",
+            "ipa": "fɔː(r)"
+          },
+          {
+            "form": "weak",
+            "ipa": "fə(r)"
+          }
+        ],
+        "us": [
+          {
+            "form": "strong",
+            "ipa": "fɔːr"
+          },
+          {
+            "form": "weak",
+            "ipa": "fɚ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "表示对象、目的、时间等",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "给，对，供",
+            "en": "used to indicate the person or thing that receives or benefits from something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "I bought a book for my sister.",
+              "zh": "我给妹妹买了一本书。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "something for somebody",
+              "zh": "给某人的某物"
+            },
+            {
+              "pattern": "do something for somebody",
+              "zh": "为某人做某事"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "为了，以便",
+            "en": "used to indicate the purpose of an action or the use of something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "These shoes are for running.",
+              "zh": "这双鞋是跑步用的。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "for doing something",
+              "zh": "用于做某事"
+            },
+            {
+              "pattern": "for a purpose",
+              "zh": "为了某个目的"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "为了，因为",
+            "en": "used to give the reason for a feeling, action or event"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "Thank you for your help.",
+              "zh": "谢谢你的帮助。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "thank somebody for something",
+              "zh": "因某事感谢某人"
+            },
+            {
+              "pattern": "be famous for something",
+              "zh": "因某事出名"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "持续，达",
+            "en": "used to indicate how long something lasts"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "We waited for two hours.",
+              "zh": "我们等了两个小时。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "for a long time",
+              "zh": "很长时间"
+            },
+            {
+              "pattern": "for two hours",
+              "zh": "持续两小时"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "去，往",
+            "en": "used to indicate the place someone or something is going to"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The train leaves for London at noon.",
+              "zh": "这趟火车中午开往伦敦。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "leave for somewhere",
+              "zh": "动身去某地"
+            },
+            {
+              "en": "head for somewhere",
+              "zh": "朝某地前进"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "以，换取",
+            "en": "used to indicate what is paid or given in exchange for something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "She sold her bike for fifty dollars.",
+              "zh": "她以五十美元卖掉了自行车。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "pay for something",
+              "zh": "为某物付款"
+            },
+            {
+              "pattern": "sell something for an amount",
+              "zh": "以某个价格出售某物"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "支持，赞成",
+            "en": "used to indicate support for a person, proposal or action"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "Most members voted for the proposal.",
+              "zh": "大多数成员投票赞成这项提议。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "vote for somebody / vote for something",
+              "zh": "投票支持某人或某事"
+            },
+            {
+              "pattern": "be for something",
+              "zh": "赞成某事"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "对于，就……而言",
+            "en": "used to indicate the person or thing being considered"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The bag is too heavy for a child.",
+              "zh": "这个包对孩子来说太重了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "adjective for somebody",
+              "zh": "对某人来说……"
+            },
+            {
+              "pattern": "for somebody to do something",
+              "zh": "对某人来说做某事"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "作为，当作",
+            "en": "used to indicate the role or function of someone or something"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "We had soup for lunch.",
+              "zh": "我们午饭喝了汤。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "have something for breakfast",
+              "zh": "早餐吃某物"
+            },
+            {
+              "en": "use something for a purpose",
+              "zh": "把某物用于某个目的"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "extended",
+          "definition": {
+            "zh": "代表，代替",
+            "en": "used to indicate the person or organization represented by someone"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "I am speaking for the whole team.",
+              "zh": "我代表整个团队发言。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "speak for somebody",
+              "zh": "代表某人发言"
+            },
+            {
+              "en": "act for somebody",
+              "zh": "代表某人行事"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "预定于，安排在",
+            "en": "used to indicate the intended time of an event or arrangement"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The meeting is scheduled for Monday.",
+              "zh": "会议定在星期一。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "be scheduled for a time",
+              "zh": "定于某个时间"
+            },
+            {
+              "en": "book something for a time",
+              "zh": "预订某个时间的某物"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "extended",
+          "definition": {
+            "zh": "因为，由于",
+            "en": "used to say that something is prevented by a particular person or thing"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "The path was hidden for the snow.",
+              "zh": "小路被雪遮住了。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "literary",
+            "uncommon"
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "表示目的时，for 后可接名词或动名词；表示某人做某事的目的通常用 for somebody to do something"
+        },
+        {
+          "type": "comparison",
+          "zh": "for 表示持续的时间，since 表示起始时间"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "conjunction",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "strong",
+            "ipa": "fɔː(r)"
+          },
+          {
+            "form": "weak",
+            "ipa": "fə(r)"
+          }
+        ],
+        "us": [
+          {
+            "form": "strong",
+            "ipa": "fɔːr"
+          },
+          {
+            "form": "weak",
+            "ipa": "fɚ"
+          }
+        ]
+      },
+      "inflections": {},
+      "guide": "引出对前句的原因说明",
+      "senses": [
+        {
+          "id": "s15",
+          "tier": "extended",
+          "definition": {
+            "zh": "因为，由于",
+            "en": "used to introduce an explanation or reason for what has just been said"
+          },
+          "grammar": {},
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "We stayed indoors, for the rain was getting heavier.",
+              "zh": "我们待在室内，因为雨越下越大。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "text": "for"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "clause, for clause",
+              "zh": "前一分句，因后一分句所述的原因"
+            }
+          ],
+          "usageNotes": [
+            {
+              "type": "common_mistake",
+              "zh": "连词 for 通常连接两个分句，引出的原因放在前一分句之后"
+            }
+          ],
+          "labels": [
+            "formal",
+            "written"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "for all something",
+      "senses": [
+        {
+          "id": "s12",
+          "tier": "extended",
+          "definition": {
+            "zh": "尽管，虽然",
+            "en": "used to introduce a fact that makes what follows surprising"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "For all his experience, he made a basic mistake.",
+              "zh": "他尽管经验丰富，却犯了一个基本错误。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "text": "For all"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "idiom",
+      "text": "as for somebody",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "至于，说到",
+            "en": "used to introduce a person or thing that is being considered separately"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "As for dinner, we can eat at home.",
+              "zh": "至于晚饭，我们可以在家吃。",
+              "origin": "generated",
+              "target": {
+                "form": "default",
+                "spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "text": "As for"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "as for something"
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "for",
+  "headword": "for",
+  "variants": [],
+  "schemaVersion": 3
+}

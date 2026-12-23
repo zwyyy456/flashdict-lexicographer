@@ -1,0 +1,74 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 with
+@l1 preposition | 表示伴随、使用及关系等
+  s1 [core] (-) 和……一起，跟 | in the company of somebody
+    句型 with somebody=和某人一起
+    s1.e1(default): I went to the cinema [[with]] my sister. // 我和姐姐一起去了电影院。
+  s2 [core] (-) 带着，携带 | having or carrying something
+    句型 with something=带着某物
+    s2.e1(default): A woman [[with]] an umbrella waited outside. // 一位带着伞的女士在外面等候。
+  s3 [core] (-) 具有，带有 | having a particular feature or quality
+    搭配 a person with experience=有经验的人
+    s3.e1(default): They live in a house [[with]] a red door. // 他们住在一所带红门的房子里。
+  s4 [core] (-) 用，以 | using a tool, substance or method
+    句型 do something with something=用某物做某事
+    s4.e1(default): He cut the bread [[with]] a knife. // 他用刀切面包。
+  s5 [core] (-) 以，怀着，用……方式 | in a particular manner, or showing a particular emotion or attitude
+    搭配 with confidence=自信地 ~ with care=小心地
+    s5.e1(default): She accepted the award [[with]] pride. // 她自豪地接受了这个奖项。
+  s6 [core] (-) 由于，因为 | because of a feeling, illness or condition
+    搭配 tremble with fear=吓得发抖 ~ red with embarrassment=窘得脸红 ~ in bed with the flu=因流感卧床
+    s6.e1(default): His hands were shaking [[with]] fear. // 他的双手因恐惧而颤抖。
+  s7 [core] (-) 对，关于 | concerning somebody or something
+    句型 what is wrong with something=某物出了什么问题 ~ the problem with something=某事物的问题
+    s7.e1(default): What is wrong [[with]] the printer? // 这台打印机出了什么问题？
+  s8 [core] (-) 与……有关系，与……交往 | having a particular relationship or interaction with somebody
+    搭配 agree with somebody=同意某人的看法 ~ be patient with somebody=对某人有耐心
+    s8.e1(default): She is very patient [[with]] young children. // 她对幼儿很有耐心。
+  s9 [core] (-) 支持，赞同 | supporting somebody or sharing their opinion
+    句型 be with somebody on something=在某事上赞同某人
+    s9.e1(default): I'm [[with]] you on that proposal. // 我赞同你的那项提议。
+  s10 [core] (-) 与……相对抗 | against somebody in a fight, argument or competition
+    搭配 fight with somebody=与某人打斗 ~ compete with somebody=与某人竞争
+    s10.e1(default): The two neighbours argued [[with]] each other about the fence. // 两位邻居为篱笆争吵起来。
+  s11 [core] (-) 随着，与……同时 | at the same time as something or as a result of its development
+    搭配 with age=随着年龄增长 ~ with time=随着时间推移
+    s11.e1(default): The pain should ease [[with]] time. // 疼痛应该会随着时间推移而减轻。
+  s12 [core] (-) 在……情况下，随着 | used to describe a situation that exists while something else happens
+    句型 with something open=在某物打开的情况下 ~ with somebody doing something=在某人做某事的情况下
+    s12.e1(default): [[With]] the windows open, the room felt cooler. // 窗户开着，房间感觉凉快了些。
+    note[common_mistake]: with 后可接名词及其补足语，构成表示伴随情况的结构
+  s13 [extended] (-) 由……负责，由……保管 | in the care or possession of somebody
+    句型 leave something with somebody=把某物留给某人保管
+    s13.e1(default): I left the keys [[with]] the receptionist. // 我把钥匙留给了前台接待员保管。
+  s14 [extended] (-) 受雇于，为……工作 | employed by an organization
+    句型 be with a company=在一家公司工作
+    s14.e1(default): She has been [[with]] the company for ten years. // 她在这家公司工作了十年。
+  s15 [extended] (-) 用……填满，用……覆盖 | used to say what fills or covers something
+    句型 fill something with something=用某物填满某物 ~ cover something with something=用某物覆盖某物
+    s15.e1(default): The garden was covered [[with]] snow. // 花园被雪覆盖了。
+  s16 [extended] (-) 顺着，沿着 | in the same direction as something
+    搭配 with the wind=顺风 ~ with the current=顺流
+    s16.e1(default): The boat drifted [[with]] the current. // 小船顺流漂去。
+  s17 [extended] (-) 由……作出决定，由……负责 | used to say who is responsible for making a decision
+    句型 rest with somebody=由某人决定
+    s17.e1(default): The final decision rests [[with]] the director. // 最终决定权在主管手中。
+  s18 [extended] (-) 尽管有，虽然 | despite a particular fact or condition
+    句型 with all something=尽管有某事物
+    s18.e1(default): [[With]] all his experience, he still made a mistake. // 尽管他经验丰富，还是犯了一个错误。
+  s19 [extended] (-) 在……方面，以……来看 | in relation to a particular person or group
+    搭配 popular with somebody=受某人欢迎
+    s19.e1(default): This dish is popular [[with]] children. // 这道菜很受孩子们欢迎。
+  s20 [extended] (-) 与……一致，与……相比 | in comparison or agreement with something
+    搭配 in common with somebody=与某人一样 ~ agree with something=与某事物一致 ~ compare something with something=将某物与某物相比
+    s20.e1(default): Her account of the meeting agrees [[with]] mine. // 她对会议的描述与我的一致。
+  s21 [extended] (-) 对于……来说，在……身上 | used to identify who experiences a condition or situation
+    s21.e1(default): It's different [[with]] my brother; he enjoys working at night. // 我弟弟的情况不同，他喜欢晚上工作。
+  s22 [extended] (-) [spoken] 跟着，理解 | following or understanding what somebody is saying
+    句型 be with somebody=跟上某人的思路
+    s22.e1(default): Are you still [[with]] me, or should I explain that again? // 你还跟得上吗，还是我应该再解释一遍？

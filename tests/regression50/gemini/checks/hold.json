@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "main": {
+      "total": 32,
+      "correct": 30,
+      "options": 32,
+      "rate": 0.9375
+    },
+    "phrase": {
+      "total": 39,
+      "correct": 39,
+      "options": 39,
+      "rate": 1.0
+    }
+  },
+  "total": 71,
+  "correct": 69,
+  "discriminating": true,
+  "misses": [
+    {
+      "group": "main",
+      "example": "s9.e1",
+      "en": "Please hold the ladder steady while I climb up.",
+      "expected": "s9",
+      "predicted": "s2"
+    },
+    {
+      "group": "main",
+      "example": "s2.e1",
+      "en": "Hold the door open with your foot while I carry the boxes in.",
+      "expected": "s2",
+      "predicted": "s9"
+    }
+  ]
+}

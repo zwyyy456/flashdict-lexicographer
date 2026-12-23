@@ -1,0 +1,121 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 block
+@l1 verb | 阻挡通道、进展与信号 thirdPersonSingular:blocks past:blocked pastParticiple:blocked presentParticiple:blocking
+  s1 [core] (transitivity=transitive,passive=allowed) 堵住，阻塞 | to prevent movement through a place or passage
+    搭配 block a road=堵住道路 ~ block a drain=堵塞排水管
+    s1.e1(past): A fallen tree [[blocked]] the road. // 一棵倒下的树堵住了道路。
+  s2 [core] (transitivity=transitive,passive=allowed) 阻止，阻碍 | to prevent something from happening or making progress
+    句型 block a proposal=阻止一项提议 ~ block somebody from doing something=阻止某人做某事
+    s2.e1(past): The committee [[blocked]] the proposed changes. // 委员会阻止了拟议的改革。
+  s3 [core] (transitivity=transitive,passive=allowed) 遮挡，挡住 | to prevent light or a view from reaching someone
+    搭配 block the view=挡住视线 ~ block the light=挡住光线
+    s3.e1(thirdPersonSingular): A tall building [[blocks]] our view of the sea. // 一栋高楼挡住了我们看海的视线。
+  s4 [core] (transitivity=transitive,passive=allowed) 屏蔽，拦截 | to prevent a signal, message or user from reaching someone or something
+    搭配 block a caller=屏蔽来电者 ~ block a signal=屏蔽信号
+    s4.e1(past): I [[blocked]] the caller after receiving repeated unwanted calls. // 多次接到骚扰电话后，我屏蔽了那个来电者。
+  s5 [core] (transitivity=transitive,passive=allowed) [domain:sports] 阻挡，挡住 | to stop an opponent or a ball from moving past you in a sport
+    搭配 block a shot=挡住射门 ~ block an opponent=阻挡对手
+    s5.e1(past): The goalkeeper [[blocked]] the shot with her hands. // 守门员用双手挡住了射门。
+  s6 [extended] (transitivity=transitive,passive=allowed) [domain:medicine] 阻断 | to prevent a nerve, substance or process from functioning normally
+    搭配 block pain signals=阻断疼痛信号
+    s6.e1(thirdPersonSingular): The drug [[blocks]] pain signals from reaching the brain. // 这种药物阻断疼痛信号传到大脑。
+  s7 [extended] (transitivity=transitive,passive=allowed) [domain:finance] 冻结，限制使用 | to officially prevent money or other assets from being used or moved
+    搭配 block assets=冻结资产
+    s7.e1(past): The authorities [[blocked]] the company's assets. // 当局冻结了该公司的资产。
+  s8 [extended] (transitivity=transitive,passive=allowed) 用垫块固定，用块支撑 | to support or secure something with a solid piece of material
+    搭配 block the wheels=用垫块卡住轮子
+    s8.e1(past): They [[blocked]] the wheels to keep the trailer still. // 他们用垫块卡住轮子，让拖车保持不动。
+  s9 [extended] (transitivity=intransitive,passive=not_applicable) [uncommon] 突然想不起来，思路受阻 | to suddenly be unable to remember or think of something
+    s9.e1(past): I [[blocked]] when the interviewer asked for an example. // 面试官让我举个例子时，我突然脑子一片空白。
+  s10 [extended] (transitivity=transitive,passive=allowed) 安排舞台走位 | to plan where actors will move and stand during a performance
+    搭配 block a scene=安排一场戏的走位
+    s10.e1(past): The director [[blocked]] the scene before the actors rehearsed it. // 导演在演员排练之前安排好了这场戏的走位。
+  s11 [extended] (transitivity=transitive,passive=allowed) 用模具定形 | to shape something using a mould or solid form
+    搭配 block a hat=给帽子定形
+    s11.e1(past): She [[blocked]] the wet hat on a wooden form. // 她把湿帽子套在木模上定形。
+  s12 [rare] (transitivity=transitive,passive=allowed) [domain:printing] 在书封上压印 | to press a title or design onto a book cover using a block
+    s12.e1(past): The binder [[blocked]] the title in gold on the cover. // 装订工在封面上烫印了金色书名。
+@l2 noun | 块状物、街区与阻碍 plural:blocks
+  s16 [core] (countability=countable) 块，大块 | a solid piece of a substance, often with flat sides
+    句型 a block of something=一大块某物
+    搭配 a block of ice=一大块冰
+    s16.e1(singular): She cut a [[block]] of cheese into slices. // 她把一大块奶酪切成片。
+  s17 [core] (countability=countable) 积木，玩具木块 | a small solid piece used as a child's building toy
+    搭配 building blocks=积木
+    s17.e1(plural): The child built a tower out of [[blocks]]. // 孩子用积木搭了一座塔。
+  s18 [core] (countability=countable) 街区 | an area of a town or city surrounded by streets
+    搭配 a city block=城市街区
+    s18.e1(singular): The fire affected several buildings on the same [[block]]. // 火灾殃及同一街区的几栋建筑。
+  s19 [core] (countability=countable) 一个街区的距离 | the distance along a street between one street and the next
+    句型 a block from something=离某处一个街区的距离 ~ walk a block=走一个街区
+    s19.e1(plural): The pharmacy is two [[blocks]] from here. // 药店离这里有两个街区的距离。
+  s20 [core] (countability=countable) 大楼，楼房 | a large building divided into separate homes, offices or other units
+    句型 a block of flats=一栋公寓楼
+    搭配 an apartment block=公寓楼 ~ an office block=办公大楼
+    s20.e1(singular): They live in a [[block]] of flats near the station. // 他们住在车站附近的一栋公寓楼里。
+  s21 [core] (countability=countable) 一组，一批 | a group or quantity of related things treated as one unit
+    句型 a block of something=一组某物，一批某物
+    搭配 a block of shares=一批股份 ~ a block of seats=一片座位
+    s21.e1(singular): The company sold a [[block]] of shares to an investor. // 公司向一名投资者出售了一批股份。
+  s22 [core] (countability=countable) 一段连续的时间 | a period of time reserved or treated as a single unit
+    搭配 a block of time=一段连续的时间
+    s22.e1(singular): I set aside a two-hour [[block]] for writing. // 我留出连续两个小时写作。
+  s23 [core] (countability=countable) 障碍，阻碍 | something that prevents progress or stops something from happening
+    句型 a block to something=某事的障碍
+    近义 obstacle
+    s23.e1(singular): A lack of funding is a major [[block]] to the project. // 资金不足是这个项目的一大障碍。
+  s24 [core] (countability=countable) 思维阻滞，记忆障碍 | a temporary inability to think of or remember something
+    搭配 a mental block=思维阻滞 ~ writer's block=写作障碍
+    s24.e1(singular): I had a mental [[block]] and couldn't remember her name. // 我脑子突然一片空白，想不起她的名字。
+  s25 [extended] (countability=countable) [domain:sports] 拦截，阻挡 | an action that stops an opponent or a ball from moving past a player
+    搭配 make a block=完成一次拦截
+    s25.e1(singular): Her [[block]] stopped the ball from reaching the goal. // 她的拦截阻止了球飞向球门。
+  s26 [extended] (countability=countable) [domain:computing] 数据块 | a unit of data stored or processed together
+    搭配 a block of data=一个数据块
+    s26.e1(singular): The program reads the file one [[block]] at a time. // 程序每次读取文件的一个数据块。
+  s27 [extended] (countability=countable) [domain:engineering] 气缸体，发动机缸体 | the main part of an engine that contains its cylinders
+    搭配 engine block=发动机缸体
+    s27.e1(singular): A crack in the engine [[block]] caused coolant to leak. // 发动机缸体上的裂缝导致冷却液泄漏。
+  s28 [extended] (countability=countable) [domain:nautical] 滑轮组，滑车 | a device containing one or more grooved wheels over which a rope runs
+    搭配 block and tackle=滑轮组
+    s28.e1(singular): The sailors passed a rope through the [[block]] to raise the sail. // 水手们把绳索穿过滑车来升帆。
+  s29 [extended] (countability=countable) 木模，模具 | a solid form used for shaping or supporting something
+    搭配 a hat block=帽模
+    s29.e1(singular): The milliner shaped the hat on a wooden [[block]]. // 制帽师在木模上给帽子定形。
+  s30 [extended] (countability=countable) [domain:printing] 印版，印模 | a solid piece with a raised or cut design used for printing
+    搭配 a printing block=印版
+    s30.e1(singular): She pressed the inked [[block]] onto the paper. // 她把沾了油墨的印版压在纸上。
+  s31 [extended] (countability=countable) [domain:medicine] 麻醉阻滞 | an injection or procedure that stops nerve signals and prevents pain in a part of the body
+    搭配 a nerve block=神经阻滞麻醉
+    s31.e1(singular): The dentist gave her a nerve [[block]] before the procedure. // 牙医在治疗前给她做了神经阻滞麻醉。
+  s32 [rare] (countability=countable) 拍卖台 | a platform from which an auctioneer sells things
+    搭配 the auction block=拍卖台
+    s32.e1(singular): The painting was brought to the [[block]] for sale. // 这幅画被拿上拍卖台出售。
+@x1 (l1 phrasal_verb core) block something up
+  s13 [core] (transitivity=transitive,passive=allowed) 封堵，完全堵住 | to completely close a passage or opening
+    句型 block something up=把某处完全堵住
+    s13.e1(past): Snow [[blocked up]] the entrance to the tunnel. // 积雪堵住了隧道入口。
+@x2 (l1 phrasal_verb core) block something out
+  s14 [core] (transitivity=transitive,passive=allowed) 刻意不去想，忘掉 | to deliberately prevent an unpleasant thought or memory from entering your mind
+    句型 block out a memory=不去想一段记忆
+    s14.e1(base): He tried to [[block out]] the memory of the accident. // 他试图不去想那场事故。
+  s15 [extended] (transitivity=transitive,passive=allowed) 画出轮廓，粗略安排 | to plan or represent the main parts of something without adding details
+    搭配 block out the main shapes=画出主要轮廓
+    s15.e1(past): The artist [[blocked out]] the main shapes before adding colour. // 画家先画出主要轮廓，再上色。
+@x3 (l2 idiom extended) on the block
+  s33 [extended] (-) [informal] 处于被出售的境地 | being offered for sale, especially at an auction
+    s33.e1(singular): Several rare instruments are [[on the block]] this weekend. // 几件稀有乐器本周末将被拍卖。
+@x4 (l2 idiom extended) on the chopping block
+  s34 [extended] (-) 有被取消或裁撤的危险 | at risk of being removed, ended or reduced
+    s34.e1(singular): Several jobs are [[on the chopping block]] after the merger. // 合并之后，几个岗位面临被裁撤的危险。
+@x5 (l2 idiom extended) the new kid on the block
+  s35 [extended] (-) [informal] 新来的人，新出现的事物 | a person or thing that has recently arrived or appeared
+    s35.e1(singular): [[The new]] bakery is the latest [[kid on the block]]. // 这家新面包店是最近出现的一家新店。
+@x6 (l2 idiom extended) be around the block
+  s36 [extended] (-) [informal] 经验丰富，见过世面 | used to say that someone has had enough experience to deal with a situation
+    s36.e1(singular): I've [[been around the block]], so I know when a deal sounds too good. // 我见过世面，知道交易条件好得不像真的时候该留个心眼。

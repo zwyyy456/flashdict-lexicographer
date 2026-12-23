@@ -1,0 +1,691 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃeə",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃer",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "shares",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃeəz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃerz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "shared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃeəd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃerd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "shared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃeəd",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃerd",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "sharing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈʃeərɪŋ",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈʃerɪŋ",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "共享事物并分给他人",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "共享，共用",
+            "en": "to use or have something jointly with others"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The two sisters share a bedroom.",
+              "zh": "姐妹俩共用一间卧室。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share something with somebody",
+              "zh": "与某人共用某物"
+            },
+            {
+              "pattern": "share with somebody",
+              "zh": "与某人共享"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "共有，有相同的",
+            "en": "to have a quality, experience, interest, or opinion in common with others"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "We share a love of music.",
+              "zh": "我们都热爱音乐。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share something with somebody",
+              "zh": "与某人有共同的某种特征或经历"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "share an interest",
+              "zh": "有共同的兴趣"
+            },
+            {
+              "en": "share somebody's view",
+              "zh": "与某人观点相同"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "分享，透露",
+            "en": "to tell others about something or make information available to them"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "He shared his concerns with his manager.",
+              "zh": "他向经理说出了自己的担忧。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "text": "shared"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share something with somebody",
+              "zh": "向某人分享某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "share information",
+              "zh": "分享信息"
+            },
+            {
+              "en": "share a post",
+              "zh": "分享帖子"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "分给，分配",
+            "en": "to divide something between people so that each receives a part"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "They shared the prize money equally.",
+              "zh": "他们平分了奖金。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "text": "shared"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share something between somebody",
+              "zh": "把某物分给若干人"
+            },
+            {
+              "pattern": "share something among somebody",
+              "zh": "在若干人之间分配某物"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "extended",
+          "definition": {
+            "zh": "参与，分担",
+            "en": "to take part in or receive part of something"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "prepositional_only",
+            "preposition": "in"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "Everyone who worked on the project shared in its success.",
+              "zh": "所有参与这个项目的人都分享了它的成功。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 35,
+                    "end": 41,
+                    "text": "shared"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share in something",
+              "zh": "分享或分担某事"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "extended",
+          "definition": {
+            "zh": "共同承担",
+            "en": "to do part of a task or accept part of a responsibility with others"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "The parents share responsibility for their children's care.",
+              "zh": "父母共同承担照顾孩子的责任。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "share responsibility",
+              "zh": "共同承担责任"
+            },
+            {
+              "en": "share the cost",
+              "zh": "分担费用"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "share something with somebody 表示与某人分享某物，不用 share somebody something"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃeə",
+            "form": "default"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃer",
+            "form": "default"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "shares",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃeəz",
+                  "form": "default"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃerz",
+                  "form": "default"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "份额、股份与应尽之责",
+      "senses": [
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "一份，份额",
+            "en": "a part of something that is divided among people or groups"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "Each child received an equal share of the cake.",
+              "zh": "每个孩子都分到了同样大小的一份蛋糕。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 34,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a share of something",
+              "zh": "某物的一份"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "an equal share",
+              "zh": "相等的一份"
+            },
+            {
+              "en": "a fair share",
+              "zh": "合理的一份"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "股份，股票",
+            "en": "one of the equal parts into which ownership of a company is divided"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "She bought shares in a technology company.",
+              "zh": "她购买了一家科技公司的股票。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "text": "shares"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "shares in a company",
+              "zh": "一家公司的股份"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "buy shares",
+              "zh": "购买股票"
+            },
+            {
+              "en": "share price",
+              "zh": "股价"
+            }
+          ],
+          "labels": [
+            "domain:finance"
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "应尽的责任，应做的一份工作",
+            "en": "the part of a task or responsibility that belongs to someone"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "I did my share of the cleaning.",
+              "zh": "我完成了自己该做的那份清洁工作。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "do one's share of something",
+              "zh": "做好自己应承担的那份工作"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "extended",
+          "definition": {
+            "zh": "份额，占有率",
+            "en": "the proportion of a total amount that belongs to or is accounted for by someone or something"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "The company increased its share of the market.",
+              "zh": "这家公司提高了市场占有率。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 26,
+                    "end": 31,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "market share",
+              "zh": "市场份额"
+            },
+            {
+              "en": "share of the vote",
+              "zh": "得票率"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "rare",
+          "definition": {
+            "zh": "犁铧",
+            "en": "the sharp metal blade of a plough that cuts through soil"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "The farmer replaced the worn share on the plough.",
+              "zh": "农民换掉了犁上磨损的犁铧。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 29,
+                    "end": 34,
+                    "text": "share"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "share something out",
+      "senses": [
+        {
+          "id": "s7",
+          "tier": "extended",
+          "definition": {
+            "zh": "分发，分配",
+            "en": "to divide and distribute something among a group"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "The teacher shared out the pencils among the children.",
+              "zh": "老师把铅笔分发给孩子们。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 22,
+                    "text": "shared out"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "share something out among somebody",
+              "zh": "把某物分发给若干人"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "have one's share of something",
+      "senses": [
+        {
+          "id": "s13",
+          "tier": "extended",
+          "definition": {
+            "zh": "已经有过不少，经历过不少",
+            "en": "used to say that someone has had or experienced a considerable amount of something"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "She has had her share of setbacks.",
+              "zh": "她经历过不少挫折。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 24,
+                    "text": "had her share of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "have one's share of problems",
+              "zh": "遇到过不少问题"
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    }
+  ],
+  "id": "share",
+  "headword": "share",
+  "variants": [],
+  "schemaVersion": 3
+}

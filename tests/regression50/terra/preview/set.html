@@ -1,0 +1,680 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>set · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/set.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　3 组</div><a href="#l1"><span>动词 01</span>放置设定及进入某种状态<small>18</small></a><a href="#l2"><span>名词 02</span>成套物品集合及比赛单元<small>12</small></a><a href="#l3"><span>形容词 03</span>固定不变或准备就绪的<small>7</small></a>
+<p class="dim">54 个用法 · 54 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="set">
+<header class="entry-header"><h1 class="headword" lang="en">set</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="verb">动词 01</span>放置设定及进入某种状态</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/set/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/set/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="thirdPersonSingular"><small>三单</small> <b lang="en">sets</b><small class="form-ipa" data-accent="uk-us" data-form="default">/sets/</small></span><span class="inflection" data-form="past"><small>过去式</small> <b lang="en">set</b><small class="form-ipa" data-accent="uk-us" data-form="default">/set/</small></span><span class="inflection" data-form="pastParticiple"><small>过去分词</small> <b lang="en">set</b><small class="form-ipa" data-accent="uk-us" data-form="default">/set/</small></span><span class="inflection" data-form="presentParticiple"><small>现在分词</small> <b lang="en">setting</b><small class="form-ipa" data-accent="uk-us" data-form="default">/ˈsetɪŋ/</small></span></div></header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">放，搁</span></h4>
+<p class="def-en" lang="en">to put something in a particular place or position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something on something</span><span class="pat-zh">把某物放在某物上</span></div><div class="pattern"><span class="pat-en" lang="en">set something beside something</span><span class="pat-zh">把某物放在某物旁边</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">set</mark> the tray on the kitchen table.</p><p class="ex-zh">她把托盘放在厨房桌上。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">设定，调整</span></h4>
+<p class="def-en" lang="en">to adjust a device or control to a particular level, time or position</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something to something</span><span class="pat-zh">把某物调到某个数值</span></div><div class="pattern"><span class="pat-en" lang="en">set something for a time</span><span class="pat-zh">把某物设定在某个时间</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="base">Set</mark> the oven to 180 degrees before baking.</p><p class="ex-zh">烘烤前把烤箱调到180度。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set an alarm</span><span class="col-zh">设定闹钟</span></div><div class="collocation"><span class="col-en" lang="en">set a timer</span><span class="col-zh">设定计时器</span></div></div>
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">确定，规定</span></h4>
+<p class="def-en" lang="en">to decide officially or firmly on a value, date, limit or rule</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">The school has <mark class="target" data-form="pastParticiple">set</mark> a deadline for applications.</p><p class="ex-zh">学校已经确定了申请截止日期。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set a date</span><span class="col-zh">确定日期</span></div><div class="collocation"><span class="col-en" lang="en">set a price</span><span class="col-zh">定价</span></div><div class="collocation"><span class="col-en" lang="en">set a limit</span><span class="col-zh">设定限额</span></div><div class="collocation"><span class="col-en" lang="en">set a standard</span><span class="col-zh">制定标准</span></div></div>
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">设立，确立</span></h4>
+<p class="def-en" lang="en">to establish a goal, record or example for others</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">The runner <mark class="target" data-form="past">set</mark> a world record in the final yesterday.</p><p class="ex-zh">这名赛跑选手昨天在决赛中创造了世界纪录。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set a goal</span><span class="col-zh">设立目标</span></div><div class="collocation"><span class="col-en" lang="en">set a record</span><span class="col-zh">创造纪录</span></div><div class="collocation"><span class="col-en" lang="en">set an example</span><span class="col-zh">树立榜样</span></div></div>
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">使处于，使变成</span></h4>
+<p class="def-en" lang="en">to cause someone or something to be in a particular state or to start doing something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set somebody doing something</span><span class="pat-zh">使某人开始做某事</span></div><div class="pattern"><span class="pat-en" lang="en">set something free</span><span class="pat-zh">释放某物</span></div><div class="pattern"><span class="pat-en" lang="en">set something on fire</span><span class="pat-zh">使某物着火</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">The news <mark class="target" data-form="past">set</mark> everyone talking yesterday.</p><p class="ex-zh">昨天这条消息让大家议论起来。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">设置，安排</span></h4>
+<p class="def-en" lang="en">to place a story or event in a particular time or place</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something in a place or time</span><span class="pat-zh">把某事的背景设在某地或某时</span></div><div class="pattern"><span class="pat-en" lang="en">be set in a place or time</span><span class="pat-zh">以某地或某时为背景</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">The director <mark class="target" data-form="past">set</mark> the film in 1920s Shanghai when she made it last year.</p><p class="ex-zh">导演去年拍摄这部影片时，将背景设定在20世纪20年代的上海。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">布置餐桌</span></h4>
+<p class="def-en" lang="en">to put plates, knives, forks and other things on a table ready for a meal</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="thirdPersonSingular">sets</mark> the table for dinner every evening.</p><p class="ex-zh">她每天晚上都摆好餐具准备吃晚饭。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set the table</span><span class="col-zh">摆放餐具</span></div></div>
+</section>
+<section class="sense" data-sense-id="s8" data-tier="core" id="s8">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">落下</span></h4>
+<p class="def-en" lang="en">to disappear below the horizon</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">The sun <mark class="target" data-form="thirdPersonSingular">sets</mark> behind the hills in winter.</p><p class="ex-zh">冬天太阳从山后落下。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the sun sets</span><span class="col-zh">太阳落下</span></div></div>
+<div class="antonyms"><b>反义</b> rise</div></section>
+<section class="sense" data-sense-id="s9" data-tier="core" id="s9">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">凝固，变硬</span></h4>
+<p class="def-en" lang="en">to become firm or solid after being liquid or soft</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">Leave the jelly in the fridge until it <mark class="target" data-form="thirdPersonSingular">sets</mark>.</p><p class="ex-zh">把果冻放在冰箱里，直到它凝固。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">jelly sets</span><span class="col-zh">果冻凝固</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 9　给……布置，给……出 · 镶嵌 …</summary>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">给……布置，给……出</span></h4>
+<p class="def-en" lang="en">to give someone a task, question or piece of work to do</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set somebody something</span><span class="pat-zh">给某人布置某事</span></div><div class="pattern"><span class="pat-en" lang="en">set something for somebody</span><span class="pat-zh">给某人布置某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">The teacher <mark class="target" data-form="past">set</mark> the class an essay on climate change yesterday.</p><p class="ex-zh">老师昨天给全班布置了一篇关于气候变化的作文。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">镶嵌</span></h4>
+<p class="def-en" lang="en">to fix a stone or other decorative object firmly into a surface</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something in something</span><span class="pat-zh">把某物镶在某物中</span></div><div class="pattern"><span class="pat-en" lang="en">be set with something</span><span class="pat-zh">镶嵌着某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">The jeweller <mark class="target" data-form="past">set</mark> the diamond in a gold ring last week.</p><p class="ex-zh">珠宝匠上周把钻石镶在了一枚金戒指上。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s12" data-tier="extended" id="s12">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">接合，使复位</span></h4>
+<p class="def-en" lang="en">to put a broken bone into the correct position so that it can heal</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:medicine">医学</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">The doctor <mark class="target" data-form="past">set</mark> her broken arm yesterday before putting it in a cast.</p><p class="ex-zh">昨天医生先将她骨折的手臂复位，然后打上石膏。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set a broken bone</span><span class="col-zh">使骨折的骨头复位</span></div></div>
+</section>
+<section class="sense" data-sense-id="s13" data-tier="extended" id="s13">
+<div class="definition"><h4><span class="sense-number">13</span><span class="def-zh">为……谱曲</span></h4>
+<p class="def-en" lang="en">to write music for words so that they can be sung</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:music">音乐</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something to music</span><span class="pat-zh">为文字谱曲</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">The composer <mark class="target" data-form="past">set</mark> the poem to music last year.</p><p class="ex-zh">作曲家去年为这首诗谱了曲。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s14" data-tier="extended" id="s14">
+<div class="definition"><h4><span class="sense-number">14</span><span class="def-zh">排，排印</span></h4>
+<p class="def-en" lang="en">to arrange text in type ready for printing</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="domain:printing">印刷</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set something in type</span><span class="pat-zh">为某物排字</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">The printer <mark class="target" data-form="past">set</mark> the title in large letters yesterday.</p><p class="ex-zh">印刷工昨天用大号字体排了标题。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s15" data-tier="extended" id="s15">
+<div class="definition"><h4><span class="sense-number">15</span><span class="def-zh">使发型固定，给……做造型</span></h4>
+<p class="def-en" lang="en">to arrange someone&#x27;s hair so that it keeps a particular shape</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">She had her hair <mark class="target" data-form="pastParticiple">set</mark> for the wedding yesterday.</p><p class="ex-zh">她昨天为婚礼做了头发。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">have one&#x27;s hair set</span><span class="col-zh">做头发</span></div></div>
+</section>
+<section class="sense" data-sense-id="s16" data-tier="extended" id="s16">
+<div class="definition"><h4><span class="sense-number">16</span><span class="def-zh">放置，设置</span></h4>
+<p class="def-en" lang="en">to put a trap or other device in position ready to work</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">The farmer <mark class="target" data-form="past">set</mark> a trap near the fence yesterday.</p><p class="ex-zh">农场主昨天在篱笆附近设了一个陷阱。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set a trap</span><span class="col-zh">设陷阱</span></div></div>
+</section>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">17</span><span class="def-zh">结果</span></h4>
+<p class="def-en" lang="en">to begin to produce fruit after flowering</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">The tomato plants failed to <mark class="target" data-form="base">set</mark> fruit in the cold weather.</p><p class="ex-zh">天气寒冷，番茄植株没有结果。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set fruit</span><span class="col-zh">结果</span></div></div>
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>此义中 fruit 通常作固定搭配的一部分</p></div></section>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">18</span><span class="def-zh">让……攻击</span></h4>
+<p class="def-en" lang="en">to cause an animal or person to attack someone</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set somebody or something on somebody</span><span class="pat-zh">让某人或某动物攻击某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">The guard <mark class="target" data-form="past">set</mark> his dog on the intruder last night.</p><p class="ex-zh">昨晚警卫放狗攻击闯入者。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">set something up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s19" data-tier="core" id="s19">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">建立，创办</span></h4>
+<p class="def-en" lang="en">to start an organization, business or system</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set up an organization</span><span class="pat-zh">建立组织</span></div><div class="pattern"><span class="pat-en" lang="en">set up a business</span><span class="pat-zh">创办企业</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="past">set up</mark> a charity last year to support young carers.</p><p class="ex-zh">他们去年创办了一家慈善机构，帮助年少的照护者。</p></div></div>
+
+</section><section class="sense" data-sense-id="s20" data-tier="core" id="s20">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">安装，准备好</span></h4>
+<p class="def-en" lang="en">to put equipment or a system in place and make it ready to use</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">I <mark class="target" data-form="past">set up</mark> the printer yesterday before the meeting.</p><p class="ex-zh">昨天开会前我安装好了打印机。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set up a computer</span><span class="col-zh">安装好电脑</span></div><div class="collocation"><span class="col-en" lang="en">set up an account</span><span class="col-zh">建立账户</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">set off</span><span class="expression-type">短语动词</span></h3><span class="expression-variant">set out</span></header>
+<section class="sense" data-sense-id="s21" data-tier="core" id="s21">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">出发，动身</span></h4>
+<p class="def-en" lang="en">to begin a journey</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set off for a place</span><span class="pat-zh">动身前往某地</span></div><div class="pattern"><span class="pat-en" lang="en">set out on a journey</span><span class="pat-zh">踏上旅程</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">set off</mark> before dawn yesterday to avoid traffic.</p><p class="ex-zh">我们昨天黎明前出发，以避开交通拥堵。</p></div></div>
+
+</section><details class="tier-panel" data-tier="extended"><summary>扩展 · 1　着手，开始</summary><section class="sense" data-sense-id="s22" data-tier="extended" id="s22">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">着手，开始</span></h4>
+<p class="def-en" lang="en">to start doing something with a particular aim</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set out to do something</span><span class="pat-zh">着手做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">set out</mark> to find a cheaper way to heat the house.</p><p class="ex-zh">她着手寻找一种更省钱的房屋供暖方式。</p></div></div>
+
+</section></details></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="core" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">set something off</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s24" data-tier="core" id="s24">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">引发，激起</span></h4>
+<p class="def-en" lang="en">to cause an event or reaction to begin</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">The announcement <mark class="target" data-form="past">set off</mark> a wave of protests last week.</p><p class="ex-zh">这项公告上周引发了一波抗议。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set off an alarm</span><span class="col-zh">触发警报</span></div><div class="collocation"><span class="col-en" lang="en">set off a reaction</span><span class="col-zh">引起反应</span></div></div>
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 9　set something out · set something aside …</summary>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="extended" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">set something out</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s23" data-tier="extended" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">清楚说明，列出</span></h4>
+<p class="def-en" lang="en">to explain or present facts, ideas or plans clearly</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">The report <mark class="target" data-form="thirdPersonSingular">sets out</mark> the reasons for the decision.</p><p class="ex-zh">报告列出了作出这一决定的理由。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="extended" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">set something aside</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s25" data-tier="extended" id="s25">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">留出，拨出</span></h4>
+<p class="def-en" lang="en">to keep something for a particular purpose</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set aside something for something</span><span class="pat-zh">为某事留出某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="thirdPersonSingular">sets aside</mark> some money each month for repairs.</p><p class="ex-zh">她每个月留出一些钱用于维修。</p></div></div>
+
+</section><section class="sense" data-sense-id="s26" data-tier="extended" id="s26">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">暂时不考虑</span></h4>
+<p class="def-en" lang="en">to stop thinking about or dealing with something for a time</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en">They <mark class="target" data-form="past">set aside</mark> their differences and worked together last year.</p><p class="ex-zh">去年他们暂时搁置分歧，共同合作。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">set in</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s27" data-tier="extended" id="s27">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">开始并可能持续</span></h4>
+<p class="def-en" lang="en">to begin and seem likely to continue for some time</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en">Rain <mark class="target" data-form="past">set in</mark> yesterday afternoon and lasted all night.</p><p class="ex-zh">昨天下午开始下雨，一直下了一夜。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">winter sets in</span><span class="col-zh">冬天来临</span></div><div class="collocation"><span class="col-en" lang="en">panic sets in</span><span class="col-zh">恐慌开始蔓延</span></div></div>
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="extended" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">set somebody back</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s28" data-tier="extended" id="s28">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使受挫，使延误</span></h4>
+<p class="def-en" lang="en">to delay the progress of someone or something</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">The fire <mark class="target" data-form="past">set back</mark> construction by several months last year.</p><p class="ex-zh">去年的火灾使施工延误了几个月。</p></div></div>
+
+</section><section class="sense" data-sense-id="s29" data-tier="extended" id="s29">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">使损失，使花费</span></h4>
+<p class="def-en" lang="en">to cost someone a particular amount of money</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en">The repairs <mark class="target" data-form="past">set</mark> us <mark class="target" data-form="past">back</mark> nearly a thousand dollars last month.</p><p class="ex-zh">上个月的维修花了我们将近一千美元。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="extended" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">set somebody to work</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s30" data-tier="extended" id="s30">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">使开始做</span></h4>
+<p class="def-en" lang="en">to cause someone to begin working on a task</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set somebody to work on something</span><span class="pat-zh">让某人着手做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">The coach <mark class="target" data-form="past">set</mark> the players <mark class="target" data-form="past">to work</mark> on their passing yesterday.</p><p class="ex-zh">教练昨天让队员们开始练习传球。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="extended" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">set about something</span><span class="expression-type">动词＋介词</span></h3></header>
+<section class="sense" data-sense-id="s31" data-tier="extended" id="s31">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">认真着手</span></h4>
+<p class="def-en" lang="en">to begin dealing with a task with energy and determination</p></div>
+<div class="grammar"><span class="transitivity" data-value="intransitive">不及物</span><span class="passive" data-value="not_applicable">无普通被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set about doing something</span><span class="pat-zh">着手做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">We <mark class="target" data-form="past">set about</mark> cleaning the kitchen after the party last night.</p><p class="ex-zh">昨晚聚会结束后，我们开始认真打扫厨房。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="extended" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">set somebody apart</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s32" data-tier="extended" id="s32">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">区分，使显得突出</span></h4>
+<p class="def-en" lang="en">to make someone or something different from others</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">set somebody apart from somebody</span><span class="pat-zh">使某人有别于某人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her clear explanations <mark class="target" data-form="past">set</mark> her <mark class="target" data-form="past">apart</mark> from other teachers when she taught at the school last year.</p><p class="ex-zh">去年她在这所学校任教时，清晰的讲解使她有别于其他老师。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l1" data-tier="extended" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">set something down</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s33" data-tier="extended" id="s33">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">写下，记录</span></h4>
+<p class="def-en" lang="en">to write something down in a clear or permanent form</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s33.e1" data-origin="generated">
+<p class="ex-en" lang="en">She <mark class="target" data-form="past">set down</mark> her memories of the journey in a notebook.</p><p class="ex-zh">她把旅途中的记忆写在笔记本上。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l1" data-tier="extended" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">set somebody up</span><span class="expression-type">短语动词</span></h3></header>
+<section class="sense" data-sense-id="s34" data-tier="extended" id="s34">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">诬陷，陷害</span></h4>
+<p class="def-en" lang="en">to make someone appear guilty of something they did not do</p></div>
+<div class="grammar"><span class="transitivity" data-value="transitive">及物</span><span class="passive" data-value="allowed">可用被动式</span><span class="label" data-value="informal">非正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s34.e1" data-origin="generated">
+<p class="ex-en" lang="en">He claimed that someone had <mark class="target" data-form="pastParticiple">set</mark> him <mark class="target" data-form="pastParticiple">up</mark> for the theft.</p><p class="ex-zh">他声称有人设局诬陷他偷窃。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="noun">名词 02</span>成套物品集合及比赛单元</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/set/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/set/</span></span></div></div>
+<div class="inflections"><span class="inflection" data-form="plural"><small>复数</small> <b lang="en">sets</b><small class="form-ipa" data-accent="uk-us" data-form="default">/sets/</small></span></div></header>
+<section class="sense" data-sense-id="s35" data-tier="core" id="s35">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">一套，一组</span></h4>
+<p class="def-en" lang="en">a group of similar or related things that belong together or are used together</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a set of something</span><span class="pat-zh">一套某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s35.e1" data-origin="generated">
+<p class="ex-en" lang="en">She bought a <mark class="target" data-form="singular">set</mark> of six glasses.</p><p class="ex-zh">她买了一套六只玻璃杯。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a set of keys</span><span class="col-zh">一串钥匙</span></div><div class="collocation"><span class="col-en" lang="en">a set of rules</span><span class="col-zh">一套规则</span></div></div>
+</section>
+<section class="sense" data-sense-id="s36" data-tier="core" id="s36">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">一群人，圈子</span></h4>
+<p class="def-en" lang="en">a group of people who share a social position, interests or way of life</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a set of people</span><span class="pat-zh">一群人</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s36.e1" data-origin="generated">
+<p class="ex-en" lang="en">The club attracts a wealthy <mark class="target" data-form="singular">set</mark> of regular visitors.</p><p class="ex-zh">这家俱乐部吸引了一群富有的常客。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">the literary set</span><span class="col-zh">文学圈</span></div></div>
+</section>
+<section class="sense" data-sense-id="s37" data-tier="core" id="s37">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">电视机，收音机</span></h4>
+<p class="def-en" lang="en">a piece of equipment that receives television or radio signals</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s37.e1" data-origin="generated">
+<p class="ex-en" lang="en">They watched the match on an old television <mark class="target" data-form="singular">set</mark>.</p><p class="ex-zh">他们用一台旧电视机观看了比赛。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a television set</span><span class="col-zh">一台电视机</span></div><div class="collocation"><span class="col-en" lang="en">a radio set</span><span class="col-zh">一台收音机</span></div></div>
+</section>
+<section class="sense" data-sense-id="s38" data-tier="core" id="s38">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">布景，拍摄场地</span></h4>
+<p class="def-en" lang="en">the scenery and surroundings used for a film, television programme or play</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s38.e1" data-origin="generated">
+<p class="ex-en" lang="en">The actors returned to the <mark class="target" data-form="singular">set</mark> after lunch.</p><p class="ex-zh">演员们午饭后回到了拍摄现场。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a film set</span><span class="col-zh">电影拍摄场地</span></div><div class="collocation"><span class="col-en" lang="en">on set</span><span class="col-zh">在拍摄现场</span></div></div>
+</section>
+<section class="sense" data-sense-id="s39" data-tier="core" id="s39">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">盘</span></h4>
+<p class="def-en" lang="en">a division of a tennis or similar match consisting of a number of games</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="domain:sports">体育</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s39.e1" data-origin="generated">
+<p class="ex-en" lang="en">She won the first <mark class="target" data-form="singular">set</mark> six games to four.</p><p class="ex-zh">她以六局比四局赢得了第一盘。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">win a set</span><span class="col-zh">赢得一盘</span></div><div class="collocation"><span class="col-en" lang="en">the first set</span><span class="col-zh">第一盘</span></div></div>
+</section>
+<section class="sense" data-sense-id="s40" data-tier="core" id="s40">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">集合</span></h4>
+<p class="def-en" lang="en">a collection of distinct objects considered as a single group in mathematics</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s40.e1" data-origin="generated">
+<p class="ex-en" lang="en">The <mark class="target" data-form="singular">set</mark> contains all the even numbers between one and ten.</p><p class="ex-zh">这个集合包含一到十之间的所有偶数。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a set of numbers</span><span class="col-zh">一个数集</span></div><div class="collocation"><span class="col-en" lang="en">an empty set</span><span class="col-zh">空集</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 4　一组练习 · 一组演奏曲目，一场表演 …</summary>
+<section class="sense" data-sense-id="s41" data-tier="extended" id="s41">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">一组练习</span></h4>
+<p class="def-en" lang="en">a series of repeated exercises performed together</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">a set of exercises</span><span class="pat-zh">一组练习</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s41.e1" data-origin="generated">
+<p class="ex-en" lang="en">He completed three <mark class="target" data-form="plural">sets</mark> of ten squats.</p><p class="ex-zh">他完成了三组深蹲，每组十次。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s42" data-tier="extended" id="s42">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">一组演奏曲目，一场表演</span></h4>
+<p class="def-en" lang="en">a series of songs or pieces played by a musician or group during a performance</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="domain:music">音乐</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s42.e1" data-origin="generated">
+<p class="ex-en" lang="en">The band opened its <mark class="target" data-form="singular">set</mark> with a new song.</p><p class="ex-zh">乐队以一首新歌开始了这场演出。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">play a set</span><span class="col-zh">演出一组曲目</span></div></div>
+</section>
+<section class="sense" data-sense-id="s43" data-tier="extended" id="s43">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">按能力分的班组</span></h4>
+<p class="def-en" lang="en">a group of students taught together because they have similar ability in a subject</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s43.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is in the top <mark class="target" data-form="singular">set</mark> for maths.</p><p class="ex-zh">她在数学程度最高的班组。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s44" data-tier="extended" id="s44">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">凝固，硬化</span></h4>
+<p class="def-en" lang="en">the process or state of becoming firm or solid</p></div>
+<div class="grammar"><span class="countability" data-value="uncountable">不可数</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s44.e1" data-origin="generated">
+<p class="ex-en" lang="en">The cement needs several hours to achieve a firm <mark class="target" data-form="singular">set</mark>.</p><p class="ex-zh">水泥需要几个小时才能充分硬化。</p></div></div>
+
+</section>
+</details>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 2　神态，姿态 · 心理倾向，心态</summary>
+<section class="sense" data-sense-id="s45" data-tier="rare" id="s45">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">神态，姿态</span></h4>
+<p class="def-en" lang="en">the fixed way in which a part of someone&#x27;s body is held</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="numberRestriction" data-value="usually_singular">通常用单数</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">the set of somebody&#x27;s jaw</span><span class="pat-zh">某人下巴的姿态</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s45.e1" data-origin="generated">
+<p class="ex-en" lang="en">The <mark class="target" data-form="singular">set</mark> of his jaw showed his determination.</p><p class="ex-zh">他紧绷的下巴显示出他的决心。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s46" data-tier="rare" id="s46">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">心理倾向，心态</span></h4>
+<p class="def-en" lang="en">a tendency or readiness to think or respond in a particular way</p></div>
+<div class="grammar"><span class="countability" data-value="countable">可数</span><span class="label" data-value="domain:academic">学术</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s46.e1" data-origin="generated">
+<p class="ex-en" lang="en">Her mental <mark class="target" data-form="singular">set</mark> made the familiar solution seem like the only option.</p><p class="ex-zh">她的思维定势使那个熟悉的解决办法看起来像是唯一的选择。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a mental set</span><span class="col-zh">思维定势</span></div></div>
+</section>
+</details>
+</section>
+<section class="lexeme" data-lexeme-id="l3" id="l3">
+<header class="lexeme-header" data-lexeme-id="l3"><div class="lexeme-title"><h2><span class="pos" data-value="adjective">形容词 03</span>固定不变或准备就绪的</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/set/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/set/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s47" data-tier="core" id="s47">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">固定的，规定的</span></h4>
+<p class="def-en" lang="en">fixed or established and not normally changed</p></div>
+<div class="grammar"><span class="gradable" data-value="false">通常不分程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s47.e1" data-origin="generated">
+<p class="ex-en" lang="en">The museum has <mark class="target" data-form="default">set</mark> opening hours throughout the year.</p><p class="ex-zh">这家博物馆全年都有固定的开放时间。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">set hours</span><span class="col-zh">固定时间</span></div><div class="collocation"><span class="col-en" lang="en">a set price</span><span class="col-zh">固定价格</span></div><div class="collocation"><span class="col-en" lang="en">a set date</span><span class="col-zh">确定的日期</span></div></div>
+</section>
+<section class="sense" data-sense-id="s48" data-tier="core" id="s48">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">准备好的，即将发生的</span></h4>
+<p class="def-en" lang="en">ready or likely to do something or for something to happen</p></div>
+<div class="grammar"><span class="position" data-value="usually_predicative">通常作表语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be set to do something</span><span class="pat-zh">准备做某事，即将做某事</span></div><div class="pattern"><span class="pat-en" lang="en">be set for something</span><span class="pat-zh">为某事做好准备</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s48.e1" data-origin="generated">
+<p class="ex-en" lang="en">The team is <mark class="target" data-form="default">set</mark> to begin work next week.</p><p class="ex-zh">团队准备下周开始工作。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s49" data-tier="core" id="s49">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">决心已定的</span></h4>
+<p class="def-en" lang="en">determined to do or have something</p></div>
+<div class="grammar"><span class="position" data-value="usually_predicative">通常作表语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be set on doing something</span><span class="pat-zh">决心做某事</span></div><div class="pattern"><span class="pat-en" lang="en">be set against something</span><span class="pat-zh">坚决反对某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s49.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is <mark class="target" data-form="default">set</mark> on studying medicine despite the long training.</p><p class="ex-zh">尽管医学培训时间很长，她仍决心学医。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 4　指定的，规定必读的 · 僵硬不变的，固定的 …</summary>
+<section class="sense" data-sense-id="s50" data-tier="extended" id="s50">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">指定的，规定必读的</span></h4>
+<p class="def-en" lang="en">chosen officially for people to study, read or complete</p></div>
+<div class="grammar"><span class="gradable" data-value="false">通常不分程度</span><span class="label" data-value="uk">英式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s50.e1" data-origin="generated">
+<p class="ex-en" lang="en">Students must answer questions on the <mark class="target" data-form="default">set</mark> texts.</p><p class="ex-zh">学生必须回答有关指定课文的问题。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a set text</span><span class="col-zh">指定课文</span></div><div class="collocation"><span class="col-en" lang="en">a set book</span><span class="col-zh">指定读物</span></div></div>
+</section>
+<section class="sense" data-sense-id="s51" data-tier="extended" id="s51">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">僵硬不变的，固定的</span></h4>
+<p class="def-en" lang="en">held in a fixed position or expression</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s51.e1" data-origin="generated">
+<p class="ex-en" lang="en">He listened with a <mark class="target" data-form="default">set</mark> expression on his face.</p><p class="ex-zh">他听着，脸上的表情一动不动。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">a set expression</span><span class="col-zh">僵硬的表情</span></div><div class="collocation"><span class="col-en" lang="en">a set smile</span><span class="col-zh">僵硬的微笑</span></div></div>
+</section>
+<section class="sense" data-sense-id="s52" data-tier="extended" id="s52">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">位于……的，坐落在……的</span></h4>
+<p class="def-en" lang="en">located in a particular place or surrounded by something</p></div>
+<div class="grammar"><span class="position" data-value="usually_predicative">通常作表语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be set among something</span><span class="pat-zh">坐落在某物之中</span></div><div class="pattern"><span class="pat-en" lang="en">be set against something</span><span class="pat-zh">以某物为背景</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s52.e1" data-origin="generated">
+<p class="ex-en" lang="en">The house is <mark class="target" data-form="default">set</mark> among tall pine trees.</p><p class="ex-zh">房子坐落在高大的松树丛中。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s53" data-tier="extended" id="s53">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">凝固的，硬化的</span></h4>
+<p class="def-en" lang="en">firm or solid after being liquid or soft</p></div>
+<div class="grammar"><span class="position" data-value="usually_predicative">通常作表语</span><span class="gradable" data-value="false">通常不分程度</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s53.e1" data-origin="generated">
+<p class="ex-en" lang="en">The icing is <mark class="target" data-form="default">set</mark>, so you can cover the cake.</p><p class="ex-zh">糖霜已经凝固，你可以把蛋糕盖起来了。</p></div></div>
+
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　set in one&#x27;s ways</summary>
+<section class="expression" data-expression-id="x13" data-base-lexeme="l3" data-tier="extended" id="x13">
+<header class="expression-header" data-expression-id="x13"><h3><span class="expression-text" lang="en">set in one&#x27;s ways</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s54" data-tier="extended" id="s54">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">积习难改的，固执的</span></h4>
+<p class="def-en" lang="en">unwilling to change established habits or opinions</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s54.e1" data-origin="generated">
+<p class="ex-en" lang="en">My grandfather has become quite <mark class="target" data-form="default">set in his ways</mark>.</p><p class="ex-zh">我祖父的生活习惯已经相当固定，不愿改变。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>常用于 be 或 become 之后</p></div></section></section>
+</details>
+</section>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

@@ -1,0 +1,100 @@
+{
+  "add_expressions": [
+    {
+      "baseLexeme": "l1",
+      "senses": [
+        {
+          "definition": {
+            "en": "to take further action about something or check its progress",
+            "zh": "跟进，进一步调查"
+          },
+          "examples": [
+            {
+              "example": "The manager followed up on the customer's complaint immediately.",
+              "form": "p",
+              "translation": "经理立即跟进处理了顾客的投诉。"
+            },
+            {
+              "example": "The complaint was followed up on by the team.",
+              "form": "pp",
+              "translation": "团队对这项投诉进行了跟进处理。"
+            }
+          ],
+          "grammar": "IP:on",
+          "tier": "extended"
+        }
+      ],
+      "text": "follow up on something",
+      "type": "prepositional_verb"
+    }
+  ],
+  "add_senses": [
+    {
+      "definition": {
+        "en": "to do or provide something else after an earlier action in order to reinforce or continue it",
+        "zh": "以……跟进，接着再做"
+      },
+      "examples": [
+        {
+          "example": "She followed up her email with a phone call.",
+          "form": "p",
+          "translation": "她发完邮件后又打了一通电话跟进。"
+        }
+      ],
+      "grammar": "T",
+      "parent": "x5",
+      "patterns": [
+        "follow something up with something=在某事后以另一事跟进或延续"
+      ],
+      "tier": "extended"
+    }
+  ],
+  "sense_updates": [
+    {
+      "collocations": [
+        "follow the rules=遵守规则",
+        "follow instructions=按照指示行事",
+        "follow a plan=按计划行事",
+        "follow a tradition=遵循传统"
+      ],
+      "id": "s5"
+    },
+    {
+      "definition": {
+        "en": "to pay close attention to an event, story, or how someone or something develops",
+        "zh": "关注，密切留意"
+      },
+      "id": "s7"
+    },
+    {
+      "id": "s10",
+      "patterns": [
+        "it follows that ...=由此可推断……",
+        "it does not follow that ...=这并不能说明……",
+        "something follows from something=某结论由某事必然得出",
+        "it follows from something that ...=由某事可推断……"
+      ]
+    },
+    {
+      "collocations": [
+        "follow a profession=从事某种职业",
+        "follow a religion=信奉某种宗教"
+      ],
+      "examples": [
+        {
+          "example": "He followed a career in teaching for thirty years.",
+          "form": "p",
+          "translation": "他从事教学工作长达三十年。"
+        }
+      ],
+      "id": "s12"
+    },
+    {
+      "definition": {
+        "en": "to do the same thing that someone else has just done",
+        "zh": "跟着做，仿效"
+      },
+      "id": "s18"
+    }
+  ]
+}

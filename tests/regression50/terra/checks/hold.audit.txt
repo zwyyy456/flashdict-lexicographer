@@ -1,0 +1,204 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 hold
+@l1 verb | 握住保持与拥有 thirdPersonSingular:holds past:held pastParticiple:held presentParticiple:holding
+  s1 [core] (transitivity=transitive,passive=allowed) 拿着，握住 | to have something in your hand or arms
+    句型 hold somebody in your arms=把某人抱在怀里
+    搭配 hold hands=手拉手
+    s1.e1(past): She [[held]] the baby in her arms. // 她把婴儿抱在怀里。
+  s2 [core] (transitivity=transitive,passive=allowed) 使保持在某个位置 | to keep something in a particular position
+    句型 hold something open=使某物保持打开状态
+    s2.e1(base): [[Hold]] the door open while I carry the boxes in. // 我把箱子搬进去时，请扶着门让它开着。
+  s3 [core] (transitivity=transitive,passive=allowed) 支撑，承受 | to support the weight of something
+    搭配 hold somebody's weight=承受某人的重量
+    s3.e1(base): The shelf is strong enough to [[hold]] all these books. // 这个架子足够结实，能承受所有这些书的重量。
+  s4 [core] (transitivity=transitive,passive=allowed) 容纳，装有 | to have space for or contain a particular amount
+    句型 hold two litres=容纳两升
+    s4.e1(thirdPersonSingular): This bottle [[holds]] two litres of water. // 这个瓶子能装两升水。
+  s5 [core] (transitivity=transitive,passive=allowed) 举办，举行 | to organize an event or meeting
+    搭配 hold a meeting=举行会议 ~ hold an election=举行选举
+    s5.e1(base): The school will [[hold]] a concert on Friday. // 学校将在周五举行音乐会。
+  s6 [core] (transitivity=transitive,passive=allowed) 拥有，持有 | to have a qualification, title, position, or legal right
+    搭配 hold a degree=拥有学位 ~ hold office=担任公职
+    s6.e1(thirdPersonSingular): She [[holds]] a degree in biology. // 她拥有生物学学位。
+  s7 [core] (transitivity=transitive,passive=allowed) 持有，拥有 | to own or possess something such as shares or information
+    搭配 hold shares=持有股份 ~ hold information=掌握信息
+    s7.e1(thirdPersonSingular): The company [[holds]] shares in several smaller firms. // 这家公司持有几家较小公司的股份。
+  s8 [core] (transitivity=transitive,passive=allowed) 认为，持有观点 | to believe that something is true or have a particular opinion
+    句型 hold the view that ...=认为…… ~ hold that ...=认为……
+    s8.e1(base): Many scientists [[hold]] the view that the climate is changing. // 许多科学家认为气候正在变化。
+  s9 [core] (transitivity=transitive,passive=allowed) 使保持某种状态 | to keep somebody or something in a particular state
+    句型 hold somebody in custody=拘留某人 ~ hold something steady=使某物保持稳定
+    s9.e1(past): The police [[held]] the suspect in custody overnight. // 警方将嫌疑人拘留了一夜。
+  s11 [core] (transitivity=transitive,passive=allowed) 保留，预留 | to keep something available for somebody to use or obtain later
+    句型 hold something for somebody=为某人保留某物
+    s11.e1(base): The hotel will [[hold]] a room for us until six. // 酒店会为我们保留一个房间到六点。
+  s10 [extended] (transitivity=transitive,passive=allowed) 关押，拘留 | to keep somebody in a place and prevent them from leaving
+    搭配 hold somebody prisoner=囚禁某人
+    s10.e1(past): The kidnappers [[held]] him for three days. // 绑匪把他关押了三天。
+  s12 [extended] (transitivity=transitive,passive=allowed) 吸引，保持 | to keep somebody's attention or interest
+    搭配 hold somebody's attention=吸引某人的注意力
+    s12.e1(past): The story [[held]] the children's attention until the end. // 这个故事一直吸引着孩子们的注意力，直到结束。
+  s13 [extended] (transitivity=intransitive,passive=not_applicable) 有效，适用 | to remain true or valid
+    句型 hold for somebody or something=适用于某人或某事物
+    s13.e1(thirdPersonSingular): The same rule [[holds]] for all applicants. // 同一规则适用于所有申请人。
+  s14 [extended] (transitivity=intransitive,passive=not_applicable) 保持稳固，未断裂 | to remain strong or securely in place under pressure
+    s14.e1(past): The rope [[held]] even when the boat pulled against it. // 即使船用力拉扯，绳子也没有断。
+  s15 [extended] (transitivity=transitive,passive=allowed) 守住，控制 | to keep control of a place or position against an opponent
+    s15.e1(past): The troops [[held]] the bridge throughout the night. // 部队整夜守住了那座桥。
+  s16 [extended] (transitivity=transitive,passive=allowed) 使承担责任 | to consider somebody responsible for something
+    句型 hold somebody responsible for something=认定某人对某事负有责任
+    s16.e1(past): The court [[held]] the company responsible for the damage. // 法院认定该公司应对损失负责。
+  s17 [extended] (transitivity=transitive,passive=allowed) [domain:law] 判定，裁定 | to state an official legal judgment
+    句型 hold that ...=裁定……
+    s17.e1(past): The court [[held]] that the contract was invalid. // 法院裁定该合同无效。
+  s18 [extended] (transitivity=transitive,passive=not_applicable) 忍住，屏住 | to stop yourself from releasing air, tears, or another bodily substance
+    搭配 hold your breath=屏住呼吸
+    s18.e1(past): He [[held]] his breath as he swam underwater. // 他在水下游泳时屏住了呼吸。
+  s19 [extended] (transitivity=intransitive,passive=not_applicable) [spoken] 别挂断电话 | to wait on the telephone without ending the call
+    s19.e1(base): Please [[hold]] while I check your booking. // 请别挂断，我查一下您的预订。
+  s20 [extended] (transitivity=transitive,passive=allowed) 推迟，暂缓 | to delay something until a later time
+    s20.e1(past): The publisher [[held]] the story until the facts were checked. // 出版方暂缓发表这篇报道，直到事实得到核实。
+  s21 [extended] (transitivity=transitive,passive=allowed) 坚持，保持 | to maintain a particular course, speed, or position
+    搭配 hold a course=保持航向 ~ hold a lead=保持领先
+    s21.e1(past): The pilot [[held]] the plane on course through the storm. // 飞行员驾驶飞机穿过暴风雨时保持了航向。
+  s22 [extended] (transitivity=transitive,passive=allowed) 制止，拦住 | to stop somebody or something from moving forward
+    s22.e1(past): The police [[held]] the crowd behind the barriers. // 警察把人群拦在了路障后面。
+  s23 [extended] (transitivity=intransitive,passive=not_applicable) 等待，不采取行动 | to wait before moving or taking action
+    s23.e1(base): The rescue team was told to [[hold]] until the helicopter arrived. // 救援队接到指示，等直升机到达后再行动。
+  s24 [extended] (transitivity=transitive,passive=not_applicable) [informal] 能喝酒而不易醉 | to drink alcohol without becoming noticeably drunk
+    搭配 hold your liquor=有酒量
+    s24.e1(base): He can't [[hold]] his liquor, so he rarely drinks. // 他酒量不好，所以很少喝酒。
+  s25 [extended] (transitivity=transitive,passive=allowed) 包含，蕴藏 | to contain or offer something that may be discovered or experienced
+    搭配 what the future holds=未来会怎样
+    s25.e1(thirdPersonSingular): No one knows what the future [[holds]]. // 没有人知道未来会怎样。
+@l2 noun | 抓握控制与储货空间 plural:holds
+  s55 [core] (countability=countable) 抓握，握法 | an act or way of gripping somebody or something
+    句型 have a hold on something=抓住某物
+    搭配 a firm hold=牢牢抓住
+    s55.e1(singular): She kept a firm [[hold]] on the rope. // 她牢牢抓住绳子。
+  s60 [core] (countability=countable) 货舱 | the part of a ship or aircraft where cargo is stored
+    搭配 a ship's hold=船的货舱 ~ the cargo hold=货舱
+    s60.e1(singular): The crew loaded the crates into the ship's [[hold]]. // 船员把木箱装进了船的货舱。
+  s56 [extended] (numberRestriction=usually_singular) 控制，影响力 | power or influence over somebody or something
+    句型 have a hold on somebody or something=控制某人或某事物
+    s56.e1(singular): The company has a strong [[hold]] on the local market. // 这家公司牢牢控制着当地市场。
+  s57 [extended] (numberRestriction=usually_singular) 理解，掌握 | an understanding of a subject or situation
+    句型 have a good hold on something=很好地掌握某事物
+    s57.e1(singular): She has a good [[hold]] on the basic principles. // 她很好地掌握了基本原理。
+  s58 [extended] (countability=countable) 抓手，支点 | a place or part that can be gripped, especially while climbing
+    s58.e1(singular): He found a [[hold]] in the rock and pulled himself up. // 他在岩石上找到一个可抓握的地方，把自己拉了上去。
+  s59 [extended] (countability=countable) [domain:sports] 擒拿动作，锁技 | a way of gripping an opponent to control their movement
+    s59.e1(singular): The wrestler escaped from his opponent's [[hold]]. // 摔跤手挣脱了对手的擒拿。
+  s61 [extended] (countability=uncountable) 等待接通的状态 | a state in which a telephone caller waits to speak to somebody
+    搭配 on hold=等待接通
+    s61.e1(singular): I was on [[hold]] for ten minutes before an agent answered. // 我在线等待了十分钟，才有客服接听。
+  s62 [extended] (countability=countable) 暂缓，搁置 | an instruction or decision to delay an action
+    句型 place a hold on something=暂缓某事
+    s62.e1(singular): The court placed a [[hold]] on the sale of the property. // 法院下令暂缓出售该房产。
+  s63 [extended] (countability=countable) 控制权，控制地位 | a position of control over a place or organization
+    搭配 a hold on power=对权力的掌控
+    s63.e1(singular): The party tightened its [[hold]] on power after the election. // 选举之后，该党加强了对权力的掌控。
+@x1 (l1 phrasal_verb core) hold on
+  s26 [core] (transitivity=intransitive,passive=not_applicable) 等一下，别挂断 | to wait for a short time or remain on the telephone
+    句型 hold on a moment=等一会儿
+    s26.e1(base): [[Hold on]], I'll get a pen. // 等一下，我去拿支笔。
+  s27 [core] (transitivity=intransitive,passive=not_applicable) 抓紧 | to keep a firm grip so that you do not fall or lose something
+    句型 hold on to something=抓紧某物
+    s27.e1(base): [[Hold on]] tightly as the bus turns. // 公共汽车转弯时要抓紧。
+  s28 [extended] (transitivity=intransitive,passive=not_applicable) 坚持下去 | to continue despite difficulty
+    s28.e1(base): The rescuers urged the injured climber to [[hold on]] until help arrived. // 救援人员鼓励受伤的登山者坚持到救援到来。
+@x2 (l1 prepositional_verb extended) hold on to somebody / hold on to something
+  s29 [extended] (transitivity=transitive,passive=allowed) 抓住不放 | to keep your hand firmly around somebody or something
+    s29.e1(base): [[Hold on to]] the rail when you go down the steps. // 下台阶时要抓住扶手。
+  s30 [extended] (transitivity=transitive,passive=allowed) 保留，不放弃 | to keep something rather than sell, give up, or lose it
+    s30.e1(past): She [[held on to]] the letter for years. // 她把那封信保留了多年。
+@x3 (l1 phrasal_verb core) hold somebody up / hold something up
+  s31 [core] (transitivity=transitive,passive=allowed) 阻挡，阻止进展 | to prevent somebody or something from advancing or making progress
+    句型 hold up traffic=阻碍交通
+    s31.e1(past): A fallen tree [[held up]] traffic for an hour. // 一棵倒下的树使交通受阻一小时。
+  s32 [extended] (transitivity=transitive,passive=allowed) 持械抢劫 | to rob a person or place using threats or a weapon
+    s32.e1(past): Two men [[held up]] the bank and escaped with cash. // 两名男子抢劫了银行，带着现金逃走了。
+@x4 (l1 phrasal_verb extended) hold up
+  s33 [extended] (transitivity=intransitive,passive=not_applicable) 保持完好，经受住 | to remain in good condition despite use or difficulty
+    s33.e1(past): The old tent [[held up]] well in the storm. // 那顶旧帐篷经受住了暴风雨的考验。
+@x5 (l1 phrasal_verb extended) hold somebody back / hold something back
+  s34 [extended] (transitivity=transitive,passive=allowed) 抑制，克制 | to prevent a feeling or reaction from being expressed
+    s34.e1(past): She [[held back]] tears when she heard the news. // 听到这个消息时，她忍住了眼泪。
+  s35 [extended] (transitivity=transitive,passive=allowed) 阻碍，阻止 | to prevent somebody or something from making progress
+    s35.e1(past): A lack of funding [[held back]] the project. // 资金不足阻碍了项目的进展。
+  s36 [extended] (transitivity=transitive,passive=allowed) 隐瞒 | to deliberately not reveal information
+    s36.e1(past): He [[held back]] some details about the accident. // 他隐瞒了事故的一些细节。
+@x6 (l1 phrasal_verb extended) hold back
+  s37 [extended] (transitivity=intransitive,passive=not_applicable) 犹豫，退缩 | to hesitate or choose not to do something
+    s37.e1(past): She wanted to ask a question but [[held back]]. // 她想提个问题，但犹豫着没有开口。
+@x7 (l1 phrasal_verb extended) hold out
+  s38 [extended] (transitivity=intransitive,passive=not_applicable) 坚持抵抗，坚守 | to resist an attack or pressure to give in
+    s38.e1(past): The defenders [[held out]] until reinforcements arrived. // 守军坚守到援军抵达。
+  s39 [extended] (transitivity=intransitive,passive=not_applicable) 维持，足够用 | to remain available or sufficient
+    s39.e1(base): Our food supplies should [[hold out]] for another week. // 我们的食物储备应该还能维持一周。
+@x8 (l1 phrasal_verb extended) hold something out
+  s40 [extended] (transitivity=transitive,passive=allowed) 伸出，递出 | to extend something towards somebody
+    s40.e1(past): She [[held out]] her hand to help him up. // 她伸出手扶他起来。
+@x9 (l1 prepositional_verb extended) hold out for something
+  s41 [extended] (transitivity=transitive,passive=allowed) 坚持等待，争取 | to refuse to accept an offer because you want something better
+    s41.e1(past): The workers [[held out for]] higher pay. // 工人们坚持争取更高的工资。
+@x10 (l1 phrasal_verb extended) hold somebody down / hold something down
+  s42 [extended] (transitivity=transitive,passive=allowed) 继续保有 | to keep a job or position, especially with difficulty
+    s42.e1(past): He [[held down]] two jobs while studying. // 他一边学习一边同时做两份工作。
+  s43 [extended] (transitivity=transitive,passive=allowed) 控制，压低 | to prevent a number or level from rising
+    s43.e1(base): The government is trying to [[hold down]] food prices. // 政府正努力抑制食品价格上涨。
+  s44 [extended] (transitivity=transitive,passive=allowed) 按住，压制 | to keep somebody or something from moving by pressing down
+    s44.e1(past): She [[held down]] the papers so they wouldn't blow away. // 她按住那些纸，免得它们被风吹走。
+  s45 [extended] (transitivity=transitive,passive=allowed) 忍住不吐出 | to keep food or drink in your stomach without vomiting
+    s45.e1(base): After the illness, he could barely [[hold down]] any food. // 生病之后，他吃什么几乎都会吐出来。
+@x11 (l1 prepositional_verb extended) hold to something
+  s46 [extended] (transitivity=transitive,passive=allowed) 遵守，坚持 | to continue to follow a promise, decision, or belief
+    s46.e1(past): The mayor [[held to]] her promise to publish the report. // 市长信守承诺，公布了报告。
+@x12 (l1 phrasal_verb extended) hold somebody to something
+  s47 [extended] (transitivity=transitive,passive=allowed) 要求某人遵守 | to make somebody keep a promise or agreement
+    s47.e1(base): I'll [[hold]] you [[to]] your promise to visit. // 你答应过要来，我会等着你兑现诺言。
+@x13 (l1 phrasal_verb extended) hold something against somebody
+  s48 [extended] (transitivity=transitive,passive=allowed) 归咎于，记恨 | to continue to blame somebody for something
+    s48.e1(thirdPersonSingular): I was late once, but she still [[holds]] it [[against]] me. // 我有一次迟到了，但她至今还为此记恨我。
+@x14 (l1 phrasal_verb extended) hold somebody up as something / hold something up as something
+  s49 [extended] (transitivity=transitive,passive=allowed) 提出作为榜样 | to present somebody or something as an example to be admired or copied
+    s49.e1(past): The teacher [[held]] her work [[up as]] an example to the class. // 老师把她的作品作为范例展示给全班。
+@x15 (l1 idiom extended) hold your ground
+  s50 [extended] (transitivity=intransitive,passive=not_applicable) 坚持自己的立场 | to refuse to change your position when challenged
+    s50.e1(past): Despite the criticism, she [[held her ground]]. // 尽管受到批评，她仍坚持自己的立场。
+@x16 (l1 idiom extended) hold your own
+  s51 [extended] (transitivity=intransitive,passive=not_applicable) 表现得不逊色 | to perform as well as others in a difficult situation
+    s51.e1(past): The young player [[held her own]] against experienced opponents. // 这名年轻选手与经验丰富的对手较量时表现得毫不逊色。
+@x17 (l1 idiom extended) hold all the cards
+  s52 [extended] (transitivity=transitive,passive=allowed) 掌控局面 | to have the power to decide how a situation develops
+    s52.e1(past): With several job offers, she [[held all the cards]] in the negotiations. // 由于有好几份工作邀请，她在谈判中掌握了主动权。
+@x18 (l1 idiom extended) hold your horses
+  s53 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 别着急，耐心点 | to wait and not act too quickly
+    s53.e1(base): [[Hold your horses]]; we haven't decided where to go yet. // 别着急，我们还没决定去哪里呢。
+@x19 (l1 idiom extended) hold water
+  s54 [extended] (transitivity=intransitive,passive=not_applicable) 说得通，经得起检验 | to seem reasonable or remain valid when examined
+    s54.e1(base): His explanation doesn't [[hold water]] because the shop was closed that day. // 他的解释站不住脚，因为那天商店关门了。
+    note[usage]: 通常用于否定句或疑问句
+@x20 (l2 idiom extended) on hold
+  s64 [extended] (-) 搁置，暂缓 | delayed or stopped temporarily
+    s64.e1(singular): The building project is [[on hold]] until funding is available. // 建筑项目暂时搁置，直到资金到位。
+@x21 (l2 idiom extended) no holds barred
+  s65 [extended] (-) 无限制地，毫无保留地 | with no restrictions on what can be done or said
+    s65.e1(plural): The interview was a [[no]]-[[holds]]-[[barred]] discussion of the scandal. // 这次采访对那桩丑闻进行了毫无保留的讨论。
+@x22 (l2 idiom extended) get hold of something
+  s66 [extended] (-) 抓住，得到 | used to describe obtaining or taking something
+    s66.e1(singular): I finally [[got hold of]] a copy of the report. // 我终于拿到了一份报告。
+@x23 (l2 idiom extended) get hold of somebody
+  s67 [extended] (-) 联系上 | used to describe succeeding in contacting somebody
+    s67.e1(singular): I couldn't [[get hold of]] the doctor this morning. // 今天上午我没能联系上医生。
+@x24 (l2 idiom extended) get hold of yourself
+  s68 [extended] (-) 控制住，镇定下来 | used to tell somebody to control their emotions
+    s68.e1(singular): [[Get hold of yourself]] and tell me what happened. // 冷静下来，告诉我发生了什么事。
+@x25 (l2 idiom extended) take hold
+  s69 [extended] (-) 开始生效，开始产生影响 | used to describe something becoming established or effective
+    s69.e1(singular): The new safety rules began to [[take hold]] across the industry. // 新的安全规定开始在整个行业发挥作用。

@@ -1,0 +1,2835 @@
+{
+  "lexemes": [
+    {
+      "id": "l1",
+      "pos": "verb",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "rʌn"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "rʌn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "runs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "rʌnz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "rʌnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "ran",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ræn"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ræn"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "run",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "rʌn"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "rʌn"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "running",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "ˈrʌnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "ˈrʌnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "跑动运转及延伸用法",
+      "senses": [
+        {
+          "id": "s1",
+          "tier": "core",
+          "definition": {
+            "zh": "跑，奔跑",
+            "en": "to move quickly on foot"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s1.e1",
+              "en": "The children ran across the field.",
+              "zh": "孩子们跑过田野。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run across something",
+              "zh": "跑过某处"
+            },
+            {
+              "pattern": "run to somewhere",
+              "zh": "跑向某处"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run fast",
+              "zh": "跑得快"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "tier": "core",
+          "definition": {
+            "zh": "跑完，跑过",
+            "en": "to cover a distance or take part in a race by running"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s2.e1",
+              "en": "She ran her first marathon last year.",
+              "zh": "她去年跑了人生中的第一场马拉松。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a marathon",
+              "zh": "跑马拉松"
+            },
+            {
+              "en": "run a mile",
+              "zh": "跑一英里"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "tier": "core",
+          "definition": {
+            "zh": "参加赛跑",
+            "en": "to compete in a race on foot"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s3.e1",
+              "en": "He is running in the school race tomorrow.",
+              "zh": "他明天要参加学校的赛跑。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "text": "running"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run in a race",
+              "zh": "参加赛跑"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "tier": "core",
+          "definition": {
+            "zh": "逃跑，逃离",
+            "en": "to leave quickly to escape danger or an unpleasant situation"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s4.e1",
+              "en": "When the fire started, everyone ran for the door.",
+              "zh": "火灾发生时，大家都朝门口跑去。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run from something",
+              "zh": "逃离某事物"
+            },
+            {
+              "pattern": "run for the door",
+              "zh": "朝门口逃去"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "tier": "core",
+          "definition": {
+            "zh": "运转，运行",
+            "en": "to operate or function"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s5.e1",
+              "en": "The engine is running smoothly now.",
+              "zh": "发动机现在运转平稳。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "text": "running"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run smoothly",
+              "zh": "运转平稳"
+            },
+            {
+              "en": "keep running",
+              "zh": "继续运转"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "tier": "core",
+          "definition": {
+            "zh": "使运转，运行",
+            "en": "to make a machine, system or program operate"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s6.e1",
+              "en": "This battery can run the lamp for ten hours.",
+              "zh": "这块电池能让灯运行十小时。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a machine",
+              "zh": "操作机器"
+            },
+            {
+              "en": "run a program",
+              "zh": "运行程序"
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "tier": "core",
+          "definition": {
+            "zh": "管理，经营",
+            "en": "to be in charge of an organization, business or activity"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s7.e1",
+              "en": "Her brother runs a small hotel by the sea.",
+              "zh": "她哥哥在海边经营一家小旅馆。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a business",
+              "zh": "经营企业"
+            },
+            {
+              "en": "run a school",
+              "zh": "管理学校"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "tier": "core",
+          "definition": {
+            "zh": "组织，开展",
+            "en": "to organize and conduct an activity or service"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s8.e1",
+              "en": "The library runs free classes for adults.",
+              "zh": "图书馆为成年人开办免费课程。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a course",
+              "zh": "开设课程"
+            },
+            {
+              "en": "run a campaign",
+              "zh": "开展活动"
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "tier": "core",
+          "definition": {
+            "zh": "进行，实施",
+            "en": "to carry out a test, check or process"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s9.e1",
+              "en": "The doctor ran some tests to find the cause of her fever.",
+              "zh": "医生做了一些检查，寻找她发烧的原因。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a test",
+              "zh": "进行测试"
+            },
+            {
+              "en": "run a check",
+              "zh": "进行检查"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "tier": "core",
+          "definition": {
+            "zh": "流动，流淌",
+            "en": "to flow in a particular direction"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s10.e1",
+              "en": "Rainwater ran down the kitchen window.",
+              "zh": "雨水沿着厨房窗户流下来。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run down something",
+              "zh": "沿某物向下流"
+            },
+            {
+              "pattern": "run into something",
+              "zh": "流入某处"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "tier": "core",
+          "definition": {
+            "zh": "流出液体，淌水",
+            "en": "to produce or discharge a liquid"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s11.e1",
+              "en": "His nose started running in the cold air.",
+              "zh": "在冷空气中，他的鼻子开始流鼻涕。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "text": "running"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "one's nose is running",
+              "zh": "流鼻涕"
+            },
+            {
+              "en": "the tap is running",
+              "zh": "水龙头在流水"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "tier": "core",
+          "definition": {
+            "zh": "使流出，放出",
+            "en": "to cause liquid to flow"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s12.e1",
+              "en": "She ran cold water over the burn.",
+              "zh": "她用冷水冲洗烫伤处。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run water over something",
+              "zh": "用水冲洗某物"
+            },
+            {
+              "pattern": "run a bath",
+              "zh": "放洗澡水"
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "tier": "core",
+          "definition": {
+            "zh": "延伸，通往",
+            "en": "to extend in a particular direction or between particular places"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s13.e1",
+              "en": "A narrow path runs along the river.",
+              "zh": "一条窄路沿河延伸。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run along something",
+              "zh": "沿某处延伸"
+            },
+            {
+              "pattern": "run from somewhere to somewhere",
+              "zh": "从一处延伸到另一处"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "tier": "core",
+          "definition": {
+            "zh": "铺设，拉设",
+            "en": "to put a wire, pipe or other long object along a route"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s14.e1",
+              "en": "They ran a cable from the house to the shed.",
+              "zh": "他们从房子拉了一根电缆到棚屋。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run something from somewhere to somewhere",
+              "zh": "把某物从一处铺设到另一处"
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "tier": "core",
+          "definition": {
+            "zh": "持续，延续",
+            "en": "to continue for a period of time"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s15.e1",
+              "en": "The exhibition runs until the end of June.",
+              "zh": "展览将持续到六月底。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run until a time",
+              "zh": "持续到某个时间"
+            },
+            {
+              "pattern": "run for a period",
+              "zh": "持续一段时间"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "tier": "core",
+          "definition": {
+            "zh": "行驶，定期往返",
+            "en": "to travel regularly on a particular route"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s16.e1",
+              "en": "Buses run every twenty minutes from the station.",
+              "zh": "公共汽车每二十分钟从车站发一班。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run between places",
+              "zh": "在多地之间定期行驶"
+            },
+            {
+              "pattern": "run every hour",
+              "zh": "每小时运行一次"
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "tier": "core",
+          "definition": {
+            "zh": "竞选",
+            "en": "to compete for an elected position"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s18.e1",
+              "en": "She plans to run for mayor next year.",
+              "zh": "她计划明年竞选市长。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run for office",
+              "zh": "竞选公职"
+            },
+            {
+              "pattern": "run for mayor",
+              "zh": "竞选市长"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "tier": "core",
+          "definition": {
+            "zh": "刊登，播出",
+            "en": "to publish or broadcast something or to be published or broadcast"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "id": "s20.e1",
+              "en": "The newspaper ran a story about the rescue.",
+              "zh": "这家报纸刊登了一篇关于救援的报道。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a story",
+              "zh": "刊登报道"
+            },
+            {
+              "en": "run an advertisement",
+              "zh": "刊登广告"
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "tier": "core",
+          "definition": {
+            "zh": "变化，处于某范围内",
+            "en": "to vary or be at a particular level"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s22.e1",
+              "en": "Prices run from ten to fifty dollars.",
+              "zh": "价格从十美元到五十美元不等。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run from something to something",
+              "zh": "在某范围内变化"
+            },
+            {
+              "pattern": "run high",
+              "zh": "处于高水平"
+            }
+          ]
+        },
+        {
+          "id": "s17",
+          "tier": "extended",
+          "definition": {
+            "zh": "提供，开行",
+            "en": "to provide a regular transport service"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s17.e1",
+              "en": "The company runs a ferry between the islands.",
+              "zh": "这家公司经营往返岛屿之间的渡轮。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a bus service",
+              "zh": "运营公共汽车服务"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "tier": "extended",
+          "definition": {
+            "zh": "推举参选",
+            "en": "to put forward a candidate in an election"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s19.e1",
+              "en": "The party ran a local teacher as its candidate.",
+              "zh": "该党推举了一位当地教师参选。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a candidate",
+              "zh": "推举候选人"
+            }
+          ],
+          "labels": [
+            "domain:politics"
+          ]
+        },
+        {
+          "id": "s21",
+          "tier": "extended",
+          "definition": {
+            "zh": "播放",
+            "en": "to play a recording or film"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s21.e1",
+              "en": "The teacher ran the video again for the class.",
+              "zh": "老师给全班又播放了一遍视频。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a video",
+              "zh": "播放视频"
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "tier": "extended",
+          "definition": {
+            "zh": "写着，内容是",
+            "en": "to have particular words or content"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s23.e1",
+              "en": "The message ran, 'Please call me when you arrive.'",
+              "zh": "留言写道：“到了请给我打电话。”",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "written"
+          ]
+        },
+        {
+          "id": "s24",
+          "tier": "extended",
+          "definition": {
+            "zh": "变成，达到某种状态",
+            "en": "to become or reach a particular state"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s24.e1",
+              "en": "The well ran dry after months without rain.",
+              "zh": "数月无雨后，井干涸了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run dry",
+              "zh": "干涸"
+            },
+            {
+              "pattern": "run wild",
+              "zh": "失控"
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "tier": "extended",
+          "definition": {
+            "zh": "冒……的风险",
+            "en": "to be exposed to the possibility of something unpleasant"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s25.e1",
+              "en": "Without a coat, you run the risk of getting cold.",
+              "zh": "不穿外套，你有可能会着凉。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run the risk of doing something",
+              "zh": "冒做某事的风险"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a risk",
+              "zh": "冒险"
+            }
+          ]
+        },
+        {
+          "id": "s26",
+          "tier": "extended",
+          "definition": {
+            "zh": "有蔓延的趋势，盛行",
+            "en": "to occur or spread among a group"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s26.e1",
+              "en": "Musical talent runs in her family.",
+              "zh": "她家族里有音乐天赋的人不少。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run in the family",
+              "zh": "在家族中常见，世代相传"
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "tier": "extended",
+          "definition": {
+            "zh": "让……参赛，使参加比赛",
+            "en": "to enter an animal or vehicle in a race"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s27.e1",
+              "en": "The owner plans to run the horse on Saturday.",
+              "zh": "马主计划让这匹马在周六参赛。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s28",
+          "tier": "extended",
+          "definition": {
+            "zh": "带球跑动",
+            "en": "to carry the ball while running in a sport"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s28.e1",
+              "en": "The quarterback ran with the ball toward the goal line.",
+              "zh": "四分卫带球朝球门线跑去。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s29",
+          "tier": "extended",
+          "definition": {
+            "zh": "脱线，抽丝",
+            "en": "to develop a line of broken stitches"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s29.e1",
+              "en": "Her tights ran when they caught on the chair.",
+              "zh": "她的连裤袜被椅子钩住，抽了丝。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "us"
+          ]
+        },
+        {
+          "id": "s30",
+          "tier": "extended",
+          "definition": {
+            "zh": "晕开，掉色",
+            "en": "to spread because of moisture or washing"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s30.e1",
+              "en": "The ink ran when a drop of water fell on the letter.",
+              "zh": "一滴水落在信上，墨迹就晕开了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s31",
+          "tier": "extended",
+          "definition": {
+            "zh": "走私，非法贩运",
+            "en": "to transport or sell goods illegally"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed"
+          },
+          "examples": [
+            {
+              "id": "s31.e1",
+              "en": "The gang was accused of running guns across the border.",
+              "zh": "这个团伙被控跨境走私枪支。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 24,
+                    "end": 31,
+                    "text": "running"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run guns",
+              "zh": "走私枪支"
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "tier": "extended",
+          "definition": {
+            "zh": "闯过，违反",
+            "en": "to drive past a signal or barrier without stopping"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s32.e1",
+              "en": "The driver ran a red light at the junction.",
+              "zh": "司机在路口闯了红灯。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "text": "ran"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a red light",
+              "zh": "闯红灯"
+            }
+          ]
+        },
+        {
+          "id": "s33",
+          "tier": "extended",
+          "definition": {
+            "zh": "达到，有",
+            "en": "to have a temperature or other measured level"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable"
+          },
+          "examples": [
+            {
+              "id": "s33.e1",
+              "en": "The child is running a fever and needs to rest.",
+              "zh": "孩子正在发烧，需要休息。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "text": "running"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run a fever",
+              "zh": "发烧"
+            }
+          ]
+        }
+      ],
+      "usageNotes": [
+        {
+          "type": "common_mistake",
+          "zh": "过去式为 ran，过去分词为 run"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "form": "default",
+            "ipa": "rʌn"
+          }
+        ],
+        "us": [
+          {
+            "form": "default",
+            "ipa": "rʌn"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "runs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "form": "default",
+                  "ipa": "rʌnz"
+                }
+              ],
+              "us": [
+                {
+                  "form": "default",
+                  "ipa": "rʌnz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "guide": "跑步行程与连续时期",
+      "senses": [
+        {
+          "id": "s47",
+          "tier": "core",
+          "definition": {
+            "zh": "跑步，跑步活动",
+            "en": "an act or period of running"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s47.e1",
+              "en": "I go for a run before breakfast.",
+              "zh": "我早饭前会去跑步。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "go for a run",
+              "zh": "去跑步"
+            },
+            {
+              "en": "a morning run",
+              "zh": "晨跑"
+            }
+          ]
+        },
+        {
+          "id": "s48",
+          "tier": "core",
+          "definition": {
+            "zh": "赛跑，跑步比赛",
+            "en": "a race in which people run"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s48.e1",
+              "en": "She won the five-kilometre run at the school sports day.",
+              "zh": "她赢得了学校运动会的五公里赛跑。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a five-kilometre run",
+              "zh": "五公里赛跑"
+            }
+          ]
+        },
+        {
+          "id": "s49",
+          "tier": "core",
+          "definition": {
+            "zh": "连续的一段时间，一连串",
+            "en": "a continuous period or series of similar events"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s49.e1",
+              "en": "The team ended a run of five defeats with a win.",
+              "zh": "球队以一场胜利结束了五连败。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a run of something",
+              "zh": "一连串某事"
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a run of bad luck",
+              "zh": "一连串的坏运气"
+            }
+          ]
+        },
+        {
+          "id": "s50",
+          "tier": "core",
+          "definition": {
+            "zh": "短途行程，定期行程",
+            "en": "a short or regularly repeated journey"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s50.e1",
+              "en": "The morning school run takes him half an hour.",
+              "zh": "他早上开车送孩子上学要花半小时。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "the school run",
+              "zh": "接送孩子上下学的行程"
+            },
+            {
+              "en": "a delivery run",
+              "zh": "送货行程"
+            }
+          ]
+        },
+        {
+          "id": "s51",
+          "tier": "extended",
+          "definition": {
+            "zh": "运转时间，运行期",
+            "en": "a period during which a machine or process operates"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s51.e1",
+              "en": "The machine uses less fuel during a long run.",
+              "zh": "这台机器长时间运转时耗油较少。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 41,
+                    "end": 44,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a production run",
+              "zh": "一轮生产"
+            }
+          ]
+        },
+        {
+          "id": "s52",
+          "tier": "extended",
+          "definition": {
+            "zh": "一次生产量，一次印数",
+            "en": "the quantity of goods produced or copies printed at one time"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s52.e1",
+              "en": "The first print run was limited to a thousand copies.",
+              "zh": "首印数量限为一千册。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a print run",
+              "zh": "一次印数"
+            }
+          ],
+          "labels": [
+            "domain:publishing"
+          ]
+        },
+        {
+          "id": "s53",
+          "tier": "extended",
+          "definition": {
+            "zh": "演出期，放映期",
+            "en": "a period during which a play or film is presented"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s53.e1",
+              "en": "The play begins a six-week run in London tonight.",
+              "zh": "这部戏今晚开始在伦敦上演，为期六周。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a six-week run",
+              "zh": "六周的演出期"
+            }
+          ]
+        },
+        {
+          "id": "s54",
+          "tier": "extended",
+          "definition": {
+            "zh": "试验，试运行",
+            "en": "an occasion when a process, machine or performance is tested"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s54.e1",
+              "en": "We did a test run of the new system before opening.",
+              "zh": "开放之前，我们对新系统进行了一次试运行。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a test run",
+              "zh": "试运行"
+            },
+            {
+              "en": "a trial run",
+              "zh": "试验"
+            }
+          ]
+        },
+        {
+          "id": "s55",
+          "tier": "extended",
+          "definition": {
+            "zh": "得分",
+            "en": "a point scored by a player in baseball or cricket"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s55.e1",
+              "en": "She hit the ball far enough for two runs to score.",
+              "zh": "她把球击得很远，使球队得了两分。",
+              "origin": "generated",
+              "target": {
+                "form": "plural",
+                "spans": [
+                  {
+                    "start": 36,
+                    "end": 40,
+                    "text": "runs"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "score a run",
+              "zh": "得一分"
+            }
+          ],
+          "labels": [
+            "domain:sports"
+          ]
+        },
+        {
+          "id": "s56",
+          "tier": "extended",
+          "definition": {
+            "zh": "竞选",
+            "en": "an attempt to win an elected position"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s56.e1",
+              "en": "Her run for mayor attracted many young volunteers.",
+              "zh": "她竞选市长吸引了许多年轻志愿者。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a run for office",
+              "zh": "竞选公职"
+            }
+          ],
+          "labels": [
+            "domain:politics",
+            "us"
+          ]
+        },
+        {
+          "id": "s57",
+          "tier": "extended",
+          "definition": {
+            "zh": "挤兑，争购",
+            "en": "a sudden demand for money or goods by many people"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s57.e1",
+              "en": "The news caused a run on the bank.",
+              "zh": "这则消息引发了银行挤兑。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "a run on something",
+              "zh": "对某物的挤兑或争购"
+            }
+          ]
+        },
+        {
+          "id": "s58",
+          "tier": "extended",
+          "definition": {
+            "zh": "抽丝，脱线",
+            "en": "a line of broken stitches in a stocking or tights"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s58.e1",
+              "en": "She noticed a run in her tights before the interview.",
+              "zh": "面试前，她发现自己的连裤袜抽丝了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "us"
+          ]
+        },
+        {
+          "id": "s59",
+          "tier": "extended",
+          "definition": {
+            "zh": "围栏，活动场",
+            "en": "an enclosed area where animals can move around"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s59.e1",
+              "en": "The chickens spend the day in an outdoor run.",
+              "zh": "鸡群白天待在户外围栏里。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 41,
+                    "end": 44,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a chicken run",
+              "zh": "养鸡围栏"
+            }
+          ]
+        },
+        {
+          "id": "s60",
+          "tier": "extended",
+          "definition": {
+            "zh": "滑道，滑雪道",
+            "en": "a track or slope used for a particular sport"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s60.e1",
+              "en": "The beginners practised on an easy ski run.",
+              "zh": "初学者在一条简单的滑雪道上练习。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 39,
+                    "end": 42,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a ski run",
+              "zh": "滑雪道"
+            }
+          ]
+        },
+        {
+          "id": "s61",
+          "tier": "rare",
+          "definition": {
+            "zh": "小溪",
+            "en": "a small stream"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "id": "s61.e1",
+              "en": "A narrow run flows behind the farmhouse.",
+              "zh": "农舍后面流着一条小溪。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "text": "run"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "us"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "x1",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run out of something",
+      "senses": [
+        {
+          "id": "s34",
+          "tier": "core",
+          "definition": {
+            "zh": "用完，耗尽",
+            "en": "to have no more of a supply"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s34.e1",
+              "en": "We ran out of milk this morning.",
+              "zh": "今天早上我们的牛奶用完了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 13,
+                    "text": "ran out of"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run out of time",
+              "zh": "时间用完"
+            },
+            {
+              "pattern": "run out of money",
+              "zh": "钱花光"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x2",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run out",
+      "senses": [
+        {
+          "id": "s35",
+          "tier": "core",
+          "definition": {
+            "zh": "用完，耗尽",
+            "en": "to be used up"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s35.e1",
+              "en": "The printer stopped because the paper had run out.",
+              "zh": "打印机停了，因为纸用完了。",
+              "origin": "generated",
+              "target": {
+                "form": "pastParticiple",
+                "spans": [
+                  {
+                    "start": 42,
+                    "end": 49,
+                    "text": "run out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "time runs out",
+              "zh": "时间耗尽"
+            }
+          ]
+        },
+        {
+          "id": "s66",
+          "tier": "core",
+          "definition": {
+            "zh": "到期，失效",
+            "en": "to come to an end and no longer be valid"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s66.e1",
+              "en": "My passport runs out next month.",
+              "zh": "我的护照下个月到期。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "runs out"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "a contract runs out",
+              "zh": "合同到期"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x3",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "run into somebody",
+      "senses": [
+        {
+          "id": "s36",
+          "tier": "core",
+          "definition": {
+            "zh": "偶然遇见",
+            "en": "to meet somebody unexpectedly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s36.e1",
+              "en": "I ran into an old friend at the station.",
+              "zh": "我在车站偶然遇到了一位老朋友。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "text": "ran into"
+                  }
+                ]
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "pattern": "run into somebody",
+              "zh": "偶然遇见某人"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x4",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "run into something",
+      "senses": [
+        {
+          "id": "s37",
+          "tier": "core",
+          "definition": {
+            "zh": "遇到，遭遇",
+            "en": "to experience a difficulty or problem"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s37.e1",
+              "en": "The builders ran into unexpected delays.",
+              "zh": "施工人员遇到了意想不到的延误。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 21,
+                    "text": "ran into"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run into trouble",
+              "zh": "遇到麻烦"
+            }
+          ]
+        },
+        {
+          "id": "s38",
+          "tier": "extended",
+          "definition": {
+            "zh": "撞上",
+            "en": "to hit something while moving"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s38.e1",
+              "en": "The cyclist ran into a parked car.",
+              "zh": "骑车人撞上了一辆停着的汽车。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "ran into"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x5",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run somebody over",
+      "senses": [
+        {
+          "id": "s39",
+          "tier": "extended",
+          "definition": {
+            "zh": "撞倒，碾过",
+            "en": "to hit somebody or something with a vehicle, knocking them down or passing over them"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s39.e1",
+              "en": "A car ran over the cyclist's bag.",
+              "zh": "一辆汽车碾过了骑车人的包。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 14,
+                    "text": "ran over"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "v:run something over"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x6",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "run through something",
+      "senses": [
+        {
+          "id": "s40",
+          "tier": "extended",
+          "definition": {
+            "zh": "快速复习，简要讨论",
+            "en": "to review or discuss something quickly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s40.e1",
+              "en": "Let's run through the plan before the meeting.",
+              "zh": "开会前我们快速过一遍计划吧。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 6,
+                    "end": 17,
+                    "text": "run through"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s67",
+          "tier": "extended",
+          "definition": {
+            "zh": "迅速用完，花光",
+            "en": "to use up or spend a large amount of money or supplies quickly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s67.e1",
+              "en": "He ran through his savings in six months.",
+              "zh": "他六个月就花光了积蓄。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 14,
+                    "text": "ran through"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x7",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run away",
+      "senses": [
+        {
+          "id": "s41",
+          "tier": "extended",
+          "definition": {
+            "zh": "逃走，离家出走",
+            "en": "to leave a place or person secretly or suddenly"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s41.e1",
+              "en": "The frightened dog ran away during the storm.",
+              "zh": "那只受惊的狗在暴风雨中跑走了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "text": "ran away"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x8",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run something up",
+      "senses": [
+        {
+          "id": "s42",
+          "tier": "extended",
+          "definition": {
+            "zh": "积欠，累积",
+            "en": "to allow a bill, debt or cost to increase"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s42.e1",
+              "en": "He ran up a large phone bill while travelling.",
+              "zh": "他旅行时积下了一大笔电话费。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "text": "ran up"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x9",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run somebody down",
+      "senses": [
+        {
+          "id": "s43",
+          "tier": "extended",
+          "definition": {
+            "zh": "贬低，批评",
+            "en": "to criticize somebody or something unfairly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s43.e1",
+              "en": "She keeps running down her colleagues in meetings.",
+              "zh": "她在会上不断贬低同事。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 22,
+                    "text": "running down"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "variants": [
+        "v:run something down"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x10",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run down",
+      "senses": [
+        {
+          "id": "s44",
+          "tier": "extended",
+          "definition": {
+            "zh": "逐渐停止运转，逐渐减少",
+            "en": "to lose power or gradually become smaller"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s44.e1",
+              "en": "The clock ran down because nobody wound it.",
+              "zh": "没人给钟上发条，所以它慢慢停了。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 18,
+                    "text": "ran down"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x11",
+      "baseLexeme": "l1",
+      "type": "phrasal_verb",
+      "text": "run something by somebody",
+      "senses": [
+        {
+          "id": "s45",
+          "tier": "extended",
+          "definition": {
+            "zh": "向某人征求对某事的意见",
+            "en": "to tell somebody an idea in order to get their opinion"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "allowed",
+            "construction": "phrasal_verb"
+          },
+          "examples": [
+            {
+              "id": "s45.e1",
+              "en": "I'll run the proposal by my manager before we decide.",
+              "zh": "决定之前，我会先让经理看看这项提议。",
+              "origin": "generated",
+              "target": {
+                "form": "base",
+                "spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "text": "run"
+                  },
+                  {
+                    "start": 22,
+                    "end": 24,
+                    "text": "by"
+                  }
+                ]
+              }
+            }
+          ],
+          "labels": [
+            "informal"
+          ]
+        }
+      ],
+      "variants": [
+        "v:run something past somebody"
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x12",
+      "baseLexeme": "l1",
+      "type": "prepositional_verb",
+      "text": "run across something",
+      "senses": [
+        {
+          "id": "s46",
+          "tier": "extended",
+          "definition": {
+            "zh": "偶然发现",
+            "en": "to find something unexpectedly"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s46.e1",
+              "en": "I ran across this photograph while clearing the attic.",
+              "zh": "我清理阁楼时偶然发现了这张照片。",
+              "origin": "generated",
+              "target": {
+                "form": "past",
+                "spans": [
+                  {
+                    "start": 2,
+                    "end": 12,
+                    "text": "ran across"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x13",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "have the run of something",
+      "senses": [
+        {
+          "id": "s62",
+          "tier": "extended",
+          "definition": {
+            "zh": "自由使用权",
+            "en": "freedom to use or move around a place"
+          },
+          "grammar": {
+            "numberRestriction": "usually_singular",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s62.e1",
+              "en": "Guests have the run of the garden during their stay.",
+              "zh": "客人入住期间可以自由使用花园。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 7,
+                    "end": 22,
+                    "text": "have the run of"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x14",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "in the long run",
+      "senses": [
+        {
+          "id": "s63",
+          "tier": "core",
+          "definition": {
+            "zh": "从长远来看",
+            "en": "over a long period of time in the future"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s63.e1",
+              "en": "The repairs will save money in the long run.",
+              "zh": "从长远来看，这些维修会省钱。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 28,
+                    "end": 43,
+                    "text": "in the long run"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "pay off in the long run",
+              "zh": "从长远看会有回报"
+            }
+          ]
+        }
+      ],
+      "tier": "core"
+    },
+    {
+      "id": "x15",
+      "baseLexeme": "l2",
+      "type": "idiom",
+      "text": "on the run",
+      "senses": [
+        {
+          "id": "s64",
+          "tier": "extended",
+          "definition": {
+            "zh": "在逃，逃亡中",
+            "en": "trying to escape from somebody"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s64.e1",
+              "en": "The suspect has been on the run for three days.",
+              "zh": "嫌疑人已经在逃三天了。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 21,
+                    "end": 31,
+                    "text": "on the run"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "s65",
+          "tier": "extended",
+          "definition": {
+            "zh": "忙个不停，奔波着",
+            "en": "very busy and moving from one activity to another"
+          },
+          "grammar": {
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s65.e1",
+              "en": "I've been on the run all day and haven't eaten lunch.",
+              "zh": "我一整天都在忙，连午饭都没吃。",
+              "origin": "generated",
+              "target": {
+                "form": "singular",
+                "spans": [
+                  {
+                    "start": 10,
+                    "end": 20,
+                    "text": "on the run"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "tier": "extended"
+    },
+    {
+      "id": "x16",
+      "text": "run on something",
+      "type": "prepositional_verb",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s68",
+          "tier": "core",
+          "definition": {
+            "zh": "以……为动力运行，靠……运转",
+            "en": "to use a particular type of fuel, power or energy to operate"
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "passive": "not_applicable",
+            "construction": "prepositional_verb"
+          },
+          "examples": [
+            {
+              "id": "s68.e1",
+              "en": "This car runs on electricity.",
+              "zh": "这辆车靠电力行驶。",
+              "origin": "generated",
+              "target": {
+                "form": "thirdPersonSingular",
+                "spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "text": "runs on"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run on electricity",
+              "zh": "靠电力运行"
+            },
+            {
+              "en": "run on batteries",
+              "zh": "靠电池运行"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x17",
+      "text": "run late",
+      "type": "idiom",
+      "baseLexeme": "l1",
+      "tier": "core",
+      "senses": [
+        {
+          "id": "s69",
+          "tier": "core",
+          "definition": {
+            "zh": "迟到，晚点",
+            "en": "to be later than planned or expected"
+          },
+          "grammar": {
+            "transitivity": "intransitive",
+            "passive": "not_applicable",
+            "construction": "idiom"
+          },
+          "examples": [
+            {
+              "id": "s69.e1",
+              "en": "The train is running ten minutes late.",
+              "zh": "火车晚点了十分钟。",
+              "origin": "generated",
+              "target": {
+                "form": "presentParticiple",
+                "spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "text": "running"
+                  },
+                  {
+                    "start": 33,
+                    "end": 37,
+                    "text": "late"
+                  }
+                ]
+              }
+            }
+          ],
+          "collocations": [
+            {
+              "en": "run late",
+              "zh": "迟到，晚点"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "run",
+  "headword": "run",
+  "variants": [],
+  "schemaVersion": 3
+}

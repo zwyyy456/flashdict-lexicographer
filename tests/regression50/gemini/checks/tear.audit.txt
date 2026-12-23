@@ -1,0 +1,89 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 tear
+@l1 verb | 撕裂扯开与猛烈移动 thirdPersonSingular:tears past:tore pastParticiple:torn presentParticiple:tearing
+  s1 [core] (transitivity=both) 撕破，撕裂 | to pull something apart or into pieces, or to come apart in this way
+    句型 tear something into pieces=把某物撕成碎片 ~ tear something in half / tear something in two=把某物撕成两半
+    s1.e1(past): She [[tore]] the letter into small pieces. // 她把信撕成了碎片。
+    s1.e2(past): The paper [[tore]] easily. // 这张纸很容易撕破。
+  s2 [core] (transitivity=transitive,passive=allowed) 扯破，划破 | to damage something by pulling it or catching it on something sharp
+    搭配 tear a shirt=扯破衬衫 ~ tear a hole in something=在某物上划出一个洞
+    s2.e1(past): I [[tore]] my jacket on a nail. // 我的夹克被钉子划破了。
+  s3 [extended] (transitivity=transitive,passive=allowed) [domain:medicine] 撕裂，拉伤 | to damage a muscle or other body tissue by stretching it too much
+    搭配 tear a muscle=拉伤肌肉 ~ tear a ligament=撕裂韧带
+    s3.e1(past): He [[tore]] a muscle while lifting a box. // 他搬箱子时拉伤了一块肌肉。
+  s4 [extended] (transitivity=transitive,passive=allowed) 猛扯，拔掉 | to pull something away from a place with force
+    句型 tear something off something=把某物从某处猛地扯掉 ~ tear something from something=把某物从某处扯下来
+    s4.e1(past): The wind [[tore]] the roof off the shed. // 大风掀掉了棚屋的屋顶。
+  s5 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 狂奔，疾驰 | to move very quickly and often without care
+    句型 tear through something=飞快地穿过某处 ~ tear down something=沿某处飞奔而下
+    s5.e1(past): The children [[tore]] down the stairs when they heard the bell. // 孩子们听到铃声就飞奔下楼。
+  s6 [extended] (transitivity=transitive,passive=allowed) [figurative] 使痛苦不堪，使左右为难 | to make somebody feel great emotional pain or unable to choose between opposing feelings
+    句型 be torn between something and something=在两者之间左右为难
+    s6.e1(pastParticiple): She was [[torn]] between accepting the job and staying near her family. // 她在接受这份工作和留在家人身边之间左右为难。
+@l2 noun | 裂口与撕扯的动作 plural:tears
+  s16 [core] (countability=countable) 裂口，破洞 | a hole or split made by tearing something
+    句型 a tear in something=某物上的裂口
+    搭配 mend a tear=缝补裂口
+    s16.e1(singular): There is a [[tear]] in the sleeve of my coat. // 我外套的袖子上有一道裂口。
+  s17 [extended] (countability=countable) 撕扯，撕裂 | an act of pulling something apart or damaging it by pulling
+    s17.e1(singular): With one quick [[tear]], she opened the packet. // 她迅速一撕，就打开了包装袋。
+  s18 [extended] (countability=countable) [domain:medicine] 肌肉撕裂，韧带撕裂 | an injury in which muscle or other body tissue is torn
+    s18.e1(singular): A muscle [[tear]] kept the runner out of the race. // 肌肉撕裂使那名跑步运动员无法参赛。
+  s20 [rare] (countability=countable) [us,informal] 狂欢，狂饮 | an occasion of excessive drinking or wild enjoyment
+    s20.e1(singular): They went on a [[tear]] after the concert and stayed out all night. // 音乐会结束后他们尽情狂欢，整夜未归。
+@l3 noun | 眼泪及流泪的表达 plural:tears
+  s21 [core] (countability=countable) 眼泪，泪珠 | a drop of salty liquid that comes from your eye when you cry or when your eye is irritated
+    句型 tears of joy=喜悦的泪水 ~ in tears=流着泪
+    搭配 shed tears=流泪 ~ wipe away a tear=擦去一滴眼泪 ~ burst into tears=突然哭起来
+    s21.e1(singular): A [[tear]] rolled down her cheek as she said goodbye. // 她道别时，一滴眼泪顺着脸颊滑落。
+@l4 verb | 眼睛含泪或流泪 thirdPersonSingular:tears past:teared pastParticiple:teared presentParticiple:tearing
+  s23 [core] (transitivity=intransitive,passive=not_applicable) [us] 眼睛流泪 | to produce tears, especially because of irritation
+    句型 somebody's eyes tear=某人的眼睛流泪
+    s23.e1(past): My eyes [[teared]] from the smoke. // 烟熏得我眼睛流泪。
+@x1 (l1 phrasal_verb core) tear something up
+  s7 [core] (transitivity=transitive,passive=allowed) 撕碎 | to tear something into small pieces
+    句型 tear something up=撕碎某物
+    s7.e1(past): He [[tore up]] the old receipt and threw it away. // 他撕碎旧收据后把它扔掉了。
+  s8 [extended] (transitivity=transitive,passive=allowed) [figurative] 取消，废除 | to reject or end an agreement or plan
+    搭配 tear up an agreement=废除协议
+    s8.e1(past): The company [[tore up]] the contract after the deal failed. // 交易失败后，公司废除了合同。
+  s25 [extended] (transitivity=transitive,passive=allowed) 挖开，掘起，破坏（路面、地面等） | to damage or remove the surface of a road, ground, or floor by digging or pulling it up
+    s25.e1(past): Workers [[tore up]] the street to repair the water pipes. // 工人挖开了街道以修理水管。
+@x2 (l1 phrasal_verb extended) tear something down
+  s9 [extended] (transitivity=transitive,passive=allowed) 拆毁，拆除 | to destroy a building or other structure
+    搭配 tear down a building=拆除建筑物
+    s9.e1(past): They [[tore down]] the old warehouse to build apartments. // 他们拆掉旧仓库，准备建公寓。
+@x3 (l1 phrasal_verb extended) tear something apart / v:tear somebody apart
+  s10 [extended] (transitivity=transitive,passive=allowed) [figurative] 使分裂，使关系破裂 | to destroy the unity of a group or relationship
+    s10.e1(past): The dispute [[tore]] the family [[apart]]. // 这场争执使这个家庭四分五裂。
+  s11 [extended] (transitivity=transitive,passive=allowed) [informal] 彻底搜查，翻遍 | to search a place thoroughly and often untidily
+    s11.e1(past): I [[tore]] the house [[apart]] looking for my passport. // 为了找护照，我把家里翻了个遍。
+  s12 [extended] (transitivity=transitive,passive=allowed) [informal,figurative] 严厉批评 | to criticize something or somebody very severely
+    s12.e1(past): The reviewer [[tore]] the film [[apart]]. // 评论家把这部电影批得体无完肤。
+  s26 [extended] (transitivity=transitive,passive=allowed) 撕碎，撕开，拆散 | to pull or break something violently into pieces, or to take something to pieces
+    s26.e1(past): The dog [[tore]] the pillow [[apart]]. // 那只狗把枕头撕得稀烂。
+@x4 (l1 phrasal_verb extended) tear somebody away
+  s13 [extended] (transitivity=transitive,passive=allowed) 使恋恋不舍地离开 | to make somebody leave a place or stop doing something they enjoy
+    句型 tear somebody away from something=使某人依依不舍地离开某处或停止做某事
+    s13.e1(base): I could hardly [[tear]] the children [[away]] from the beach. // 我好不容易才让孩子们依依不舍地离开海滩。
+@x5 (l1 prepositional_verb extended) tear into somebody / p:tear into something
+  s14 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 猛烈抨击 | to criticize somebody or something angrily
+    s14.e1(past): The senator [[tore into]] the proposal during the debate. // 辩论中，那位参议员猛烈抨击了这项提案。
+@x6 (l1 prepositional_verb extended) tear into something
+  s15 [extended] (transitivity=intransitive,passive=not_applicable) [informal] 狼吞虎咽地吃 | to begin eating something with great enthusiasm
+    s15.e1(past): After the long hike, we [[tore into]] the food. // 长途徒步后，我们狼吞虎咽地吃起东西来。
+@x7 (l2 idiom extended) on a tear
+  s19 [extended] (-) [us,informal] 接连取得成功，势头正盛 | experiencing a period of repeated success
+    s19.e1(singular): The team is [[on a tear]], having won six games in a row. // 这支球队势头正盛，已经连赢了六场比赛。
+@x8 (l3 idiom extended) crocodile tears
+  s22 [extended] (-) 鳄鱼的眼泪，假惺惺的眼泪 | an expression used to describe sadness that is not sincere
+    s22.e1(plural): He shed [[crocodile tears]] over the closure, though he had voted for it. // 他对关闭一事假惺惺地流泪，尽管他曾投票赞成关闭。
+@x9 (l4 phrasal_verb core) tear up
+  s24 [core] (transitivity=intransitive,passive=not_applicable) [us] 眼里噙满泪水，开始流泪 | to have tears come into your eyes, especially because of emotion
+    句型 tear up at something=因某事而眼里噙满泪水
+    s24.e1(past): She [[teared up]] when she heard her son's voice. // 听到儿子的声音时，她眼里噙满了泪水。

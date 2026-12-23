@@ -1,0 +1,484 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>by · FlashDict 学习词典</title><style>.fd-dict{font:var(--fd-font-size,1em)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:inherit;min-width:0;overflow-wrap:anywhere;--soft:color-mix(in srgb,currentColor 72%,transparent);--line:color-mix(in srgb,currentColor 15%,transparent);--wash:color-mix(in srgb,currentColor 4%,transparent);--accent:#11705b;--rust:#a44627;--serif:Georgia,"Times New Roman",serif}
+@supports(color:light-dark(black,white)){.fd-dict{--accent:light-dark(#11705b,#86d6ba);--rust:light-dark(#a44627,#efad87)}}
+.fd-dict *{box-sizing:border-box}
+.fd-dict :is(p,h1,h2,h3,h4,h5){margin:0}
+.fd-dict a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.fd-dict .headword{font:normal 2em/1 var(--serif);letter-spacing:-.05em}
+.fd-dict .entry-header{margin-bottom:22px}
+.fd-dict :is(.lexeme,.expression,.sense){scroll-margin-top:18px}
+.fd-dict :is(.lexeme-header,.expression-header){background:var(--wash);border-top:2px solid var(--accent);padding:17px 20px}
+.fd-dict :is(.lexeme-title,.inflections,.grammar,.pronunciations,.expression-header h3){display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fd-dict .lexeme-title{justify-content:space-between}
+.fd-dict .lexeme-title h2{font-size:0.95em;line-height:1.5}
+.fd-dict :is(.pos,.expression-type){font:600 0.78em/1.5 system-ui;color:var(--accent);padding-right:12px}
+.fd-dict .pronunciation{font:0.9em/1.6 Arial,sans-serif}
+.fd-dict small{font:0.78em/1.6 system-ui;color:var(--soft)}
+.fd-dict .inflections{border-top:1px solid var(--line);margin-top:13px;padding-top:10px;gap:6px 20px}
+.fd-dict .inflection b{font:600 0.9em var(--serif)}
+.fd-dict .form-ipa{margin-left:5px;font:0.78em Arial,sans-serif}
+.fd-dict .sense{padding:1.1em .8em 1.1em 3em;position:relative;border-bottom:1px solid var(--line)}
+.fd-dict .sense:target{border-inline-start:3px solid var(--rust);background:var(--wash)}
+.fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
+.fd-dict .def-zh{font-size:1.05em;line-height:1.45}
+.fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .grammar{gap:6px;margin-top:9px}
+.fd-dict .grammar:empty{display:none}
+.fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.fd-dict .grammar .label{color:var(--rust);background:color-mix(in srgb,var(--rust) 8%,transparent)}
+.fd-dict :is(.patterns,.examples,.collocations){display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:16px;gap:6px 0}
+.fd-dict h5{font-size:0.78em;letter-spacing:.08em;line-height:2;color:var(--soft);grid-row:1;grid-column:1}
+.fd-dict :is(.pattern,.example,.collocation){grid-column:2;min-width:0}
+.fd-dict :is(.pat-en,.col-en){font:600 0.85em/1.55 var(--serif);margin-right:10px}
+.fd-dict :is(.pat-zh,.col-zh,.ex-zh,.expression-base){color:var(--soft);font-size:0.78em}
+.fd-dict .example{padding:1px 0 2px 14px;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.fd-dict .example+.example{margin-top:6px}
+.fd-dict .ex-en{font:1em/1.44 var(--serif)}
+.fd-dict mark.target{color:var(--accent);font-weight:bold;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:3px}
+.fd-dict .corpus-ref{font-size:0.78em;text-decoration:none}
+.fd-dict .usage-notes{margin-top:16px;font-size:0.78em}
+.fd-dict .usage-note+.usage-note{margin-top:6px}
+.fd-dict :is(.related-senses,.synonyms,.antonyms){font-size:0.78em;margin-top:10px}
+.fd-dict :is(.usage-note,.related-senses,.synonyms,.antonyms) b{color:var(--rust);font-size:0.78em;margin-right:10px}
+.fd-dict .lexeme+.lexeme,.fd-dict .expressions{margin-top:1.2em}
+.fd-dict .expressions>h2{margin:1em 0 .5em;font-size:1.2em}
+.fd-dict .expression-header{border-top-width:1px}
+.fd-dict .expression-text{font:600 1.35em/1.3 var(--serif)}
+.fd-dict .expression-variant{font:0.9em/1.5 var(--serif)}
+.fd-dict .expression-base{font-size:0.78em;margin-top:3px}
+@media(max-width:650px){
+.fd-dict .sense{padding:1em .15em}
+.fd-dict .sense-number{position:static;margin-right:10px}
+.fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
+.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict .inflections{gap:6px 12px}
+.fd-dict .def-zh{font-size:1.05em}
+}
+.fd-dict .tier-panel{border-bottom:1px solid var(--line)}
+.fd-dict summary{cursor:pointer;color:var(--accent);font-size:.9em;padding:.8em .5em}
+.fd-dict .tier-panel[open]>summary{color:var(--soft)}
+.fd-dict .def-zh,.fd-dict .def-en{font-size:1.05em}
+.fd-dict .ex-en{font-size:1em}
+.fd-dict .grammar .label{font-size:.8em}
+.fd-dict .pronunciation small{font-size:.86em}
+.fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
+.fd-dict .form-ipa{font-size:.87em}
+.fd-dict .usage-note b{font-size:.94em}
+
+
+:root{color-scheme:light dark;--bg:#f7f6f1;--paper:#fffefa;--ink:#1f302d;--sub:#5a6b67;--line:#d7dfd9;--green:#126a56;--tint:#e5f2ea}
+@media(prefers-color-scheme:dark){:root{--bg:#131b19;--paper:#182420;--ink:#e4ece8;--sub:#b1c1ba;--line:#30483e;--green:#91dcbe;--tint:#244238}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4vw 4em}
+a{color:var(--green);text-decoration:none}
+.top{padding:22px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.top a:first-child{letter-spacing:.08em;font-weight:700}
+.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:28px;margin-top:24px}
+aside{position:sticky;top:1.4em;align-self:start}
+aside a{display:block;padding:.8em 0;border-bottom:1px solid var(--line);color:inherit}
+aside span{display:block;font-size:12px;color:var(--green)}
+aside small{float:right;color:var(--sub)}
+.dim{color:var(--sub);font-size:13px}
+.panel{min-width:0;padding:clamp(16px,3vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 1.3em}
+button,input,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:inherit;min-width:0;max-width:100%;box-sizing:border-box}
+input{flex:1 1 170px}
+button,select{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--tint);color:var(--green)}
+[hidden]{display:none!important}
+.fd-dict{--fd-font-size:18px}
+.panel .headword{font-size:3.4em}
+footer{margin:2em 0;text-align:right}
+@media(max-width:760px){
+.layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+aside{position:static}aside a{display:inline-block;border:0;padding:.4em 1em .4em 0;font-size:13px}
+aside small{display:none}.fd-dict{--fd-font-size:16px}.panel .headword{font-size:2.6em}
+}
+</style></head>
+<body><main id="top"><div class="top"><span>FlashDict　/　学习词典</span>
+<a href="../entries/by.json">查看 JSON ↗</a></div>
+<div class="layout"><aside><div class="dim">词元索引　/　2 组</div><a href="#l1"><span>介词 01</span>表示位置方式时间与依据<small>12</small></a><a href="#l2"><span>副词 02</span>表示经过在旁保留及程度<small>3</small></a>
+<p class="dim">32 个用法 · 33 条例句<br>点开扩展和少见用法，或搜索全部内容。</p></aside>
+<div class="panel"><div class="tools"><button data-level="0">核心</button><button data-level="1">含扩展</button><button data-level="2">全部</button><input type="search" placeholder="搜索义项、短语或例句" aria-label="搜索全部用法"></div>
+<div class="dim" id="summary" aria-live="polite"></div>
+<article class="fd-dict entry" data-entry-id="by">
+<header class="entry-header"><h1 class="headword" lang="en">by</h1></header>
+<section class="lexeme" data-lexeme-id="l1" id="l1">
+<header class="lexeme-header" data-lexeme-id="l1"><div class="lexeme-title"><h2><span class="pos" data-value="preposition">介词 01</span>表示位置方式时间与依据</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/baɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/baɪ/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s1" data-tier="core" id="s1">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">在……旁边，靠近</span></h4>
+<p class="def-en" lang="en">at or near the side of somebody or something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by the window</span><span class="pat-zh">在窗边</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s1.e1" data-origin="generated">
+<p class="ex-en" lang="en">She sat <mark class="target" data-form="default">by</mark> the window and read.</p><p class="ex-zh">她坐在窗边读书。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s2" data-tier="core" id="s2">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">经过，沿着</span></h4>
+<p class="def-en" lang="en">past or along a place or thing</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">walk by something</span><span class="pat-zh">走过某处</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s2.e1" data-origin="generated">
+<p class="ex-en" lang="en">We walked <mark class="target" data-form="default">by</mark> the old church.</p><p class="ex-zh">我们走过了那座老教堂。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s3" data-tier="core" id="s3">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">由，被</span></h4>
+<p class="def-en" lang="en">used to identify the person or thing that performs an action</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">be done by somebody</span><span class="pat-zh">由某人做</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s3.e1" data-origin="generated">
+<p class="ex-en" lang="en">The novel was written <mark class="target" data-form="default">by</mark> her grandfather.</p><p class="ex-zh">这部小说是她祖父写的。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s4" data-tier="core" id="s4">
+<div class="definition"><h4><span class="sense-number">04</span><span class="def-zh">通过，用，借助</span></h4>
+<p class="def-en" lang="en">using a particular method, means or action</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by doing something</span><span class="pat-zh">通过做某事</span></div><div class="pattern"><span class="pat-en" lang="en">by bus</span><span class="pat-zh">乘公共汽车</span></div><div class="pattern"><span class="pat-en" lang="en">by email</span><span class="pat-zh">通过电子邮件</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s4.e1" data-origin="generated">
+<p class="ex-en" lang="en">You can open the door <mark class="target" data-form="default">by</mark> turning this handle.</p><p class="ex-zh">转动这个把手就能打开门。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s5" data-tier="core" id="s5">
+<div class="definition"><h4><span class="sense-number">05</span><span class="def-zh">不迟于，在……之前</span></h4>
+<p class="def-en" lang="en">at or before a particular time</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by the end of something</span><span class="pat-zh">到某事结束时为止</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s5.e1" data-origin="generated">
+<p class="ex-en" lang="en">Please return the book <mark class="target" data-form="default">by</mark> Friday.</p><p class="ex-zh">请在星期五或之前还书。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s6" data-tier="core" id="s6">
+<div class="definition"><h4><span class="sense-number">06</span><span class="def-zh">相差……，以……的幅度</span></h4>
+<p class="def-en" lang="en">used to show the amount of a difference or change</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">increase by something</span><span class="pat-zh">增加了某个数量</span></div><div class="pattern"><span class="pat-en" lang="en">win by something</span><span class="pat-zh">以某个差距获胜</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s6.e1" data-origin="generated">
+<p class="ex-en" lang="en">The temperature fell <mark class="target" data-form="default">by</mark> five degrees overnight.</p><p class="ex-zh">气温一夜之间下降了五度。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s7" data-tier="core" id="s7">
+<div class="definition"><h4><span class="sense-number">07</span><span class="def-zh">根据，按照（规则、法律或标准）</span></h4>
+<p class="def-en" lang="en">according to a rule, law or standard</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by law</span><span class="pat-zh">依法</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s7.e1" data-origin="generated">
+<p class="ex-en" lang="en">You must play <mark class="target" data-form="default">by</mark> the rules.</p><p class="ex-zh">你必须按规则行事。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s30" data-tier="core" id="s30">
+<div class="definition"><h4><span class="sense-number">08</span><span class="def-zh">逐一，逐步，一个接一个地</span></h4>
+<p class="def-en" lang="en">used between repeated nouns to show a gradual change or a sequence</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">one by one</span><span class="pat-zh">一个接一个</span></div><div class="pattern"><span class="pat-en" lang="en">day by day</span><span class="pat-zh">逐日</span></div><div class="pattern"><span class="pat-en" lang="en">little by little</span><span class="pat-zh">逐渐地</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s30.e1" data-origin="generated">
+<p class="ex-en" lang="en">The students entered the hall one <mark class="target" data-form="default">by</mark> one.</p><p class="ex-zh">学生们一个接一个地走进大厅。</p></div></div>
+
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 4　以……为单位，按……计算 · 乘，以……为另一边长 …</summary>
+<section class="sense" data-sense-id="s8" data-tier="extended" id="s8">
+<div class="definition"><h4><span class="sense-number">09</span><span class="def-zh">以……为单位，按……计算</span></h4>
+<p class="def-en" lang="en">used to show the unit of measurement for paying, buying or selling</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by the dozen</span><span class="pat-zh">按打</span></div><div class="pattern"><span class="pat-en" lang="en">by the hour</span><span class="pat-zh">按小时</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s8.e1" data-origin="generated">
+<p class="ex-en" lang="en">The eggs are sold <mark class="target" data-form="default">by</mark> the dozen.</p><p class="ex-zh">这些鸡蛋按打出售。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s9" data-tier="extended" id="s9">
+<div class="definition"><h4><span class="sense-number">10</span><span class="def-zh">乘，以……为另一边长</span></h4>
+<p class="def-en" lang="en">used between numbers to give dimensions or a calculation</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">multiply something by something</span><span class="pat-zh">将某数乘以某数</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s9.e1" data-origin="generated">
+<p class="ex-en" lang="en">The room measures four metres <mark class="target" data-form="default">by</mark> three metres.</p><p class="ex-zh">这个房间长四米、宽三米。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s10" data-tier="extended" id="s10">
+<div class="definition"><h4><span class="sense-number">11</span><span class="def-zh">凭，抓住</span></h4>
+<p class="def-en" lang="en">holding or touching a particular part of somebody or something</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take somebody by the hand</span><span class="pat-zh">牵住某人的手</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s10.e1" data-origin="generated">
+<p class="ex-en" lang="en">He took the child <mark class="target" data-form="default">by</mark> the hand.</p><p class="ex-zh">他牵住孩子的手。</p></div></div>
+
+</section>
+<section class="sense" data-sense-id="s11" data-tier="extended" id="s11">
+<div class="definition"><h4><span class="sense-number">12</span><span class="def-zh">按（出身、职业、本性等），就……而言</span></h4>
+<p class="def-en" lang="en">in terms of a person&#x27;s origin, profession or nature</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s11.e1" data-origin="generated">
+<p class="ex-en" lang="en">She is a teacher <mark class="target" data-form="default">by</mark> profession.</p><p class="ex-zh">她的职业是教师。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">by birth</span><span class="col-zh">按出身</span></div><div class="collocation"><span class="col-en" lang="en">by nature</span><span class="col-zh">生性</span></div><div class="collocation"><span class="col-en" lang="en">by profession</span><span class="col-zh">按职业</span></div></div>
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x1" data-base-lexeme="l1" data-tier="core" id="x1">
+<header class="expression-header" data-expression-id="x1"><h3><span class="expression-text" lang="en">by oneself</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s12" data-tier="core" id="s12">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">独自，单独</span></h4>
+<p class="def-en" lang="en">alone or without help from other people</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">do something by oneself</span><span class="pat-zh">独自做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s12.e1" data-origin="generated">
+<p class="ex-en" lang="en">The child learned to tie his shoes <mark class="target" data-form="default">by himself</mark>.</p><p class="ex-zh">这个孩子自己学会了系鞋带。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="common_mistake"><b>易错</b>oneself 随主语变化，如 by myself、by herself</p></div></section></section>
+<section class="expression" data-expression-id="x2" data-base-lexeme="l1" data-tier="core" id="x2">
+<header class="expression-header" data-expression-id="x2"><h3><span class="expression-text" lang="en">by chance</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s13" data-tier="core" id="s13">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">偶然，碰巧</span></h4>
+<p class="def-en" lang="en">as a result of chance rather than a plan</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">find something by chance</span><span class="pat-zh">偶然发现某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s13.e1" data-origin="generated">
+<p class="ex-en" lang="en">I found the photograph <mark class="target" data-form="default">by chance</mark>.</p><p class="ex-zh">我偶然找到了这张照片。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x3" data-base-lexeme="l1" data-tier="core" id="x3">
+<header class="expression-header" data-expression-id="x3"><h3><span class="expression-text" lang="en">by mistake</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s14" data-tier="core" id="s14">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">错误地，无意中</span></h4>
+<p class="def-en" lang="en">because of an error rather than deliberately</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">take something by mistake</span><span class="pat-zh">误拿某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s14.e1" data-origin="generated">
+<p class="ex-en" lang="en">I took your umbrella <mark class="target" data-form="default">by mistake</mark>.</p><p class="ex-zh">我错拿了你的伞。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x4" data-base-lexeme="l1" data-tier="core" id="x4">
+<header class="expression-header" data-expression-id="x4"><h3><span class="expression-text" lang="en">by heart</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s15" data-tier="core" id="s15">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">凭记忆，熟记</span></h4>
+<p class="def-en" lang="en">from memory without looking at the words or information</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">know something by heart</span><span class="pat-zh">熟记某事物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s15.e1" data-origin="generated">
+<p class="ex-en" lang="en">She knows the poem <mark class="target" data-form="default">by heart</mark>.</p><p class="ex-zh">她能把这首诗背下来。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x5" data-base-lexeme="l1" data-tier="core" id="x5">
+<header class="expression-header" data-expression-id="x5"><h3><span class="expression-text" lang="en">by means of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s16" data-tier="core" id="s16">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">通过，借助</span></h4>
+<p class="def-en" lang="en">using a particular method or thing</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by means of something</span><span class="pat-zh">通过某种方法或借助某物</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s16.e1" data-origin="generated">
+<p class="ex-en" lang="en">The island can be reached <mark class="target" data-form="default">by means of</mark> a small ferry.</p><p class="ex-zh">乘坐小渡船可以到达那座岛。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x9" data-base-lexeme="l1" data-tier="core" id="x9">
+<header class="expression-header" data-expression-id="x9"><h3><span class="expression-text" lang="en">by special arrangement</span><span class="expression-type">固定搭配</span></h3></header>
+<section class="sense" data-sense-id="s21" data-tier="core" id="s21">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">通过特别安排</span></h4>
+<p class="def-en" lang="en">as a result of a special agreement or plan</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by special arrangement</span><span class="pat-zh">通过特别安排</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s21.e1" data-origin="generated">
+<p class="ex-en" lang="en">Staff can buy the books <mark class="target" data-form="default">by special arrangement</mark>.</p><p class="ex-zh">员工可以通过特别安排购买这些书。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="usage"><b>用法</b>表示通过特别安排，不一定涉及优惠价格</p></div></section></section>
+<section class="expression" data-expression-id="x10" data-base-lexeme="l1" data-tier="core" id="x10">
+<header class="expression-header" data-expression-id="x10"><h3><span class="expression-text" lang="en">by the time</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s22" data-tier="core" id="s22">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">到……的时候</span></h4>
+<p class="def-en" lang="en">at or before the time when something happens</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by the time somebody does something</span><span class="pat-zh">到某人做某事的时候</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s22.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">By the time</mark> we arrived, the concert had begun.</p><p class="ex-zh">我们到的时候，音乐会已经开始了。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x15" data-base-lexeme="l1" data-tier="core" id="x15">
+<header class="expression-header" data-expression-id="x15"><h3><span class="expression-text" lang="en">by accident</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s31" data-tier="core" id="s31">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">偶然地，意外地</span></h4>
+<p class="def-en" lang="en">by chance and without intending to</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">do something by accident</span><span class="pat-zh">无意中做某事</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s31.e1" data-origin="generated">
+<p class="ex-en" lang="en">I deleted the file <mark class="target" data-form="default">by accident</mark>.</p><p class="ex-zh">我不小心把文件删掉了。</p></div></div>
+
+<div class="usage-notes"><p class="usage-note" data-type="comparison"><b>辨析</b>与 by chance 近义，与 on purpose 反义</p></div><div class="synonyms"><b>近义</b> by chance</div><div class="antonyms"><b>反义</b> on purpose</div></section></section>
+<section class="expression" data-expression-id="x16" data-base-lexeme="l1" data-tier="core" id="x16">
+<header class="expression-header" data-expression-id="x16"><h3><span class="expression-text" lang="en">by now</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s32" data-tier="core" id="s32">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">到现在为止，现在应该已经</span></h4>
+<p class="def-en" lang="en">at or before the present time, often showing what is expected to have happened</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by now</span><span class="pat-zh">到现在为止</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s32.e1" data-origin="generated">
+<p class="ex-en" lang="en">They should have arrived home <mark class="target" data-form="default">by now</mark>.</p><p class="ex-zh">他们现在应该已经到家了。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 3　by virtue of something · by dint of something …</summary>
+<section class="expression" data-expression-id="x6" data-base-lexeme="l1" data-tier="extended" id="x6">
+<header class="expression-header" data-expression-id="x6"><h3><span class="expression-text" lang="en">by virtue of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s17" data-tier="extended" id="s17">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">由于，凭借</span></h4>
+<p class="def-en" lang="en">because of a particular quality, fact or position</p></div>
+<div class="grammar"><span class="label" data-value="formal">正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s17.e1" data-origin="generated">
+<p class="ex-en" lang="en">She has a seat on the committee <mark class="target" data-form="default">by virtue of</mark> her office.</p><p class="ex-zh">她凭所任职务在委员会中拥有一个席位。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x7" data-base-lexeme="l1" data-tier="extended" id="x7">
+<header class="expression-header" data-expression-id="x7"><h3><span class="expression-text" lang="en">by dint of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s18" data-tier="extended" id="s18">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">凭借，靠</span></h4>
+<p class="def-en" lang="en">through a particular quality or a great deal of effort</p></div>
+<div class="grammar"><span class="label" data-value="formal">正式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s18.e1" data-origin="generated">
+<p class="ex-en" lang="en">He finished the course <mark class="target" data-form="default">by dint of</mark> hard work.</p><p class="ex-zh">他靠努力完成了这门课程。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x8" data-base-lexeme="l1" data-tier="extended" id="x8">
+<header class="expression-header" data-expression-id="x8"><h3><span class="expression-text" lang="en">by way of something</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s19" data-tier="extended" id="s19">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">作为，当作</span></h4>
+<p class="def-en" lang="en">as a particular kind of action or example</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s19.e1" data-origin="generated">
+<p class="ex-en" lang="en">She offered a smile <mark class="target" data-form="default">by way of</mark> apology.</p><p class="ex-zh">她报以微笑，算是道歉。</p></div></div>
+
+</section><section class="sense" data-sense-id="s20" data-tier="extended" id="s20">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">经由，取道</span></h4>
+<p class="def-en" lang="en">travelling through a particular place</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s20.e1" data-origin="generated">
+<p class="ex-en" lang="en">We flew to Rome <mark class="target" data-form="default">by way of</mark> Paris.</p><p class="ex-zh">我们经巴黎飞往罗马。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+<section class="lexeme" data-lexeme-id="l2" id="l2">
+<header class="lexeme-header" data-lexeme-id="l2"><div class="lexeme-title"><h2><span class="pos" data-value="adverb">副词 02</span>表示经过在旁保留及程度</h2><div class="pronunciations"><span class="pronunciation uk" data-form="default"><small>英</small> <span lang="en">/baɪ/</span></span><span class="pronunciation us" data-form="default"><small>美</small> <span lang="en">/baɪ/</span></span></div></div>
+</header>
+<section class="sense" data-sense-id="s23" data-tier="core" id="s23">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">经过，过去</span></h4>
+<p class="def-en" lang="en">past a person or place, or passing (of time)</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s23.e1" data-origin="generated">
+<p class="ex-en" lang="en">A cyclist rode <mark class="target" data-form="default">by</mark> while we waited.</p><p class="ex-zh">我们等候时，一名骑车人从旁边经过。</p></div><div class="example" data-example-id="s23.e2" data-origin="generated">
+<p class="ex-en" lang="en">Several years went <mark class="target" data-form="default">by</mark> before we met again.</p><p class="ex-zh">过了好几年我们才再次见面。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">go by</span><span class="col-zh">经过，（时间）流逝</span></div><div class="collocation"><span class="col-en" lang="en">walk by</span><span class="col-zh">走过</span></div></div>
+</section>
+<section class="sense" data-sense-id="s24" data-tier="core" id="s24">
+<div class="definition"><h4><span class="sense-number">02</span><span class="def-zh">在旁边，在附近</span></h4>
+<p class="def-en" lang="en">near a person or place</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s24.e1" data-origin="generated">
+<p class="ex-en" lang="en">Keep a chair close <mark class="target" data-form="default">by</mark> in case you need to sit down.</p><p class="ex-zh">旁边放一把椅子，以备需要时坐下。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">close by</span><span class="col-zh">就在附近</span></div><div class="collocation"><span class="col-en" lang="en">near by</span><span class="col-zh">在附近</span></div></div>
+</section>
+<details class="tier-panel" data-tier="extended"><summary>扩展 · 1　留存着，备用</summary>
+<section class="sense" data-sense-id="s25" data-tier="extended" id="s25">
+<div class="definition"><h4><span class="sense-number">03</span><span class="def-zh">留存着，备用</span></h4>
+<p class="def-en" lang="en">kept for use in the future</p></div>
+<div class="grammar"></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s25.e1" data-origin="generated">
+<p class="ex-en" lang="en">She kept some money <mark class="target" data-form="default">by</mark> for emergencies.</p><p class="ex-zh">她留了一些钱以备急用。</p></div></div>
+<div class="collocations"><h5>搭配</h5><div class="collocation"><span class="col-en" lang="en">keep something by</span><span class="col-zh">把某物留作备用</span></div></div>
+</section>
+</details>
+<section class="expressions"><h2>短语与固定表达</h2>
+<section class="expression" data-expression-id="x11" data-base-lexeme="l2" data-tier="core" id="x11">
+<header class="expression-header" data-expression-id="x11"><h3><span class="expression-text" lang="en">by the way</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s26" data-tier="core" id="s26">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">顺便说一下</span></h4>
+<p class="def-en" lang="en">used to introduce a new or additional point in a conversation</p></div>
+<div class="grammar"><span class="label" data-value="spoken">口语</span></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by the way</span><span class="pat-zh">顺便说一下</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s26.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">By the way</mark>, your sister called this morning.</p><p class="ex-zh">对了，你姐姐今天早上打过电话。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x12" data-base-lexeme="l2" data-tier="core" id="x12">
+<header class="expression-header" data-expression-id="x12"><h3><span class="expression-text" lang="en">by and large</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s27" data-tier="core" id="s27">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">大体上，总的来说</span></h4>
+<p class="def-en" lang="en">when all the facts are considered together</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by and large</span><span class="pat-zh">总的来说</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s27.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">By and large</mark>, the new timetable works well.</p><p class="ex-zh">总的来说，新的时间表运行得不错。</p></div></div>
+
+</section></section>
+<section class="expression" data-expression-id="x13" data-base-lexeme="l2" data-tier="core" id="x13">
+<header class="expression-header" data-expression-id="x13"><h3><span class="expression-text" lang="en">by far</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s28" data-tier="core" id="s28">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">……得多，显然</span></h4>
+<p class="def-en" lang="en">by a very large amount</p></div>
+<div class="grammar"></div>
+<div class="patterns"><h5>句型</h5><div class="pattern"><span class="pat-en" lang="en">by far the best</span><span class="pat-zh">好得多，显然是最好的</span></div></div>
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s28.e1" data-origin="generated">
+<p class="ex-en" lang="en">This is <mark class="target" data-form="default">by far</mark> the best meal I&#x27;ve had here.</p><p class="ex-zh">这显然是我在这里吃过的最好的一餐。</p></div></div>
+
+</section></section>
+<details class="tier-panel" data-tier="rare"><summary>少见 · 1　by and by</summary>
+<section class="expression" data-expression-id="x14" data-base-lexeme="l2" data-tier="rare" id="x14">
+<header class="expression-header" data-expression-id="x14"><h3><span class="expression-text" lang="en">by and by</span><span class="expression-type">习语</span></h3></header>
+<section class="sense" data-sense-id="s29" data-tier="rare" id="s29">
+<div class="definition"><h4><span class="sense-number">01</span><span class="def-zh">不久以后，过一会儿</span></h4>
+<p class="def-en" lang="en">before long or after a short time</p></div>
+<div class="grammar"><span class="label" data-value="dated">旧式</span></div>
+
+<div class="examples"><h5>例句</h5><div class="example" data-example-id="s29.e1" data-origin="generated">
+<p class="ex-en" lang="en"><mark class="target" data-form="default">By and by</mark>, the rain stopped and the children went outside.</p><p class="ex-zh">过了一会儿，雨停了，孩子们走到了外面。</p></div></div>
+
+</section></section>
+</details>
+</section>
+</section>
+</article>
+</div></div><footer><a href="#top">返回词头 ↑</a></footer></main><script>
+const root=document.querySelector('article'),q=document.querySelector('input');
+const all=s=>[...root.querySelectorAll(s)], buttons=[...document.querySelectorAll('button[data-level]')];
+const rows=all('.sense'), panels=all('details'), groups=all('.expression,.expressions,.lexeme').reverse();
+const statusLine=document.getElementById('summary');
+let level=0;
+function count(){
+ const n=rows.filter(s=>!s.hidden&&!s.closest('details:not([open])')).length;
+ statusLine.textContent='已展开 '+n+' / '+rows.length+' 个用法'+(q.value?' · 检索全部层级':'');
+}
+function update(){
+ const term=q.value.trim().toLowerCase().replaceAll('’',"'");
+ for(const s of rows){
+  const title=s.closest('.expression')?.querySelector('h3').textContent||'';
+  const text=[title,s.querySelector('.def-zh').textContent,s.querySelector('.def-en').textContent,...[...s.querySelectorAll('.grammar,.patterns,.collocations,.examples,.usage-notes,.synonyms,.antonyms')].map(x=>x.textContent)].join(' ');
+  s.hidden=!!term&&!text.toLowerCase().replaceAll('’',"'").includes(term);
+ }
+ for(const g of [...groups,...panels]){
+  g.hidden=!g.querySelector('.sense:not([hidden])');
+ }
+ for(const p of panels)p.open=!!term||level===2||(level===1&&p.dataset.tier==='extended');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level&&!term)));
+ count();
+}
+function reveal(id){
+ const t=document.getElementById(id);if(!t||!root.contains(t))return;
+ if(q.value){q.value='';update()}
+ for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ t.scrollIntoView();count();
+}
+buttons.forEach((b,i)=>b.onclick=()=>{q.value='';level=i;update()});
+panels.forEach(p=>p.ontoggle=count);
+q.oninput=update;
+window.onhashchange=()=>reveal(location.hash.slice(1));
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a)reveal(a.hash.slice(1))});
+update();reveal(location.hash.slice(1));
+</script></body></html>

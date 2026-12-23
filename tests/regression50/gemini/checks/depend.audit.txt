@@ -1,0 +1,24 @@
+独立审校下列词条。只看本题，不查旧稿或历史。重点检查四项：
+1. 语法自洽：语法标签是否与英文例句矛盾（如标 countable 却用无冠词光杆单数、标 uncountable 却用 a/an 或复数、标 not_applicable 却用被动、漏标常用介词被动）。
+2. 漏义与短语：是否遗漏现代英语高频核心义项、常见短语动词或固定搭配。
+3. 重复与分级：义项是否重叠、过碎，或 core/extended/rare 分级明显失当。
+4. 释义与易错：中英文释义是否准确自然，核心易混点是否遗漏。逐项核查句型、搭配及中译、近反义词和关联义。另查例句目标位置与形态，只核对词头本身的形态，不要用短语中另一个词的形态替代。尤其区分过去式和过去分词。短语所属词元的词性不是整个短语的词性。只报可信的实质问题，不强求收录冷僻义，不凭表面形式推断可数性。
+只输出发现的问题，每行一条：义项ID或- | grammar/missing/overlap/tier/meaning/usage | 简短说明与修改建议。无明显问题只回 OK。
+词头 depend
+@l1 verb | 表示取决于或依靠 thirdPersonSingular:depends past:depended pastParticiple:depended presentParticiple:depending
+  s1 [core] (transitivity=intransitive,passive=not_applicable) 取决于，视……而定 | to be determined or affected by something
+    句型 depend on / upon something=取决于某事物 ~ depend on whether / how / what...=取决于是否／如何／什么……
+    s1.e1(thirdPersonSingular): The price [[depends]] on the size of the room. // 价格取决于房间的大小。
+    s1.e2(presentParticiple): [[Depending]] on the weather, we may eat outside. // 视天气情况，我们可能会在户外吃饭。
+  s2 [core] (transitivity=intransitive,passive=prepositional_only,preposition=on) 依靠，依赖 | to need someone or something for support or in order to live or succeed
+    句型 depend on / upon somebody / something for something=依靠某人或某物获得某物
+    搭配 depend heavily on something=严重依赖某物
+    s2.e1(base): Many families [[depend]] on the river for their water. // 许多家庭依靠这条河获取用水。
+  s3 [core] (transitivity=intransitive,passive=prepositional_only,preposition=on) 信赖，指望 | to trust someone or something to do what is needed or expected
+    句型 depend on / upon somebody to do something=指望某人做某事 ~ depend on / upon somebody doing something=指望某人做某事
+    s3.e1(base): You can [[depend]] on Maya to arrive on time. // 你可以相信玛雅会准时到达。
+    note[common_mistake]: depend 后通常接 on 或 upon，再接所依靠的人或事物
+@x1 (l1 idiom core) it depends
+  s4 [core] (-) [spoken] 那得看情况 | used to say that the answer or result will vary according to the circumstances
+    句型 it depends on something=这取决于某事
+    s4.e1(thirdPersonSingular): “Are you coming tomorrow?” “[[It depends]].” // “你明天来吗？”“那得看情况。”
