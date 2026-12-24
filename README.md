@@ -38,7 +38,7 @@ uv run --script scripts/word.py --work "$W" quiz record
 ## 测试
 
 ```sh
-uv run --with 'jsonschema>=4.18,<5' python -m unittest discover -s tests
+uv run --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python -m unittest discover -s tests
 ```
 
 上述命令同时执行单元测试和 [50 词离线回归](tests/regression50/README.md)。可直接打开 [Terra 初稿与审校报告](tests/regression50/terra/index.html) 和 [Gemini 修订对照报告](tests/regression50/gemini/index.html)。回归使用历史数据，无需调用模型。
@@ -49,6 +49,7 @@ uv run --with 'jsonschema>=4.18,<5' python -m unittest discover -s tests
 - [编纂规则及补丁格式](references/style.md)
 - [成品 JSON Schema](assets/entry.schema.json)
 - [离线资源来源与许可说明](assets/NOTICE.txt)
+- [独立提取朗文六与牛津十的原始层级、例句和引用](references/structure.md)
 
 ## 编纂质量评测
 
