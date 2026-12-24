@@ -16,3 +16,5 @@ description: 逐词编纂 FlashDict 英汉学习词典，适用于新词和批�
 牛津十提供原义序、分组和已有短语，朗文六提供补充资料。模型按序写双语释义、原创例句及译文、必要说明，同轮判断缺义。交稿前自检中英文释义是否一致、例句是否体现本义、朗文增补义是否独立，直接修正后只交一次稿。仅增补义带临时来源号。回稿约定见 [编纂底稿](references/editorial.md)。
 
 已有正文只维护 `editorial/skewer.json`，修订后用 `publish skewer` 重建成品。
+
+调试编纂质量默认用 [20 个普通词](tests/ordinary20.txt)，[原 40 词](tests/evaluation50/dev.tsv)仅用于 v4 结构回归。日常制词按用户指定词头运行。

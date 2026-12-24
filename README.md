@@ -59,6 +59,24 @@ uv run --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python -m unittest disco
 - [离线资源来源与许可说明](assets/NOTICE.txt)
 - [独立提取朗文六与牛津十的原始层级、例句和引用](references/structure.md)
 
-## 编纂质量评测
+## 编纂调试与结构回归
+
+按 [Skill 的选集约定](SKILL.md)，调试题面、释义和例句时用 [20 个普通词](tests/ordinary20.txt)。从仓库根目录运行以下命令，每轮使用新工作目录。
+
+```sh
+W="$(mktemp -d "$PWD/work/ordinary20.XXXXXX")"
+xargs uv run --script scripts/word_v4.py --work "$W" prepare < tests/ordinary20.txt
+# 每词独立编写，将回稿保存到对应的 jobs/<词头>/source.json 后继续
+xargs uv run --script scripts/word_v4.py --work "$W" build < tests/ordinary20.txt
+```
+
+看首稿时分别记录构建失败、双语释义偏差、例句选义问题和朗文增补是否独立。只测结构时用原 40 词的词头列，保留原分层和历史评测数据。
+
+```sh
+W="$(mktemp -d "$PWD/work/structure40.XXXXXX")"
+tail -n +2 tests/evaluation50/dev.tsv | cut -f2 | xargs uv run --script scripts/word_v4.py --work "$W" prepare
+```
+
+## 历史编纂评测
 
 [40 词调试集与 10 词独立验收集](tests/evaluation50/README.md) 用于比较不同编纂流程。查看 [Terra Medium 基线 A](tests/evaluation50/baseline-A/README.md)、[编写题面实验 B](tests/evaluation50/experiment-B/README.md)、[短语检索实验 C](tests/evaluation50/experiment-C/README.md) 和 [候选排序与数量实验 D](tests/evaluation50/experiment-D/README.md)。四轮都只使用调试集，均可离线回放。
