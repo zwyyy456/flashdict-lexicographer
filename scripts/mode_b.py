@@ -6,7 +6,11 @@ from export_editorial import add, canonical_pos, facts, grammar, leaves, lexeme_
 PROMPT = """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。按词元及 O 原顺序逐义写，不能漏、并、调序。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
 每义至少一例，含目标词或屈折。另拟场景，不套改来源。遵守语法语域，自然融入搭配句型。仅必要时义项或词元加 notes 数组，元素为 {"type":"usage","zh":"…"}，type 也可用 common_mistake 或 distinction。
-朗文 L 仅参考。已有或别处覆盖的不要新增。确有缺义时只在对应 senses 末尾补写，并只给增补义加 "source":"L数字"。不回传其他字段。"""
+朗文 L 仅参考。确有缺义时只在对应 senses 末尾补写，并只给增补义加 "source":"L数字"。
+交稿前逐义自检，直接修正，只交最终 JSON，不附检查记录或其他字段。
+1. 中英文释义一致，范围、程度、对象和限制条件相符。
+2. 每条例句自然、明确地体现目标义项，译文准确。
+3. 如有朗文增补义，确认其含义独立，已有义项、短语、用法说明或其他词条均未覆盖。仅搭配、语境或分义粗细不同不增补。"""
 
 
 def sections(block):
