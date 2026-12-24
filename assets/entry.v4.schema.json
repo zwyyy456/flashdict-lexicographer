@@ -66,7 +66,44 @@
         "exclamation",
         "prefix",
         "suffix",
-        "abbreviation"
+        "abbreviation",
+        "definite_article",
+        "indefinite_article",
+        "ordinal_number",
+        "linking_verb",
+        "combining_form",
+        "short_form",
+        "symbol",
+        "noun, adjective",
+        "noun, exclamation",
+        "noun, abbreviation",
+        "noun, verb",
+        "noun, determiner",
+        "adjective, adverb",
+        "adjective, pronoun",
+        "adjective, noun",
+        "adjective, exclamation",
+        "adjective, adverb, exclamation",
+        "adverb, adjective",
+        "adverb, preposition",
+        "adverb, conjunction",
+        "adverb, pronoun, conjunction",
+        "adverb, noun",
+        "adverb, exclamation",
+        "determiner, pronoun",
+        "determiner, ordinal_number",
+        "determiner, pronoun, adverb",
+        "determiner, adjective",
+        "pronoun, determiner",
+        "exclamation, noun",
+        "exclamation, adverb, pronoun",
+        "exclamation, adjective",
+        "conjunction, preposition",
+        "conjunction, adverb",
+        "preposition, adverb",
+        "preposition, conjunction, adverb",
+        "preposition, conjunction",
+        "numeral, determiner"
       ]
     },
     "bilingual": {
@@ -599,7 +636,16 @@
         }
       ]
     },
+    "lexemeContent": {
+      "anyOf": [
+        { "required": ["senses"] },
+        { "required": ["senseGroups"] },
+        { "required": ["expressions"] }
+      ],
+      "not": { "required": ["senses", "senseGroups"] }
+    },
     "lexeme": {
+      "$ref": "#/$defs/lexemeContent",
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -648,15 +694,7 @@
           "minItems": 1
         }
       },
-      "required": ["pos"],
-      "oneOf": [
-        {
-          "required": ["senses"]
-        },
-        {
-          "required": ["senseGroups"]
-        }
-      ]
+      "required": ["pos"]
     }
   }
 }

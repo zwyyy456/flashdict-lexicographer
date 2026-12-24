@@ -70,6 +70,10 @@ def canonical_pos(pos):
             "phrasal verb": "verb"}.get(pos, pos.replace(" ", "_"))
 
 
+def matches_pos(lex, entry):
+    return bool(set(lex["pos"].split(", ")).intersection(map(canonical_pos, entry.get("pos", []))))
+
+
 def grammar(raw):
     mapping = {"countable": ("countability", "countable"), "uncountable": ("countability", "uncountable"),
                "transitive": ("transitivity", "transitive"), "intransitive": ("transitivity", "intransitive"),
@@ -284,7 +288,8 @@ class Tree:
                 self.box(row, result, terms)
                 continue
             if k in ("definition_en", "definition_zh"):
-                source.setdefault("definitions", {}).setdefault(k[-2:], []).append(val)
+                if val:
+                    source.setdefault("definitions", {}).setdefault(k[-2:], []).append(val)
                 continue
             if k == "phrasal_references":
                 for ref in self.under(row):
@@ -351,8 +356,7 @@ class Tree:
         result = self.collect(i)
         kind = self.rows[i]["kind"]
         if kind == "entry":
-            pos, = self.pos
-            result["pos"] = canonical_pos(pos)
+            result["pos"] = ", ".join(canonical_pos(p) for label in self.pos for p in label.split(", "))
         elif kind == "sense_group":
             en, zh = self.first(i, "signpost"), self.first(i, "signpost_zh")
             if en and zh:
@@ -396,27 +400,37 @@ class Tree:
                 term["senseNode"] = numbered[match[1]][0]
         if len(groups) == 1 and "source" not in groups[0]:
             result.update(groups[0])
-        else:
+        elif groups:
             result["senseGroups"] = groups
         return result
 
 
-def trees(db, book, lookup):
-    rows = db.execute("""SELECT n.id,n.last_id FROM pages p JOIN nodes n ON n.page_id=p.id
-                         WHERE p.lookup=? AND n.kind='entry' ORDER BY n.id""", (lookup,))
-    return [Tree(db, book, lookup, root) for root in rows]
+def trees(db, book, word):
+    # Oxford's indexed headword can include an hm number (bow1). Recheck the
+    # actual spelling after removing that markup, even on a shared page.
+    spelling = word.replace("’", "'")
+    lookup = spelling.lower().replace(" ", "-").replace("'", "-") if book == "oaldpe" else spelling
+    rows = db.execute("""SELECT id,last_id,lookup FROM entries WHERE headword IN (?,?)
+                         UNION SELECT id,last_id,lookup FROM entries WHERE lookup=? ORDER BY id""",
+                      (spelling, spelling.replace("'", "’"), lookup))
+    candidates = (Tree(db, book, row["lookup"], row) for row in rows)
+    return [t for t in candidates if t.word.replace("’", "'") == spelling]
+
+
+def sections(block):
+    # A lexeme can own only expressions, and a Longman entry only a reference.
+    return [block] if "senses" in block else block.get("senseGroups", [])
 
 
 def leaves(entry):
-    yield from entry.get("senses", [])
-    for group in entry.get("senseGroups", []):
+    for group in sections(entry):
         yield from group["senses"]
 
 
 def sense_rows(entry):
     """Return leaves with the nearest enclosing phrase, including Longman parent titles."""
     for block in [entry, *entry.get("expressions", [])]:
-        for group in block.get("senseGroups", [block]):
+        for group in sections(block):
             for sense in group["senses"]:
                 title = block.get("text") or group.get("pattern")
                 forms = (facts(sense["source"], "fixed_expression")
@@ -452,7 +466,7 @@ def hints(sense, forms):
 def lexeme_pairs(doc):
     for lex in doc["lexemes"]:
         pos = lex["pos"]
-        matches = [e for e in doc.get("longman", []) if pos in map(canonical_pos, e.get("pos", []))]
+        matches = [e for e in doc.get("longman", []) if matches_pos(lex, e)]
         basis, match = "pos", pos
         if doc.get("type") == "phrasal_verb":
             matches = [e for e in matches if doc["headword"] in facts(e["source"], "expression_title")]
@@ -522,40 +536,37 @@ def align(doc):
 
 
 def word_draft(ox, lm, word):
-    """Select the exact spelling, including all homographs, on the source page."""
-    main = [t for t in trees(ox, "oaldpe", word.lower()) if t.word == word and t.pos]
+    """Select all homographs, preserving the actual lookup key in each source."""
+    main = [t for t in trees(ox, "oaldpe", word) if t.pos]
     if not main:
         raise ValueError(f"{word}: no Oxford lexeme with a POS and this spelling")
-    other = [t for t in trees(lm, "ldoce6", word) if t.word == word]
     doc = dict(schemaVersion=4, type="word", headword=word,
                lexemes=[t.oxford(t.root) for t in main])
+    other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]
+    if all(t.pos == ["phrasal verb"] for t in main):
+        doc["type"] = "phrasal_verb"
+        base = word.split()[0]
+        verbs = trees(ox, "oaldpe", base)
+        for lex in doc["lexemes"]:
+            # Inflect only from a unique base entry that actually links to this phrase.
+            bases = [t for t in verbs if any(
+                f["kind"] == "pvref" and f["text"] == word
+                and f["targets"][0].split("#")[0] == lex["source"]["lookup"]
+                for f in t.collect(t.root)["source"].get("facts", []))]
+            if len(bases) == 1:
+                lex["inflectionBase"] = bases[0].origin(bases[0].root)
+        other.extend(t.longman(i) for t in trees(lm, "ldoce6", base) for i in t.groups[t.root]
+                     if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == word)
     if other:
-        doc["longman"] = [t.longman(t.root) for t in other]
-    return doc, main
+        doc["longman"] = other
+    return doc
 
 
 def sample(ox, lm):
-    for word in WORDS:
-        doc, main = word_draft(ox, lm, word)
+    for word in WORDS + PHRASALS:
+        doc = word_draft(ox, lm, word)
         align(doc)
         yield doc
-        for pv in PHRASALS:
-            if not pv.startswith(word + " "):
-                continue
-            (base, ref), = [(tree, fact) for tree, lex in zip(main, doc["lexemes"])
-                            for fact in lex["source"].get("facts", [])
-                            if fact["kind"] == "pvref" and fact["text"] == pv]
-            lookup = ref["targets"][0].split("#")[0]
-            verb, = [t for t in trees(ox, "oaldpe", lookup)
-                     if t.pos == ["phrasal verb"] and t.word == pv]
-            lex = verb.oxford(verb.root)
-            lex["inflectionBase"] = base.origin(base.root)
-            related = [t.longman(i) for t in trees(lm, "ldoce6", word) if t.word == word
-                       for i in t.groups[t.root]
-                       if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == pv]
-            phrase = dict(schemaVersion=4, type="phrasal_verb", headword=pv, lexemes=[lex], longman=related)
-            align(phrase)
-            yield phrase
 
 
 def export(db_dir, output):

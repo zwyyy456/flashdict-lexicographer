@@ -499,6 +499,7 @@
       ]
     },
     "lexeme": {
+      "$ref": "entry.v4.schema.json#/$defs/lexemeContent",
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -565,15 +566,7 @@
         },
         "inflectionBase": { "$ref": "#/$defs/origin" }
       },
-      "required": ["pos", "source"],
-      "oneOf": [
-        {
-          "required": ["senses"]
-        },
-        {
-          "required": ["senseGroups"]
-        }
-      ]
+      "required": ["pos", "source"]
     },
     "alignment": {
       "type": "object",
@@ -649,12 +642,23 @@
         }
       },
       "required": ["source"],
-      "oneOf": [
+      "not": { "required": ["senses", "senseGroups"] },
+      "anyOf": [
+        { "required": ["senses"] },
+        { "required": ["senseGroups"] },
         {
-          "required": ["senses"]
-        },
-        {
-          "required": ["senseGroups"]
+          "properties": {
+            "source": {
+              "required": ["facts"],
+              "properties": {
+                "facts": {
+                  "contains": {
+                    "properties": { "kind": { "enum": ["reference", "phrasal_verb"] } }
+                  }
+                }
+              }
+            }
+          }
         }
       ]
     }

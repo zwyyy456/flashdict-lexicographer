@@ -3,7 +3,7 @@ from html import escape
 from itertools import count
 from urllib.parse import quote
 
-from mode_b import sections
+from export_editorial import sections
 
 FORMS = dict(plural="复数", thirdPersonSingular="三单", past="过去式", pastParticiple="过去分词",
              presentParticiple="现在分词", comparative="比较级", superlative="最高级")
@@ -61,7 +61,8 @@ def render(doc):
     body = tag("entry-header", tag("headword", escape(doc["headword"]), "h1") +
                tag("variants", escape(" / ".join(doc.get("variants", [])))) + usage(doc), "header")
     for lex in doc["lexemes"]:
-        head = tag("pos", escape(lex["pos"].replace("_", " ")), "h2")
+        pos = lex["pos"].replace("_", " ")
+        head = tag("pos", escape(pos), "h2")
         for region, items in lex.get("pronunciations", {}).items():
             head += tag("pronunciation", ("英 " if region == "uk" else "美 ") + " ".join(
                 escape(p.get("condition", p.get("form", "")) + " /" + p["ipa"] + "/") for p in items), "span")
@@ -78,7 +79,7 @@ def render(doc):
                 for sense in group["senses"]:
                     definition = sense["definition"]
                     # Standalone cards keep ancestor shells but lose their sibling headers.
-                    context = " · ".join(filter(None, (lex["pos"], block.get("text"), heading)))
+                    context = " · ".join(filter(None, (pos, block.get("text"), heading)))
                     shared = badges(lex)
                     if block is not lex:
                         shared += badges(block)

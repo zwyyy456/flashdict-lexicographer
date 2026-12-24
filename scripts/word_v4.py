@@ -14,7 +14,7 @@ from tempfile import NamedTemporaryFile
 
 from jsonschema import Draft202012Validator, ValidationError
 
-from export_editorial import ASSETS, connect, filename, normalize, validator, word_draft
+from export_editorial import ASSETS, connect, filename, trees, validator, word_draft
 from mode_b import author_text, entries, fixed_phrases, merge, product, supplements
 from render_v4 import render
 
@@ -43,13 +43,7 @@ def cross_hints(doc, ox, index):
     seen = set()
     for key, (_, group, sense) in supplements(doc).items():
         for text in fixed_phrases(group, sense):
-            targets = set()
-            lookup = normalize(text).replace(" ", "-")
-            for entry, page in ox.execute("""
-                    SELECT n.entry_id,p.lookup FROM pages p JOIN nodes n ON n.page_id=p.id
-                    WHERE p.lookup=? AND n.kind='headword' AND n.box_id IS NULL AND n.value=?""",
-                                          (lookup, text)):
-                targets.add((entry, entry, page))
+            targets = {(t.root, t.root, t.lookup) for t in trees(ox, "oaldpe", text)}
             if index:
                 for entry, node, page in index.execute("""
                         SELECT DISTINCT p.entry,p.node,p.lookup FROM meaning m
@@ -78,7 +72,7 @@ def prepare(work, word, db, index=None):
     if editorial.exists() or folder.exists() or (work / "dictionary" / filename(word)).exists():
         raise FileExistsError(f"{word}: 已有任务或底稿，请使用原任务或新工作目录")
     with closing(connect(db / "oaldpe.sqlite")) as ox, closing(connect(db / "ldoce6.sqlite")) as lm:
-        doc, _ = word_draft(ox, lm, word)
+        doc = word_draft(ox, lm, word)
         EDITORIAL.validate(doc)
         hints = list(cross_hints(doc, ox, index))
     text = author_text(doc, hints)

@@ -10,8 +10,8 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
-from mode_b import entries, merge, product, values
-from word_v4 import build, prepare, publish, read, write
+from mode_b import entries, merge, product, supplements, values
+from word_v4 import EDITORIAL, FINAL, build, prepare, publish, read, write
 from proofread import audit, review
 
 
@@ -42,14 +42,17 @@ class ModeBTests(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
-        for book, html in (("oaldpe", OX), ("ldoce6", LM)):
-            with closing(sqlite3.connect(self.root / (book + ".sqlite"))) as db:
-                extract(db, book, [(b"test", html.encode())])
-                db.commit()
         self.reply = dict(lexemes=[dict(senses=[body("试"), body("测"), body("考验", source="L1")],
                                         expressions=[dict(senses=[body("试探")])])])
 
+    def books(self, ox=None, lm=None):
+        for book, pages in (("oaldpe", ox or {"test": OX}), ("ldoce6", lm or {"test": LM})):
+            with closing(sqlite3.connect(self.root / (book + ".sqlite"))) as db:
+                extract(db, book, [(key.encode(), text.encode()) for key, text in pages.items()])
+                db.commit()
+
     def test_prepare_merge_rebuild(self):
+        self.books()
         doc = prepare(self.root, "test", self.root)
         job = self.root / "jobs/test"
         text = (job / "author.txt").read_text(encoding="utf8")
@@ -85,6 +88,7 @@ class ModeBTests(unittest.TestCase):
             review(self.root, edited, "score")
 
     def test_reject_unowned_fields_missing_rows_and_ambiguous_additions(self):
+        self.books()
         doc = prepare(self.root, "test", self.root)
         item = self.reply["lexemes"][0]
         for rows in ([body("试")], [body("试", grammar={}), body("测")],
@@ -97,3 +101,55 @@ class ModeBTests(unittest.TestCase):
         merge(doc, self.reply)
         self.assertEqual(doc["lexemes"][0]["senseGroups"][-1]["senses"][0]["grammar"],
                          dict(transitivity="intransitive", voice="no_passive"))
+
+    def test_phrase_only_lexeme_and_reference_only_evidence(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">light</h1>
+        <span class="pos">adverb</span></div><div class="idm-g"><span class="idm">travel light</span>
+        <div class="sense"><span class="def">with little luggage</span></div></div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">light</span></div>
+        <a class="crossref" href="entry://travel">see travel light</a></div>"""
+        self.books({"light": ox}, {"light": lm, "test": LM})
+        doc = prepare(self.root, "light", self.root)
+        self.assertEqual(supplements(doc), {})
+        job = self.root / "jobs/light"
+        self.assertIn("see travel light", (job / "author.txt").read_text())
+        write(job / "source.json", dict(lexemes=[dict(senses=[], expressions=[dict(senses=[body("轻装")])])]))
+        edited, _ = build(self.root, "light")
+        self.assertNotIn("senses", edited["lexemes"][0])
+        self.assertEqual(len(list(entries(edited))), 1)
+        self.assertIn("travel light", (self.root / "preview/light.html").read_text())
+        del edited["longman"][0]["source"]["facts"]
+        self.assertFalse(EDITORIAL.is_valid(edited))
+        del edited["lexemes"][0]["expressions"]
+        self.assertFalse(FINAL.is_valid(product(edited)))
+
+    def test_phrasal_verb_shared_page_and_embedded_longman_senses(self):
+        base = OX.replace("test</h1>", 'take<span class="hm">1</span></h1>').replace(
+            '</div>', '<span class="pvrefs"><a class="Ref" href="entry://take-off#pv">take off</a></span></div>', 1)
+        phrase = """<div class="entry"><div class="webtop"><h1 class="headword">take off</h1>
+        <span class="pos">phrasal verb</span></div><div class="pv-g"><span class="pv">take off</span>
+        <div class="sense"><span class="def">leave the ground</span></div></div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">take</span></div>
+        <div class="phrvbentry"><span class="phrvbhwd">take off</span>
+        <div class="sense"><span class="def">start flying</span></div></div></div>"""
+        self.books({"take": base, "take-off": phrase + OX.replace("test</h1>", "take-off</h1>")}, {"take": lm})
+        doc = prepare(self.root, "take off", self.root)
+        self.assertEqual(doc["type"], "phrasal_verb")
+        lex, = doc["lexemes"]
+        self.assertEqual(lex["source"]["lookup"], "take-off")
+        self.assertEqual(lex["inflectionBase"]["lookup"], "take")
+        self.assertEqual(lex["senseGroups"][0]["pattern"], "take off")
+        self.assertEqual(list(supplements(doc)), ["L1"])
+
+    def test_compound_pos_and_form_references(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">fast</h1>
+        <span class="pos">adjective, adverb</span></div>
+        <div class="sense"><span class="xrefs" xt="defat">quick</span></div></div>"""
+        self.books({"fast": ox}, {"fast": LM.replace("test</span>", "fast</span>").replace(
+            'class="pos">verb', 'class="pos">adverb')})
+        doc = prepare(self.root, "fast", self.root)
+        self.assertIn("O1 释义见 quick", (self.root / "jobs/fast/author.txt").read_text())
+        reply = dict(lexemes=[dict(senses=[body("快"), body("牢固地", source="L1")])])
+        merge(doc, reply)
+        FINAL.validate(product(doc))
+        self.assertEqual(doc["lexemes"][0]["pos"], "adjective, adverb")

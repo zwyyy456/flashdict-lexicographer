@@ -1,7 +1,7 @@
 """Build a single word's writing task, then merge only author-owned fields."""
 from copy import deepcopy
 
-from export_editorial import add, canonical_pos, facts, grammar, leaves, lexeme_pairs
+from export_editorial import add, facts, grammar, leaves, lexeme_pairs, matches_pos, sections
 
 PROMPT = """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。按词元及 O 原顺序逐义写，不能漏、并、调序。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
@@ -11,11 +11,6 @@ PROMPT = """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.js
 1. 中英文释义一致，范围、程度、对象和限制条件相符。
 2. 每条例句自然、明确地体现目标义项，译文准确。
 3. 如有朗文增补义，确认其含义独立，已有义项、短语、用法说明或其他词条均未覆盖。仅搭配、语境或分义粗细不同不增补。"""
-
-
-def sections(block):
-    """Give the author flat positions. Only the editorial tree owns grouping."""
-    return block.get("senseGroups", [block])
 
 
 def entries(doc):
@@ -40,7 +35,9 @@ def values(block, *kinds):
 def detail(block):
     source = block.get("source", {})
     parts = values(block, "signpost", "grammar", "label", "region", "register", "fixed_expression",
-                   "variant", "inflection", "ptppof")
+                   "variant", "inflection", "ptppof", "ptof", "ppof", "presptof", "thirdpsof",
+                   "plof", "singof", "comparof")
+    parts.extend("释义见 " + ref for ref in values(block, "defat"))
     for lang in ("en", "zh"):
         parts.extend(source.get("definitions", {}).get(lang, []))
     parts.extend(values(block, "pattern", "collocation"))
@@ -75,6 +72,8 @@ def author_text(doc, hints=()):
     lines = [PROMPT]
     if any(lex.get("expressions") for lex in doc["lexemes"]):
         lines.append('已有短语按原序另放所属词元的 "expressions":[{"senses":[正文]}]，不回传标题。')
+    if any(not sections(lex) for lex in doc["lexemes"]):
+        lines.append('只有短语的词元仍保留，主词无义时写 "senses":[]。')
     if any("senseGroups" in b for lex in doc["lexemes"] for b in [lex, *lex.get("expressions", [])]):
         lines.append("组仅供理解。同一词元或短语的各组按序连续写入同一个 senses。")
     if any(fixed_phrases(g, s) for _, g, s in supplements(doc).values()):
@@ -104,18 +103,19 @@ def materials(doc, hints=()):
                     lines.extend(boxes(sense))
         if refs := values(lex, "pvref"):
             lines.append("独立成条 " + ", ".join(refs))
-    last = last_group = None
-    for key, (entry, group, sense) in supplements(doc).items():
-        if last is not entry:
-            lines.append("朗文 " + ", ".join(entry.get("pos", [])) + " " + detail(entry))
-            lines.extend(boxes(entry))
-            last = entry
-        if group is not entry and group is not last_group:
-            lines.extend(boxes(group))
-        last_group = group
-        prefix = detail(group) if group is not entry else ""
-        lines.append(key + " " + " ".join(filter(None, (prefix, detail(sense)))))
-        lines.extend(boxes(sense))
+    codes = iter(supplements(doc))
+    for entry in doc.get("longman", []):
+        lines.append("朗文 " + ", ".join(entry.get("pos", [])) + " " + detail(entry))
+        lines.extend(boxes(entry))
+        if not sections(entry):
+            lines.extend(values(entry, "reference", "phrasal_verb"))
+        for group in sections(entry):
+            if group is not entry:
+                lines.extend(boxes(group))
+            prefix = detail(group) if group is not entry else ""
+            for sense in group["senses"]:
+                lines.append(next(codes) + " " + " ".join(filter(None, (prefix, detail(sense)))))
+                lines.extend(boxes(sense))
     if hints:
         lines.append("跨条候选仅供核义，同形异义仍可补。")
         lines.extend("· " + row for row in hints)
@@ -143,7 +143,7 @@ def add_labels(block):
 
 def added_sense(lex, row):
     entry, group, sense = row
-    if entry.get("pos") and lex["pos"] not in map(canonical_pos, entry["pos"]):
+    if entry.get("pos") and not matches_pos(lex, entry):
         raise ValueError(f"朗文来源与目标词元 {lex['pos']} 词性不符")
     result = {"source": deepcopy(sense["source"])}
     # A child refines its parent's constraint. Do not borrow sibling facts,
@@ -228,7 +228,7 @@ def merge(doc, reply):
                 if "senseGroups" in block:
                     block["senseGroups"].append({"senses": extra})
                 else:
-                    block["senses"].extend(extra)
+                    block.setdefault("senses", []).extend(extra)
     return used
 
 
