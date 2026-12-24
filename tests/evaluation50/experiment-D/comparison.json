@@ -1,0 +1,340 @@
+{
+  "usage": {
+    "baseline-A": {
+      "changed": 100,
+      "seconds": 4031.1,
+      "span": 623.5,
+      "output": 97213
+    },
+    "experiment-B": {
+      "changed": 27,
+      "seconds": 3818.1,
+      "span": 507.3,
+      "output": 115075
+    },
+    "experiment-C": {
+      "changed": 33,
+      "seconds": 3991.2,
+      "span": 521.2,
+      "output": 129379
+    },
+    "experiment-D": {
+      "changed": 39,
+      "seconds": 3874.2,
+      "span": 513.2,
+      "output": 120534
+    }
+  },
+  "pairs": {
+    "hint_11": 62,
+    "other_11": 78,
+    "other_00": 9,
+    "other_10": 8,
+    "other_01": 3,
+    "hint_10": 1
+  },
+  "changes": [
+    {
+      "word": "hungry",
+      "target": "go hungry",
+      "hint": false,
+      "evidence": [
+        "-",
+        "1",
+        "1",
+        "-"
+      ]
+    },
+    {
+      "word": "light",
+      "target": "traffic lights",
+      "hint": false,
+      "evidence": [
+        "4",
+        "5",
+        "-",
+        "3"
+      ]
+    },
+    {
+      "word": "match",
+      "target": "a good match",
+      "hint": false,
+      "evidence": [
+        "5",
+        "-",
+        "-",
+        "3"
+      ]
+    },
+    {
+      "word": "bank",
+      "target": "bank account",
+      "hint": false,
+      "evidence": [
+        "1",
+        "1",
+        "1",
+        "-"
+      ]
+    },
+    {
+      "word": "come",
+      "target": "come up with",
+      "hint": false,
+      "evidence": [
+        "21",
+        "33",
+        "34",
+        "-"
+      ]
+    },
+    {
+      "word": "do",
+      "target": "do without",
+      "hint": false,
+      "evidence": [
+        "18",
+        "14",
+        "-",
+        "22"
+      ]
+    },
+    {
+      "word": "if",
+      "target": "what if",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "7",
+        "-"
+      ]
+    },
+    {
+      "word": "to",
+      "target": "look forward to doing",
+      "hint": false,
+      "evidence": [
+        "l1",
+        "l1",
+        "l1",
+        "-"
+      ]
+    },
+    {
+      "word": "as",
+      "target": "such as",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "8",
+        "-"
+      ]
+    },
+    {
+      "word": "bow",
+      "target": "tie a bow",
+      "hint": false,
+      "evidence": [
+        "12",
+        "10",
+        "8",
+        "?"
+      ]
+    },
+    {
+      "word": "bass",
+      "target": "sea bass",
+      "hint": true,
+      "evidence": [
+        "6",
+        "-",
+        "7",
+        "-"
+      ]
+    },
+    {
+      "word": "content",
+      "target": "fat content",
+      "hint": false,
+      "evidence": [
+        "4",
+        "4",
+        "4",
+        "-"
+      ]
+    }
+  ],
+  "cohorts": {
+    "experiment-C": {
+      "changed": {
+        "words": 8,
+        "core": 42,
+        "phrases": 51,
+        "senses": 451,
+        "expressions": 217,
+        "core_total": 42,
+        "core_visible": 39,
+        "phrases_total": 53,
+        "phrases_visible": 50,
+        "grammar_pass": 7,
+        "main_ok": 157,
+        "main_total": 158,
+        "phrase_ok": 303,
+        "phrase_total": 303,
+        "misses": 1,
+        "flagged_words": 8,
+        "flags": 99,
+        "flag_grammar": 27,
+        "flag_usage": 26,
+        "flag_missing": 29,
+        "flag_meaning": 13,
+        "first_pass": 4,
+        "repair_attempts": 4,
+        "initial_missing_usage": 0,
+        "words_missing_usage": 0,
+        "candidates": 270,
+        "author_output": 49834,
+        "edited_senses": 7,
+        "flag_overlap": 3,
+        "phrases_missing": 2,
+        "flag_tier": 1,
+        "grammar_unknown": 1
+      },
+      "unchanged": {
+        "words": 32,
+        "core": 121,
+        "phrases": 98,
+        "senses": 580,
+        "expressions": 189,
+        "core_total": 124,
+        "core_visible": 114,
+        "phrases_total": 108,
+        "phrases_visible": 88,
+        "grammar_pass": 27,
+        "main_ok": 377,
+        "main_total": 382,
+        "phrase_ok": 219,
+        "phrase_total": 219,
+        "misses": 5,
+        "flagged_words": 27,
+        "first_pass": 22,
+        "repair_attempts": 10,
+        "initial_missing_usage": 0,
+        "words_missing_usage": 0,
+        "candidates": 349,
+        "author_output": 62613,
+        "edited_senses": 26,
+        "phrases_missing": 10,
+        "grammar_unknown": 3,
+        "flags": 116,
+        "flag_usage": 31,
+        "flag_grammar": 21,
+        "flag_overlap": 5,
+        "flag_meaning": 24,
+        "flag_missing": 34,
+        "flag_tier": 1,
+        "core_pending": 2,
+        "grammar_conflict": 2,
+        "core_missing": 1
+      }
+    },
+    "experiment-D": {
+      "changed": {
+        "words": 8,
+        "core": 42,
+        "phrases": 50,
+        "senses": 418,
+        "expressions": 170,
+        "core_total": 42,
+        "core_visible": 41,
+        "phrases_total": 53,
+        "phrases_visible": 49,
+        "grammar_pass": 7,
+        "main_ok": 149,
+        "main_total": 150,
+        "phrase_ok": 271,
+        "phrase_total": 271,
+        "misses": 1,
+        "flagged_words": 8,
+        "flags": 76,
+        "flag_grammar": 19,
+        "flag_usage": 11,
+        "flag_overlap": 2,
+        "flag_meaning": 12,
+        "flag_missing": 31,
+        "first_pass": 3,
+        "repair_attempts": 5,
+        "initial_missing_usage": 0,
+        "words_missing_usage": 0,
+        "candidates": 160,
+        "author_output": 43942,
+        "edited_senses": 9,
+        "flag_tier": 1,
+        "phrases_missing": 3,
+        "grammar_unknown": 1
+      },
+      "unchanged": {
+        "words": 32,
+        "core": 122,
+        "phrases": 93,
+        "senses": 569,
+        "expressions": 197,
+        "core_total": 124,
+        "core_visible": 120,
+        "phrases_total": 108,
+        "phrases_visible": 83,
+        "grammar_pass": 29,
+        "main_ok": 362,
+        "main_total": 364,
+        "phrase_ok": 225,
+        "phrase_total": 225,
+        "misses": 2,
+        "flagged_words": 25,
+        "first_pass": 18,
+        "repair_attempts": 15,
+        "initial_missing_usage": 0,
+        "words_missing_usage": 0,
+        "candidates": 349,
+        "author_output": 60737,
+        "edited_senses": 30,
+        "flags": 125,
+        "flag_grammar": 32,
+        "phrases_missing": 14,
+        "grammar_unknown": 3,
+        "flag_usage": 34,
+        "flag_overlap": 5,
+        "flag_tier": 1,
+        "flag_missing": 35,
+        "flag_meaning": 18,
+        "core_pending": 1,
+        "core_missing": 1,
+        "phrases_pending": 1
+      }
+    }
+  },
+  "cutoffs": {
+    "C": {
+      "candidates": 270,
+      "three_or_more": 85,
+      "targets": 40
+    },
+    "C20": {
+      "candidates": 160,
+      "three_or_more": 27,
+      "targets": 38
+    },
+    "D16": {
+      "candidates": 128,
+      "three_or_more": 10,
+      "targets": 38
+    },
+    "D": {
+      "candidates": 160,
+      "three_or_more": 23,
+      "targets": 40
+    }
+  }
+}

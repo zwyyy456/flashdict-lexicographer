@@ -1,0 +1,232 @@
+{
+  "usage": {
+    "baseline-A": {
+      "changed": 100,
+      "seconds": 4031.1,
+      "span": 623.5,
+      "output": 97213
+    },
+    "experiment-B": {
+      "changed": 27,
+      "seconds": 3818.1,
+      "span": 507.3,
+      "output": 115075
+    },
+    "experiment-C": {
+      "changed": 33,
+      "seconds": 3991.2,
+      "span": 521.2,
+      "output": 129379
+    }
+  },
+  "pairs": {
+    "hint_11": 57,
+    "other_11": 77,
+    "other_00": 7,
+    "other_10": 5,
+    "other_01": 9,
+    "hint_01": 6
+  },
+  "changes": [
+    {
+      "word": "arrive",
+      "target": "arrive at a station",
+      "hint": false,
+      "evidence": [
+        "-",
+        "l1",
+        "-"
+      ]
+    },
+    {
+      "word": "advice",
+      "target": "take somebody's advice",
+      "hint": false,
+      "evidence": [
+        "-",
+        "?",
+        "1"
+      ]
+    },
+    {
+      "word": "point",
+      "target": "get to the point",
+      "hint": false,
+      "evidence": [
+        "?",
+        "25",
+        "-"
+      ]
+    },
+    {
+      "word": "light",
+      "target": "traffic lights",
+      "hint": false,
+      "evidence": [
+        "4",
+        "5",
+        "-"
+      ]
+    },
+    {
+      "word": "bank",
+      "target": "river bank",
+      "hint": false,
+      "evidence": [
+        "3",
+        "-",
+        "3"
+      ]
+    },
+    {
+      "word": "make",
+      "target": "make sure",
+      "hint": true,
+      "evidence": [
+        "-",
+        "-",
+        "38"
+      ]
+    },
+    {
+      "word": "pull",
+      "target": "pull apart",
+      "hint": false,
+      "evidence": [
+        "18",
+        "26",
+        "-"
+      ]
+    },
+    {
+      "word": "do",
+      "target": "do homework",
+      "hint": false,
+      "evidence": [
+        "2",
+        "-",
+        "1"
+      ]
+    },
+    {
+      "word": "do",
+      "target": "do one's best",
+      "hint": true,
+      "evidence": [
+        "22",
+        "-",
+        "24"
+      ]
+    },
+    {
+      "word": "do",
+      "target": "do without",
+      "hint": false,
+      "evidence": [
+        "18",
+        "14",
+        "-"
+      ]
+    },
+    {
+      "word": "if",
+      "target": "as if",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "5"
+      ]
+    },
+    {
+      "word": "if",
+      "target": "what if",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "7"
+      ]
+    },
+    {
+      "word": "at",
+      "target": "at once",
+      "hint": true,
+      "evidence": [
+        "18",
+        "-",
+        "16"
+      ]
+    },
+    {
+      "word": "at",
+      "target": "at least",
+      "hint": true,
+      "evidence": [
+        "14",
+        "-",
+        "18"
+      ]
+    },
+    {
+      "word": "as",
+      "target": "as well as",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "7"
+      ]
+    },
+    {
+      "word": "as",
+      "target": "such as",
+      "hint": false,
+      "evidence": [
+        "-",
+        "-",
+        "8"
+      ]
+    },
+    {
+      "word": "bear",
+      "target": "can't bear",
+      "hint": false,
+      "evidence": [
+        "1",
+        "-",
+        "1"
+      ]
+    },
+    {
+      "word": "left",
+      "target": "left over",
+      "hint": true,
+      "evidence": [
+        "-",
+        "-",
+        "4"
+      ]
+    },
+    {
+      "word": "bass",
+      "target": "sea bass",
+      "hint": true,
+      "evidence": [
+        "6",
+        "-",
+        "7"
+      ]
+    },
+    {
+      "word": "permit",
+      "target": "weather permitting",
+      "hint": false,
+      "evidence": [
+        "3",
+        "-",
+        "2"
+      ]
+    }
+  ]
+}

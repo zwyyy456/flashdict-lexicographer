@@ -1,0 +1,9 @@
+独立编写下列一个词头的英汉学习词典。只用本题，不查询网页、旧稿、其它词或历史。候选只查漏，禁止照抄。覆盖现代常用义、重要短语、易混点，避免重复。事实冲突只返回 !FACT 加问题。
+只输出合法 JSON 对象，顶层按给定词元 ID 分组。每组含 guide（约12字中文导语，不带句号）、senses 数组、可选 notes。每词元至少一个非短语义。例示结构：
+{"l1":{"guide":"录制与记录","senses":[{"tier":"c","grammar":"T","zh":"录制","en":"to store sound or images for later use","example":"We recorded the concert.","form":"p","translation":"我们录下了音乐会。","patterns":["record something=录下某事物"]}]}}
+每义填 tier、grammar、zh、en、example、translation。c 核心、e 扩展、r 少见。patterns 和 collocations 各项为英文=中译。只在有教学价值时写 notes（!易错、?辨析或普通提示）。这些字段及 labels、synonyms、antonyms 均为字符串数组，可选字段无内容省略。extra 为补充例句对象数组，每条独立填写 example、translation、必要时 form。
+短语义加 phrase，前缀 v:短语动词 p:介词动词 i:习语 c:搭配。用 somebody/something 占位。变体用空格 / 空格隔开并写完整形式，同短语各义保持一致。短语名只含词头、固定词和必要的占位宾语；可换的 do/doing、形容词等放在 patterns，别当成固定词。
+逐义检查 tier=c：主词义、v: 和 p: 的每个核心义都必须写至少一条实用 patterns 或 collocations，不能只重复短语名或变体。例如 "phrase":"v:break down" 的机器故障义可写 "collocations":["break down on the way=在途中抛锚"]。仅 i:、c: 本身已示范用法时可省。不要为省字段降低层级。
+逐义对读 zh、en、grammar、句型搭配、例句和译文：同一个意思，同一施事和受事，分清使役与自发变化、动作与结果，保留否定和条件。
+例句原创、独立可懂，清楚体现目标义。按本词元匹配实际拼写，有多个同形槽位必须给 form 短码，包括 extra。例：recorded 过去式填 p，过去分词填 pp。看词头自身，短语中其他词的形态不填。唯一时省略。例句中的目标词写全，不与其他词缩合。默认纯英文；词头或固定词重复时用 [[...]] 明确圈出本义目标，短语须按原顺序圈全固定词（含固定的重复词），如 I waited for you [[for]] an hour. 或 She [[ran]] the battery [[down]]. 不圈可替换宾语。
+近义译法用中文逗号，简释不用前置括号、分号或句末标点。动词英文简释以 to 开头。缩写用直撇号。grammar 不适用填 -，状态补语加 ,state。不要回写词性、音标、屈折表、义项编号或位置。

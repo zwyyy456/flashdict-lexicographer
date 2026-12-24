@@ -49,3 +49,7 @@ uv run --with 'jsonschema>=4.18,<5' python -m unittest discover -s tests
 - [编纂规则及补丁格式](references/style.md)
 - [成品 JSON Schema](assets/entry.schema.json)
 - [离线资源来源与许可说明](assets/NOTICE.txt)
+
+## 编纂质量评测
+
+[40 词调试集与 10 词独立验收集](tests/evaluation50/README.md) 用于比较不同编纂流程。查看 [Terra Medium 基线 A](tests/evaluation50/baseline-A/README.md)、[编写题面实验 B](tests/evaluation50/experiment-B/README.md)、[短语检索实验 C](tests/evaluation50/experiment-C/README.md) 和 [候选排序与数量实验 D](tests/evaluation50/experiment-D/README.md)。四轮都只使用调试集，均可离线回放。
