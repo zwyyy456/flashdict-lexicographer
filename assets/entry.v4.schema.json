@@ -1,0 +1,662 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlashDict 成品词条 v4",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 4
+    },
+    "headword": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "type": { "$ref": "#/$defs/entryType" },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "lexemes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/lexeme" },
+      "minItems": 1
+    },
+    "relations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/relation" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "notes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/note" },
+      "minItems": 1
+    }
+  },
+  "required": ["schemaVersion", "headword", "type", "lexemes"],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "entryType": {
+      "enum": ["word", "phrasal_verb", "idiom", "phrase", "abbreviation", "affix"]
+    },
+    "pos": {
+      "enum": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "preposition",
+        "conjunction",
+        "modal",
+        "determiner",
+        "pronoun",
+        "interjection",
+        "numeral",
+        "particle",
+        "auxiliary",
+        "infinitive_marker",
+        "exclamation",
+        "prefix",
+        "suffix",
+        "abbreviation"
+      ]
+    },
+    "bilingual": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "zh": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": ["en", "zh"]
+    },
+    "pronunciation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ipa": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "form": {
+          "enum": ["strong", "weak"]
+        },
+        "condition": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": ["ipa"]
+    },
+    "pronunciations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uk": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pronunciation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "us": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pronunciation" },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "minProperties": 1
+    },
+    "inflection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "pronunciations": { "$ref": "#/$defs/pronunciations" },
+        "region": {
+          "enum": ["mainly_uk", "mainly_us"]
+        }
+      },
+      "required": ["text"]
+    },
+    "inflections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "thirdPersonSingular": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "past": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "pastParticiple": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "presentParticiple": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "plural": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "comparative": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "superlative": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/inflection" },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "minProperties": 1
+    },
+    "oxford": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cefr": {
+          "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
+        },
+        "wordLists": {
+          "type": "array",
+          "items": {
+            "enum": ["Oxford3000", "Oxford5000"]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "minProperties": 1
+    },
+    "longman": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spoken": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "written": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "frequencyBand": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3,
+          "description": "朗文实心圆数量。"
+        }
+      },
+      "minProperties": 1
+    },
+    "levels": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "oxford": { "$ref": "#/$defs/oxford" }
+      },
+      "minProperties": 1
+    },
+    "lexemeLevels": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "oxford": { "$ref": "#/$defs/oxford" },
+        "longman": { "$ref": "#/$defs/longman" }
+      },
+      "minProperties": 1
+    },
+    "grammar": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "countability": {
+          "enum": ["countable", "uncountable", "both"]
+        },
+        "number": {
+          "enum": ["singular_only", "plural_only", "usually_singular", "usually_plural"]
+        },
+        "transitivity": {
+          "enum": ["transitive", "intransitive", "both"]
+        },
+        "voice": {
+          "enum": ["no_passive", "often_passive", "usually_passive", "passive_only"]
+        },
+        "position": {
+          "enum": ["only_before_noun", "not_before_noun", "after_noun"]
+        },
+        "gradable": {
+          "type": "boolean"
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "minProperties": 1
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "register": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "region": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "domain": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "time": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "attitude": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "sensitivity": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "minProperties": 1
+    },
+    "pattern": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "zh": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "grammar": { "$ref": "#/$defs/grammar" },
+        "labels": { "$ref": "#/$defs/labels" }
+      },
+      "required": ["text"]
+    },
+    "collocation": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "phrase"
+            },
+            "text": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": ["kind", "text"]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "group"
+            },
+            "slot": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S",
+                "not": {
+                  "pattern": "^\\s*(…|\\.\\.\\.)\\s*$"
+                }
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "truncated": {
+              "const": true
+            }
+          },
+          "required": ["kind", "slot", "items"]
+        }
+      ]
+    },
+    "note": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["common_mistake", "distinction", "usage"]
+        },
+        "zh": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": ["type", "zh"]
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "phrasal_verb",
+            "expression",
+            "synonym",
+            "antonym",
+            "compare",
+            "see_also",
+            "variant",
+            "inflection_of",
+            "derived"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "lookup": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "省略时用 text 查词。"
+        }
+      },
+      "required": ["type", "text"]
+    },
+    "sense": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grammar": { "$ref": "#/$defs/grammar" },
+        "labels": { "$ref": "#/$defs/labels" },
+        "levels": { "$ref": "#/$defs/levels" },
+        "notes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/note" },
+          "minItems": 1
+        },
+        "relations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "collocations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/collocation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "patterns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pattern" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "definition": { "$ref": "#/$defs/bilingual" },
+        "examples": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/bilingual" },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": ["definition", "examples"]
+    },
+    "senseGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grammar": { "$ref": "#/$defs/grammar" },
+        "labels": { "$ref": "#/$defs/labels" },
+        "levels": { "$ref": "#/$defs/levels" },
+        "notes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/note" },
+          "minItems": 1
+        },
+        "relations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "collocations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/collocation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "patterns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pattern" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "label": { "$ref": "#/$defs/bilingual" },
+        "pattern": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "senses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/sense" },
+          "minItems": 1
+        }
+      },
+      "required": ["senses"]
+    },
+    "expression": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grammar": { "$ref": "#/$defs/grammar" },
+        "labels": { "$ref": "#/$defs/labels" },
+        "levels": { "$ref": "#/$defs/levels" },
+        "notes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/note" },
+          "minItems": 1
+        },
+        "relations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "collocations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/collocation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "patterns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pattern" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "type": {
+          "enum": ["idiom", "phrase"]
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "senses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/sense" },
+          "minItems": 1
+        },
+        "senseGroups": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/senseGroup" },
+          "minItems": 1
+        }
+      },
+      "required": ["type", "text"],
+      "oneOf": [
+        {
+          "required": ["senses"]
+        },
+        {
+          "required": ["senseGroups"]
+        }
+      ]
+    },
+    "lexeme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grammar": { "$ref": "#/$defs/grammar" },
+        "labels": { "$ref": "#/$defs/labels" },
+        "levels": { "$ref": "#/$defs/lexemeLevels" },
+        "notes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/note" },
+          "minItems": 1
+        },
+        "relations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "collocations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/collocation" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "patterns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pattern" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "pos": { "$ref": "#/$defs/pos" },
+        "pronunciations": { "$ref": "#/$defs/pronunciations" },
+        "inflections": { "$ref": "#/$defs/inflections" },
+        "expressions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/expression" },
+          "minItems": 1
+        },
+        "senses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/sense" },
+          "minItems": 1
+        },
+        "senseGroups": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/senseGroup" },
+          "minItems": 1
+        }
+      },
+      "required": ["pos"],
+      "oneOf": [
+        {
+          "required": ["senses"]
+        },
+        {
+          "required": ["senseGroups"]
+        }
+      ]
+    }
+  }
+}

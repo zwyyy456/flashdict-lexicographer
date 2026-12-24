@@ -1,0 +1,544 @@
+# /// script
+# requires-python = ">=3.9"
+# dependencies = ["jsonschema>=4.18,<5"]
+# ///
+"""Seed v4 editorial files from two read-only structure databases. Never overwrite edits."""
+import argparse
+from collections import Counter, defaultdict
+from contextlib import closing
+import json
+from pathlib import Path
+import re
+import sqlite3
+import unicodedata
+
+from jsonschema import Draft202012Validator
+from referencing import Registry, Resource
+
+ASSETS = Path(__file__).resolve().parents[1] / "assets"
+WORDS = "advice borrow expensive bank order match give go turn as if to refuse left bow".split()
+PHRASALS = ["give up", "go off"]
+NOTES = {"which_word", "synonyms", "mlt", "grammar", "british_american", "express",
+         "langbank", "colloc", "grambox", "usagebox", "f2nbox", "hint", "thesbox"}
+SCOPES = {"entry", "sense_group", "sense", "subsense", "idiom", "phrasal_verb"}
+FACTS = {"grammar", "label", "region", "register", "signpost", "signpost_zh",
+         "fixed_expression", "variant", "synonym", "antonym", "homonym", "sense_number",
+         "pattern", "pattern_zh", "collocation", "collocation_zh", "example_collocation",
+         "inflection", "verb_form", "expression_title", "level", "frequency", "pos", "pronunciation"}
+
+
+def filename(headword):
+    # Escape uppercase, spaces, percent and all non-ASCII bytes as well as path separators.
+    return "".join(chr(b) if 97 <= b <= 122 or 48 <= b <= 57 or b == 45 else f"%{b:02x}"
+                   for b in headword.encode("utf-8")) + ".json"
+
+
+def validator():
+    entry = json.loads((ASSETS / "entry.v4.schema.json").read_text(encoding="utf-8"))
+    editorial = json.loads((ASSETS / "editorial.schema.json").read_text(encoding="utf-8"))
+    for schema in (entry, editorial):
+        Draft202012Validator.check_schema(schema)
+    registry = Registry().with_resource("entry.v4.schema.json", Resource.from_contents(entry))
+    return Draft202012Validator(editorial, registry=registry)
+
+
+def connect(path):
+    db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+    db.row_factory = sqlite3.Row
+    return db
+
+
+def attrs(row):
+    return json.loads(row["attrs"] or "{}")
+
+
+def tidy(text):
+    return " ".join(text.split())
+
+
+def add(obj, key, value):
+    if value not in obj.setdefault(key, []):
+        obj[key].append(value)
+
+
+def facts(source, kind):
+    return [x["text"] for x in source.get("facts", []) if x["kind"] == kind]
+
+
+def grammar(raw):
+    mapping = {"countable": ("countability", "countable"), "uncountable": ("countability", "uncountable"),
+               "transitive": ("transitivity", "transitive"), "intransitive": ("transitivity", "intransitive"),
+               "singular": ("number", "singular_only"), "plural": ("number", "plural_only"),
+               "usually singular": ("number", "usually_singular"), "usually plural": ("number", "usually_plural"),
+               "no passive": ("voice", "no_passive"), "often passive": ("voice", "often_passive"),
+               "only before noun": ("position", "only_before_noun")}
+    out = {}
+    for label in raw:
+        for part in label.strip("[]").split(", "):
+            if part not in mapping:
+                add(out, "restrictions", part)
+                continue
+            key, value = mapping[part]
+            if key in out and out[key] != value:
+                if key not in ("transitivity", "countability"):
+                    raise ValueError(f"Conflicting grammar: {raw}")
+                value = "both"
+            out[key] = value
+    return out
+
+
+class Tree:
+    """Partition a single entry at lexical boundaries, retaining original node order."""
+    def __init__(self, db, book, lookup, root):
+        self.book, self.lookup, self.root = book, lookup, root["id"]
+        self.rows = {r["id"]: r for r in db.execute(
+            "SELECT * FROM nodes WHERE id BETWEEN ? AND ? ORDER BY id", (self.root, root["last_id"]))}
+        self.anchors = dict(db.execute(
+            "SELECT target_id,name FROM anchors WHERE page_id=? AND target_id BETWEEN ? AND ?",
+            (self.rows[self.root]["page_id"], self.root, root["last_id"])))
+        self.children = defaultdict(list)
+        self.members = defaultdict(list)
+        self.groups = defaultdict(list)
+        owner = {}
+        for i, row in self.rows.items():
+            p = row["parent_id"]
+            self.children[p].append(row)
+            scope = owner.get(p)
+            if scope == -1:
+                owner[i] = -1
+            elif row["kind"] == "box" or row["cls"] == "usagebox":
+                self.members[scope].append(row)
+                # Longman popup buttons contain separate nested boxes.
+                owner[i] = scope if row["cls"] == "buttons" else -1
+            elif row["kind"] in SCOPES:
+                self.groups[scope].append(i)
+                owner[i] = i
+            else:
+                self.members[scope].append(row)
+                owner[i] = scope
+        self.pos = [n["value"].lstrip(", ") for n in self.members[self.root]
+                    if n["kind"] == "pos" and self.parent(n) in ("entryhead", "webtop")]
+        head = next(n for n in self.members[self.root] if n["kind"] == "headword")
+        self.word = tidy(self.text(head, {"hm"}))
+
+    def parent(self, row):
+        return self.rows[row["parent_id"]]["cls"]
+
+    def under(self, row):
+        return (self.rows[i] for i in range(row["id"] + 1, row["last_id"] + 1))
+
+    def text(self, row, omit=()):
+        parts = [row["head"] or ""]
+        for ch in self.children[row["id"]]:
+            if (ch["cls"] or ch["tag"]) not in omit:
+                parts.append(self.text(ch, omit))
+            parts.append(ch["tail"] or "")
+        return "".join(parts)
+
+    def first(self, i, kind):
+        return next((r["value"] for r in self.members[i] if r["kind"] == kind), None)
+
+    def pronunciations(self, phonetics):
+        out = {}
+        for accent in self.children[phonetics["id"]]:
+            if accent["cls"] not in ("phons_br", "phons_n_am"):
+                continue
+            region = "uk" if accent["cls"] == "phons_br" else "us"
+            label = ""
+            for child in self.children[accent["id"]]:
+                if child["cls"] == "prefix":
+                    label = tidy(self.text(child))
+                elif child["kind"] == "pronunciation":
+                    pron = dict(ipa=child["value"].strip("/"))
+                    if label in ("strong form", "weak form"):
+                        pron["form"] = label.split()[0]
+                    elif label:
+                        pron["condition"] = label
+                    add(out, region, pron)
+                    label = ""
+        return out
+
+    def origin(self, i):
+        result = dict(book=self.book, lookup=self.lookup, node=i)
+        if i != self.root:
+            result["entry"] = self.root
+        if anchor := attrs(self.rows[i]).get("id") or self.anchors.get(i):
+            result["anchor"] = anchor
+        return result
+
+    def note(self, row, kind):
+        box = dict(node=row["id"], type=kind)
+        omit = {"examples", "example", "unx", "badexa", "closed", "hintitalic", "cross"}
+        for ch in self.children[row["id"]]:
+            if (ch["cls"] or ch["tag"]) not in omit:
+                if line := tidy(self.text(ch, omit)):
+                    add(box, "lines", line)
+        if kind == "hint" and (line := tidy(self.text(row, omit))):
+            box["lines"] = [line]
+        for n in self.under(row):
+            if n["kind"] == "incorrect_example":
+                add(box, "errors", dict(node=n["id"], text=n["value"]))
+        return box
+
+    def oxford_collocations(self, row, result):
+        for n in self.under(row):
+            if n["kind"] != "collocation_list":
+                continue
+            siblings = self.children[n["parent_id"]]
+            index = siblings.index(n)
+            if not index or siblings[index-1]["cls"] not in ("unbox", "eb"):
+                raise ValueError(f"Unknown collocation slot at {n['id']}")
+            label = siblings[index-1]
+            slot = tidy(self.text(label) + (label["tail"] or ""))
+            group = dict(kind="group", slot=slot)
+            for c in self.children[n["id"]]:
+                if c["kind"] == "collocation":
+                    if c["value"] in ("…", "..."):
+                        group["truncated"] = True
+                    else:
+                        add(group, "items", c["value"])
+            add(result["source"], "facts", dict(node=n["id"], kind="slot", text=slot, scope=row["id"]))
+            if "items" in group:
+                add(result, "collocations", group)
+
+    def longman_terms(self, row, kind, terms):
+        meaning = slot = None
+        for n in self.under(row):
+            if n["cls"] in ("heading", "colloboxheading"):
+                title = tidy(self.text(n)).lstrip("–- ")
+                meaning = None if title == "COLLOCATIONS" else title
+                slot = None
+            elif n["kind"] == "section_title":
+                slot = tidy(self.text(n))
+            elif n["kind"] == "collocation":
+                key = (meaning, slot, n["value"])
+                term = terms.setdefault(key, dict(text=n["value"]))
+                if meaning:
+                    term["meaning"] = meaning
+                if slot:
+                    term["slot"] = slot
+                add(term, "occurrences", dict(node=n["id"], box=row["id"], type=kind))
+
+    def box(self, row, result, terms):
+        kind = attrs(row).get("unbox") if self.book == "oaldpe" else row["cls"]
+        if kind == "entry" and any(c["value"] == "COLLOCATIONS FROM THE ENTRY"
+                                   for c in self.children[row["id"]]):
+            kind = "fromEntry"
+        if kind == "snippet":
+            self.oxford_collocations(row, result)
+        elif kind in ("collobox", "fromEntry"):
+            self.longman_terms(row, kind, terms)
+        elif kind in NOTES:
+            add(result["source"], "boxes", self.note(row, kind))
+        elif self.book == "oaldpe":
+            slots = {"he / she / it": "thirdPersonSingular", "past simple": "past",
+                     "past participle": "pastParticiple", "-ing form": "presentParticiple"}
+            for row_form in self.under(row):
+                if row_form["kind"] != "verb_row":
+                    continue
+                n = next(c for c in self.children[row_form["id"]] if c["kind"] == "verb_form")
+                add(result["source"], "facts", dict(node=n["id"], kind="verb_form", text=n["value"]))
+                for prefix, key in slots.items():
+                    if not n["value"].startswith(prefix + " "):
+                        continue
+                    form = n["value"][len(prefix)+1:]
+                    if form.isalpha():
+                        item = dict(text=form)
+                        phonetics = next((c for c in self.under(row_form) if c["cls"] == "phonetics"), None)
+                        if phonetics and (ipa := self.pronunciations(phonetics)):
+                            item["pronunciations"] = ipa
+                        add(result.setdefault("inflections", {}), key, item)
+
+    def collect(self, i):
+        source = self.origin(i)
+        result = dict(source=source)
+        ox = self.book == "oaldpe"
+        a = attrs(self.rows[i])
+        terms, levels, direct = {}, {}, []
+        for key in ("cefr", "ox3000", "ox5000"):
+            if "fk"+key in a:
+                source.setdefault("inherited", {})[key] = a["fk"+key]
+        if "cefr" in a:
+            levels["cefr"] = a["cefr"].upper()
+        for size in ("3000", "5000"):
+            if a.get("ox"+size) == "y":
+                add(levels, "wordLists", "Oxford"+size)
+        for row in self.members[i]:
+            k, c, val, node = row["kind"], row["cls"], row["value"], row["id"]
+            if k == "box" or c == "usagebox":
+                self.box(row, result, terms)
+                continue
+            if k in ("definition_en", "definition_zh"):
+                source.setdefault("definitions", {}).setdefault(k[-2:], []).append(val)
+                continue
+            if k == "phrasal_references":
+                for ref in self.under(row):
+                    if ref["cls"] == "Ref":
+                        text = tidy(self.text(ref))
+                        add(result, "relations", dict(type="phrasal_verb", text=text))
+                        add(source, "facts", dict(node=ref["id"], kind="pvref", text=text,
+                                                  targets=[attrs(ref)["href"].removeprefix("entry://")]))
+                continue
+            if k == "references" or c in ("crossref", "nondv"):
+                ref = dict(node=node, kind=attrs(row).get("xt", "reference"), text=tidy(self.text(row)))
+                for n in [row, *self.under(row)]:
+                    href = attrs(n).get("href", "")
+                    if href.startswith("entry://"):
+                        add(ref, "targets", href[8:])
+                if ref["text"]:
+                    add(source, "facts", ref)
+                continue
+            if ox and (m := re.fullmatch(r"ox([35])ksym(?:sub)?_([abc][12])", c or "")):
+                add(levels, "wordLists", "Oxford"+m[1]+"000")
+                levels.setdefault("cefr", m[2].upper())
+                continue
+            if ox and c == "phonetics" and self.parent(row) == "webtop":
+                if ipa := self.pronunciations(row):
+                    result["pronunciations"] = ipa
+            if k not in FACTS or not val:
+                continue
+            parent = self.parent(row)
+            add(source, "facts", dict(node=node, kind=k, text=val, scope=row["parent_id"]))
+            if not ox:
+                if k == "frequency" and re.fullmatch("[SW][123]", val):
+                    levels["spoken" if val[0] == "S" else "written"] = int(val[1])
+                elif k == "level" and "●" in val:
+                    levels["frequencyBand"] = val.count("●")
+                continue
+            if k == "grammar" and parent in ("webtop", "sense", "sensetop"):
+                direct.append(val)
+            elif k == "pattern":
+                add(result, "patterns", dict(text=val))
+            elif k == "inflection" and parent == "inflections":
+                group = self.rows[row["parent_id"]]
+                if tidy(group["head"] or "") == "(plural":
+                    item = dict(text=val)
+                    following = self.rows.get(row["last_id"]+1)
+                    if following and following["parent_id"] == group["id"] and following["cls"] == "phonetics":
+                        item["pronunciations"] = self.pronunciations(following)
+                    add(result.setdefault("inflections", {}), "plural", item)
+        if levels:
+            result["levels"] = {"oxford": levels} if ox else levels
+        if direct:
+            result["grammar"] = grammar(direct)
+        if terms:
+            source["terms"] = list(terms.values())
+        return result
+
+    def oxford(self, i):
+        result = self.collect(i)
+        kind = self.rows[i]["kind"]
+        if kind == "entry":
+            pos, = self.pos
+            result["pos"] = "verb" if pos == "phrasal verb" else pos.replace(" ", "_")
+        elif kind == "sense_group":
+            en, zh = self.first(i, "signpost"), self.first(i, "signpost_zh")
+            if en and zh:
+                result["label"] = dict(en=en, zh=zh)
+        elif kind == "phrasal_verb":
+            result["pattern"] = self.first(i, "expression_title")
+        elif kind == "idiom":
+            result.update(type="idiom", text=self.first(i, "expression_title"))
+        for child in self.groups[i]:
+            dest = {"sense": "senses", "sense_group": "senseGroups", "phrasal_verb": "senseGroups",
+                    "idiom": "expressions"}[self.rows[child]["kind"]]
+            result.setdefault(dest, []).append(self.oxford(child))
+        return result
+
+    def longman(self, i):
+        result = self.collect(i)
+        if self.pos:
+            result["pos"] = self.pos
+        if i != self.root:
+            result["pos"] = ["verb"]
+        groups = []
+        numbered = defaultdict(list)
+        for child in self.groups[i]:
+            if self.rows[child]["kind"] == "phrasal_verb":
+                add(result["source"], "facts", dict(node=child, kind="phrasal_verb",
+                                                     text=self.first(child, "expression_title")))
+                continue
+            item = self.collect(child)
+            if number := self.first(child, "sense_number"):
+                numbered[number].append(child)
+            if self.groups[child]:
+                item["senses"] = [self.collect(j) for j in self.groups[child]]
+                groups.append(item)
+            else:
+                if not groups or "source" in groups[-1]:
+                    groups.append({"senses": []})
+                groups[-1]["senses"].append(item)
+        for term in result["source"].get("terms", []):
+            match = re.fullmatch(r"Meaning ([0-9]+)", term.get("meaning", ""))
+            if match and len(numbered[match[1]]) == 1:
+                term["senseNode"] = numbered[match[1]][0]
+        if len(groups) == 1 and "source" not in groups[0]:
+            result.update(groups[0])
+        else:
+            result["senseGroups"] = groups
+        return result
+
+
+def trees(db, book, lookup):
+    rows = db.execute("""SELECT n.id,n.last_id FROM pages p JOIN nodes n ON n.page_id=p.id
+                         WHERE p.lookup=? AND n.kind='entry' ORDER BY n.id""", (lookup,))
+    return [Tree(db, book, lookup, root) for root in rows]
+
+
+def leaves(entry):
+    yield from entry.get("senses", [])
+    for group in entry.get("senseGroups", []):
+        yield from group["senses"]
+
+
+def sense_rows(entry):
+    """Return leaves with the nearest enclosing phrase, including Longman parent titles."""
+    for block in [entry, *entry.get("expressions", [])]:
+        for group in block.get("senseGroups", [block]):
+            for sense in group["senses"]:
+                title = block.get("text") or group.get("pattern")
+                forms = (facts(sense["source"], "fixed_expression")
+                         or facts(group.get("source", {}), "fixed_expression"))
+                yield sense, [title] if title else forms
+
+
+def normalize(text):
+    return tidy(unicodedata.normalize("NFKC", text).casefold().replace("’", "'")).rstrip(".")
+
+
+def hints(sense, forms):
+    source = sense["source"]
+    definitions = source.get("definitions", {})
+    for en in definitions.get("en", []):
+        yield "definition", normalize(en)
+    for zh in definitions.get("zh", []):
+        gloss = normalize(zh)
+        if len(gloss) >= 2:
+            yield "whole_gloss", gloss
+        for part in re.split("[,;、]", gloss):
+            if re.fullmatch(r"[一-鿿]{2,}", part.strip()):
+                yield "gloss", part.strip()
+    for title in forms:
+        for part in normalize(title).split("|"):
+            key = re.sub("^(?:be |the )", "", part.strip()).removesuffix("(something)").strip()
+            if key:
+                yield "expression", key
+    for pattern in facts(source, "pattern"):
+        yield "pattern", normalize(pattern)
+
+
+def lexeme_pairs(doc):
+    for lex in doc["lexemes"]:
+        pos = lex["pos"].replace("_", " ")
+        matches = [e for e in doc.get("longman", []) if pos in e.get("pos", [])]
+        basis, match = "pos", pos
+        if doc.get("type") == "phrasal_verb":
+            matches = [e for e in matches if doc["headword"] in facts(e["source"], "expression_title")]
+            basis, match = "expression", doc["headword"]
+        elif len(matches) > 1:
+            ipa = {p["ipa"] for p in lex.get("pronunciations", {}).get("uk", [])}
+            matches = [e for e in matches if ipa.intersection(facts(e["source"], "pronunciation")[:1])]
+            basis, match = "pos_ipa", pos + " /" + ", ".join(sorted(ipa)) + "/"
+        if len(matches) == 1:
+            yield lex, matches[0], basis, match
+
+
+def sense_candidates(doc):
+    """Longman leaf -> Oxford leaf -> evidence. Never use prior editorial decisions."""
+    result = defaultdict(lambda: defaultdict(set))
+    for lex, lm, _, _ in lexeme_pairs(doc):
+        indices = []
+        for entry in (lex, lm):
+            index = defaultdict(set)
+            for sense, forms in sense_rows(entry):
+                for key in hints(sense, forms):
+                    index[key].add(sense["source"]["node"])
+            indices.append(index)
+        ox_index, lm_index = indices
+        for key, left in lm_index.items():
+            right = ox_index.get(key, set())
+            if len(left) == len(right) == 1:
+                src, = left
+                dst, = right
+                result[src][dst].add(key)
+    return result
+
+
+def direct_rule(candidates):
+    """Conservative rule for identifying a target, not merging or copying its content."""
+    if len(candidates) != 1:
+        return None
+    keys, = candidates.values()
+    evidence = Counter(k for k, _ in keys)
+    for k in ("definition", "whole_gloss"):
+        if evidence[k]:
+            return k
+    if evidence["gloss"] >= 2:
+        return "multiple_glosses"
+    if evidence["expression"] and evidence["gloss"]:
+        return "expression_gloss"
+    if evidence["pattern"] and evidence["gloss"]:
+        return "pattern_gloss"
+    return None
+
+
+def align(doc):
+    # Seed suggestions only. Confirmed links are maintained separately in editorial.
+    for lex, lm, basis, match in lexeme_pairs(doc):
+        add(lex, "longmanCandidates", dict(node=lm["source"]["node"], basis=basis, match=match))
+    items = {s["source"]["node"]: s for lex in doc["lexemes"] for s, _ in sense_rows(lex)}
+    for src, candidates in sense_candidates(doc).items():
+        for dst, keys in candidates.items():
+            for basis, match in sorted(keys):
+                if basis == "whole_gloss" and ("gloss", match) in keys:
+                    continue
+                add(items[dst], "longmanCandidates", dict(node=src, basis=basis, match=match))
+
+
+def sample(ox, lm):
+    for word in WORDS:
+        main = [t for t in trees(ox, "oaldpe", word) if t.word == word]
+        other = [t for t in trees(lm, "ldoce6", word) if t.word == word]
+        doc = dict(schemaVersion=4, type="word", headword=word,
+                   lexemes=[t.oxford(t.root) for t in main], longman=[t.longman(t.root) for t in other])
+        align(doc)
+        yield doc
+        for pv in PHRASALS:
+            if not pv.startswith(word + " "):
+                continue
+            (base, ref), = [(tree, fact) for tree, lex in zip(main, doc["lexemes"])
+                            for fact in lex["source"].get("facts", [])
+                            if fact["kind"] == "pvref" and fact["text"] == pv]
+            lookup = ref["targets"][0].split("#")[0]
+            verb, = [t for t in trees(ox, "oaldpe", lookup)
+                     if t.pos == ["phrasal verb"] and t.word == pv]
+            lex = verb.oxford(verb.root)
+            lex["inflectionBase"] = base.origin(base.root)
+            related = [t.longman(i) for t in other for i in t.groups[t.root]
+                       if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == pv]
+            phrase = dict(schemaVersion=4, type="phrasal_verb", headword=pv, lexemes=[lex], longman=related)
+            align(phrase)
+            yield phrase
+
+
+def export(db_dir, output):
+    check = validator()
+    with closing(connect(db_dir / "oaldpe.sqlite")) as ox, closing(connect(db_dir / "ldoce6.sqlite")) as lm:
+        documents = list(sample(ox, lm))
+    for doc in documents:
+        for error in check.iter_errors(doc):
+            raise ValueError(f"{doc['headword']} {error.json_path}: {error.validator} {error.validator_value}")
+    output.mkdir(parents=True, exist_ok=False)
+    for doc in documents:
+        with (output / filename(doc["headword"])).open("x", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    print(f"{len(documents)} validated editorial files in {output}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("db_dir", type=Path)
+    parser.add_argument("output", type=Path, help="new editorial directory")
+    args = parser.parse_args()
+    export(args.db_dir, args.output)
