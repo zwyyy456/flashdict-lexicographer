@@ -23,6 +23,8 @@ uv run --script scripts/word.py --work "$W" prepare record
 cat "$W/jobs/record/author.txt"
 ```
 
+默认沿用实验 C。`prepare` 从本地 lookup.zip 检索包含完整词头的多词表达，按相关性排序后在题面末尾追加至多 40 个候选，供编者查漏。试用实验 D 时执行 `prepare record --compact-phrases`，对动词短语密集的词头按释义中的共现情况调整顺序，最多保留 20 个候选。
+
 把这份题面交给独立的编写会话，将返回的精简 JSON 保存为 `$W/jobs/record/source.json`。在同一终端继续运行。
 
 ```sh
