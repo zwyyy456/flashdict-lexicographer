@@ -8,9 +8,11 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
 from mode_b import entries, merge, product, values
 from word_v4 import build, prepare, publish, read, write
+from proofread import audit, review
 
 
 OX = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
@@ -59,6 +61,10 @@ class ModeBTests(unittest.TestCase):
         edited, used = build(self.root, "test")
         self.assertEqual(used, {"L1"})
         self.assertFalse((self.root / "checks").exists())
+        report = audit(self.root, edited, self.root)
+        self.assertEqual(report["additions"][0]["source"], "L1")
+        self.assertTrue(any(x["match"] == "exact" for x in report["overlap"]))
+        self.assertFalse(report["longman"][0]["candidates"])
         self.assertEqual(edited, read(self.root / "editorial/test.json"))
         published = read(self.root / "dictionary/test.json")
         self.assertNotIn("longman", published)
@@ -71,9 +77,12 @@ class ModeBTests(unittest.TestCase):
             prepare(self.root, "test", self.root)
         with self.assertRaisesRegex(ValueError, "已有正文"):
             build(self.root, "test")
+        review(self.root, edited, "quiz")
         next(entries(edited))[-1]["definition"]["zh"] = "试用"
         publish(self.root, product(edited))
         self.assertIn("试用", (self.root / "preview/test.html").read_text(encoding="utf8"))
+        with self.assertRaisesRegex(ValueError, "不一致"):
+            review(self.root, edited, "score")
 
     def test_reject_unowned_fields_missing_rows_and_ambiguous_additions(self):
         doc = prepare(self.root, "test", self.root)

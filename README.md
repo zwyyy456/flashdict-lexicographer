@@ -4,11 +4,12 @@
 
 ## 本机使用
 
-仓库根目录是编纂 Skill。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
+仓库根目录是编纂 Skill，子目录是可单独调用的校对 Skill。两者共用底稿和发布程序。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
 ln -s "$PWD" "$HOME/.codex/skills/flashdict-lexicographer"
+ln -s "$PWD/flashdict-proofreader" "$HOME/.codex/skills/flashdict-proofreader"
 ```
 
 在 Codex 中用 `$flashdict-lexicographer` 调用。编纂数据放在单独的工作目录，避免把草稿和生成页面混入源码。
@@ -30,6 +31,16 @@ uv run --script scripts/word_v4.py --work "$W" build skewer
 ```
 
 至此编纂完成，查看 `$W/dictionary/skewer.json` 和 `$W/preview/skewer.html`。批量运行见[编纂 Skill](SKILL.md)。
+
+## 只对选中的复杂词加校
+
+例如一批词均已生成成品，只有 `go` 需要再核查短语。向 [校对 Skill](flashdict-proofreader/SKILL.md) 提供原工作目录和 `go` 即可。程序只读指定词的底稿并生成校对资料。需要修订时改对应底稿，用 `publish` 单独重建该词。
+
+```sh
+uv run --script flashdict-proofreader/scripts/proofread.py --work "$W" audit go
+```
+
+校对由 `$flashdict-proofreader` 按需执行，普通词无需调用。旧版 v3.1 工具和历史回放独立保留在仓库，不加入两个 Skill 的日常流程。
 
 ## 测试
 

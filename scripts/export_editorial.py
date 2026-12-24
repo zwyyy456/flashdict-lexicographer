@@ -473,6 +473,9 @@ def sense_candidates(doc):
         for entry in (lex, lm):
             index = defaultdict(set)
             for sense, forms in sense_rows(entry):
+                # Compiled drafts may already contain Longman additions.
+                if entry is lex and sense["source"].get("book") == "ldoce6":
+                    continue
                 for key in hints(sense, forms):
                     index[key].add(sense["source"]["node"])
             indices.append(index)
@@ -508,7 +511,8 @@ def align(doc):
     # Seed suggestions only. Confirmed links are maintained separately in editorial.
     for lex, lm, basis, match in lexeme_pairs(doc):
         add(lex, "longmanCandidates", dict(node=lm["source"]["node"], basis=basis, match=match))
-    items = {s["source"]["node"]: s for lex in doc["lexemes"] for s, _ in sense_rows(lex)}
+    items = {s["source"]["node"]: s for lex in doc["lexemes"] for s, _ in sense_rows(lex)
+             if s["source"].get("book") != "ldoce6"}
     for src, candidates in sense_candidates(doc).items():
         for dst, keys in candidates.items():
             for basis, match in sorted(keys):
