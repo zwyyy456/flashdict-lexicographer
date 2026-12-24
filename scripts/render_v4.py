@@ -1,0 +1,102 @@
+"""Render only validated v4 product data, sharing the FlashDict block markup."""
+from html import escape
+from itertools import count
+from urllib.parse import quote
+
+from mode_b import sections
+
+FORMS = dict(plural="复数", thirdPersonSingular="三单", past="过去式", pastParticiple="过去分词",
+             presentParticiple="现在分词", comparative="比较级", superlative="最高级")
+NOTES = dict(common_mistake="易错", distinction="辨析", usage="用法")
+
+
+def tag(cls, body, element="div"):
+    return f'<{element} class="{cls}">{body}</{element}>' if body else ""
+
+
+def badges(item):
+    result = []
+    for k, v in item.get("grammar", {}).items():
+        if isinstance(v, list):
+            result.extend(v)
+        elif k == "gradable":
+            result.append("gradable" if v else "not gradable")
+        else:
+            result.append(v.replace("_", " "))
+    for terms in item.get("labels", {}).values():
+        result.extend(terms)
+    levels = item.get("levels", {})
+    ox = levels.get("oxford", {})
+    if "cefr" in ox:
+        result.append(ox["cefr"])
+    result.extend(ox.get("wordLists", []))
+    for k, n in levels.get("longman", {}).items():
+        result.append("●" * n if k == "frequencyBand" else ("S" if k == "spoken" else "W") + str(n))
+    return tag("grammar", "".join(f"<span>{escape(t)}</span>" for t in result))
+
+
+def usage(item):
+    result = badges(item)
+    for key, name, cls in (("patterns", "句型", "pattern"), ("collocations", "搭配", "collocation")):
+        parts = []
+        for row in item.get(key, []):
+            if row.get("kind") == "group":
+                text = row["slot"] + "　" + " / ".join(row["items"]) + (" …" if row.get("truncated") else "")
+            else:
+                text = row["text"] + " " + row.get("zh", "")
+            parts.append(tag(cls, escape(text) + badges(row)))
+        if parts:
+            result += tag(key, f"<h5>{name}</h5>" + "".join(parts))
+    result += tag("usage-notes", "".join(
+        tag("usage-note", f'<b>{NOTES[n["type"]]}</b>' + escape(n["zh"])) for n in item.get("notes", [])))
+    links = []
+    for ref in item.get("relations", []):
+        target = quote(ref.get("lookup", ref["text"]), safe="")
+        links.append(f'<a href="entry://{target}">{escape(ref["text"])}</a>')
+    return result + tag("related-senses", " · ".join(links))
+
+
+def render(doc):
+    counter = count(1)
+    body = tag("entry-header", tag("headword", escape(doc["headword"]), "h1") +
+               tag("variants", escape(" / ".join(doc.get("variants", [])))) + usage(doc), "header")
+    for lex in doc["lexemes"]:
+        head = tag("pos", escape(lex["pos"].replace("_", " ")), "h2")
+        for region, items in lex.get("pronunciations", {}).items():
+            head += tag("pronunciation", ("英 " if region == "uk" else "美 ") + " ".join(
+                escape(p.get("condition", p.get("form", "")) + " /" + p["ipa"] + "/") for p in items), "span")
+        forms = "".join(tag("inflection", FORMS[k] + " " + escape(" / ".join(x["text"] for x in vs)))
+                        for k, vs in lex.get("inflections", {}).items())
+        main = tag("lexeme-header", tag("lexeme-title", head) + tag("inflections", forms) + usage(lex), "header")
+        phrases = ""
+        for block in [lex, *lex.get("expressions", [])]:
+            content = ""
+            for group in sections(block):
+                label = group.get("label", {})
+                heading = "　".join(filter(None, [group.get("pattern"), label.get("en"), label.get("zh")]))
+                text = ""
+                for sense in group["senses"]:
+                    definition = sense["definition"]
+                    # Standalone cards keep ancestor shells but lose their sibling headers.
+                    context = " · ".join(filter(None, (lex["pos"], block.get("text"), heading)))
+                    shared = badges(lex)
+                    if block is not lex:
+                        shared += badges(block)
+                    if group is not block:
+                        shared += badges(group)
+                    card = tag("card-context", escape(context) + shared)
+                    card += tag("sense-number", str(next(counter)), "span")
+                    card += tag("def-zh", escape(definition["zh"])) + tag("def-en", escape(definition["en"]))
+                    examples = "".join(tag("example", tag("ex-en", escape(ex["en"])) +
+                                           tag("ex-zh", escape(ex["zh"]))) for ex in sense["examples"])
+                    text += tag("sense", card + tag("examples", "<h5>例句</h5>" + examples) + usage(sense), "section")
+                if group is not block:
+                    text = tag("sense-group", tag("group-heading", escape(heading), "h3") + usage(group) + text)
+                content += text
+            if block is lex:
+                main += content
+            else:
+                header = tag("expression-text", escape(block["text"]), "h3") + usage(block)
+                phrases += tag("expression", tag("expression-header", header, "header") + content)
+        body += tag("lexeme", main + tag("expressions", phrases))
+    return tag("fd-dict entry", body, "article")

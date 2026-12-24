@@ -1,39 +1,35 @@
 # FlashDict Lexicographer
 
-供 Codex 使用的英汉学习词典编纂 Skill。每个词头独立编写，脚本合并核定的读音和词形，校验义项与例句，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。脚本本身不调用模型。
+供 Codex 使用的英汉学习词典编纂 Skill。每个词头独立编写，默认使用 v4 精简模式 B，程序整理牛津十和朗文六的结构化材料，回填并校验原创正文，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。脚本本身不调用模型。
 
 ## 本机使用
 
-仓库根目录就是 Skill 目录。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
+仓库根目录是编纂 Skill。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
 ln -s "$PWD" "$HOME/.codex/skills/flashdict-lexicographer"
 ```
 
-在 Codex 中用 `$flashdict-lexicographer` 调用。编纂数据放在单独的工作目录，避免把草稿、盲测答案和生成页面混入源码。
+在 Codex 中用 `$flashdict-lexicographer` 调用。编纂数据放在单独的工作目录，避免把草稿和生成页面混入源码。
 
 ## 试跑一个词
 
-在仓库根目录使用 uv。脚本声明了 Python 3.9+ 和 jsonschema 4.18–4.x 依赖。首次运行可能需要下载依赖，词典查询使用本地资源。
+先按[结构库说明](references/structure.md)准备两份本地 SQLite。以下命令从仓库根目录运行，脚本依赖 Python 3.9+ 和 jsonschema 4.18–4.x。
 
 ```sh
 W="$(mktemp -d)"
-uv run --script scripts/word.py --work "$W" prepare record
-cat "$W/jobs/record/author.txt"
+uv run --script scripts/word_v4.py --work "$W" prepare skewer
+cat "$W/jobs/skewer/author.txt"
 ```
 
-默认沿用实验 C。`prepare` 从本地 lookup.zip 检索包含完整词头的多词表达，按相关性排序后在题面末尾追加至多 40 个候选，供编者查漏。试用实验 D 时执行 `prepare record --compact-phrases`，对动词短语密集的词头按释义中的共现情况调整顺序，最多保留 20 个候选。
-
-把这份题面交给独立的编写会话，将返回的精简 JSON 保存为 `$W/jobs/record/source.json`。在同一终端继续运行。
+只将这份纯文本题面交给独立编写会话，把精简 JSON 回稿保存为 `$W/jobs/skewer/source.json`。在同一终端继续运行。
 
 ```sh
-uv run --script scripts/word.py --work "$W" build record
-uv run --script scripts/word.py --work "$W" audit record
-uv run --script scripts/word.py --work "$W" quiz record
+uv run --script scripts/word_v4.py --work "$W" build skewer
 ```
 
-查看 `$W/entries/record.json` 和 `$W/preview/record.html`。后两条命令只生成审校题面和反向选义题面。独立作答、评分和补丁修订详见 [Skill 流程](SKILL.md)。
+至此编纂完成，查看 `$W/dictionary/skewer.json` 和 `$W/preview/skewer.html`。批量运行见[编纂 Skill](SKILL.md)。
 
 ## 测试
 
@@ -45,9 +41,10 @@ uv run --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python -m unittest disco
 
 ## 参考
 
-- [事实准备与新词核验](references/facts.md)
-- [编纂规则及补丁格式](references/style.md)
-- [成品 JSON Schema](assets/entry.schema.json)
+- [v4 编纂底稿与精简回稿](references/editorial.md) · [成品 Schema](assets/entry.v4.schema.json)
+- [v3.1 事实准备与核验](references/facts.md)
+- [v3.1 编纂规则及补丁格式](references/style.md)
+- [v3.1 成品 JSON Schema](assets/entry.schema.json)
 - [离线资源来源与许可说明](assets/NOTICE.txt)
 - [独立提取朗文六与牛津十的原始层级、例句和引用](references/structure.md)
 

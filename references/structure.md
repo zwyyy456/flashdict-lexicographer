@@ -1,6 +1,6 @@
 # 朗文六和牛津十的本地结构库
 
-[提取脚本](../scripts/extract_structure.py) 每次读取一本本机 MDX，输出一个独立的 SQLite 文件。支持 lm6 版朗文六和 OALDPE 版牛津十。两库保留各自的划分、顺序和引用，不与 `merged_vocabulary` 合并，也不自动进入编写题面。数据库含原词典文本，只放在本地工作目录。
+[提取脚本](../scripts/extract_structure.py) 每次读取一本本机 MDX，输出一个独立的 SQLite 文件。支持 lm6 版朗文六和 OALDPE 版牛津十。两库保留各自的划分、顺序和引用，不与 `merged_vocabulary` 合并。v4 的 prepare 按指定词头只读两库。数据库含原词典文本，只放在本地工作目录。
 
 ## 重建
 

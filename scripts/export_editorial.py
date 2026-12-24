@@ -2,7 +2,7 @@
 # requires-python = ">=3.9"
 # dependencies = ["jsonschema>=4.18,<5"]
 # ///
-"""Seed v4 editorial files from two read-only structure databases. Never overwrite edits."""
+"""Seed v4 editorial files from read-only structure databases. Never overwrite edits."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -65,6 +65,11 @@ def facts(source, kind):
     return [x["text"] for x in source.get("facts", []) if x["kind"] == kind]
 
 
+def canonical_pos(pos):
+    return {"number": "numeral", "modal verb": "modal", "auxiliary verb": "auxiliary",
+            "phrasal verb": "verb"}.get(pos, pos.replace(" ", "_"))
+
+
 def grammar(raw):
     mapping = {"countable": ("countability", "countable"), "uncountable": ("countability", "uncountable"),
                "transitive": ("transitivity", "transitive"), "intransitive": ("transitivity", "intransitive"),
@@ -105,6 +110,11 @@ class Tree:
             self.children[p].append(row)
             scope = owner.get(p)
             if scope == -1:
+                owner[i] = -1
+            elif row["kind"] == "run_on":
+                # A Longman derivative has its own POS, grammar and examples.
+                # Keep its address without assigning descendants to the headword.
+                self.members[scope].append(row)
                 owner[i] = -1
             elif row["kind"] == "box" or row["cls"] == "usagebox":
                 self.members[scope].append(row)
@@ -265,6 +275,11 @@ class Tree:
                 add(levels, "wordLists", "Oxford"+size)
         for row in self.members[i]:
             k, c, val, node = row["kind"], row["cls"], row["value"], row["id"]
+            if k == "run_on":
+                for n in self.under(row):
+                    if n["kind"] == "derivative" and n["value"]:
+                        add(source, "facts", dict(node=n["id"], kind=k, text=n["value"], scope=node))
+                continue
             if k == "box" or c == "usagebox":
                 self.box(row, result, terms)
                 continue
@@ -298,7 +313,12 @@ class Tree:
             if k not in FACTS or not val:
                 continue
             parent = self.parent(row)
-            add(source, "facts", dict(node=node, kind=k, text=val, scope=row["parent_id"]))
+            # Mark nested labels and constraints so they cannot propagate from a
+            # variant or an example to its enclosing sense or whole lexeme.
+            local = row["parent_id"] == i or parent in ("entryhead", "webtop", "sensetop")
+            contextual = k in ("grammar", "label", "register", "region") and not local
+            add(source, "facts", dict(node=node, kind="context_" + k if contextual else k,
+                                      text=val, scope=row["parent_id"]))
             if not ox:
                 if k == "frequency" and re.fullmatch("[SW][123]", val):
                     levels["spoken" if val[0] == "S" else "written"] = int(val[1])
@@ -309,7 +329,9 @@ class Tree:
                 direct.append(val)
             elif k == "pattern":
                 add(result, "patterns", dict(text=val))
-            elif k == "inflection" and parent == "inflections":
+            # Local variants (e.g. chemist’s) keep their forms in source.facts.
+            # Only the entry itself owns a lexeme-wide inflection table.
+            elif k == "inflection" and parent == "inflections" and i == self.root:
                 group = self.rows[row["parent_id"]]
                 if tidy(group["head"] or "") == "(plural":
                     item = dict(text=val)
@@ -330,7 +352,7 @@ class Tree:
         kind = self.rows[i]["kind"]
         if kind == "entry":
             pos, = self.pos
-            result["pos"] = "verb" if pos == "phrasal verb" else pos.replace(" ", "_")
+            result["pos"] = canonical_pos(pos)
         elif kind == "sense_group":
             en, zh = self.first(i, "signpost"), self.first(i, "signpost_zh")
             if en and zh:
@@ -429,8 +451,8 @@ def hints(sense, forms):
 
 def lexeme_pairs(doc):
     for lex in doc["lexemes"]:
-        pos = lex["pos"].replace("_", " ")
-        matches = [e for e in doc.get("longman", []) if pos in e.get("pos", [])]
+        pos = lex["pos"]
+        matches = [e for e in doc.get("longman", []) if pos in map(canonical_pos, e.get("pos", []))]
         basis, match = "pos", pos
         if doc.get("type") == "phrasal_verb":
             matches = [e for e in matches if doc["headword"] in facts(e["source"], "expression_title")]
@@ -495,12 +517,22 @@ def align(doc):
                 add(items[dst], "longmanCandidates", dict(node=src, basis=basis, match=match))
 
 
+def word_draft(ox, lm, word):
+    """Select the exact spelling, including all homographs, on the source page."""
+    main = [t for t in trees(ox, "oaldpe", word.lower()) if t.word == word and t.pos]
+    if not main:
+        raise ValueError(f"{word}: no Oxford lexeme with a POS and this spelling")
+    other = [t for t in trees(lm, "ldoce6", word) if t.word == word]
+    doc = dict(schemaVersion=4, type="word", headword=word,
+               lexemes=[t.oxford(t.root) for t in main])
+    if other:
+        doc["longman"] = [t.longman(t.root) for t in other]
+    return doc, main
+
+
 def sample(ox, lm):
     for word in WORDS:
-        main = [t for t in trees(ox, "oaldpe", word) if t.word == word]
-        other = [t for t in trees(lm, "ldoce6", word) if t.word == word]
-        doc = dict(schemaVersion=4, type="word", headword=word,
-                   lexemes=[t.oxford(t.root) for t in main], longman=[t.longman(t.root) for t in other])
+        doc, main = word_draft(ox, lm, word)
         align(doc)
         yield doc
         for pv in PHRASALS:
@@ -514,7 +546,8 @@ def sample(ox, lm):
                      if t.pos == ["phrasal verb"] and t.word == pv]
             lex = verb.oxford(verb.root)
             lex["inflectionBase"] = base.origin(base.root)
-            related = [t.longman(i) for t in other for i in t.groups[t.root]
+            related = [t.longman(i) for t in trees(lm, "ldoce6", word) if t.word == word
+                       for i in t.groups[t.root]
                        if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == pv]
             phrase = dict(schemaVersion=4, type="phrasal_verb", headword=pv, lexemes=[lex], longman=related)
             align(phrase)

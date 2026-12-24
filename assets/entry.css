@@ -63,3 +63,6 @@
 .fd-dict .inflection{display:inline-flex;flex-wrap:wrap;gap:.25em;align-items:baseline}
 .fd-dict .form-ipa{font-size:.87em}
 .fd-dict .usage-note b{font-size:.94em}
+.fd-dict .group-heading{margin:1em 0 .25em;color:var(--accent);font-size:1em}
+.fd-dict .card-context{color:var(--accent);font-size:.85em}
+.fd-dict .lexeme-header ~ * .card-context{display:none}
