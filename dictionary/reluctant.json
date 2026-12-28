@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reluctant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈlʌktənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈlʌktənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "reluctant to do something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "eager"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "feel"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "不情愿的；勉强的",
+            "en": "not ready or willing to do something, either because you dislike the idea or because you have doubts about whether you should do it"
+          },
+          "examples": [
+            {
+              "en": "She was reluctant to lend her car to a new driver.",
+              "zh": "她不大愿意把车借给新手司机。"
+            },
+            {
+              "en": "After some thought, he gave his reluctant agreement.",
+              "zh": "考虑了一会儿后，他勉强同意了。"
+            }
+          ],
+          "explanation": {
+            "en": "A reluctant person may still do the thing, even though they do not want to.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "proportional",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəˈpɔːʃənl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəˈpɔːrʃənl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "proportional (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "approximately",
+                "roughly",
+                "directly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "成比例的；相称的",
+            "en": "having a size, amount or degree that changes in relation to or is suitable for something else"
+          },
+          "examples": [
+            {
+              "en": "The fee is proportional to the amount borrowed: borrow twice as much and the fee doubles.",
+              "zh": "费用与借款金额成正比：借款翻倍，费用也翻倍。"
+            },
+            {
+              "en": "The response should be proportional to the harm caused.",
+              "zh": "应对措施应与造成的损害相称。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "数学中，directly proportional to 表示与……成正比，inversely proportional to 表示与……成反比。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
