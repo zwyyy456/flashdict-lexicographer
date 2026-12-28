@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "incompatible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnkəmˈpætəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnkəmˈpætəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "incompatible (with something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "prove"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "entirely",
+                "totally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不相容的；不能同时成立的",
+            "en": "unable to exist or be accepted together because of basic differences"
+          },
+          "examples": [
+            {
+              "en": "The two witnesses gave incompatible accounts of the accident.",
+              "zh": "两名证人对事故的描述相互矛盾。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "合不来的；无法和睦相处的",
+            "en": "too different in character or beliefs to live or work happily together"
+          },
+          "examples": [
+            {
+              "en": "The partners were incompatible and eventually closed their business.",
+              "zh": "两位合伙人合不来，最终关闭了公司。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "incompatible (with something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "compatible"
+            }
+          ],
+          "definition": {
+            "zh": "不兼容的；不能一起使用或混合的",
+            "en": "of different types that cannot be used or mixed together"
+          },
+          "examples": [
+            {
+              "en": "This charger is incompatible with my phone.",
+              "zh": "这个充电器与我的手机不兼容。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}
