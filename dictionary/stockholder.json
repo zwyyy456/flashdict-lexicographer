@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "stockholder",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈstɒkhəʊldə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈstɑːkhəʊldər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "shareholder"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "sole",
+                "major",
+                "majority"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + stockholder",
+              "items": [
+                "cheat",
+                "defraud",
+                "mislead"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "stockholder + verb",
+              "items": [
+                "vote"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "stockholder + noun",
+              "items": [
+                "meeting"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "stockholder in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "股东；股票持有人",
+            "en": "a person who owns shares in a company"
+          },
+          "examples": [
+            {
+              "en": "Each stockholder can vote at the company's annual meeting.",
+              "zh": "每位股东都可以在公司年会上投票。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "especially North American English"
+        ]
+      }
+    }
+  ]
+}
