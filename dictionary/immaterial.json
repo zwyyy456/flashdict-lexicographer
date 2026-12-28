@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "immaterial",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪməˈtɪəriəl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪməˈtɪriəl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "immaterial to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "entirely",
+                "quite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "无关紧要的",
+            "en": "not important in a particular situation"
+          },
+          "examples": [
+            {
+              "en": "The color of the envelope is immaterial to the decision.",
+              "zh": "信封的颜色对这项决定无关紧要。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "material"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "无形体的；非物质的",
+            "en": "having no physical body or form"
+          },
+          "examples": [
+            {
+              "en": "The philosopher described the mind as immaterial.",
+              "zh": "这位哲学家认为心灵是非物质的。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
