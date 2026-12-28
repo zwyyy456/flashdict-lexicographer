@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "trading",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtreɪdɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtreɪdɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "busy",
+                "heavy",
+                "hectic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "trading + verb",
+              "items": [
+                "begin",
+                "open",
+                "close"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "trading + noun",
+              "items": [
+                "partner"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "贸易；交易；经商",
+            "en": "the activity of buying and selling goods, services or financial assets"
+          },
+          "examples": [
+            {
+              "en": "Trading in fresh produce begins early at the market.",
+              "zh": "市场里的新鲜农产品交易很早就开始了。"
+            },
+            {
+              "en": "Trading in the company's shares was suspended for the day.",
+              "zh": "该公司股票当天暂停交易。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
