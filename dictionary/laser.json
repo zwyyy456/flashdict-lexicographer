@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "laser",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈleɪzə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈleɪzər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "powerful",
+                "infrared"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + laser",
+              "items": [
+                "use",
+                "aim",
+                "fire"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "laser + noun",
+              "items": [
+                "beam",
+                "blast",
+                "light"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "激光器；产生相干光束的装置",
+            "en": "a device that produces a beam of light whose waves are in step, used for cutting, medicine and other purposes"
+          },
+          "examples": [
+            {
+              "en": "The technician adjusted the laser before cutting the metal sheet.",
+              "zh": "技术人员在切割金属板之前调好了激光器。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "激光；激光器发出的光束",
+            "en": "a beam of light produced by a laser device"
+          },
+          "examples": [
+            {
+              "en": "A red laser traced a line across the wall.",
+              "zh": "一道红色激光在墙上划出一条线。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
