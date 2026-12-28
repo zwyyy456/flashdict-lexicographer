@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cargo",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkɑːɡəʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkɑːrɡəʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "cargoes"
+          },
+          {
+            "text": "cargos"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bulk",
+                "heavy",
+                "precious"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cargo",
+              "items": [
+                "carry",
+                "haul",
+                "move"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cargo + noun",
+              "items": [
+                "aircraft",
+                "boat",
+                "carrier"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "船、飞机或机动车装载的货物",
+            "en": "goods carried by a ship, aircraft or motor vehicle"
+          },
+          "examples": [
+            {
+              "en": "The plane delivered its cargo of medical supplies before dawn.",
+              "zh": "飞机在黎明前运抵了所载的医疗物资。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
