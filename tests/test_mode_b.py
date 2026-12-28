@@ -12,6 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
+from extract_phrase_links import SCHEMA, assemble
 import proofread
 import word_v4
 from mode_b import entries, merge, product, supplements, values
@@ -69,6 +70,12 @@ class ModeBTests(unittest.TestCase):
         self.assertEqual(used, {"L1"})
         self.assertFalse((self.root / "checks").exists())
         report = audit(self.root, edited, self.root)
+        prompt = (self.root / "checks/test.audit.txt").read_text(encoding="utf8")
+        self.assertIn("正文已增补自 L1", prompt)
+        self.assertIn("O3 to assess interest", prompt)
+        self.assertNotIn("O4 ", prompt)
+        self.assertIn('"publishedUsage":', prompt)
+        self.assertIn('"transitivity": "transitive"', prompt)
         self.assertEqual(report["additions"][0]["source"], "L1")
         self.assertTrue(any(x["match"] == "exact" for x in report["overlap"]))
         self.assertFalse(report["longman"][0]["candidates"])
@@ -106,6 +113,9 @@ class ModeBTests(unittest.TestCase):
         self.assertEqual(page.count('class="explanation-en"'), 3)
         self.assertLess(page.index('class="def-en"'), page.index("A &lt; B &amp; C"))
         self.assertLess(page.index("A &lt; B &amp; C"), page.index('class="examples"'))
+        report = audit(self.root, edited, self.root)
+        self.assertEqual({h["sense"] for h in report["overlap"] if h["field"] == "explanation"}, {3, 4})
+        self.assertIn('"explanation": {"en": "A < B & C"}', (self.root / "checks/test.audit.txt").read_text())
 
     def test_explanation_cannot_replace_definition_or_include_extra_fields(self):
         self.books()
@@ -119,6 +129,16 @@ class ModeBTests(unittest.TestCase):
                 next(entries(edited))[-1]["explanation"] = value
                 self.assertFalse(EDITORIAL.is_valid(edited))
                 self.assertFalse(FINAL.is_valid(product(edited)))
+
+    def test_audit_exposes_published_patterns_collocations_and_labels(self):
+        lex = {"labels": {"attitude": ["approving"]}}
+        sense = {"patterns": [{"text": "without delay"}],
+                 "collocations": [{"kind": "group", "slot": "phrases", "items": ["the chemist’s"]}],
+                 "source": {"book": "oaldpe"}}
+        fields = proofread.published_usage(lex, lex, lex, sense)
+        self.assertEqual(fields["lexeme"], lex)
+        self.assertEqual(set(fields["sense"]), {"patterns", "collocations"})
+        self.assertEqual(set(fields), {"lexeme", "sense"})
 
     def test_reject_unowned_fields_missing_rows_and_ambiguous_additions(self):
         self.books()
@@ -186,6 +206,8 @@ class ModeBTests(unittest.TestCase):
         write(self.root / "jobs/test/source.json", self.reply)
         doc, used = build(self.root, "test")
         self.assertEqual(used, {"L1", "L3"})
+        report = audit(self.root, doc, self.root)
+        self.assertEqual([(r["sense"], r["source"]) for r in report["additions"]], [(3, "L1"), (5, "L3")])
         doc["lexemes"][0]["expressions"][0]["senses"].reverse()
         with self.assertRaisesRegex(ValueError, "末尾"):
             product(doc)
@@ -216,6 +238,7 @@ class ModeBTests(unittest.TestCase):
         self.assertNotIn("grammar", second)
         self.assertEqual(second["labels"]["register"], ["literary"])
         self.assertEqual(second["definition"]["zh"], "长眠")
+        self.assertEqual(len(audit(self.root, edited, self.root)["additions"]), 2)
         edited["lexemes"][0]["expressions"][0]["text"] = "half asleep"
         with self.assertRaisesRegex(ValueError, "固定表达"):
             product(edited)
@@ -283,9 +306,52 @@ class ModeBTests(unittest.TestCase):
         self.assertNotIn("source", added)
         self.assertNotIn("longmanNodes", added)
         self.assertEqual(added["senses"][0]["grammar"], {"countability": "countable"})
+        report = audit(self.root, edited, self.root)
+        self.assertEqual(report["additions"][0]["sense"], 2)
+        self.assertFalse(report["longman"][0]["candidates"])
         edited["lexemes"].reverse()
         with self.assertRaisesRegex(ValueError, "末尾"):
             product(edited)
+        edited["lexemes"].reverse()
+        edited["lexemes"][1]["pos"] = "verb"
+        with self.assertRaisesRegex(ValueError, "词性"):
+            audit(self.root, edited, self.root)
+
+    def test_revised_additions_checked_before_publish_and_audit(self):
+        self.books()
+        prepare(self.root, "test", self.root)
+        write(self.root / "jobs/test/source.json", self.reply)
+        edited, _ = build(self.root, "test")
+        path = self.root / "editorial/test.json"
+        output = self.root / "dictionary/test.json"
+        original = output.read_bytes()
+        for problem in ("重复", "未知", "词性", "固定表达", "末尾", "来源不符"):
+            with self.subTest(problem=problem):
+                doc = deepcopy(edited)
+                lex = doc["lexemes"][0]
+                groups = lex["senseGroups"]
+                extra = groups[-1]["senses"][0]
+                if problem == "重复":
+                    lex["expressions"][0]["senses"].append(extra)
+                elif problem == "未知":
+                    extra["source"]["node"] = 9999
+                elif problem == "词性":
+                    lex["pos"] = "noun"
+                elif problem == "固定表达":
+                    extra["source"] = supplements(doc)["L3"][2]["source"]
+                elif problem == "末尾":
+                    groups.insert(0, groups.pop())
+                else:
+                    extra["source"]["lookup"] = "wrong"
+                EDITORIAL.validate(doc)
+                write(path, doc)
+                for cli, action in ((word_v4, "publish"), (proofread, "audit")):
+                    args = ["cmd", "--work", str(self.root), "--db", str(self.root), action, "test"]
+                    with patch.object(sys, "argv", args), redirect_stderr(StringIO()) as log:
+                        self.assertEqual(cli.main(), 1)
+                    self.assertIn(problem, log.getvalue())
+                self.assertEqual(original, output.read_bytes())
+                self.assertFalse((self.root / "checks").exists())
 
     def test_phrasal_verb_shared_page_and_embedded_longman_senses(self):
         base = OX.replace("test</h1>", 'take<span class="hm">1</span></h1>').replace(
@@ -304,6 +370,25 @@ class ModeBTests(unittest.TestCase):
         self.assertEqual(lex["inflectionBase"]["lookup"], "take")
         self.assertEqual(lex["senseGroups"][0]["pattern"], "take off")
         self.assertEqual(list(supplements(doc)), ["L1"])
+        merge(doc, dict(lexemes=[dict(senses=[body("起飞")])]))
+        index = self.root / "phrases.sqlite"
+        with closing(sqlite3.connect(index)) as db:
+            db.executescript(SCHEMA)
+            node = doc["longman"][0]["source"]["node"]
+            for book, key, target, page, at in [
+                    ("oaldpe", "take-off", 1, "put-on", 1),
+                    ("oaldpe", "take-off", 2, "take-off", 2),
+                    ("ldoce6", "take", 1, "away", node + 1),
+                    ("ldoce6", "take", 2, "unrelated", node - 1),
+                    ("ldoce6", "take-off", 3, "wrong-book", 1)]:
+                db.execute("INSERT INTO phrase VALUES(?,?,?,?,?,?,?,?,?)",
+                           (book, target, page, target, page, "idiom", page, target, None))
+                db.execute("INSERT INTO reference VALUES(?,?,?,?,?,?,?,?,?)",
+                           (book, key, 1, at, target, page, None, target, "anchor"))
+            assemble(db)
+        refs = audit(self.root, doc, self.root, index)["crossReferences"]
+        self.assertEqual([(r["book"], r["lookup"]) for r in refs],
+                         [("ldoce6", "away"), ("oaldpe", "put-on")])
 
     def test_compound_pos_and_form_references(self):
         ox = """<div class="entry"><div class="webtop"><h1 class="headword">fast</h1>

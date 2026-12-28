@@ -1,4 +1,4 @@
 interface:
-  display_name: "FlashDict 复杂词校对"
-  short_description: "按需校对已编纂的 FlashDict 复杂词，核查分义、短语和例句"
-  default_prompt: "用 $flashdict-proofreader 仅校对指定的复杂词，根据已有底稿给出问题和修订建议。"
+  display_name: "FlashDict 独立校对"
+  short_description: "逐词审核并分级，核对每条重合和暂存候选"
+  default_prompt: "用 $flashdict-proofreader 独立审核指定词条或词表，分开报告明确错误、值得优化和待核实项，逐条核对重合与暂存候选，保留原稿。"

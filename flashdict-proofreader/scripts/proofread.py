@@ -4,6 +4,7 @@
 # ///
 """Check a compiled FlashDict editorial without changing the dictionary."""
 import argparse
+import csv
 from contextlib import closing
 import json
 from pathlib import Path
@@ -15,8 +16,9 @@ import sys
 from jsonschema import ValidationError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from audit_contract import instructions, output_rules
 from export_editorial import connect, direct_rule, filename, normalize, sense_candidates
-from mode_b import entries, materials, product, supplements
+from mode_b import entries, materials, product, supplements, validate_additions
 from word_v4 import EDITORIAL, FINAL, ROOT, read, write
 
 
@@ -24,25 +26,31 @@ def overlap(doc, db):
     """Local references only. A six-word match is evidence for review, not a veto."""
     matches = []
     for book, section in (("oaldpe", "lexemes"), ("ldoce6", "longman")):
+        source_text = {}
         phrases = {}
         exact = {}
         with closing(connect(db / (book + ".sqlite"))) as con:
             for lex in doc.get(section, []):
+                if lex["source"]["book"] != book:
+                    continue
                 node = lex["source"]["node"]
                 for n, kind, text in con.execute("""
                     SELECT id,kind,value FROM nodes WHERE id BETWEEN ? AND (SELECT last_id FROM nodes WHERE id=?)
                     AND kind IN ('definition_en','definition_zh','example_en','note_example_en','incorrect_example')
                     AND value IS NOT NULL ORDER BY id""", (node, node)):
                     k = {"definition_en": "en", "definition_zh": "zh"}.get(kind, "example")
+                    source_text[n] = text
                     tokens = tokenize(k, text)
                     exact[k, tokens] = n
                     if k != "zh":
                         for j in range(len(tokens)-5):
                             phrases.setdefault((k, tokens[j:j+6]), n)
         for i, (_, _, _, s) in enumerate(entries(doc), 1):
-            fields = [("en", s["definition"]["en"]), ("zh", s["definition"]["zh"])]
-            fields.extend(("example", ex["en"]) for ex in s["examples"])
-            for j, (k, text) in enumerate(fields):
+            fields = [("en", "en", s["definition"]["en"]), ("zh", "zh", s["definition"]["zh"])]
+            if "explanation" in s:
+                fields.append(("explanation", "en", s["explanation"]["en"]))
+            fields.extend((f"example {j}", "example", ex["en"]) for j, ex in enumerate(s["examples"], 1))
+            for field, k, text in fields:
                 tokens = tokenize(k, text)
                 if not tokens or (k == "zh" and len(tokens) < 8):
                     continue
@@ -52,8 +60,8 @@ def overlap(doc, db):
                     node = next((phrases[k, tokens[a:a+6]] for a in range(len(tokens)-5)
                                  if (k, tokens[a:a+6]) in phrases), None)
                 if node:
-                    matches.append(dict(sense=i, field=k if j < 2 else f"example {j-1}",
-                                        match=match, book=book, node=node))
+                    matches.append(dict(id=f"R{len(matches)+1}", sense=i, field=field,
+                                        match=match, book=book, node=node, reference=source_text[node]))
     return matches
 
 
@@ -62,7 +70,20 @@ def tokenize(kind, text):
     return tuple(re.findall(pattern, normalize(text)))
 
 
-def review(work, doc, action):
+def published_usage(lex, block, group, sense):
+    """Show what the reader actually gets, with each field at its original scope."""
+    scopes = [("lexeme", lex)]
+    if block is not lex:
+        scopes.append(("expression", block))
+    if group is not block:
+        scopes.append(("group", group))
+    scopes.append(("sense", sense))
+    fields = ("pronunciations", "inflections", "grammar", "labels", "patterns", "collocations", "relations")
+    return {name: {key: row[key] for key in fields if key in row}
+            for name, row in scopes if any(key in row for key in fields)}
+
+
+def review(work, doc, action, report=None):
     word = doc["headword"]
     key = filename(word)[:-5]
     folder = work / "blind" / key
@@ -74,15 +95,18 @@ def review(work, doc, action):
         questions.extend((n, a["en"]) for a in s["examples"])
         audit.append({"n": n, "context": options[-1][1], "book": s["source"]["book"],
                       "node": s["source"]["node"], "reference": s["source"].get("definitions", {}),
-                      "grammar": [x["grammar"] for x in [lex, group, s] if "grammar" in x and x is not block]
-                      + ([block["grammar"]] if "grammar" in block else []),
+                      "publishedUsage": published_usage(lex, block, group, s),
                       "definition": s["definition"], "examples": s["examples"], "notes": s.get("notes", [])})
+        if "explanation" in s:
+            audit[-1]["explanation"] = s["explanation"]
     if action == "audit":
-        prompt = f"独立审校 {word}。核对偏义、例译、语法、遗漏和重复。检查短语归属与增补义，资料中的序号只表示顺序，book 表示来源。只报有证据的问题，写 JSON 数组，标明义序和原因。\n"
-        text = json.dumps(audit, ensure_ascii=False)
+        prompt = instructions(any("explanation" in row for row in audit))
         notes = [lex.get("notes", []) for lex in doc["lexemes"]]
-        write(work / "checks" / (key + ".audit.txt"), prompt + text + "\n词元说明 " +
-              json.dumps(notes, ensure_ascii=False) + "\n" + materials(doc))
+        text = "\n".join([prompt, f"词头 {word}，成品义项如下", json.dumps(audit, ensure_ascii=False),
+                          "词元说明 " + json.dumps(notes, ensure_ascii=False), materials(doc),
+                          "本地核查线索，命中不代表有错。", json.dumps(report, ensure_ascii=False),
+                          output_rules(len(audit), report)])
+        write(work / "checks" / (key + ".audit.txt"), text)
         return
     if len(options) < 2:
         raise ValueError("单义词无需反选，请使用 audit")
@@ -113,13 +137,12 @@ def review(work, doc, action):
 def check(doc, db):
     """Recompute review evidence from the current editorial, never from a stale job."""
     rows = list(entries(doc))
-    sources = supplements(doc)
-    codes = {s["source"]["node"]: key for key, (_, _, s) in sources.items()}
+    codes = validate_additions(doc)
     additions = []
     for i, (_, _, _, sense) in enumerate(rows, 1):
         source = sense["source"]
         if source["book"] == "ldoce6":
-            additions.append(dict(sense=i, node=source["node"], source=codes.get(source["node"])))
+            additions.append(dict(sense=i, node=source["node"], source=codes[source["node"]]))
     return dict(headword=doc["headword"], additions=additions, overlap=overlap(doc, db),
                 longman=alignment_report(doc))
 
@@ -136,19 +159,58 @@ def alignment_report(doc):
     return rows
 
 
+def cross_references(doc, db, links):
+    """Use each book's page keys, restricting embedded verbs to their own subtree."""
+    scopes = set()
+    for lex in [*doc["lexemes"], *doc.get("longman", [])]:
+        src = lex["source"]
+        scopes.add((src["book"], src["lookup"], src["node"] if "entry" in src else None))
+    own = {(book, key) for book, key, _ in scopes}
+    evidence = {}
+    for book, lookup, node in scopes:
+        if node is None:
+            rows = links.execute("""
+                SELECT lookup, title, target, via FROM lookup_links
+                WHERE book=? AND source=? AND via<>'reverse'
+            """, (book, lookup))
+        else:
+            # Exclude the parent verb's sidebar and sibling verbs on the same page.
+            with closing(connect(db / (book + ".sqlite"))) as con:
+                bounds = con.execute("SELECT last_id FROM nodes WHERE id=?", (node,)).fetchone()
+            if not bounds:
+                raise ValueError(f"{book} 缺少来源节点 {node}，请核对结构库版本")
+            rows = links.execute("""
+                SELECT p.lookup, coalesce(p.title,p.head), r.target, r.via
+                FROM reference r JOIN phrase p ON p.book=r.book AND p.node=r.target
+                WHERE r.book=? AND r.source=? AND r.at_node BETWEEN ? AND ?
+            """, (book, lookup, node, bounds["last_id"]))
+        for page, title, target, via in rows:
+            if (book, page) not in own:
+                evidence.setdefault((book, page, title, target), set()).add(via)
+    return [dict(book=b, lookup=k, title=t, target=n, evidence=",".join(sorted(v)))
+            for (b, k, t, n), v in sorted(evidence.items())]
+
+
 def audit(work, doc, db, index=None):
     """Prepare a single selected word's evidence. Do not edit or recompile it."""
     report = check(doc, db)
+    report["held"] = []
+    held = work / "held.tsv"
+    if held.exists():
+        with held.open(encoding="utf-8-sig", newline="") as f:
+            reader = csv.DictReader(f, delimiter="\t")
+            if not {"headword", "source"}.issubset(reader.fieldnames or []):
+                raise ValueError("held.tsv 需要 headword、source 列")
+            codes = dict.fromkeys(r["source"] for r in reader if r["headword"] == doc["headword"])
+        if not codes.keys() <= supplements(doc).keys():
+            raise ValueError(f"{doc['headword']} 暂存来源缺失或编号与本词不符，请核对 held.tsv")
+        report["held"] = list(codes)
     if index:
         with closing(connect(index)) as links:
-            report["crossReferences"] = [dict(row) for row in links.execute("""
-                SELECT book, lookup, title, target, group_concat(DISTINCT via) AS evidence
-                FROM lookup_links WHERE source=? AND lookup<>? AND via<>'reverse'
-                GROUP BY book, target, lookup, title ORDER BY book, lookup, title, target
-            """, (doc["headword"], doc["headword"]))]
+            report["crossReferences"] = cross_references(doc, db, links)
     stem = filename(doc["headword"])[:-5]
     write(work / "checks" / (stem + ".review.json"), report)
-    review(work, doc, "audit")
+    review(work, doc, "audit", report)
     return report
 
 
