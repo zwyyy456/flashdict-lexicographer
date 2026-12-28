@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reliance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈlaɪəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈlaɪəns"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable",
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "reliance (on/upon somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "exclusive",
+                "sole"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of reliance",
+              "items": [
+                "degree"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + reliance",
+              "items": [
+                "place",
+                "increase",
+                "decrease"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "reliance on",
+                "reliance upon"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "依赖；依靠；信赖",
+            "en": "the state of needing or being able to depend on someone or something"
+          },
+          "examples": [
+            {
+              "en": "The island's reliance on imported fuel makes electricity expensive.",
+              "zh": "岛上依赖进口燃料，导致电费高昂。"
+            },
+            {
+              "en": "She placed great reliance on her colleague's judgment.",
+              "zh": "她非常信赖同事的判断。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
