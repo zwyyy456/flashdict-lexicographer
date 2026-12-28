@@ -7,9 +7,49 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from extract_structure import extract
+from export_editorial import oxford_lexemes, trees
+from oxford3000 import PREFIX, records
 
 
 class StructureTests(unittest.TestCase):
+    def test_oxford3000_follows_list_spelling_and_retains_pos(self):
+        def page(level, word, target, pos):
+            html = f'<ul><li><a href="entry://{target}">{word}</a><span class="pos">{pos}</span></li></ul>'
+            return (PREFIX + level).encode(), html.encode()
+
+        pages = [page('a1', 'water', 'water#water_1', 'noun'),
+                 page('a2', 'water', 'water#water_2', 'verb'),
+                 page('b1', 'ought', 'ought-to', 'modal verb'),
+                 page('b2', 'mission', 'impossible', 'noun'),
+                 (b'water', b'<div class="entry"><h1 class="headword">water</h1><li class="sense"></li></div>')]
+        with closing(sqlite3.connect(':memory:')) as db:
+            extract(db, 'oaldpe', reversed(pages))
+            rows = list(records(db))
+            self.assertEqual([r[3] for r in rows], ['noun', 'verb', 'modal verb', 'noun'])
+            self.assertEqual(list(dict.fromkeys(r[-1] for r in rows)), ['water', 'ought to', 'mission'])
+            db.execute("DELETE FROM pages WHERE lookup=?", (PREFIX + 'b2',))
+            with self.assertRaisesRegex(ValueError, 'b2'):
+                list(records(db))
+
+    def test_numeral_pos_on_main_senses(self):
+        html = """<div class="entry"><h1 class="headword">forty</h1>
+          <li class="sense" id="a"><span class="pos">number</span></li>
+          <li class="sense" id="b"><span class="sensetop"><span class="pos">noun</span></span></li>
+          <span class="idm-g"><span class="idm">in your forties</span>
+          <li class="sense" id="c"></li></span></div>"""
+        with closing(sqlite3.connect(':memory:')) as db:
+            extract(db, 'oaldpe', [(b'forty', html.encode())])
+            db.row_factory = sqlite3.Row
+            tree, = trees(db, 'oaldpe', 'forty')
+            number, noun = oxford_lexemes(tree)
+            self.assertEqual([number['pos'], noun['pos']], ['numeral', 'noun'])
+            self.assertEqual([x['senses'][0]['source']['anchor'] for x in (number, noun)], ['a', 'b'])
+            self.assertNotIn('expressions', number)
+            self.assertEqual(noun['expressions'][0]['text'], 'in your forties')
+            # Missing POS evidence must not inherit the previous sense's label.
+            tree.members[tree.groups[tree.root][1]] = []
+            self.assertEqual(oxford_lexemes(tree), [])
+
     def test_oxford_repeated_pattern_and_nested_translation(self):
         idiom = '<span class="idm-g" id="ig"><li class="sense" id="is"></li></span>'
         senses = ''.join(
