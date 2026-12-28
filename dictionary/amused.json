@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "amused",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈmjuːzd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈmjuːzd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "amused at/by something"
+            },
+            {
+              "text": "amused to see, find, learn, etc."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "by"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "觉得好笑的；被逗乐的",
+            "en": "thinking something is funny and wanting to smile or laugh"
+          },
+          "examples": [
+            {
+              "en": "She looked amused when the dog stole her hat.",
+              "zh": "狗叼走她的帽子时，她看起来觉得很好笑。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "not amused 常含不悦或恼怒之意，表示某人对某事很不满。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "keep somebody amused",
+          "senses": [
+            {
+              "definition": {
+                "zh": "让某人有事可做或得到娱乐，免得无聊",
+                "en": "to entertain or interest someone so they do not get bored"
+              },
+              "examples": [
+                {
+                  "en": "We brought drawing supplies to keep the children amused on the train.",
+                  "zh": "我们带了画画用品，让孩子们在火车上有事可玩。"
+                }
+              ],
+              "explanation": {
+                "en": "The person does not have to laugh; staying interested is enough.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}
