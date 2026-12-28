@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inmate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪnmeɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪnmeɪt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "fellow",
+                "former",
+                "new"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inmate",
+              "items": [
+                "transfer",
+                "free",
+                "release"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "inmate + verb",
+              "items": [
+                "escape",
+                "serve something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "inmate + noun",
+              "items": [
+                "population"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "among inmates"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（监狱、精神病院等机构的）囚犯，住院者",
+            "en": "a person living in an institution such as a prison or psychiatric hospital"
+          },
+          "examples": [
+            {
+              "en": "The inmates are allowed to borrow books from the prison library.",
+              "zh": "囚犯可以从监狱图书馆借书。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
