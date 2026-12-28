@@ -1,0 +1,14 @@
+# 不在这里保存密钥。OPENAI_BASE_URL 和 OPENAI_MODEL 可覆盖下列两项。
+base_url = "https://api.openai.com/v1"
+model = ""
+concurrency = 3
+requests_per_minute = 30
+timeout_seconds = 180
+network_retries = 2
+repair_retries = 1
+
+# 可选。按当前模型每百万 token 的美元单价填写，未配置时不估价。
+# [pricing]
+# input = ...
+# cached_input = ...
+# output = ...
