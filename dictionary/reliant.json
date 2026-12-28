@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reliant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈlaɪənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈlaɪənt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "reliant on/upon somebody/something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "dependent"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "heavily",
+                "completely",
+                "entirely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on",
+                "upon"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "依赖的；依靠的",
+            "en": "needing someone or something in order to live, work or succeed"
+          },
+          "examples": [
+            {
+              "en": "The village is reliant on the river for its water supply.",
+              "zh": "这个村庄依靠那条河供水。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

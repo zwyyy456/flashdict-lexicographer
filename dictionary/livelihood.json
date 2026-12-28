@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "livelihood",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlaɪvlihʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlaɪvlihʊd"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both",
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "living"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + livelihood",
+              "items": [
+                "earn",
+                "gain",
+                "provide"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "livelihood + verb",
+              "items": [
+                "depend on something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a means of livelihood",
+                "a source of livelihood"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "生计；谋生手段",
+            "en": "a way of earning the money needed to live"
+          },
+          "examples": [
+            {
+              "en": "She earns her livelihood by repairing bicycles.",
+              "zh": "她靠修理自行车谋生。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
