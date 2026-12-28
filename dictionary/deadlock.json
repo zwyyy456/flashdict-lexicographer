@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "deadlock",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdedlɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdedlɑːk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "stalemate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "political"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + deadlock",
+              "items": [
+                "reach",
+                "break",
+                "end"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in deadlock",
+                "deadlock between",
+                "deadlock in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "end in deadlock",
+                "end in a deadlock"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "僵局；僵持不下",
+            "en": "a situation where people cannot reach an agreement or settle a disagreement"
+          },
+          "examples": [
+            {
+              "en": "A new proposal finally broke the deadlock in the negotiations.",
+              "zh": "一项新提案终于打破了谈判的僵局。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "需用钥匙开关的门锁",
+            "en": "a door lock that needs a key to lock or unlock it"
+          },
+          "examples": [
+            {
+              "en": "The front door has a deadlock, so you'll need a key to open it even from inside.",
+              "zh": "前门装了这种门锁，所以即使从屋内开门也需要钥匙。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
