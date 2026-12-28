@@ -30,6 +30,27 @@ uv run --script batch.py retry
 
 `build` 直接生成完整词条。`explain` 另行调用模型，阅读成品后按需追加英文讲解。高优先级默认展示，中优先级点击“查看讲解”展开。默认产物在 `work/batch/`，可打开 `preview/skewer.html` 查看词条。审核只交意见，责任编辑写入 `revised/` 副本，独立复核只报告差异。定稿程序按关联补丁整组选择，输出到 `final/`。各阶段不自动触发下一阶段。在 [API 使用说明](references/api.md) 中查看分阶段运行、限速、重试和成本统计。
 
+## 用本机 Codex CLI 续跑 Oxford 3000
+
+本批共 2,981 个词头。第 001 组单独试跑并保留，[续跑脚本](scripts/oxford3000_batch/run.py) 只处理第 002–100 组。每组每阶段共用一次 CLI 会话，最多三组并行。编纂、讲解、反选、审核、修订和复核分别使用脚本中指定的模型和思考强度，定稿在本地完成。
+
+已有 `work/oxford3000/balanced/` 时沿用现有分组。首次准备时需要两份结构库和短语索引，以下步骤只在新目录执行一次。
+
+```sh
+D=work/oxford3000
+python3 scripts/oxford3000.py --output "$D"
+uv run --script batch.py build --words "$D/words.txt" --work "$D/run" --index work/phrase_index/phrases.sqlite --dry-run
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/regroup.py
+```
+
+在 macOS 上确认 `/opt/homebrew/bin/codex` 已登录、同一批次没有其他进程运行后，执行下列命令会消耗 Codex 额度。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py
+```
+
+进度见 `work/oxford3000/production/progress.md`，定稿见同目录下的 `final/dictionary/`。续跑依赖原有分组、逐词文件和 `runs/` 日志。首次未收到回稿时立即重试，部分回稿时只补未交词，遇到限流则等待。
+
 ## 本机使用
 
 仓库根目录是编纂 Skill，子目录是可单独调用的校对 Skill。另有[责任编辑 Skill](flashdict-editor/SKILL.md)。三个 Skill 共用[质量标准](references/quality.md)、底稿和发布程序。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
