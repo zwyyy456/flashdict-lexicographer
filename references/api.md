@@ -72,38 +72,52 @@ uv run --script batch.py audit --work "$W" --words "$D/words.txt" --resume \
 
 - 默认工作目录为 `work/batch`，结构库在 `work/structured_vocabulary`。其他位置加 `--db 目录`。有同版短语索引时，在准备和校对时加 `--index work/phrase_index/phrases.sqlite`。续跑会复用已准备的题面，换库或换索引重新编纂时请换目录。
 - `--dry-run` 只准备本地文件，运行后加 `--resume` 接着做。首次编纂默认拒绝覆盖已有任务。续跑优先检查成品和底稿，缺页面时重新发布，有已保存的回稿时先读本地文件。人工回稿无效时保留原件并报错。修订已有正文后用 [publish](editorial.md) 发布。
-- `retry` 读取同一目录 `failed/` 下的失败项，按编纂、讲解、校对、裁定的顺序重试，仅执行有失败记录的步骤。沿用记录中的库和索引路径，可用命令行覆盖。模型及限速取本次配置。成功后移除对应失败记录。HTTP 401、403、404 会停止提交新任务。若有未开始的词或运行中断，修复配置后用原词表加 `--resume`，确保覆盖尚无失败记录的词。
+- `retry` 读取同一目录 `failed/` 下的失败项，按编纂、讲解、反选、校对、裁定、复核、离线定稿的顺序重试，仅执行有失败记录的步骤。沿用记录中的库和索引路径，可用命令行覆盖。模型及限速取本次配置。成功后移除对应失败记录。HTTP 401、403、404 会停止提交新任务。若有未开始的词或运行中断，修复配置后用原词表加 `--resume`，确保覆盖尚无失败记录的词。
 - 校对不修改底稿或成品。默认重新校对，`--resume` 对付费请求只复用题面指纹、版本、模型和推理强度相符且结构有效的报告。旧版报告不会自动转成新版。比较不同轮次时请分开工作目录，避免覆盖历史报告。
 
-### 独立审核 v3
+### 可选的独立反选
 
-可在 `--work` 指定目录下放置同批次的 `held.tsv`，表头至少有 `headword` 和 `source`，按制表符分隔。程序只选择当前词头的行，按朗文 L 编号去重。无此文件时不检查外部暂存项。遇到无效编号会在请求前报错。L 编号依赖底稿的朗文原序，请勿跨版本复用。
+核心编纂完成后，可挑选相近义较多的词，在审核前独立运行 `uv run --script batch.py quiz --work "$W" borrow --resume`。只发送打乱顺序的候选中义和英文例句，不发送对应关系、来源或审核意见。单义词直接跳过。每个待处理词头另行计费，使用 `--dry-run` 可先检查题面。
 
-每词在 `checks/` 生成三个文件。
+`blind/<词头>/` 保存 questions.txt 和 answers.json。已有答案时，`--resume` 核对题面并重新评分，不覆盖答案。换模型比较时使用新目录。审核发现本词已有反选答案时重新核对题面，分歧进入审核材料供独立判断。题面过期请归档本词反选目录并重新出题。
 
-- `.audit.txt` 保存发给模型的完整首轮 user 消息，含成品、两书资料、逐项任务及格式约束。
-- `.review.json` 保存本地证据。每条 `overlap` 记录附有任务编号 R、义序、字段、原书节点及匹配文本。`held` 列出本词待核的 L 编号。
-- `.findings.json` 保存版本、模型、强度、题面指纹、常规意见 `findings` 和逐项结论 `decisions`。API 成功表示取得结构有效的意见，尚未裁定或修订。
+### 独立审核 v5
 
-常规意见含 `n`（成品义序，0 为全词或遗漏）、`level`（error、improve、verify）、`field`、`qualityPriority`（P0–P3）、`target`（例句从 0 编号）、`evidence`（本词 O/L/R 编号数组）、`original`、`reason`、`suggestion`。每个 R、每个待核 L 均须在 `decisions` 返回一个五元数组 [动作,等级,质量优先级,依据,建议]，none 对应 null。按下列动作和等级组合校验，依据不能为空，需改动或待核时建议不能为空。
+分组时给 audit 传 `--scope "$D/words.txt"` 指定完整编纂范围，默认使用 `--words`，两者都缺时范围未知。加 `--index 路径/phrases.sqlite` 核查跨条短语。其他词条的成品覆盖只核对同一工作目录，分目录时仍需对照其他批次的实际产物。审核和手动 submit 要使用相同参数及同批成品。
 
-| 任务 | 保留，none | 修改，error 或 improve | 待核，verify |
-| --- | --- | --- | --- |
-| 重合 R | keep | rewrite | verify |
-| 暂存 L | covered、elsewhere | add、merge | verify |
+审核模型读取本词成品、两书资料与本地核查线索。每个 R 和底稿中的每个朗文 L 都必须在 `decisions` 中恰好回答一次。是否有 `held.tsv` 不影响范围。恢复清单按制表符分隔，至少包含 headword 和 source 两列，只标记同批底稿下本词的 L 编号。重复行去重，无效编号在请求前报错。
 
-例如 `"R1":["keep","none",null,"基本术语的自然短释",""]`。常规意见数量不含逐项结论，统计待修项时须同时读取两部分。具体判级与工作流程见[校对 Skill](../flashdict-proofreader/SKILL.md)。
+每词在 `checks/` 生成以下文件。
+
+- `.audit.txt` 保存完整首轮题面。
+- `.review.json` 保存重合、朗文对照、增补、恢复提示及可用的跨条和反选线索。
+- `.findings.json` 保存版本、模型、推理强度、题面与底稿标识、常规意见和逐项结论。审核不会自动改稿。
+
+常规意见 `findings` 记录成品义序 n、问题性质 level、质量优先级 qualityPriority、字段 field、目标 target、证据编号 evidence、原文 original、理由 reason、建议 suggestion。n 从 1 开始，全词或缺义用 0。例句统一从 0 编号，例如 `examples[0].en`。原文须为目标成品字段的连续片段，确实遗漏时写“未收”。结构性问题使用 structure，只交人工处理。字段配对和精确格式见[审核协议](../flashdict-proofreader/scripts/audit_contract.py)。
+
+| 任务 | 答复形式 |
+| --- | --- |
+| 保留重合 R | `["keep","none",null,"依据",""]` |
+| 朗文已覆盖 | `["covered",成品义序]` |
+| 其他成品已有对应义 | `["elsewhere","目标词头","依据"]` |
+| 原书另有归属，当前成品待补 | `["supplement",["目标词头"],"依据"]` |
+| 纯引用或不必单列的细节 | `["omit","依据"]` |
+| 改写 R、增补 L 或待查 | [rewrite、add 或 verify，等级，质量优先级，依据，建议] |
+| 扩充现义 L | [merge，等级，质量优先级，依据，建议，成品义序] |
+
+已处理的专项不重复写为常规意见。检查程序可验证任务编号、字段、片段和义序，证据是否充分仍需独立判断。旧版审核材料请单独保留，不要在原工作目录混用不同轮次的审核与裁定。
 
 ## 检查结果和用量
 
 - 在 `jobs/<词头>/` 查看题面和通过校验的 `source.json`。模型回包先保存在对应操作目录的 `pending.json`，最近被拒的回稿和原因保存在 `rejected.json`。收到回包前断开连接可能导致重复计费。
+- 中断后仅复用题面、模型和推理强度均匹配的 `pending.json`。不匹配时程序会保留文件并停止处理该词。可恢复原配置后续跑。若旧文件缺少模型或推理强度，或需要换模型，请先将该文件移出任务目录归档，再重新请求。
 - 在 `editorial/` 查看带来源的底稿，`dictionary/` 和 `preview/` 存放成品。文件名沿用原有编码规则。结构校验不能确认释义准确、例句自然或增补义独立，首次换模型建议先核对 20 个普通词。
 - 每轮生成 `runs/<UTC 时间>/results.jsonl` 和 `summary.json`。逐词记录状态、失败原因、耗时、请求次数、修稿次数和用量。汇总成功率排除跳过项和未启动项。退出码 0 表示完成，1 表示有失败项，2 表示参数、配置或运行环境错误。
 - 估价按服务返回的输入、缓存输入和输出 token 及当前模型每百万 token 的美元单价计算。可在配置的 `[pricing]` 下填写 `input` 和 `output`，未填 `cached_input` 时按普通输入计算。更换模型时同步更新价格。缺少单价或用量不完整时 `estimated_usd` 为 `null`，以服务账单为准。
 
 ### 责任编辑
 
-按[共同质量标准](quality.md)独立裁定 [v2、v3 审核](../flashdict-editor/references/revision.md)。从同批工作目录读取完整 editorial/ 和 checks/，归档的 v2 需核对原稿快照。运行前确保挂载相同版本的来源库。模型每个有意见的词请求一次，校验修复及网络重试另计。
+按[共同质量标准](quality.md)独立裁定 [v2 至 v5 审核](../flashdict-editor/references/revision.md)。从同批工作目录读取完整 editorial/ 和 checks/，归档的 v2 需核对原稿快照。运行前确保挂载相同版本的来源库。模型每个有意见的词请求一次，校验修复及网络重试另计。
 
 ```sh
 uv run --script batch.py edit --work "$W" --words "$LIST" --dry-run
@@ -113,8 +127,28 @@ uv run --script batch.py edit --work "$W" --words "$LIST" --resume \
 
 先完成审核并检查失败记录。保留 jobs 下的原始方案以便复现，decisions 保存裁定，patches 保存绑定原值的补丁，reports 保存逐词待查风险，revised 保存候选。重新审核时使用新目录。审核、裁定均为独立调用，使用项目配置计费。
 
-已有计划可用 `uv run --script batch.py edit --work "$W" --words "$LIST" --replay` 离线重建，缺计划时报错。用安装了 jsonschema 的 Python 运行 `python3 scripts/quality_report.py "$W"`，检查整批审核与修订重放，生成 reports/metrics.json、issues.tsv 和 queue.tsv。工作目录仅放本批底稿，逐词同名文件保留。词均用量含清单内跳过词，补丁均耗按实际应用数计算。人工语义复核仍需另做。
+同版题面和输入下的已有计划可用 `uv run --script batch.py edit --work "$W" --words "$LIST" --replay` 离线重建，缺计划时报错。用安装了 jsonschema 的 Python 运行 `python3 scripts/quality_report.py "$W"`，检查整批审核与修订重放，生成 reports/metrics.json、issues.tsv 和 queue.tsv。工作目录仅放本批底稿，逐词同名文件保留。词均用量含清单内跳过词，补丁均耗按实际应用数计算。人工语义复核仍需另做。
+
+### 修订后独立复核
+
+`edit` 只发布候选，不自动调用复核模型。另行执行以下命令，每个有重要修改的词单独计费，其他词跳过。模型只看两版成品、两书材料及变更位置，不接收原审核意见、裁定结论或优先级。
+
+```sh
+uv run --script batch.py recheck --work "$W" --words "$LIST" --dry-run
+uv run --script batch.py recheck --work "$W" --words "$LIST" --resume
+```
+
+复核范围包括已应用的释义、例句、增补义、讲解内容修改或删除，以及责任编辑判为 P0、P1 的用法修改。单纯调节讲解显示等级不触发。程序重放本次方案并检查候选，按来源匹配插入新义前后的编号。每个待核补丁都须返回 better、same、worse 或 verify 及理由。结果保存到 `checks/<词头>.recheck.json`，不改动两版正文。运行质量统计时，尚未复核及未确认改善的项目进入 `reports/queue.tsv`。更换输入后旧结果不能混入新统计。
+
+### 离线定稿
+
+`uv run --script batch.py finalize --work "$W" --words "$LIST"` 不需要密钥。按原义序重放同一裁定或共享补丁连接的整个组。组内每项应复核的修改都为 better 才采用，same、worse、verify 或缺复核结果均保留原稿。按上述复核范围豁免的修改随组处理。过期的复核结果会报错。复核结果更新后重跑定稿。
+
+`final/` 独立保存底稿、成品、预览和逐词取舍报告。重新运行质量统计可验证定稿，查看补编、阻塞、待复核及新增重合。`rates` 同时给出分子和分母。采纳率含 partial，落地率按采纳意见和全部补丁分别统计，改善率按已复核补丁统计，最终采用率仅按已定稿词的已应用补丁统计。分母为零时比例为空。
 
 ### 恢复固定表达回稿
+
+build 仅移除与原题一致的冗余标题。无法自动归属的主词末尾固定表达按词保存原回稿、L 编号、位置、原因及暂存内容，详见 `jobs/<词头>/build/normalization.json`。原义和其余增补照常校验。审核直接读取逐词暂存编号，无需并发写入共享清单。
+
 
 若编纂修复重试仍因模型重复提交短语标题或把程序无法归属的固定表达放在主词末尾而失败，可以运行 `uv run --script scripts/recover_held.py --work "$W" skirt extreme` 做本地检查。加 `--apply` 将同名标题移除、无法自动归属的新增固定表达原样存入 recovery，并登记 held.tsv，其他内容通过原有校验后再发布。只接收带相同题面指纹的失败回稿，不动原义序。请在独立审核时保留 held.tsv。

@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["jsonschema>=4.18,<5"]
 # ///
-"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、反选、校对、裁定修订或重试。"""
+"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、反选、校对、裁定修订、独立复核、离线定稿或重试。"""
 import argparse
 from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
@@ -20,12 +20,14 @@ ROOT = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "flashdict-proofreader/scripts"),
                 str(ROOT / "flashdict-editor/scripts")]
 from editor import edit_word
+from recheck import finalize_word, recheck_word
 from export_editorial import filename
 from llm import Client, Settings, Usage
 from pipeline import audit_word, compile_word, explain, explain_word, quiz_word
 from word_v4 import read, write
 
-OPERATIONS = {"build": compile_word, "explain": explain_word, "quiz": quiz_word, "audit": audit_word, "edit": edit_word}
+OPERATIONS = {"build": compile_word, "explain": explain_word, "quiz": quiz_word, "audit": audit_word, "edit": edit_word,
+              "recheck": recheck_word, "finalize": finalize_word}
 
 
 @dataclass(frozen=True)
@@ -68,8 +70,10 @@ def run_job(job, args, client):
     usage = Usage()
     operation = OPERATIONS[job.action]
     try:
-        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain", "quiz", "edit"))
-        if job.action == "audit":
+        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain", "quiz", "edit", "recheck"))
+        if job.action == "finalize":
+            result = finalize_word(args.work, job.word, job.db, dry_run=args.dry_run)
+        elif job.action == "audit":
             scope = args.scopes[job.scope] if job.scope else None
             result = audit_word(args.work, job.word, job.db, job.index, resume, client, usage, scope=scope)
         elif args.replay:
@@ -106,7 +110,8 @@ def run(args, settings):
         return 0
     args.scopes = {p: {word.strip() for word in p.read_text(encoding="utf-8-sig").splitlines()}
                    for p in {job.scope for job in tasks if job.scope}}
-    client = None if args.dry_run or args.replay else Client(settings, args.key_file)
+    local = all(job.action == "finalize" for job in tasks)
+    client = None if args.dry_run or args.replay or local else Client(settings, args.key_file)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     folder = args.work / "runs" / stamp
     folder.mkdir(parents=True)
@@ -122,10 +127,11 @@ def run(args, settings):
             for name, value in vars(usage).items():
                 setattr(total, name, getattr(total, name) + value)
             row.update(usage.report(settings.pricing))
-            row.update(model=settings.model, reasoning_effort=settings.reasoning_effort)
+            if row["action"] != "finalize":
+                row.update(model=settings.model, reasoning_effort=settings.reasoning_effort)
             log.write(json.dumps(row, ensure_ascii=False) + "\n")
             log.flush()
-            if client:
+            if not args.dry_run and not args.replay:
                 failure = args.work / "failed" / row["action"] / filename(row["word"])
                 if status == "failed":
                     write(failure, row)
@@ -134,8 +140,8 @@ def run(args, settings):
             print(f"[{i}/{len(tasks)}] {row['action']} {row['word']} {status}",
                   row.get("error", ""), flush=True)
     attempted = counts.total() - counts["skipped"]
-    summary = dict(action=args.action, dry_run=args.dry_run, model=settings.model,
-                   reasoning_effort=settings.reasoning_effort,
+    summary = dict(action=args.action, dry_run=args.dry_run, model=None if local else settings.model,
+                   reasoning_effort=None if local else settings.reasoning_effort,
                    total=len(tasks), counts=dict(counts), unstarted=len(tasks) - counts.total(),
                    success_rate=(attempted - counts["failed"]) / attempted if attempted else None,
                    seconds=round(time.monotonic() - start, 3), **total.report(settings.pricing))

@@ -3,12 +3,20 @@ from copy import deepcopy
 
 from jsonschema import ValidationError
 
-from mode_b import (added_sense, append_sense, entries, fixed_phrases, phrase_block,
+from mode_b import (added_sense, addition_route, append_sense, entries, phrase_block,
                     product, require_fields, supplements)
 from word_v4 import EDITORIAL, FINAL
 
 USAGE = {"notes", "grammar", "labels", "patterns", "collocations"}
 ADDITIONS = ("add_sense", "add_expression")
+
+
+class ManualRequired(ValueError):
+    """No automated patch is permitted for this group."""
+
+
+class ScopeError(ValueError):
+    """The change exceeds or misses the associated review target."""
 
 
 def source_id(obj):
@@ -18,8 +26,6 @@ def source_id(obj):
 
 def change(doc, rows, patch, keys, issues):
     op, n, value = patch
-    if op == "manual":
-        raise ValueError(f"结构建议 {value}")
     if not 1 <= n <= len(rows) or all(issues[k]["n"] not in (0, n) for k in keys):
         raise ValueError("原义序越界或与审核意见不符")
     lex, block, group, sense = rows[n-1]
@@ -30,8 +36,11 @@ def change(doc, rows, patch, keys, issues):
         if (not row or not row[2]["source"].get("definitions")
                 or any(k.startswith("L") and k != code for k in keys)):
             raise ValueError("缺少对应的朗文来源")
-        if bool(fixed_phrases(*row[1:])) != (op == "add_expression"):
-            raise ValueError("固定表达归属待复核")
+        allowed, reason = addition_route(doc, row, lex)
+        if not allowed and not any(addition_route(doc, row, other)[0] for other in doc["lexemes"]):
+            raise ManualRequired(f"{code} {reason}，需人工核实归属")
+        if allowed != op:
+            raise ScopeError(f"{code} 第 {n} 义 {reason}，请用 {allowed or '正确词元'}")
         new = added_sense(doc, row)
         new.update(definition=value["definition"], examples=value["examples"])
         if any(s["definition"] == new["definition"] for *_, s in entries(doc)):
@@ -78,30 +87,36 @@ def change(doc, rows, patch, keys, issues):
     return old, fields
 
 
-def permits(key, issue, op, n, value, sense):
+def covers(key, issue, op, n, value, old):
+    """Check the actual change against one of the patch's linked issues."""
     if issue["n"] not in (0, n):
         return False
     field = issue["field"]
+    if key.startswith("R"):
+        if field.startswith("examples["):
+            return (op == "replace_example" and field == f"examples[{value['index']}].en"
+                    and "en" in value and value["en"] != old["en"])
+        if field in ("en", "zh"):
+            return op == "replace_definition" and field in value and value[field] != old[field]
+        return field == "explanation" and (op == "remove_explanation" or (
+            op == "replace_explanation" and value["en"] != old["en"]))
     # A translation can change with its counterpart, never instead of the flagged text.
     target = issue.get("target", "")
+    if target.startswith("examples["):
+        if op != "replace_example" or target.split(".")[0] != f"examples[{value['index']}]":
+            return False
+    elif target.startswith("definition") and op != "replace_definition":
+        return False
+    elif target == "explanation.en":
+        return field in ("explanation", "originality") and (op == "remove_explanation" or (
+            op == "replace_explanation" and value["en"] != old["en"]))
+    elif target == "explanation.priority":
+        return field in ("priority", "explanation") and op == "set_priority"
     lang = target.split(".")[-1]
-    if op == "replace_definition" and field in ("en", "zh"):
-        lang = field
-    if op in ("replace_definition", "replace_example") and lang in ("en", "zh"):
-        if not isinstance(value, dict) or lang not in value:
-            return False
-        old = sense["definition"] if op == "replace_definition" else sense["examples"][value["index"]]
-        if old[lang] == value[lang]:
-            return False
-    if key.startswith("R"):
-        if field.startswith("example "):
-            return (op == "replace_example" and isinstance(value, dict)
-                    and value.get("index") == int(field.split()[1])-1)
-        if field in ("en", "zh"):
-            return op == "replace_definition" and isinstance(value, dict) and field in value
-        return field == "explanation" and op in ("replace_explanation", "remove_explanation")
+    if lang in ("en", "zh") and (lang not in value or old[lang] == value[lang]):
+        return False
     if op in ADDITIONS:
-        return field in ("sense", "phrase")
+        return field in ("sense", "phrase") and issue.get("action") != "merge"
     if op == "set_priority":
         return field in ("priority", "explanation")
     if field == "priority":
@@ -109,9 +124,7 @@ def permits(key, issue, op, n, value, sense):
     if field == "usage":
         return op == "update_usage"
     if field == "example":
-        target = issue.get("target", "")
-        return (op == "replace_example" and isinstance(value, dict)
-                and (not target.startswith("examples[") or target.split("]")[0] == f"examples[{value.get('index')}"))
+        return op == "replace_example"
     if field == "explanation":
         return op in ("replace_explanation", "remove_explanation")
     if field == "definition":
@@ -130,7 +143,7 @@ def components(refs):
                 remaining.remove(p)
                 group.append(p)
                 keys.update(refs[p])
-        yield group
+        yield group, keys
 
 
 def apply(doc, patches, refs, issues):
@@ -141,27 +154,39 @@ def apply(doc, patches, refs, issues):
         item = records[pid] = dict(operation=op, sense=n, value=value, issues=refs[pid])
         if 1 <= n <= len(rows):
             item["source"] = source_id(rows[n-1][-1])
-    for group in components(refs):
+    for group, keys in components(refs):
         # Preserve original ordinal targets across insertions and roll back the group on error.
         trial, targets = deepcopy((current, rows))
         changed = set()
+        covered = set()
         try:
+            manual = next((p for p in group if patches[p][0] == "manual"), None)
+            if manual:
+                pid = manual
+                raise ManualRequired(f"结构建议 {patches[pid][2]}")
             for pid in group:
                 op, n, value = patches[pid]
-                if op != "manual" and (not 1 <= n <= len(targets) or not any(
-                        permits(k, issues[k], op, n, value, targets[n-1][-1]) for k in refs[pid])):
-                    raise ValueError("审核目标未授权该义序或操作")
+                if any(issues[k]["field"] == "structure" for k in refs[pid]):
+                    raise ScopeError("结构调整须人工处理，请用 manual")
                 old, fields = change(trial, targets, patches[pid], refs[pid], issues)
+                matched = {k for k in refs[pid] if covers(k, issues[k], op, n, value, old)}
+                if not matched:
+                    raise ScopeError(f"意见 {refs[pid]} 未授权第 {n} 义的 {op} 或没有修改目标字段")
+                covered.update(matched)
                 if (used | changed).intersection(fields):
                     raise ValueError("同一字段冲突")
                 records[pid]["before"] = old
                 changed.update(fields)
+            if keys - covered:
+                raise ScopeError(f"关联补丁未覆盖审核目标 {sorted(keys - covered)}")
             EDITORIAL.validate(trial)
             FINAL.validate(product(trial))
         except (ValidationError, ValueError, TypeError, KeyError, IndexError) as e:
-            reason = f"{pid} {str(e)[:250]}"
+            category = "manual" if isinstance(e, ManualRequired) else "scope" if isinstance(e, ScopeError) else "invalid"
+            detail = f"{e.json_path} {e.message}" if isinstance(e, ValidationError) else str(e)
+            reason = f"{pid} {detail[:250]}"
             for p in group:
-                records[p].update(status="blocked_by_structure", reason=reason)
+                records[p].update(status="blocked", category=category, reason=reason)
             continue
         current, rows = trial, targets
         used.update(changed)

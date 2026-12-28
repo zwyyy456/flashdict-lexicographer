@@ -230,6 +230,124 @@ class BatchTests(unittest.TestCase):
         self.assertEqual(self.cli("audit", "test", "--resume", "--reasoning-effort", "high")["counts"],
                          {"audited": 1})
 
+    def test_edit_repairs_unreviewed_usage_target_before_checkpoint(self):
+        issue = dict(n=2, field="usage", target="usage", evidence=["O1", "O2"],
+                     original="未收", level="improve", qualityPriority="P1",
+                     reason="第二义需补句型", suggestion="与第一义对照")
+        changes = {"P1": ["update_usage", 2, {"patterns": [{"text": "test something"}]}],
+                   "P2": ["update_usage", 1, {"patterns": [{"text": "test for something"}]}]}
+        plan = dict(headword="test", decisions={"F1": ["accept", "P1", "补句型", ["P1", "P2"]]},
+                    patches=changes, risks=[])
+        fixed = dict(plan, decisions={"F1": ["partial", "P1", "只补第二义", ["P1"]]},
+                     patches={"P1": changes["P1"]}, risks=["第一义另查"])
+        self.http.side_effect = [response(REPLY), response(dict(AUDIT, findings=[issue])),
+                                 response(plan), response(fixed)]
+        self.cli("build", "test")
+        self.cli("audit", "test")
+        self.assertEqual(self.cli("edit", "test")["repairs"], 1)
+        self.assertEqual(read(self.work / "jobs/test/edit/plan.json")["plan"], fixed)
+        self.assertEqual(self.cli("edit", "test", "--replay")["requests"], 0)
+        original = list(entries(read(self.work / "dictionary/test.json")))
+        updated = list(entries(read(self.work / "revised/dictionary/test.json")))
+        self.assertEqual(updated[0][-1], original[0][-1])
+        self.assertEqual(updated[1][-1]["patterns"], changes["P1"][2]["patterns"])
+
+    def test_edit_repairs_patch_fields_and_scope_before_save(self):
+        issue = dict(n=1, field="explanation", target="explanation.en", evidence=["O1"],
+                     original="Try", level="improve", qualityPriority="P1", reason="说明", suggestion="更正")
+        plan = dict(headword="test", decisions={"F1": ["accept", "P1", "有据", ["P1", "P2"]]},
+                    patches={"P1": ["replace_explanation", 1, {"en": "Try it first."}],
+                             "P2": ["replace_definition", 1, {"zh": "试验"}]}, risks=[])
+        fixed = dict(plan, decisions={"F1": ["partial", "P1", "只改讲解", ["P1"]]},
+                     patches={"P1": ["replace_explanation", 1, {"en": "Try it first.", "priority": "medium"}]})
+        self.http.side_effect = [response(REPLY), response([dict(n=1, en="Try this.", priority="high")]),
+                                 response(dict(AUDIT, findings=[issue])), response(plan), response(fixed)]
+        self.cli("build", "test")
+        self.cli("explain", "test")
+        self.cli("audit", "test")
+        self.assertEqual(self.cli("edit", "test")["repairs"], 1)
+        self.assertEqual(read(self.work / "jobs/test/edit/plan.json")["plan"], fixed)
+        self.assertEqual(read(self.work / "patches/test.json")["patches"]["P1"]["status"], "applied")
+
+    def test_finalize_replays_indivisible_groups_and_rejects_stale_results(self):
+        from quality_report import summarize
+        issue = dict(n=1, field="sense", target="sense", evidence=["O1"], original="试",
+                     level="improve", qualityPriority="P1", reason="范围", suggestion="补充")
+        plan = dict(headword="test", risks=[],
+                    decisions={"F1": ["accept", "P1", "关联", ["P1", "P2"]], "F2": ["accept", "P1", "另改", ["P3"]]},
+                    patches={"P1": ["replace_definition", 1, {"zh": "尝试"}],
+                             "P2": ["replace_example", 1, {"index": 0, "zh": "每天试一遍。"}],
+                             "P3": ["replace_definition", 2, {"zh": "检测"}]})
+        self.http.side_effect = [response(REPLY), response(dict(AUDIT, findings=[issue, dict(issue, n=2, original="测")])),
+                                 response(plan), response({"P1": ["better", "好"], "P2": ["worse", "偏"],
+                                                           "P3": ["better", "明确"]})]
+        for step in ("build", "audit", "edit"):
+            self.cli(step, "test")
+        original = read(self.work / "dictionary/test.json")
+        candidate = read(self.work / "revised/dictionary/test.json")
+        with patch.dict(os.environ, {}, clear=True):
+            self.assertEqual(self.cli("finalize", "test")["requests"], 0)
+        self.assertEqual(read(self.work / "final/dictionary/test.json"), original)
+        self.cli("recheck", "test")
+        with self.assertRaisesRegex(ValueError, "定稿"):
+            summarize(self.work)
+        self.cli("finalize", "test")
+        result = read(self.work / "final/dictionary/test.json")
+        self.assertEqual(next(entries(result))[-1], next(entries(original))[-1])
+        self.assertEqual(list(entries(result))[1][-1], list(entries(candidate))[1][-1])
+        self.assertEqual(read(self.work / "final/reports/test.json")["adopted"], ["P3"])
+        self.assertEqual(read(self.work / "revised/dictionary/test.json"), candidate)
+        self.assertEqual(summarize(self.work)["rates"]["adoptedPatches"]["rate"], 1/3)
+        answers = self.work / "checks/test.recheck.json"
+        saved = read(answers)
+        saved["results"]["P2"] = ["same", "无改善"]
+        write(answers, saved)
+        self.cli("finalize", "test")
+        self.assertEqual(read(self.work / "final/dictionary/test.json"), result)
+        write(answers, dict(saved, prompt="stale"))
+        self.cli("finalize", "test", code=1)
+        self.assertEqual(self.http.call_count, 4)
+
+    def test_quiz_and_independent_recheck(self):
+        from quality_report import summarize
+        issue = dict(n=1, field="definition", target="definition.zh", evidence=["O1"],
+                     original="试", level="verify", qualityPriority="P0", reason="旧评语", suggestion="核实")
+        plan = dict(headword="test", decisions={"F1": ["accept", "P0", "O1 直接支持", ["P1"]]},
+                    patches={"P1": ["replace_definition", 1, {"zh": "尝试"}]}, risks=[])
+        self.http.side_effect = [response(REPLY), response([1, 1, 1]), response(dict(AUDIT, findings=[issue])),
+                                 response(plan), response({}), response({"P1": ["verify", "还需核实"]})]
+        self.cli("build", "test")
+        original = (self.work / "dictionary/test.json").read_bytes()
+        self.cli("quiz", "test")
+        questions = (self.work / "blind/test/questions.txt").read_text()
+        self.assertNotIn("to check", questions)
+        self.assertGreater(len(questions.splitlines()), 6)
+        self.cli("quiz", "test", "--resume")
+        self.cli("audit", "test")
+        report = read(self.work / "checks/test.review.json")
+        self.assertEqual(len(report["blind"]["differences"]), 2)
+        self.assertEqual(report["blind"]["differences"][0]["target"], "examples[0].en")
+        self.assertFalse((self.work / "revised").exists())
+        self.cli("edit", "test")
+        self.assertEqual(self.http.call_count, 4)
+        self.assertEqual(summarize(self.work)["recheck"], {"pending": 1})
+        candidate = (self.work / "revised/dictionary/test.json").read_bytes()
+        self.cli("recheck", "test", "--dry-run")
+        prompt = (self.work / "jobs/test/recheck/prompt.txt").read_text()
+        self.assertNotIn("旧评语", prompt)
+        self.assertNotIn("O1 直接支持", prompt)
+        self.assertIn("尝试", prompt)
+        self.assertEqual(self.cli("recheck", "test")["repairs"], 1)
+        self.assertEqual(self.cli("recheck", "test", "--resume")["counts"], {"skipped": 1})
+        self.assertEqual(self.http.call_count, 6)
+        self.assertEqual(summarize(self.work)["recheck"], {"verify": 1})
+        self.assertIn("还需核实", (self.work / "reports/queue.tsv").read_text())
+        self.assertEqual((self.work / "dictionary/test.json").read_bytes(), original)
+        self.assertEqual((self.work / "revised/dictionary/test.json").read_bytes(), candidate)
+        write(self.work / "revised/dictionary/test.json", {})
+        self.cli("recheck", "test", "--resume", code=1)
+        self.assertEqual(self.http.call_count, 6)
+
     def test_audit_requires_held_and_overlap_decisions_once_each(self):
         self.http.return_value = response(REPLY)
         self.cli("build", "test")

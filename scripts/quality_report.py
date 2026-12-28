@@ -8,10 +8,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "flashdict-proofreader/scripts"), str(ROOT / "flashdict-editor/scripts")]
-from decision_contract import issues_for, validate_plan
+from editor import load_audit, load_revision
 from mode_b import entries, product
-from patches import apply
-from pipeline import fingerprint
+from recheck import review_results, select_final
 from render_v4 import render
 from word_v4 import EDITORIAL, FINAL, read, write
 
@@ -51,46 +50,59 @@ def verify_publication(folder, name, doc):
 
 def summarize(work):
     counters = {k: Counter() for k in ("counts", "levels", "priority", "fields", "tasks", "verdict",
-                "editorPriority", "acceptedPriority", "appliedPriority", "operations", "blocked", "teacher")}
+                "editorPriority", "acceptedPriority", "appliedPriority", "operations", "blocked", "blockCategories", "teacher", "recheck")}
     counts = counters["counts"]
     per_word = {}
     review, queue, usage = [], [], costs(work, per_word)
     words = []
     edited = (work / "decisions").is_dir()
     for path in sorted((work / "editorial").glob("*.json")):
-        name, doc = path.stem, read(path)
+        name = path.stem
+        doc, r, a, issues, frozen = load_audit(path)
         word = doc["headword"]
-        EDITORIAL.validate(doc)
-        final = product(doc)
-        FINAL.validate(final)
         if (work / "dictionary").is_dir():
             verify_publication(work, name, doc)
         senses = [s for *_, s in entries(doc)]
         counts.update(words=1, senses=len(senses), examples=sum(len(s["examples"]) for s in senses),
                       teaching=sum("explanation" in s for s in senses))
-        checks = work / "checks"
-        a = read(checks / (name + ".findings.json"))
-        r = read(checks / (name + ".review.json"))
-        if fingerprint((checks / (name + ".audit.txt")).read_text(encoding="utf8")) != a["prompt"]:
-            raise ValueError(f"{word} 审核题面指纹不一致")
-        issues = issues_for(doc, r, a)
         counts.update(issues=len(issues), wordsWithIssues=int(bool(issues)), findings=len(a["findings"]),
                       overlap=len(r["overlap"]), held=len(r["held"]))
+        counts["longmanReviewed"] += sum(k.startswith("L") for k in a["decisions"])
         counters["tasks"].update(v[0] for v in a["decisions"].values())
+        for key, row in a["decisions"].items():
+            if row[0] == "supplement":
+                for target in row[1]:
+                    queue.append([word, "supplement", key, target, row[2]])
+                    counts["supplementTargets"] += 1
+        adopted = None
         if edited:
-            d = read(work / "decisions" / path.name)
-            patches = read(work / "patches" / path.name)["patches"]
+            new, patches, d = load_revision(work, doc, r, issues, frozen)
             report = read(work / "reports" / path.name)
-            plan = read(work / "jobs" / name / "edit/plan.json")["plan"]
-            refs = validate_plan(plan, word, issues)
-            new, records = apply(doc, plan["patches"], refs, issues)
-            if (new != read(work / "revised/editorial" / path.name) or records != patches
-                    or d["decisions"] != plan["decisions"]):
-                raise ValueError(f"{word} 重放不一致")
             verify_publication(work / "revised", name, new)
             counts.update(changedWords=int(new != doc), patches=len(patches), overlapAfter=report["overlapAfter"],
                           risks=len(d["risks"]), newOverlap=len(report["newOverlap"]),
                           sensesAfter=len(list(entries(new))))
+            changes, answers = review_results(work, doc, new, patches, d["decisions"])
+            for pid in changes:
+                verdict, why = answers.get(pid, ("pending", "尚未独立复核"))
+                counters["recheck"][verdict] += 1
+                if verdict != "better":
+                    queue.append([word, "recheck", pid, verdict, why])
+            dest = work / "final"
+            final_report = dest / "reports" / path.name
+            if final_report.exists() or (dest / "editorial" / path.name).exists():
+                result, selection = select_final(doc, issues, patches, changes, answers)
+                published = read(final_report)
+                if (result != read(dest / "editorial" / path.name)
+                        or any(published[k] != v for k, v in selection.items())):
+                    raise ValueError(f"{word} 定稿与复核不符，请重新 finalize")
+                verify_publication(dest, name, result)
+                adopted = set(selection["adopted"])
+                counts.update(finalizedWords=1, finalPatches=len(adopted), finalHeld=len(selection["held"]),
+                              finalNewOverlap=len(published["newOverlap"]),
+                              finalizedCandidates=len(adopted) + len(selection["held"]))
+                for hit in published["newOverlap"]:
+                    queue.append([word, "finalOverlap", hit["sense"], hit["field"], hit["match"] + " " + str(hit["node"])])
             revised = {(s["source"]["book"], s["source"]["node"]): s for *_, s in entries(new)}
             for s in senses:
                 updated = revised[s["source"]["book"], s["source"]["node"]]
@@ -108,21 +120,23 @@ def summarize(work):
                 counters["operations" if applied else "blocked"][patch["operation"]] += 1
                 counts["applied" if applied else "blocked"] += 1
                 if not applied:
-                    queue.append([word, "blocked", pid, ",".join(patch["issues"]), patch["reason"]])
+                    counters["blockCategories"][patch["category"]] += 1
+                    queue.append([word, patch["category"], pid, ",".join(patch["issues"]), patch["reason"]])
             queue.extend([word, "risk", "", "", risk] for risk in d["risks"])
-            queue.extend([word, "overlap", hit["sense"], hit["field"], hit["match"] + " " + str(hit["node"])]
-                         for hit in report["newOverlap"])
+            if adopted is None:
+                queue.extend([word, "overlap", hit["sense"], hit["field"], hit["match"] + " " + str(hit["node"])]
+                             for hit in report["newOverlap"])
         cost = per_word.get(word, Counter())
         n_patches = sum(v["status"] == "applied" for v in patches.values()) if edited else 0
         words.append([word, len(senses), len(issues), n_patches, cost["build"], cost["explain"],
-                      cost["audit"], cost["edit"], round(cost["edit"]/n_patches, 1) if n_patches else ""])
+                      cost["quiz"], cost["audit"], cost["edit"], cost["recheck"], round(cost["edit"]/n_patches, 1) if n_patches else ""])
         for key, issue in issues.items():
             if key.startswith("F"):
                 row = a["findings"][int(key[1:])-1]
                 level, priority = row["level"], row.get("qualityPriority", "")
             else:
                 val = a["decisions"][key]
-                level, priority = val[1], val[2] if len(val) == 5 else ""
+                level, priority = val[1], val[2] if len(val) >= 5 else ""
             counters["levels"][level] += 1
             counters["fields"][issue["field"] if key.startswith("F") else key[0]] += 1
             if priority:
@@ -134,26 +148,40 @@ def summarize(work):
                 counters["editorPriority"][impact] += 1
                 done = bool(ids) and all(patches[i]["status"] == "applied" for i in ids)
                 if ids:
+                    counts["acceptedIssues"] += 1
                     counters["acceptedPriority"][impact] += 1
                 if done:
+                    counts["appliedIssues"] += 1
                     counters["appliedPriority"][impact] += 1
                 if verdict == "defer":
                     queue.append([word, "defer", key, impact, reason])
-                line += [verdict, impact, reason, ",".join(ids), "已应用" if done else "待处理" if ids else ""]
+                final_status = ""
+                if ids and adopted is not None:
+                    final_status = "采用" if set(ids) <= adopted else "保留原稿"
+                    counts["finalIssues"] += int(set(ids) <= adopted)
+                line += [verdict, impact, reason, ",".join(ids), "已应用" if done else "待处理" if ids else "", final_status]
             review.append(line)
     if not counts["words"]:
         raise ValueError("未找到底稿")
     report_dir = work / "reports"
     report_dir.mkdir(exist_ok=True)
     header = "词头 编号 原义序 字段 等级 审核优先级 依据 建议"
-    table(report_dir / "issues.tsv", header + (" 裁定 裁定优先级 理由 补丁 落地" if edited else ""), review)
-    table(report_dir / "words.tsv", "词头 义项 意见 已应用补丁 编纂用量 讲解用量 审核用量 裁定用量 单补丁裁定用量", words)
+    table(report_dir / "issues.tsv", header + (" 裁定 裁定优先级 理由 补丁 落地 定稿" if edited else ""), review)
+    table(report_dir / "words.tsv", "词头 义项 意见 已应用补丁 编纂用量 讲解用量 反选用量 审核用量 裁定用量 复核用量 单补丁裁定用量", words)
     table(report_dir / "queue.tsv", "词头 类型 编号或义序 关联 复核依据", queue)
     for action, total in usage.items():
         total["perWord"] = round(total["tokens"] / counts["words"], 1)
         if action == "edit" and counts["applied"]:
             total["perAppliedPatch"] = round(total["tokens"] / counts["applied"], 1)
-    result = {**counters, "usage": usage}
+    completed = sum(counters["recheck"][k] for k in ("better", "same", "worse", "verify"))
+    rates = {}
+    for name, num, den in (("acceptedIssues", counts["acceptedIssues"], counts["issues"] if edited else 0),
+                           ("appliedIssues", counts["appliedIssues"], counts["acceptedIssues"]),
+                           ("appliedPatches", counts["applied"], counts["patches"]),
+                           ("betterPatches", counters["recheck"]["better"], completed),
+                           ("adoptedPatches", counts["finalPatches"], counts["finalizedCandidates"])):
+        rates[name] = dict(numerator=num, denominator=den, rate=num/den if den else None)
+    result = {**counters, "rates": rates, "usage": usage}
     write(report_dir / "metrics.json", result)
     return result
 

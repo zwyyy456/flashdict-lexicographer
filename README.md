@@ -17,11 +17,18 @@ uv run --script batch.py build skewer --resume
 uv run --script batch.py build --words tests/ordinary20.txt --resume
 # 可选，只为指定词头追加教师讲解
 uv run --script batch.py explain skewer --resume
+# 可选，多义词在审核前独立反选例句
+uv run --script batch.py quiz skewer --resume
 uv run --script batch.py audit skewer
+# 以下两步各自独立，按需运行
+uv run --script batch.py edit skewer --resume
+uv run --script batch.py recheck skewer --resume
+# 按复核结果在本地定稿
+uv run --script batch.py finalize skewer
 uv run --script batch.py retry
 ```
 
-`build` 直接生成完整词条。`explain` 另行调用模型，阅读成品后按需追加英文讲解。高优先级默认展示，中优先级点击“查看讲解”展开。默认产物在 `work/batch/`，可打开 `preview/skewer.html` 查看词条。在 [API 使用说明](references/api.md) 中查看分阶段运行、限速、重试和成本统计。
+`build` 直接生成完整词条。`explain` 另行调用模型，阅读成品后按需追加英文讲解。高优先级默认展示，中优先级点击“查看讲解”展开。默认产物在 `work/batch/`，可打开 `preview/skewer.html` 查看词条。审核只交意见，责任编辑写入 `revised/` 副本，独立复核只报告差异。定稿程序按关联补丁整组选择，输出到 `final/`。各阶段不自动触发下一阶段。在 [API 使用说明](references/api.md) 中查看分阶段运行、限速、重试和成本统计。
 
 ## 本机使用
 
@@ -56,7 +63,7 @@ uv run --script scripts/word_v4.py --work "$W" build skewer
 
 ## 只对选中的复杂词加校
 
-例如一批词均已生成成品，只有 `go` 需要再核查短语。向 [校对 Skill](flashdict-proofreader/SKILL.md) 提供原工作目录和 `go` 即可。程序只读指定词的底稿并生成校对资料。需要修订时使用[责任编辑](references/api.md#责任编辑)在副本中生成候选。
+例如一批词均已生成成品，只有 `go` 需要再核查短语。向 [校对 Skill](flashdict-proofreader/SKILL.md) 提供原工作目录和 `go` 即可。程序只读指定词的底稿并生成校对资料。审核逐项核对全部朗文义与重合，无需准备暂存清单。手工审核后将回稿保存为 `checks/go.reply.json`，再以相同参数执行 `submit go` 收稿。需要修订时使用[责任编辑](references/api.md#责任编辑)在副本中生成候选。
 
 ```sh
 uv run --script flashdict-proofreader/scripts/proofread.py --work "$W" audit go
