@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "incomprehensible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˌkɒmprɪˈhensəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˌkɑːmprɪˈhensəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "incomprehensible (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "comprehensible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "totally",
+                "utterly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "难以理解的；无法理解的",
+            "en": "very difficult or impossible to understand"
+          },
+          "examples": [
+            {
+              "en": "The instructions were incomprehensible to anyone without technical training.",
+              "zh": "没有受过技术培训的人根本看不懂这些说明。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}
