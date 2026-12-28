@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dusk",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʌsk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʌsk"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at dusk"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gathering"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "dusk + verb",
+              "items": [
+                "approach",
+                "fall",
+                "settle"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "after dusk",
+                "at dusk",
+                "before dusk"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "from dawn to dusk"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "黄昏；天快黑时",
+            "en": "the time in the evening when it is almost dark"
+          },
+          "examples": [
+            {
+              "en": "Bats began to fly over the pond at dusk.",
+              "zh": "黄昏时蝙蝠开始在池塘上空飞舞。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

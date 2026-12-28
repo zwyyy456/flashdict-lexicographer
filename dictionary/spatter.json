@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "spatter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈspætə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈspætər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "spatters",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈspætəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈspætərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "spattered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈspætəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈspætərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "spattered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈspætəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈspætərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "spattering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈspætərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈspætərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "splash"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "spatter somebody/something"
+            },
+            {
+              "text": "spatter somebody/something with something"
+            },
+            {
+              "text": "spatter something on/over somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "liberally"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "on",
+                "over"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "把液体、污物等溅到……上；溅污",
+            "en": "to cover someone or something with drops of liquid or dirt, often by accident"
+          },
+          "examples": [
+            {
+              "en": "The blender lid came loose and spattered the counter with tomato sauce.",
+              "zh": "搅拌机的盖子松开了，番茄酱溅到了台面上。"
+            }
+          ],
+          "explanation": {
+            "en": "You can spatter a surface with liquid, or spatter liquid onto a surface.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "liberally"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "on",
+                "over"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（液滴）洒落，滴滴答答地落下",
+            "en": "to fall in drops onto a surface, often making a sound"
+          },
+          "examples": [
+            {
+              "en": "Oil spattered onto the stove as the onions cooked.",
+              "zh": "煎洋葱时油滴溅落在炉灶上。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈspætə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈspætər"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "spatter (of something)"
+            }
+          ],
+          "definition": {
+            "zh": "溅落到表面的液滴或少量其他物质；溅落的声音",
+            "en": "drops of liquid or small amounts of something hitting a surface, or the sound they make"
+          },
+          "examples": [
+            {
+              "en": "A spatter of paint marked the floor beneath the easel.",
+              "zh": "画架下的地板上有几滴飞溅的颜料。"
+            },
+            {
+              "en": "We woke to the spatter of rain on the tent.",
+              "zh": "我们被雨滴打在帐篷上的声音吵醒。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

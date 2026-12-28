@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "handcuffs",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhændkʌfs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhændkʌfs"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in handcuffs"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "… of handcuffs",
+              "items": [
+                "pair",
+                "set"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + handcuffs",
+              "items": [
+                "have on",
+                "wear",
+                "put on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in handcuffs"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "手铐",
+            "en": "two metal rings joined together and used to hold a prisoner's wrists together"
+          },
+          "examples": [
+            {
+              "en": "The officer took the handcuffs off after the prisoner entered the cell.",
+              "zh": "囚犯进入牢房后，警官解开了他的手铐。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
