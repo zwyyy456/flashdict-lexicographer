@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "insensible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈsensəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈsensəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "insensible (to something)"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "（对某事物）没有感觉或反应",
+            "en": "unable to feel or respond to something"
+          },
+          "examples": [
+            {
+              "en": "His injured fingers were insensible to touch.",
+              "zh": "他受伤的手指对触碰没有感觉。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "insensible (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "unaware"
+            },
+            {
+              "type": "antonym",
+              "text": "sensible"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "未意识到；未察觉",
+            "en": "not aware of a situation or a possible event"
+          },
+          "examples": [
+            {
+              "en": "She was not insensible of the difficulties ahead.",
+              "zh": "她并非没有意识到前面的困难。"
+            }
+          ],
+          "explanation": {
+            "en": "Not insensible of something means aware of it.",
+            "priority": "high"
+          }
+        },
+        {
+          "definition": {
+            "zh": "失去知觉的；昏迷的",
+            "en": "unconscious, especially because of injury or illness"
+          },
+          "examples": [
+            {
+              "en": "The patient lay insensible after the fall.",
+              "zh": "病人跌倒后昏迷不醒。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "disagreement",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdɪsəˈɡriːmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdɪsəˈɡriːmənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "disagreement (about/on/over/as to something)"
+            },
+            {
+              "text": "disagreement (between A and B)"
+            },
+            {
+              "text": "disagreement (among…)"
+            },
+            {
+              "text": "disagreement (with somebody)"
+            },
+            {
+              "text": "in disagreement"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "agreement"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bitter",
+                "considerable",
+                "deep"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + disagreement",
+              "items": [
+                "be in",
+                "have",
+                "express"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "disagreement + verb",
+              "items": [
+                "arise",
+                "occur",
+                "exist"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in disagreement",
+                "disagreement about",
+                "disagreement as to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an area of disagreement",
+                "a point of disagreement",
+                "a source of disagreement"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "意见不一致；分歧；争论",
+            "en": "a situation in which people have different opinions, sometimes leading to an argument"
+          },
+          "examples": [
+            {
+              "en": "There was disagreement among the teachers over the new schedule.",
+              "zh": "教师们对新日程存在分歧。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "disagreement between A and B"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（本应一致的事物之间的）不一致，不符",
+            "en": "a difference between things that should match or agree"
+          },
+          "examples": [
+            {
+              "en": "The disagreement between the two measurements needs investigation.",
+              "zh": "两次测量结果的不一致需要调查。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
