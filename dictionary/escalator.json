@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "escalator",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈeskəleɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈeskəleɪtər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by escalator"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "down",
+                "up"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + escalator",
+              "items": [
+                "ride",
+                "take",
+                "use"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "escalator + verb",
+              "items": [
+                "carry somebody",
+                "lead to something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "自动扶梯；电扶梯",
+            "en": "moving stairs that carry people between floors of a building"
+          },
+          "examples": [
+            {
+              "en": "The escalator takes shoppers up to the food court.",
+              "zh": "自动扶梯把顾客送到楼上的美食广场。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}
