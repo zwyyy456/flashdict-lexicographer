@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inadvisable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnədˈvaɪzəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnədˈvaɪzəbl"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inadvisable (for somebody) (to do something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "advisable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不明智的；不可取的",
+            "en": "not sensible and therefore best avoided"
+          },
+          "examples": [
+            {
+              "en": "It is inadvisable to drive on this road during a flood.",
+              "zh": "洪水期间在这条路上开车是不明智的。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}
