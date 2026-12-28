@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sue",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "suː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "suː"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sues",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "suːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "suːz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "suːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "suːd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "suːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "suːd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "suing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsuːɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsuːɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sue (somebody/something) for something"
+            },
+            {
+              "text": "sue somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "successfully",
+                "unsuccessfully",
+                "promptly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sue",
+              "items": [
+                "be able to",
+                "be entitled to",
+                "have the right to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "over"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "起诉；就受到的损害向法院提出诉讼",
+            "en": "to make a legal claim against someone because they have harmed you"
+          },
+          "examples": [
+            {
+              "en": "She sued the company for damages after the accident.",
+              "zh": "事故发生后，她起诉该公司要求赔偿。"
+            }
+          ],
+          "explanation": {
+            "en": "After ‘sue someone for’, the words can name the harm or the money claimed.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "sue for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "successfully",
+                "unsuccessfully",
+                "promptly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sue",
+              "items": [
+                "be able to",
+                "be entitled to",
+                "have the right to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "over"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "正式请求，尤指向法院提出请求",
+            "en": "to make a formal request for something, especially in court"
+          },
+          "examples": [
+            {
+              "en": "He decided to sue for divorce.",
+              "zh": "他决定向法院提出离婚诉讼。"
+            },
+            {
+              "en": "After months of fighting, the defeated army sued for peace.",
+              "zh": "经过数月交战，战败的军队请求议和。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
