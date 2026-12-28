@@ -1,14 +1,36 @@
 # FlashDict Lexicographer
 
-供 Codex 使用的英汉学习词典编纂 Skill。每个词头独立编写，默认使用 v4 精简模式 B，程序整理牛津十和朗文六的结构化材料，回填并校验原创正文，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。脚本本身不调用模型。
+英汉学习词典编纂工具。可用 Python 调用模型 API 批量编纂，也可用 Codex Skill 逐词编写和调试。两种方式共用 v4 精简模式 B，程序整理牛津十和朗文六的结构化材料，回填并校验正文，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。
+
+## API 批量编纂
+
+先准备[两份结构库](references/structure.md)。在仓库根目录运行以下命令可离线生成 20 个普通词的题面，无需密钥。批处理使用 Python 3.11+，支持 macOS 和 Linux。
+
+```sh
+uv run --script batch.py build --words tests/ordinary20.txt --dry-run
+```
+
+确认 [config.toml](config.toml) 中的服务地址，设置环境变量 `OPENAI_API_KEY` 和 `OPENAI_MODEL`。下面的命令将按词发送题面，可能产生费用。先试一个词，再续跑其余词，按需独立校对。
+
+```sh
+uv run --script batch.py build skewer --resume
+uv run --script batch.py build --words tests/ordinary20.txt --resume
+# 可选，只为指定词头追加教师讲解
+uv run --script batch.py explain skewer --resume
+uv run --script batch.py audit skewer
+uv run --script batch.py retry
+```
+
+`build` 直接生成完整词条。`explain` 另行调用模型，阅读成品后按需追加英文讲解。高优先级默认展示，中优先级点击“查看讲解”展开。默认产物在 `work/batch/`，可打开 `preview/skewer.html` 查看词条。在 [API 使用说明](references/api.md) 中查看分阶段运行、限速、重试和成本统计。
 
 ## 本机使用
 
-仓库根目录是编纂 Skill，子目录是可单独调用的校对 Skill。两者共用底稿和发布程序。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
+仓库根目录是编纂 Skill，子目录是可单独调用的校对 Skill。另有[责任编辑 Skill](flashdict-editor/SKILL.md)。三个 Skill 共用[质量标准](references/quality.md)、底稿和发布程序。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
 ln -s "$PWD" "$HOME/.codex/skills/flashdict-lexicographer"
+ln -s "$PWD/flashdict-editor" "$HOME/.codex/skills/flashdict-editor"
 ln -s "$PWD/flashdict-proofreader" "$HOME/.codex/skills/flashdict-proofreader"
 ```
 
@@ -34,29 +56,26 @@ uv run --script scripts/word_v4.py --work "$W" build skewer
 
 ## 只对选中的复杂词加校
 
-例如一批词均已生成成品，只有 `go` 需要再核查短语。向 [校对 Skill](flashdict-proofreader/SKILL.md) 提供原工作目录和 `go` 即可。程序只读指定词的底稿并生成校对资料。需要修订时改对应底稿，用 `publish` 单独重建该词。
+例如一批词均已生成成品，只有 `go` 需要再核查短语。向 [校对 Skill](flashdict-proofreader/SKILL.md) 提供原工作目录和 `go` 即可。程序只读指定词的底稿并生成校对资料。需要修订时使用[责任编辑](references/api.md#责任编辑)在副本中生成候选。
 
 ```sh
 uv run --script flashdict-proofreader/scripts/proofread.py --work "$W" audit go
 ```
 
-校对由 `$flashdict-proofreader` 按需执行，普通词无需调用。旧版 v3.1 工具和历史回放独立保留在仓库，不加入两个 Skill 的日常流程。
+校对由 `$flashdict-proofreader` 按需执行，普通词无需调用。有同批结构库构建的[跨词条短语索引](references/structure.md#跨词条短语索引)时，可在 `prepare` 或 `audit` 前加 `--index work/phrase_index/phrases.sqlite`。
 
 ## 测试
 
 ```sh
-uv run --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python -m unittest discover -s tests
+uv run --python '>=3.11' --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python -m unittest discover -s tests
 ```
 
-上述命令同时执行单元测试和 [50 词离线回归](tests/regression50/README.md)。可直接打开 [Terra 初稿与审校报告](tests/regression50/terra/index.html) 和 [Gemini 修订对照报告](tests/regression50/gemini/index.html)。回归使用历史数据，无需调用模型。
+测试覆盖结构提取、短语索引、底稿与成品校验、回稿合并、校对、词表检查及 API 批处理。使用小型本地样例与模拟响应，无需安装原词典或调用模型。
 
 ## 参考
 
 - [v4 编纂底稿与精简回稿](references/editorial.md) · [成品 Schema](assets/entry.v4.schema.json)
-- [v3.1 事实准备与核验](references/facts.md)
-- [v3.1 编纂规则及补丁格式](references/style.md)
-- [v3.1 成品 JSON Schema](assets/entry.schema.json)
-- [离线资源来源与许可说明](assets/NOTICE.txt)
+- [复杂词校对方法](flashdict-proofreader/references/review.md)
 - [独立提取朗文六与牛津十的原始层级、例句和引用](references/structure.md)
 
 ## 编纂调试与结构回归
@@ -70,13 +89,11 @@ xargs uv run --script scripts/word_v4.py --work "$W" prepare < tests/ordinary20.
 xargs uv run --script scripts/word_v4.py --work "$W" build < tests/ordinary20.txt
 ```
 
-看首稿时分别记录构建失败、双语释义偏差、例句选义问题和朗文增补是否独立。只测结构时用原 40 词的词头列，保留原分层和历史评测数据。
+看首稿时分别记录构建失败、双语释义偏差、例句选义问题和朗文增补是否独立。结构回归只使用 [40 词分层清单](tests/evaluation50/dev.tsv)的词头列。另有 10 个词留作[独立验收](tests/evaluation50/README.md)。
 
 ```sh
 W="$(mktemp -d "$PWD/work/structure40.XXXXXX")"
 tail -n +2 tests/evaluation50/dev.tsv | cut -f2 | xargs uv run --script scripts/word_v4.py --work "$W" prepare
 ```
 
-## 历史编纂评测
-
-[40 词调试集与 10 词独立验收集](tests/evaluation50/README.md) 用于比较不同编纂流程。查看 [Terra Medium 基线 A](tests/evaluation50/baseline-A/README.md)、[编写题面实验 B](tests/evaluation50/experiment-B/README.md)、[短语检索实验 C](tests/evaluation50/experiment-C/README.md) 和 [候选排序与数量实验 D](tests/evaluation50/experiment-D/README.md)。四轮都只使用调试集，均可离线回放。
+旧版工具及历史实验可从 Git 提交 `edd3757` 查阅。
