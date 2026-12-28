@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "royalty",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrɔɪəlti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrɔɪəlti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "royalties"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "minor"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "in the presence of royalty"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "王室成员",
+            "en": "one or more members of a royal family"
+          },
+          "examples": [
+            {
+              "en": "Royalty from several countries attended the wedding.",
+              "zh": "几个国家的王室成员出席了婚礼。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "in royalties"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "performance",
+                "unpaid"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + royalty",
+              "items": [
+                "pay",
+                "collect",
+                "earn"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "royalty + noun",
+              "items": [
+                "cheque/​check",
+                "fee",
+                "payment"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in royalties",
+                "royalty from",
+                "royalty on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an advance against royalties",
+                "an advance on royalties"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "版税；使用费",
+            "en": "a payment to a creator or owner when their work, invention or idea is sold or used"
+          },
+          "examples": [
+            {
+              "en": "The author receives royalties on each copy sold.",
+              "zh": "每售出一本书，作者都会获得版税。"
+            },
+            {
+              "en": "The company pays royalties to use the patented design.",
+              "zh": "该公司支付使用费以使用这项专利设计。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "矿区土地使用费",
+            "en": "a payment by an oil or mining company to the owner of the land it uses"
+          },
+          "examples": [
+            {
+              "en": "The landowner receives royalties from the oil company.",
+              "zh": "土地所有者从石油公司收取土地使用费。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
