@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fax",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fæks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fæks"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "fax + noun",
+              "items": [
+                "machine",
+                "number",
+                "line"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "传真机",
+            "en": "a machine that sends images of documents over a phone line or the internet and prints the documents it receives"
+          },
+          "examples": [
+            {
+              "en": "The fax in the office is out of paper.",
+              "zh": "办公室的传真机没纸了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "by fax"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "fax + noun",
+              "items": [
+                "machine",
+                "number",
+                "line"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by fax"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "传真；传真系统",
+            "en": "a system for sending scanned documents electronically"
+          },
+          "examples": [
+            {
+              "en": "Please send the signed form by fax.",
+              "zh": "请用传真发送签好字的表格。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "incoming",
+                "junk"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fax",
+              "items": [
+                "send (somebody)",
+                "get",
+                "receive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "fax from",
+                "fax to"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "传真件；传真电文",
+            "en": "a document or message sent by fax"
+          },
+          "examples": [
+            {
+              "en": "A fax from the supplier arrived this morning.",
+              "zh": "供应商的一份传真今天早上到了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fæks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fæks"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "faxes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfæksɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfæksɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "faxed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fækst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fækst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "faxed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fækst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fækst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "faxing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfæksɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfæksɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "fax somebody something"
+            },
+            {
+              "text": "fax something to somebody"
+            },
+            {
+              "text": "fax something"
+            }
+          ],
+          "definition": {
+            "zh": "传真发送",
+            "en": "to send a document or message to someone by fax"
+          },
+          "examples": [
+            {
+              "en": "I faxed the completed application to the office.",
+              "zh": "我把填好的申请表传真给了办公室。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
