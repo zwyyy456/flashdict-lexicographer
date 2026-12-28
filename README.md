@@ -51,6 +51,36 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 
 进度见 `work/oxford3000/production/progress.md`，定稿见同目录下的 `final/dictionary/`。续跑依赖原有分组、逐词文件和 `runs/` 日志。首次未收到回稿时立即重试，部分回稿时只补未交词，遇到限流则等待。
 
+## Oxford 3000 以外的随机 3,000 词
+
+在仓库根目录准备好两份结构库和短语索引。以下命令仅在首次创建 `work/random3000/` 时运行。默认生成随机种子，也可以传入 `--seed 整数`。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.py
+```
+
+候选词为两库共同收录的纯小写英文字母词头，排除 Oxford 3000（忽略大小写）和根目录 `dictionary/` 已有词头。按随机顺序检查底稿、朗文资料和可编写义项，补足后再打乱，固定为 100 组，每组 30 词。保留 `seed.txt`、`selection.json`、`words.txt` 和 `groups/`。复现抽样需要相同的输入库、已有正式词表和校验规则。续跑直接使用已保存的清单。
+
+确认本机 `/opt/homebrew/bin/codex` 已登录。下面的命令使用 Codex 额度，最多三组并行。每组依次编纂、讲解、反选、审核、修订、复核。有模型任务时，各阶段由独立 CLI 会话调度新子代理。按规则无需处理的词由本地程序跳过。失败只补未完成的词，整组通过再进入下一阶段，定稿在本地完成。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --publish-and-commit
+```
+
+进度见 `work/random3000/progress.md`。中断后用同一条命令续跑，保留 `production/` 中各阶段文件和日志。若只需要在工作目录定稿，省略 `--publish-and-commit`。启用该选项时，每组 30 词全部定稿后自动校验，在本地 `main` 分支单独提交本组新增 JSON，不推送。遇到正式词条冲突时保留原文件，在进度页记录待发布组。全部定稿后汇总 `production/reports/queue.tsv` 中的待处理意见。
+
+## 发布正式词典
+
+Git 追踪根目录 `dictionary/` 下按词头编码的 v4 JSON。每词一份，跨批次共用。FlashDict 构建时直接读取这里的文件。底稿、预览、报告和临时产物保留在 `work/`。词典发布可用 `dictionary-v1.0.0` 这样的 Git 标签标记。
+
+以下命令预览指定组的新增文件和修订差异。去掉 `--dry-run` 才写入，手动发布不执行 Git 提交。若指定工作目录已有全部定稿，可省略 `--words` 来发布该目录中的全部定稿。
+
+```sh
+uv run --script scripts/publish_dictionary.py --work work/random3000/production --words work/random3000/groups/001.txt --dry-run
+```
+
+发布前校验 `final/` 中的成品、底稿、词头和定稿报告。已有同名词内容不一致时整批停止，确认差异后可显式使用 `--replace` 修订。发布不会删除其他词条。
+
 ## 本机使用
 
 仓库根目录是编纂 Skill，子目录是可单独调用的校对 Skill。另有[责任编辑 Skill](flashdict-editor/SKILL.md)。三个 Skill 共用[质量标准](references/quality.md)、底稿和发布程序。在新机器上，确认目标路径空闲后，从仓库根目录建立链接。

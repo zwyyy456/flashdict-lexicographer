@@ -1,4 +1,6 @@
-"""Resume Oxford 3000 groups 002–100 with the local Codex CLI."""
+"""Resume Oxford 3000 or an isolated random batch with the local Codex CLI."""
+
+import argparse
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -12,9 +14,20 @@ import batch
 from group_cli import NO_REPLY, PARTIAL_REPLY, run_group
 from word_v4 import write
 
-W = root / "work/oxford3000/production"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
+parser.add_argument("--publish-and-commit", action="store_true", help="随机组定稿后发布并在 main 本地提交")
+options = parser.parse_args()
+random_batch = options.random3000
+if options.publish_and_commit and not random_batch:
+    parser.error("仅随机词表可自动发布")
+W = root / "work" / ("random3000" if random_batch else "oxford3000") / "production"
+group_dir = W.parent / ("groups" if random_batch else "balanced")
+progress_path = W.parent / "progress.md" if random_batch else W / "progress.md"
+published = set()
+publication_errors = {}
 scope = W.parent / "words.txt"
-groups = {i: (W.parent / "balanced" / f"{i:03}.txt").read_text().splitlines() for i in range(2, 101)}
+groups = {i: (group_dir / f"{i:03}.txt").read_text().splitlines() for i in range(1 if random_batch else 2, 101)}
 words = [word for g in groups.values() for word in g]
 db = root / "work/structured_vocabulary"
 idx = root / "work/phrase_index/phrases.sqlite"
@@ -41,7 +54,7 @@ bad = collections.Counter()
 stats = collections.Counter()
 group_of = {word: i for i, group in groups.items() for word in group}
 args = SimpleNamespace(
-    work=W, resume=True, replay=False, dry_run=False, scopes={scope: set(scope.read_text().splitlines())}
+    work=W, delegate=random_batch, resume=True, replay=False, dry_run=False, scopes={scope: set(scope.read_text().splitlines())}
 )
 
 
@@ -63,17 +76,18 @@ def account(r):
 def progress(message):
     complete = sum(set(ws) <= done["finalize"] for ws in groups.values())
     lines = [
-        "# Oxford 3000 · 第 002–100 组",
+        "# Random 3000 · 第 001–100 组" if random_batch else "# Oxford 3000 · 第 002–100 组",
         "",
         message,
         "",
         *[active[i] for i in sorted(active)],
         "",
-        f"已定稿 {len(done['finalize']):,} / {len(words):,} 词，完成 {complete} / {len(groups)} 组。第一组单独保留。",
+        f"已定稿 {len(done['finalize']):,} / {len(words):,} 词，完成 {complete} / {len(groups)} 组。",
+        f"已发布 {len(published)} 组。" if options.publish_and_commit else "",
         "",
         " | ".join(f"{labels[s]} {len(done[s])}" for s in actions),
         "",
-        f"Codex CLI 已结束并记录 {stats['requests']:,} 次会话（含第 002 组切换前的逐词调用），输入 {stats['input_tokens']:,}，缓存 {stats['cached_tokens']:,}，输出 {stats['output_tokens']:,} tokens。",
+        f"Codex CLI 调度会话已记录 {stats['requests']:,} 次会话（不含直接派发的子代理，令牌仅计 CLI 上报值），输入 {stats['input_tokens']:,}，缓存 {stats['cached_tokens']:,}，输出 {stats['output_tokens']:,} tokens。",
         "",
         "讲解与反选等进度包含按规则无需操作的词。每组每阶段一场 CLI 会话，定稿在本地完成。漏交或失败词按组补跑。",
         "",
@@ -85,7 +99,9 @@ def progress(message):
             f"- {group_of[word]:03} {word} · {labels[stage]} · {n} 次失败"
             for (stage, word), n in bad.items()
         ]
-    write(W / "progress.md", "\n".join(lines) + "\n")
+    for i, error in publication_errors.items():
+        lines.append(f"- 第 {i:03} 组待发布 · {error}")
+    write(progress_path, "\n".join(lines) + "\n")
     print(now().astimezone().isoformat(timespec="seconds"), message, flush=True)
 
 
@@ -223,12 +239,20 @@ def process_group(i, attempt):
                 break
             blocked, retry_after = run(i, stage, tasks)
             if not blocked:
+                if random_batch:
+                    continue  # Retry just the failed words up to the per-stage limit.
                 break
             with lock_progress:
                 if not any(w not in done[stage] and bad[stage, w] < attempt for w in tasks):
                     break
                 consecutive = consecutive + 1 if previous == blocked else 1
                 previous = blocked
+                if random_batch and blocked == NO_REPLY and consecutive >= 3:
+                    for word in tasks:
+                        if word not in done[stage]:
+                            bad[stage, word] = attempt
+                    progress(f"第 {i:03} 组连续三次未交稿，暂停本组")
+                    break
                 delay = retry_delay(blocked, consecutive, retry_after)
                 when = f"{delay} 秒后自动续跑" if delay else "立即重试未交词"
                 msg = f"第 {i:03} 组 · {labels[stage]} · {blocked}，{when}"
@@ -236,14 +260,30 @@ def process_group(i, attempt):
                 progress(msg)
             if delay:
                 time.sleep(delay)
+        if random_batch and not set(ws) <= done[stage]:
+            break
     with lock_progress:
         active.pop(i, None)
+        if options.publish_and_commit and set(ws) <= done["finalize"] and i not in published:
+            from publish_dictionary import publish_group
+            try:
+                commit = publish_group(W, i, ws)
+                write(W / "published" / f"{i:03}.json", dict(commit=commit, words=ws))
+            except Exception as exc:
+                publication_errors[i] = str(exc)
+                progress(f"第 {i:03} 组发布暂停，其他组继续")
+            else:
+                published.add(i)
+                publication_errors.pop(i, None)
+                progress(f"第 {i:03} 组已发布并提交")
 
 
 def process():
-    first = (W.parent / "balanced/001.txt").read_text().splitlines()
+    first = [] if random_batch else (group_dir / "001.txt").read_text().splitlines()
     if (
-        len(words) != 2951
+        len(words) != (3000 if random_batch else 2951)
+        or (random_batch and (any(len(ws) != 30 for ws in groups.values())
+                              or words != scope.read_text().splitlines()))
         or len(group_of) != len(words)
         or set(first) & set(words)
         or set(words + first) != args.scopes[scope]
@@ -252,8 +292,18 @@ def process():
     for log in sorted(W.glob("runs/*/results.jsonl")):
         for line in log.read_text().splitlines():
             account(json.loads(line))
+    if random_batch:
+        bad.clear()  # Each explicit restart grants a fresh retry budget.
+    if options.publish_and_commit:
+        for i, ws in groups.items():
+            receipt = W / "published" / f"{i:03}.json"
+            if receipt.exists():
+                if json.loads(receipt.read_text())["words"] != ws or not set(ws) <= done["finalize"]:
+                    raise ValueError(f"第 {i:03} 组发布记录与清单不符")
+                published.add(i)
+    progress("已加载分组和本地记录")
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for attempt in range(1, 4):
+        for attempt in ([3] if random_batch else range(1, 4)):
             list(pool.map(lambda i: process_group(i, attempt), groups))
             if len(done["finalize"]) == len(words):
                 break
@@ -262,9 +312,13 @@ def process():
         from quality_report import summarize
 
         summarize(W)
-        progress("第 002–100 组全部完成。成品位于 final/dictionary，待处理意见位于 reports/queue.tsv。")
+        progress("全部定稿完成。成品位于 production/final/dictionary，待处理意见见 reports/queue.tsv。"
+                 if random_batch else "第 002–100 组全部完成。成品位于 final/dictionary，待处理意见位于 reports/queue.tsv。")
+        if publication_errors:
+            raise SystemExit(1)
     else:
-        progress(f"三轮已结束，仍有 {len(words)-len(done['finalize'])} 个词待处理，详情见 failed 目录。")
+        progress(f"本轮已结束，仍有 {len(words)-len(done['finalize'])} 个词待处理，详情见 failed 目录。")
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

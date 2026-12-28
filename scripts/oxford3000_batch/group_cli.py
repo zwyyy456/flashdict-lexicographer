@@ -48,7 +48,13 @@ class Reply:
 
     def complete(self, messages, usage):
         repair = len(messages) > 1
-        if repair:
+        if repair and self.prompt is None:
+            # A saved pending reply failed validation during restart.
+            self.prompt = messages[0]["content"] + "\n上次回稿及修正提示\n" + "\n".join(
+                m["content"] for m in messages[1:])
+            self.state = "待交"
+            repair = False
+        elif repair:
             write(self.dir / "fix" / (self.key + ".txt"), messages[-1]["content"])
             self.state = "修正"
         else:
@@ -72,7 +78,7 @@ class Reply:
                 raise RuntimeError("组会话结束时尚未收到回稿")
 
 
-def execute(folder, group, stage, cfg, inputs):
+def execute(folder, group, stage, cfg, inputs, *, delegate=False):
     # Only exact shared instructions are factored out. Word-specific text is unchanged.
     lines = [x.prompt.splitlines(keepends=True) for x in inputs]
     common = []
@@ -96,24 +102,26 @@ def execute(folder, group, stage, cfg, inputs):
         + "\n公共题面要求（与各词 in 文件合读）\n"
         + prefix
     )
+    if delegate:
+        if stage == "build":
+            prompt += ('\n原有短语按题面顺序放在词元内，与 senses 同级，'
+                       '格式为 "expressions":[{"senses":[...]}]。新增短语仍按题面 L 号规则处理。')
+        write(folder / "task.txt", prompt)
+        prompt = (
+            f"调度 FlashDict 第 {group:03} 组 {stage} 阶段。必须派生一个全新的原生子代理，"
+            f"不继承历史，指定模型 {cfg.model}、推理强度 {cfg.reasoning_effort}。"
+            f"交给它的完整任务是『仅在 {folder} 工作，先读 task.txt，按该文件要求完成本组全部题面。"
+            "只写 out/ 下的答案，禁止联网、另派代理或调用模型。』"
+            "你自己不要读写文件或作答。等待子代理结束，简短报告子代理标识和结果。派生失败直接报告。"
+        )
     cmd = [
-        "/opt/homebrew/bin/codex",
-        "exec",
-        "--ephemeral",
-        "--sandbox",
-        "workspace-write",
-        "--skip-git-repo-check",
-        "--no-subagents",
-        "--no-read-memories",
-        "--web-search",
-        "disabled",
-        "--model",
-        cfg.model,
-        "--effort",
-        cfg.reasoning_effort,
-        "--json",
-        "-",
+        "/opt/homebrew/bin/codex", "exec", "--sandbox", "workspace-write",
+        "--skip-git-repo-check", "--disable", "memories", "-c", 'web_search="disabled"',
+        "--model", cfg.model, "-c", f'model_reasoning_effort="{cfg.reasoning_effort}"',
+        "--json", "-",
     ]
+    if not delegate:
+        cmd[2:2] = ["--ephemeral", "--disable", "multi_agent"]
     start = datetime.now(timezone.utc)
     usage = Usage(requests=1)
     errors, kinds, tools, raw = [], Counter(), Counter(), []
@@ -178,6 +186,7 @@ def execute(folder, group, stage, cfg, inputs):
     ]
     info = dict(
         group=group,
+        delegated=delegate,
         words=[x.word for x in inputs],
         stage=stage,
         model=cfg.model,
@@ -249,7 +258,8 @@ def run_group(group, stage, model, jobs, args, on_row, on_start):
                 with ThreadPoolExecutor(max_workers=1) as watcher:
                     monitoring = watcher.submit(collect)
                     try:
-                        info, usage, reason = execute(folder, group, stage, cfg, inputs)
+                        info, usage, reason = execute(folder, group, stage, cfg, inputs,
+                                                      delegate=getattr(args, "delegate", False))
                     finally:
                         closed.set()
                     monitoring.result()
