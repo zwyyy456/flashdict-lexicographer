@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ore",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɔːr"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "rich",
+                "high-grade",
+                "low-grade"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of ore",
+              "items": [
+                "vein",
+                "lump"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ore",
+              "items": [
+                "extract",
+                "mine",
+                "extract something from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ore + noun",
+              "items": [
+                "deposits",
+                "mineral"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "矿石，矿砂",
+            "en": "rock or earth from which metal can be extracted"
+          },
+          "examples": [
+            {
+              "en": "The mine supplies iron ore to a nearby steelworks.",
+              "zh": "这座矿山向附近的钢厂供应铁矿石。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
