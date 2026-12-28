@@ -8,10 +8,10 @@ from jsonschema import ValidationError
 
 from export_editorial import connect, filename
 from mode_b import author_text, entries, product
-from proofread import audit
-from audit_contract import validate_audit
+from proofread import audit, quiz_task, review, save_findings, score
+from audit_contract import VERSION, validate_audit
 from quality import QUALITY
-from word_v4 import EDITORIAL, FINAL, build, cross_hints, prepare, publish, read, write
+from word_v4 import EDITORIAL, FINAL, build, cross_hints, parse_json, prepare, publish, read, write
 
 
 def explain(exc):
@@ -24,36 +24,34 @@ def fingerprint(prompt):
     return hashlib.sha256(prompt.encode()).hexdigest()
 
 
-def unique_fields(pairs):
-    obj = dict(pairs)
-    if len(obj) != len(pairs):
-        raise ValueError("JSON 中存在重复键，须合并重复意见或补丁")
-    return obj
-
-
-def generate(client, usage, prompt, folder, accept):
+def generate(client, usage, prompt, folder, accept, *, preflight=None):
     """Checkpoint the response before validation. A repair sees only this word."""
     pending = folder / "pending.json"
     question = {"role": "user", "content": prompt}
     messages = [question]
     digest = fingerprint(prompt)
+    origin = dict(model=client.settings.model, effort=client.settings.reasoning_effort)
     for attempt in range(client.settings.repair_retries + 1):
         if pending.exists():
             saved = read(pending)
             if saved["prompt"] != digest:
                 raise ValueError(f"题面已变化，请先归档 {pending}")
+            if any(saved.get(k) != v for k, v in origin.items()):
+                raise ValueError(f"待处理回稿的模型或推理强度不符或缺失，请使用原配置或先归档 {pending}")
             text = saved["text"]
         else:
             if attempt:
                 usage.repairs += 1
             text = client.complete(messages, usage)
-            write(pending, dict(prompt=digest, text=text))
+            write(pending, dict(prompt=digest, text=text, **origin))
         try:
-            value = json.loads(text, object_pairs_hook=unique_fields)
+            value = parse_json(text)
+            if preflight:
+                value = preflight(value, attempt < client.settings.repair_retries)
             result = accept(value)
         except (ValueError, ValidationError) as exc:
             why = explain(exc)
-            write(folder / "rejected.json", dict(error=why, text=text, prompt=digest))
+            write(folder / "rejected.json", dict(error=why, text=text, prompt=digest, **origin))
             pending.unlink()
             if attempt == client.settings.repair_retries:
                 raise ValueError(f"回稿校验失败，{why}") from None
@@ -215,11 +213,39 @@ def explain_word(work, word, db, index, resume, client, usage):
     return dict(status="explained", explanations=count)
 
 
-def audit_word(work, word, db, index, resume, client, usage):
+def quiz_word(work, word, db, index, resume, client, usage):
     path = work / "editorial" / filename(word)
     doc = editorial(path, word)
     FINAL.validate(product(doc))
-    evidence = audit(work, doc, db, index)
+    if sum(1 for _ in entries(doc)) < 2:
+        return dict(status="skipped")
+    folder = work / "blind" / path.stem
+    if (folder / "answers.json").exists():
+        if not resume:
+            raise FileExistsError("该次反选已有答案，请先归档或使用 --resume")
+        result = review(work, doc, "score")
+        return dict(status="skipped", differences=len(result["wrong"]))
+    prompt, options, questions = quiz_task(doc)
+    write(folder / "questions.txt", prompt)
+    if client is None:
+        return dict(status="prepared", prompt_chars=len(prompt))
+
+    def accept(answers):
+        result = score(answers, options, questions)
+        if read(path) != doc or (folder / "answers.json").exists():
+            raise RuntimeError("反选期间底稿或答案已变化")
+        write(folder / "answers.json", answers)
+        write(work / "checks" / (path.stem + ".score.json"), result)
+        return dict(status="quizzed", differences=len(result["wrong"]))
+
+    return generate(client, usage, prompt, work / "jobs" / path.stem / "quiz", accept)
+
+
+def audit_word(work, word, db, index, resume, client, usage, *, scope=None):
+    path = work / "editorial" / filename(word)
+    doc = editorial(path, word)
+    FINAL.validate(product(doc))
+    evidence = audit(work, doc, db, index, scope)
     checks = work / "checks"
     prompt = (checks / (path.stem + ".audit.txt")).read_text(encoding="utf8")
     count = sum(1 for _ in entries(doc))
@@ -227,7 +253,7 @@ def audit_word(work, word, db, index, resume, client, usage):
     digest = fingerprint(prompt)
     if resume and findings.exists():
         saved = read(findings)
-        if (saved.get("prompt") == digest and saved.get("version") == 3
+        if (saved.get("prompt") == digest and saved.get("version") == VERSION
                 and saved.get("editorial") == hashlib.sha256(path.read_bytes()).hexdigest()
                 and (client is None or (saved.get("model"), saved.get("effort")) ==
                      (client.settings.model, client.settings.reasoning_effort))):
@@ -237,12 +263,7 @@ def audit_word(work, word, db, index, resume, client, usage):
         return dict(status="prepared", prompt_chars=len(prompt))
 
     def accept(reply):
-        validate_audit(reply, count, evidence, doc=doc)
-        if read(path) != doc:
-            raise ValueError("审核期间底稿已变化，需按新稿重新审核")
-        write(findings, dict(headword=word, prompt=digest, version=3, model=client.settings.model,
-                             editorial=hashlib.sha256(path.read_bytes()).hexdigest(),
-                             effort=client.settings.reasoning_effort, **reply))
-        return dict(status="audited", findings=len(reply["findings"]), decisions=len(reply["decisions"]))
+        return save_findings(work, doc, evidence, prompt, reply, client.settings.model,
+                             client.settings.reasoning_effort)
 
     return generate(client, usage, prompt, work / "jobs" / path.stem / "audit", accept)

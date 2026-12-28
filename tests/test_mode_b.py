@@ -12,7 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
-from extract_phrase_links import SCHEMA, assemble
+from extract_phrase_links import SCHEMA, assemble, read_source
 import proofread
 import word_v4
 from mode_b import entries, merge, product, supplements, values
@@ -294,6 +294,35 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "固定表达"):
             product(doc)
 
+    def test_source_routing_keeps_frames_and_holds_compounds_for_other_entries(self):
+        from audit_contract import longman_decision
+        compound = OX.replace("test", "pre-test").replace("verb", "noun")
+        titles = ["test $50/£2,000 etc", "put somebody to the test", "pre-test/post-test", "test ...?"]
+        forms = "".join(f'<span class="sense"><span class="lexunit">{title}</span>'
+                        '<span class="def">meaning</span></span>' for title in titles)
+        lm = LM.replace('<span class="sense"><span class="lexunit">test for</span></span>', forms)
+        self.books({"test": OX, "pre-test": compound}, {"test": lm})
+        prepare(self.root, "test", self.root)
+        draft = self.reply["lexemes"][0]
+        draft["expressions"][0]["title"] = "test the water"
+        draft["senses"].extend(body(t, source=f"L{i}") for i, t in enumerate(titles, 3))
+        doc, used = build(self.root, "test", reply=self.reply)
+        self.assertEqual(used, {"L1", "L3", "L4"})
+        lex = doc["lexemes"][0]
+        self.assertEqual(lex["expressions"][-1]["text"], titles[1])
+        self.assertEqual(lex["senseGroups"][-1]["senses"][-1]["patterns"], [dict(text=titles[0])])
+        report = audit(self.root, doc, self.root, scope={"test"})
+        self.assertEqual(report["held"], ["L5", "L6"])
+        refs = report["crossReferences"]
+        self.assertEqual([(r["headword"], r["pos"], r["inScope"], r["compiled"]) for r in refs],
+                         [("pre-test", ["noun"], False, False)])
+        longman_decision("L5", ["supplement", ["pre-test"], "来源支持"], 4, refs)
+        with self.assertRaisesRegex(ValueError, "成品义"):
+            longman_decision("L5", ["elsewhere", "pre-test", "链接"], 4, refs)
+        lex["senseGroups"][-1]["senses"][-1].pop("patterns")
+        with self.assertRaisesRegex(ValueError, "句型"):
+            product(doc)
+
     def test_missing_pos_is_sourced_from_a_single_longman_entry(self):
         ox = """<div class="entry"><div class="webtop"><h1 class="headword">familiar</h1>
         <span class="pos">adjective</span></div><div class="sense"><span class="def">known</span>
@@ -389,7 +418,9 @@ class ModeBTests(unittest.TestCase):
         lm = """<div class="entry"><div class="entryhead"><span class="hwd">take</span></div>
         <div class="phrvbentry"><span class="phrvbhwd">take off</span>
         <div class="sense"><span class="def">start flying</span></div></div></div>"""
-        self.books({"take": base, "take-off": phrase + OX.replace("test</h1>", "take-off</h1>")}, {"take": lm})
+        other = phrase.replace("take off", "put on").replace("leave the ground", "start wearing")
+        self.books({"take": base, "take-off": phrase + OX.replace("test</h1>", "take-off</h1>"),
+                    "put-on": other + OX}, {"take": lm})
         doc = prepare(self.root, "take off", self.root)
         self.assertEqual(doc["type"], "phrasal_verb")
         lex, = doc["lexemes"]
@@ -401,9 +432,12 @@ class ModeBTests(unittest.TestCase):
         index = self.root / "phrases.sqlite"
         with closing(sqlite3.connect(index)) as db:
             db.executescript(SCHEMA)
+            read_source(self.root / "oaldpe.sqlite", db, "oaldpe")
+            target, = db.execute("SELECT node FROM phrase WHERE lookup='put-on' AND kind='phrasal_verb'").fetchone()
+            db.execute("INSERT INTO reference VALUES('oaldpe','take-off',1,1,?,'put-on',NULL,?,'anchor')",
+                       (target, target))
             node = doc["longman"][0]["source"]["node"]
             for book, key, target, page, at in [
-                    ("oaldpe", "take-off", 1, "put-on", 1),
                     ("oaldpe", "take-off", 2, "take-off", 2),
                     ("ldoce6", "take", 1, "away", node + 1),
                     ("ldoce6", "take", 2, "unrelated", node - 1),
@@ -416,6 +450,9 @@ class ModeBTests(unittest.TestCase):
         refs = audit(self.root, doc, self.root, index)["crossReferences"]
         self.assertEqual([(r["book"], r["lookup"]) for r in refs],
                          [("ldoce6", "away"), ("oaldpe", "put-on")])
+        self.assertEqual(refs[0]["meanings"], [])
+        meaning, = refs[1]["meanings"]
+        self.assertEqual(meaning["en"], ["start wearing"])
 
     def test_compound_pos_and_form_references(self):
         ox = """<div class="entry"><div class="webtop"><h1 class="headword">fast</h1>

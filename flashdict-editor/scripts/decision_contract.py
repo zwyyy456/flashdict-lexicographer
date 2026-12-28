@@ -19,20 +19,30 @@ add_sense 或 add_expression 用 {"source":"L数字","definition":{"en":"...","z
 需结构重组、词元层变更或其它超出能力的操作用 manual，值为中文建议，n 用相关义或全词0。仅在确有必要时使用。"""
 
 
+def overlap_field(field):
+    # Archived v2/v3 reports numbered example hits from one.
+    if field.startswith("example "):
+        return f"examples[{int(field.split()[1])-1}].en"
+    return field
+
+
 def issues_for(doc, report, audit):
     validate_audit({k: audit[k] for k in ("findings", "decisions")},
                    len(list(entries(doc))), report, version=audit["version"], doc=doc)
     if audit["headword"] != doc["headword"] or report["headword"] != doc["headword"]:
         raise ValueError("审核词头不符")
-    issues = {f"F{i}": {k: v for k, v in row.items() if k not in ("level", "qualityPriority")}
+    issues = {f"F{i}": {k: v for k, v in row.items() if k != "qualityPriority"}
               for i, row in enumerate(audit["findings"], 1)}
     overlap = {r["id"]: r for r in report["overlap"]}
     for key, value in audit["decisions"].items():
-        if value[1] == "none":
+        action, level = value[:2]
+        if action in ("covered", "elsewhere", "supplement", "omit", "keep"):
             continue
         r = overlap.get(key, {})
-        issues[key] = dict(n=r.get("sense", 0), field=r.get("field", "sense"),
-                           reason=value[-2], suggestion=value[-1])
+        n = value[5] if len(value) == 6 else r.get("sense", 0)
+        reason, suggestion = value[2:4] if audit["version"] == 2 else value[3:5]
+        issues[key] = dict(n=n, field=overlap_field(r.get("field", "sense")), action=action,
+                           level=level, evidence=[key], reason=reason, suggestion=suggestion)
     return issues
 
 

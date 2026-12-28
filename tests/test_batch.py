@@ -27,6 +27,9 @@ REPLY = dict(lexemes=[dict(senses=[body("试"), body("测")],
 AUDIT = dict(findings=[], decisions={f"R{i}": ["keep", "none", None, "基本短释", ""] for i in range(1, 4)})
 
 
+AUDIT["decisions"].update(L1=["covered", 1], L2=["covered", 2], L3=["covered", 3])
+
+
 def response(value):
     text = value if isinstance(value, str) else json.dumps(value)
     data = dict(choices=[dict(message=dict(content=text), finish_reason="stop")],
@@ -240,7 +243,7 @@ class BatchTests(unittest.TestCase):
         self.assertNotIn("L99", prompt)
         decisions = {x["id"]: ["keep", "none", None, "短释", ""] for x in evidence["overlap"]}
         missing = dict(findings=[], decisions=decisions)
-        fixed = dict(findings=[], decisions=dict(decisions, L1=["verify", "verify", "P0", "归属不明", "核对短语"]))
+        fixed = dict(findings=[], decisions=dict(AUDIT["decisions"], L1=["verify", "verify", "P0", "归属不明", "核对短语"]))
         self.http.side_effect = [response(missing), response(fixed)]
         self.assertEqual(self.cli("audit", "test")["repairs"], 1)
         self.assertEqual(read(self.work / "checks/test.findings.json")["decisions"], fixed["decisions"])
@@ -252,14 +255,14 @@ class BatchTests(unittest.TestCase):
 
     def test_audit_contract_rejects_mismatched_levels_and_unknown_ids(self):
         from audit_contract import validate_audit
-        evidence = dict(overlap=[], held=["L2"])
+        evidence = dict(overlap=[], longman=[dict(source="L2")], held=[])
         for action in (["keep", "none", None, "理由", ""], ["add", "verify", "理由", "建议"],
                        ["merge", "error", "理由", ""], ["verify", "verify", " ", "核实"]):
             with self.subTest(action=action), self.assertRaises(ValueError):
                 validate_audit(dict(findings=[], decisions={"L2": action}), 1, evidence)
         with self.assertRaises(ValueError):
             validate_audit(dict(findings=[], decisions={"L3": ["add", "error", "证据", "建议"]}), 1, evidence)
-        validate_audit(dict(findings=[], decisions={}), 0, dict(overlap=[], held=[]))
+        validate_audit(dict(findings=[], decisions={}), 0, dict(overlap=[], longman=[], held=[]))
 
     def test_valid_manual_source_is_reused_invalid_one_is_protected(self):
         self.cli("build", "test", "--dry-run")
@@ -277,6 +280,32 @@ class BatchTests(unittest.TestCase):
             self.cli("build", "test", code=1)
         self.assertEqual(self.cli("retry")["counts"], {"built": 1})
         self.http.assert_called_once()
+
+    def test_pending_audit_only_resumes_with_original_model_and_effort(self):
+        self.http.side_effect = [response(REPLY), response(AUDIT)]
+        self.cli("build", "test")
+        findings = self.work / "checks/test.findings.json"
+        pending = self.work / "jobs/test/audit/pending.json"
+
+        def interrupt(path, value):
+            if path == findings:
+                raise OSError("disk full")
+            write(path, value)
+
+        args = ["audit", "test", "--resume"]
+        with patch("proofread.write", side_effect=interrupt):
+            self.cli(*args, code=1)
+        saved = read(pending)
+        for option in ("--model", "--reasoning-effort"):
+            self.cli(*args, option, "other", code=1)
+            self.assertFalse(findings.exists())
+            self.assertEqual(read(pending), saved)
+        write(pending, {k: saved[k] for k in ("prompt", "text")})
+        self.cli(*args, code=1)
+        write(pending, saved)
+        self.assertEqual(self.cli(*args)["counts"], {"audited": 1})
+        self.assertEqual(read(findings)["model"], "fake")
+        self.assertEqual(self.http.call_count, 2)
 
     def test_missing_prompt_is_rebuilt_and_mismatched_prompt_is_not_sent(self):
         self.cli("build", "test", "--dry-run")

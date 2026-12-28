@@ -11,12 +11,12 @@ from editor import edit_word
 from llm import Usage
 from mode_b import entries, phrase_title
 from patches import apply
-from pipeline import audit_word, teacher_text, unique_fields
+from pipeline import audit_word, teacher_text
 from quality import QUALITY
 from recover_held import held_text, recover
 from test_batch import AUDIT, REPLY
 from test_mode_b import ModeBTests as _Fixture
-from word_v4 import build, prepare, read, write
+from word_v4 import build, parse_json, prepare, read, write
 
 books = _Fixture.books
 del _Fixture
@@ -74,13 +74,13 @@ class EditorTests(unittest.TestCase):
             self.assertTrue(all(r["status"] == "blocked_by_structure" for r in records.values()))
 
     def test_evidence_and_version(self):
-        report = dict(headword="test", overlap=[], held=[])
+        report = dict(headword="test", overlap=[], held=[], longman=[dict(source=f"L{i}") for i in range(1, 4)])
         for extra in (dict(evidence=["L99"]), dict(target="examples[1].zh"), dict(qualityPriority="high")):
             with self.assertRaises(ValueError):
                 validate_audit(dict(findings=[dict(self.issue, **extra)], decisions={}), 3, report, doc=self.doc)
         old = {k: v for k, v in self.issue.items() if k not in ("target", "qualityPriority", "evidence")}
         data = dict(headword="test", version=2, findings=[old], decisions={})
-        self.assertNotIn("level", issues_for(self.doc, report, data)["F1"])
+        self.assertEqual(issues_for(self.doc, report, data)["F1"]["level"], "verify")
 
     def test_source_bound_addition_preserves_later_target(self):
         issues = {"L1": dict(n=0, field="sense"), "F1": dict(n=3, field="definition")}
@@ -138,7 +138,7 @@ class EditorTests(unittest.TestCase):
 
     def test_duplicate_issue_id(self):
         with self.assertRaises(ValueError):
-            unique_fields([("F1", []), ("F1", [])])
+            parse_json('{"F1":[],"F1":[]}')
 
     def test_plural_phrase_requires_attested_noun(self):
         d = dict(headword="facility", longman=[dict(pos=["noun"], source=dict(node=1))])

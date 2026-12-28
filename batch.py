@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["jsonschema>=4.18,<5"]
 # ///
-"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、校对、裁定修订或重试。"""
+"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、反选、校对、裁定修订或重试。"""
 import argparse
 from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
@@ -22,10 +22,10 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "flashdict-proofreader/scripts
 from editor import edit_word
 from export_editorial import filename
 from llm import Client, Settings, Usage
-from pipeline import audit_word, compile_word, explain, explain_word
+from pipeline import audit_word, compile_word, explain, explain_word, quiz_word
 from word_v4 import read, write
 
-OPERATIONS = {"build": compile_word, "explain": explain_word, "audit": audit_word, "edit": edit_word}
+OPERATIONS = {"build": compile_word, "explain": explain_word, "quiz": quiz_word, "audit": audit_word, "edit": edit_word}
 
 
 @dataclass(frozen=True)
@@ -34,10 +34,11 @@ class Job:
     word: str
     db: Path
     index: Path | None
+    scope: Path | None = None
 
     def record(self):
         return dict(action=self.action, word=self.word, db=str(self.db),
-                    index=str(self.index) if self.index else None)
+                    index=str(self.index) if self.index else None, scope=str(self.scope) if self.scope else None)
 
 
 def jobs(args):
@@ -48,7 +49,8 @@ def jobs(args):
             for path in sorted((args.work / "failed" / action).glob("*.json")):
                 row = read(path)
                 yield Job(action, row["word"], args.db or Path(row["db"]),
-                          args.index or (Path(row["index"]) if row["index"] else None))
+                          args.index or (Path(row["index"]) if row["index"] else None),
+                          args.scope or (Path(row["scope"]) if row.get("scope") else None))
         return
     words = list(args.headwords)
     if args.words:
@@ -57,7 +59,8 @@ def jobs(args):
     if not words:
         raise ValueError("请给出词头或用 --words 指定每行一个词头的文件")
     for word in words:
-        yield Job(args.action, word, args.db or ROOT / "work/structured_vocabulary", args.index)
+        yield Job(args.action, word, args.db or ROOT / "work/structured_vocabulary", args.index,
+                  (args.scope or args.words) if args.action == "audit" else None)
 
 
 def run_job(job, args, client):
@@ -65,8 +68,11 @@ def run_job(job, args, client):
     usage = Usage()
     operation = OPERATIONS[job.action]
     try:
-        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain", "edit"))
-        if args.replay:
+        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain", "quiz", "edit"))
+        if job.action == "audit":
+            scope = args.scopes[job.scope] if job.scope else None
+            result = audit_word(args.work, job.word, job.db, job.index, resume, client, usage, scope=scope)
+        elif args.replay:
             result = edit_word(args.work, job.word, job.db, job.index, True, None, usage, replay=True)
         else:
             result = operation(args.work, job.word, job.db, job.index, resume, client, usage)
@@ -98,6 +104,8 @@ def run(args, settings):
     if not tasks:
         print("没有待重试的失败词。")
         return 0
+    args.scopes = {p: {word.strip() for word in p.read_text(encoding="utf-8-sig").splitlines()}
+                   for p in {job.scope for job in tasks if job.scope}}
     client = None if args.dry_run or args.replay else Client(settings, args.key_file)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     folder = args.work / "runs" / stamp
@@ -151,6 +159,7 @@ def main(argv=None):
     parser.add_argument("--work", type=Path, default=ROOT / "work/batch")
     parser.add_argument("--db", type=Path)
     parser.add_argument("--index", type=Path)
+    parser.add_argument("--scope", type=Path, help="audit 编纂范围词表，默认沿用 --words")
     parser.add_argument("--concurrency", type=int)
     parser.add_argument("--resume", action="store_true", help="复用已有任务，跳过已完成项")
     parser.add_argument("--dry-run", action="store_true", help="只准备本地题面，不调用模型")
@@ -167,6 +176,12 @@ def main(argv=None):
             if getattr(args, key) is not None:
                 options[key] = getattr(args, key)
         settings = Settings(**options)
+        if args.words:
+            args.words = args.words.resolve()
+        if args.scope:
+            if args.action not in ("audit", "retry"):
+                parser.error("--scope 仅供 audit 或 retry 使用")
+            args.scope = args.scope.resolve()
         if args.db:
             args.db = args.db.resolve()
         if args.index:

@@ -5,7 +5,8 @@
 """Check a compiled FlashDict editorial without changing the dictionary."""
 import argparse
 import csv
-from contextlib import closing
+from hashlib import sha256
+from contextlib import ExitStack, closing
 import json
 from pathlib import Path
 import random
@@ -16,10 +17,10 @@ import sys
 from jsonschema import ValidationError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from audit_contract import instructions, output_rules
-from export_editorial import connect, direct_rule, filename, normalize, sense_candidates
-from mode_b import entries, materials, product, supplements, validate_additions
-from word_v4 import EDITORIAL, FINAL, ROOT, read, write
+from audit_contract import VERSION, instructions, output_rules, validate_audit
+from export_editorial import connect, direct_rule, filename, normalize, sense_candidates, leaves, trees
+from mode_b import addition_options, compound_heads, fixed_phrases, entries, materials, product, supplements, validate_additions
+from word_v4 import EDITORIAL, FINAL, ROOT, parse_json, read, write
 
 
 def overlap(doc, db):
@@ -49,7 +50,7 @@ def overlap(doc, db):
             fields = [("en", "en", s["definition"]["en"]), ("zh", "zh", s["definition"]["zh"])]
             if "explanation" in s:
                 fields.append(("explanation", "en", s["explanation"]["en"]))
-            fields.extend((f"example {j}", "example", ex["en"]) for j, ex in enumerate(s["examples"], 1))
+            fields.extend((f"examples[{j}].en", "example", ex["en"]) for j, ex in enumerate(s["examples"]))
             for field, k, text in fields:
                 tokens = tokenize(k, text)
                 if not tokens or (k == "zh" and len(tokens) < 8):
@@ -83,55 +84,75 @@ def published_usage(lex, block, group, sense):
             for name, row in scopes if any(key in row for key in fields)}
 
 
-def review(work, doc, action, report=None):
+def context(lex, block, group, s):
+    return " ".join(filter(None, (lex["pos"], block.get("text"), group.get("pattern"),
+                                 group.get("label", {}).get("zh"), s["definition"]["zh"])))
+
+
+def quiz_task(doc):
     word = doc["headword"]
-    key = filename(word)[:-5]
-    folder = work / "blind" / key
-    options, questions, audit = [], [], []
-    for n, (lex, block, group, s) in enumerate(entries(doc), 1):
-        context = [lex["pos"], block.get("text", ""), group.get("pattern", ""),
-                   group.get("label", {}).get("zh", ""), s["definition"]["zh"]]
-        options.append((n, " ".join(filter(None, context))))
-        questions.extend((n, a["en"]) for a in s["examples"])
-        audit.append({"n": n, "context": options[-1][1], "book": s["source"]["book"],
-                      "node": s["source"]["node"], "reference": s["source"].get("definitions", {}),
-                      "publishedUsage": published_usage(lex, block, group, s),
-                      "definition": s["definition"], "examples": s["examples"], "notes": s.get("notes", [])})
-        if "explanation" in s:
-            audit[-1]["explanation"] = s["explanation"]
-    if action == "audit":
-        prompt = instructions(any("explanation" in row for row in audit))
-        notes = [lex.get("notes", []) for lex in doc["lexemes"]]
-        text = "\n".join([prompt, f"词头 {word}，成品义项如下", json.dumps(audit, ensure_ascii=False),
-                          "词元说明 " + json.dumps(notes, ensure_ascii=False), materials(doc),
-                          "本地核查线索，命中不代表有错。", json.dumps(report, ensure_ascii=False),
-                          output_rules(len(audit), report)])
-        write(work / "checks" / (key + ".audit.txt"), text)
-        return
+    options, questions = [], []
+    for n, row in enumerate(entries(doc), 1):
+        options.append((n, context(*row)))
+        questions.extend((n, j, ex["en"]) for j, ex in enumerate(row[-1]["examples"]))
     if len(options) < 2:
         raise ValueError("单义词无需反选，请使用 audit")
     rng = random.Random(word)
     rng.shuffle(options)
     rng.shuffle(questions)
-    inverse = {n: i for i, (n, _) in enumerate(options, 1)}
-    gold = [inverse[n] for n, _ in questions]
     prompt = f"{word} 按英文例句顺序选择最贴切的中义。可重复，只交编号 JSON 数组。\n"
     for rows in (options, questions):
-        prompt += "\n" + "\n".join(f"{i} {s}" for i, (_, s) in enumerate(rows, 1)) + "\n"
+        prompt += "\n" + "\n".join(f"{i} {row[-1]}" for i, row in enumerate(rows, 1)) + "\n"
+    return prompt, [n for n, _ in options], [(n, j) for n, j, _ in questions]
+
+
+def score(answers, options, questions):
+    if not isinstance(answers, list) or len(answers) != len(questions) or any(
+            type(a) is not int or not 1 <= a <= len(options) for a in answers):
+        raise ValueError(f"需要 {len(questions)} 个有效候选编号")
+    wrong, differences = [], []
+    for i, (a, (n, j)) in enumerate(zip(answers, questions), 1):
+        if options[a-1] != n:
+            wrong.append(i)
+            differences.append(dict(n=n, target=f"examples[{j}].en", selected=options[a-1]))
+    return dict(correct=len(questions)-len(wrong), total=len(questions), wrong=wrong, differences=differences)
+
+
+def review(work, doc, action):
+    word = doc["headword"]
+    key = filename(word)[:-5]
+    folder = work / "blind" / key
+    prompt, options, questions = quiz_task(doc)
     if action == "quiz":
         if (folder / "answers.json").exists():
             raise FileExistsError("该次反选已有答案，请先归档")
         write(folder / "questions.txt", prompt)
-    else:
-        if (folder / "questions.txt").read_text(encoding="utf8") != prompt:
-            raise ValueError("底稿与出题时不一致，请重新出题")
-        answers = read(folder / "answers.json")
-        if not isinstance(answers, list) or len(answers) != len(gold) or any(
-                type(a) is not int or not 1 <= a <= len(options) for a in answers):
-            raise ValueError(f"需要 {len(gold)} 个有效候选编号")
-        wrong = [i for i, (a, b) in enumerate(zip(answers, gold), 1) if a != b]
-        write(work / "checks" / (key + ".score.json"),
-              dict(correct=len(gold)-len(wrong), total=len(gold), wrong=wrong))
+        return
+    if (folder / "questions.txt").read_text(encoding="utf8") != prompt:
+        raise ValueError("底稿与出题时不一致，请重新出题")
+    result = score(read(folder / "answers.json"), options, questions)
+    if action == "score":
+        write(work / "checks" / (key + ".score.json"), result)
+    return result
+
+
+def audit_prompt(doc, report):
+    word = doc["headword"]
+    audit = []
+    for n, (lex, block, group, s) in enumerate(entries(doc), 1):
+        audit.append({"n": n, "context": context(lex, block, group, s), "book": s["source"]["book"],
+                      "node": s["source"]["node"], "reference": s["source"].get("definitions", {}),
+                      "publishedUsage": published_usage(lex, block, group, s),
+                      "definition": s["definition"], "examples": s["examples"], "notes": s.get("notes", [])})
+        if "explanation" in s:
+            audit[-1]["explanation"] = s["explanation"]
+    prompt = instructions(any("explanation" in row for row in audit))
+    notes = [lex.get("notes", []) for lex in doc["lexemes"]]
+    text = "\n".join([prompt, f"词头 {word}，成品义项如下", json.dumps(audit, ensure_ascii=False),
+                      "词元说明 " + json.dumps(notes, ensure_ascii=False), materials(doc),
+                      "本地核查线索，命中不代表有错。", json.dumps(report, ensure_ascii=False),
+                      output_rules(len(audit), report)])
+    return text
 
 
 def check(doc, db):
@@ -159,6 +180,26 @@ def alignment_report(doc):
     return rows
 
 
+def target_meanings(con, links, book, lookup, target):
+    """Resolve only indexed senses. A Longman title may be inside its sense."""
+    meanings = []
+    for sense, entry in links.execute("""
+            SELECT m.sense, p.entry FROM meaning m JOIN phrase p USING(book,node)
+            WHERE m.book=? AND m.node=? AND p.lookup=? ORDER BY m.sense""", (book, target, lookup)):
+        definitions = {}
+        for kind, value in con.execute("""
+                SELECT d.kind,d.value FROM nodes s JOIN entries e ON e.id=s.entry_id
+                JOIN nodes d ON d.id BETWEEN s.id AND s.last_id
+                WHERE s.id=? AND s.entry_id=? AND e.lookup=? AND s.kind IN ('sense','subsense')
+                  AND d.sense_id=s.id AND d.box_id IS NULL AND d.kind IN ('definition_en','definition_zh')
+                ORDER BY d.id""", (sense, entry, lookup)):
+            if value:
+                definitions.setdefault(kind[-2:], []).append(value)
+        if definitions:
+            meanings.append(dict(node=sense, **definitions))
+    return meanings
+
+
 def cross_references(doc, db, links):
     """Use each book's page keys, restricting embedded verbs to their own subtree."""
     scopes = set()
@@ -167,8 +208,28 @@ def cross_references(doc, db, links):
         scopes.add((src["book"], src["lookup"], src["node"] if "entry" in src else None))
     own = {(book, key) for book, key, _ in scopes}
     evidence = {}
+    variants = {}
+    for code, (_, group, sense) in supplements(doc).items():
+        for form in fixed_phrases(group, sense):
+            slots = [set(slot.split("/")) for slot in re.findall(r"[a-z]+(?:/[a-z]+)*", normalize(form))]
+            if {normalize(doc["headword"])} in slots:
+                variants.setdefault(code, []).append([slot for slot in slots if not slot <= {
+                    "a", "the", "an", "of", "in", "on", "to", "etc", "somebody", "something", "and", "or", "be"}])
     for book, lookup, node in scopes:
         if node is None:
+            if variants:
+                for page, title, target, head in links.execute("""
+                        SELECT lookup,title,target,head FROM lookup_links
+                        WHERE book=? AND source=? AND via='reverse'""", (book, lookup)):
+                    if (book, page) in own or not head or not title:
+                        continue
+                    tokens = set(re.findall(r"[a-z]+", normalize(title)))
+                    pair = {normalize(head), normalize(doc["headword"])}
+                    if len(pair) != 2 or not pair <= tokens:
+                        continue
+                    for code, forms in variants.items():
+                        if any(pair <= set().union(*slots) and all(slot & tokens for slot in slots) for slots in forms):
+                            evidence.setdefault((book, page, title, target), set()).add("reverse:" + code)
             rows = links.execute("""
                 SELECT lookup, title, target, via FROM lookup_links
                 WHERE book=? AND source=? AND via<>'reverse'
@@ -187,14 +248,76 @@ def cross_references(doc, db, links):
         for page, title, target, via in rows:
             if (book, page) not in own:
                 evidence.setdefault((book, page, title, target), set()).add(via)
-    return [dict(book=b, lookup=k, title=t, target=n, evidence=",".join(sorted(v)))
-            for (b, k, t, n), v in sorted(evidence.items())]
+    result = []
+    with ExitStack() as stack:
+        books = {}
+        for (book, page, title, target), via in sorted(evidence.items()):
+            if book not in books:
+                books[book] = stack.enter_context(closing(connect(db / (book + ".sqlite"))))
+            meanings = target_meanings(books[book], links, book, page, target)
+            head, entry = links.execute("SELECT head,entry FROM phrase WHERE book=? AND node=?", (book, target)).fetchone()
+            pos = [value.lstrip(", ") for value, in books[book].execute(
+                """SELECT n.value FROM nodes n JOIN nodes parent ON parent.id=n.parent_id
+                   WHERE n.id BETWEEN ? AND (SELECT last_id FROM nodes WHERE id=?) AND n.kind='pos'
+                     AND parent.cls IN ('webtop','entryhead') ORDER BY n.id""", (entry, entry))
+                if value]
+            result.append(dict(book=book, lookup=page, headword=head, pos=list(dict.fromkeys(pos)), title=title, target=target,
+                               evidence=",".join(sorted(via)), meanings=meanings))
+    return result
 
 
-def audit(work, doc, db, index=None):
+def compound_references(doc, db):
+    targets = {}
+    for code, (_, group, sense) in supplements(doc).items():
+        for form in fixed_phrases(group, sense):
+            for head in compound_heads(form):
+                if head != doc["headword"]:
+                    targets.setdefault(head, []).append(code)
+    if not targets:
+        return
+    with closing(connect(db / "oaldpe.sqlite")) as ox:
+        for head, codes in targets.items():
+            for tree in trees(ox, "oaldpe", head):
+                meanings = [dict(node=s["source"]["node"], **s["source"]["definitions"])
+                            for s in leaves(tree.oxford(tree.root)) if s["source"].get("definitions")]
+                yield dict(book="oaldpe", lookup=tree.lookup, headword=head, pos=tree.pos, title=head,
+                           target=tree.root, evidence="compound:" + ",".join(codes), meanings=meanings)
+
+
+def local_coverage(work, refs, scope):
+    """Only show compiled senses traceable to this target, never the entire other article."""
+    compiled = {}
+    for ref in refs:
+        head = ref["headword"]
+        ref["inScope"] = head in scope if scope is not None else None
+        if head not in compiled:
+            path = work / "editorial" / filename(head)
+            published = work / "dictionary" / path.name
+            compiled[head] = None
+            if path.exists() and published.exists():
+                other = read(path)
+                if other["headword"] != head or product(other) != read(published):
+                    raise ValueError(f"跨条目标 {head} 的成品与底稿不符")
+                compiled[head] = list(entries(other))
+        rows = compiled[head]
+        ref["compiled"] = rows is not None
+        nodes = {m["node"] for m in ref["meanings"]}
+        ref["compiledMeanings"] = []
+        for n, (_, block, group, sense) in enumerate(rows or [], 1):
+            direct = sense["source"]["book"] == ref["book"] and sense["source"]["node"] in nodes
+            titles = [block.get("text"), group.get("pattern"), *[x["text"] for x in sense.get("patterns", [])]]
+            if direct or ref["title"] in titles:
+                ref["compiledMeanings"].append(dict(n=n, definition=sense["definition"],
+                                                     match="source" if direct else "title"))
+
+
+def evidence_for(work, doc, db, index=None, scope=None):
     """Prepare a single selected word's evidence. Do not edit or recompile it."""
     report = check(doc, db)
-    report["held"] = []
+    report["additionOptions"] = dict(addition_options(doc))
+    stem = filename(doc["headword"])[:-5]
+    normalized = work / "jobs" / stem / "build/normalization.json"
+    report["held"] = [c["code"] for c in read(normalized) if "held" in c] if normalized.exists() else []
     held = work / "held.tsv"
     if held.exists():
         with held.open(encoding="utf-8-sig", newline="") as f:
@@ -204,14 +327,40 @@ def audit(work, doc, db, index=None):
             codes = dict.fromkeys(r["source"] for r in reader if r["headword"] == doc["headword"])
         if not codes.keys() <= supplements(doc).keys():
             raise ValueError(f"{doc['headword']} 暂存来源缺失或编号与本词不符，请核对 held.tsv")
-        report["held"] = list(codes)
+        report["held"] = list(dict.fromkeys([*report["held"], *codes]))
+    if not set(report["held"]) <= supplements(doc).keys():
+        raise ValueError("暂存来源与底稿不符")
+    refs = list(compound_references(doc, db))
     if index:
         with closing(connect(index)) as links:
-            report["crossReferences"] = cross_references(doc, db, links)
-    stem = filename(doc["headword"])[:-5]
-    write(work / "checks" / (stem + ".review.json"), report)
-    review(work, doc, "audit", report)
+            refs.extend(cross_references(doc, db, links))
+    if refs or index:
+        local_coverage(work, refs, scope)
+        report["crossReferences"] = refs
+    if (work / "blind" / stem / "answers.json").exists():
+        report["blind"] = review(work, doc, "compare")
     return report
+
+
+def audit(work, doc, db, index=None, scope=None):
+    stem = filename(doc["headword"])[:-5]
+    report = evidence_for(work, doc, db, index, scope)
+    write(work / "checks" / (stem + ".review.json"), report)
+    write(work / "checks" / (stem + ".audit.txt"), audit_prompt(doc, report))
+    return report
+
+
+def save_findings(work, doc, report, prompt, reply, model, effort):
+    word = doc["headword"]
+    path = work / "editorial" / filename(word)
+    validate_audit(reply, sum(1 for _ in entries(doc)), report, doc=doc)
+    data = path.read_bytes()
+    if parse_json(data) != doc:
+        raise ValueError("审核期间底稿已变化，需按新稿重新审核")
+    write(work / "checks" / (path.stem + ".findings.json"),
+          dict(headword=word, prompt=sha256(prompt.encode()).hexdigest(), version=VERSION, model=model,
+               editorial=sha256(data).hexdigest(), effort=effort, **reply))
+    return dict(status="audited", findings=len(reply["findings"]), decisions=len(reply["decisions"]))
 
 
 def main():
@@ -219,11 +368,13 @@ def main():
     parser.add_argument("--work", required=True, type=Path)
     parser.add_argument("--db", type=Path, default=ROOT / "work/structured_vocabulary")
     parser.add_argument("--index", type=Path, help="Matching phrases.sqlite for additional cross-entry evidence")
-    parser.add_argument("action", choices=["audit", "quiz", "score"])
+    parser.add_argument("--scope", type=Path, help="本次编纂范围，每行一词")
+    parser.add_argument("action", choices=["audit", "submit", "quiz", "score"])
     parser.add_argument("words", nargs="+")
     args = parser.parse_args()
-    if args.index and args.action != "audit":
-        parser.error("--index 只用于 audit")
+    if args.index and args.action not in ("audit", "submit"):
+        parser.error("--index 只用于 audit 或 submit")
+    scope = set(args.scope.read_text(encoding="utf-8-sig").splitlines()) if args.scope else None
     failed = False
     for word in args.words:
         try:
@@ -235,8 +386,19 @@ def main():
             FINAL.validate(product(doc))
             stem = path.stem
             checks = args.work / "checks"
-            if args.action == "audit":
-                report = audit(args.work, doc, args.db, args.index)
+            if args.action == "submit":
+                dest = checks / (stem + ".findings.json")
+                if dest.exists():
+                    raise FileExistsError("已有审核结果，请先归档")
+                report = evidence_for(args.work, doc, args.db, args.index, scope)
+                prompt = audit_prompt(doc, report)
+                if (read(checks / (stem + ".review.json")) != report
+                        or (checks / (stem + ".audit.txt")).read_text(encoding="utf8") != prompt):
+                    raise ValueError("审核材料已改变，请重新出题并审核")
+                save_findings(args.work, doc, report, prompt, read(checks / (stem + ".reply.json")), "manual", "")
+                print(dest)
+            elif args.action == "audit":
+                report = audit(args.work, doc, args.db, args.index, scope)
                 print(checks / (stem + ".audit.txt"), checks / (stem + ".review.json"),
                       f"增补 {len(report['additions'])}，相似线索 {len(report['overlap'])}")
             else:
