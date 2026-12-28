@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inclusive",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈkluːsɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈkluːsɪv"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inclusive of something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "exclusive"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "fully"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（价格）包含全部费用或所述费用的",
+            "en": "including all costs, or the particular cost mentioned, in the price"
+          },
+          "examples": [
+            {
+              "en": "The hotel rate is inclusive of breakfast.",
+              "zh": "酒店房价包含早餐。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "(from)… to… inclusive"
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "（范围）包括首尾在内的",
+            "en": "including both the first and last numbers, dates, or items named"
+          },
+          "examples": [
+            {
+              "en": "Read chapters three to six inclusive.",
+              "zh": "阅读第三章到第六章，包括首尾两章。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "exclusive"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "genuinely",
+                "truly",
+                "fully"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "包容不同人群、事物或观点的",
+            "en": "including people, things, or ideas from a wide range of groups or viewpoints"
+          },
+          "examples": [
+            {
+              "en": "The museum wants to make its events more inclusive of disabled visitors.",
+              "zh": "博物馆希望活动能更好地接纳残障参观者。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}
