@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "transaction",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "trænˈzækʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "trænˈzækʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "transaction (between A and B)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "deal"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "cross-border",
+                "international",
+                "private"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + transaction",
+              "items": [
+                "carry out",
+                "conduct",
+                "do"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "transaction + verb",
+              "items": [
+                "proceed",
+                "take place"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "transaction + noun",
+              "items": [
+                "charges",
+                "cost"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "transaction between",
+                "transaction over"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "一笔交易；一项业务",
+            "en": "a business deal or action, especially buying or selling something"
+          },
+          "examples": [
+            {
+              "en": "Keep the receipt as proof of the transaction.",
+              "zh": "保留收据作为这笔交易的凭证。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "transaction of something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "办理；处理",
+            "en": "the process of carrying out business or duties"
+          },
+          "examples": [
+            {
+              "en": "The new rules govern the transaction of council business.",
+              "zh": "新规则规范议会事务的办理。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "（机构会议的）议事；议事录",
+            "en": "discussions at an organization's meetings, or a written record of them"
+          },
+          "examples": [
+            {
+              "en": "The society published its transactions at the end of the year.",
+              "zh": "该学会在年底出版了议事录。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
