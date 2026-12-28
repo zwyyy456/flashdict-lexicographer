@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "applicable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈplɪkəbl"
+          },
+          {
+            "ipa": "ˈæplɪkəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæplɪkəbl"
+          },
+          {
+            "ipa": "əˈplɪkəbl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "relevant"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "applicable to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "broadly",
+                "generally",
+                "widely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "适用的；适合的",
+            "en": "relevant or able to be applied to a particular person or situation"
+          },
+          "examples": [
+            {
+              "en": "The discount is applicable to all orders placed today.",
+              "zh": "这一折扣适用于今天下的所有订单。"
+            },
+            {
+              "en": "Where applicable, include the date you moved out.",
+              "zh": "如适用，请填写搬出日期。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
