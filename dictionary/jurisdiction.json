@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "jurisdiction",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdʒʊərɪsˈdɪkʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdʒʊrɪsˈdɪkʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "jurisdiction over somebody/something"
+            },
+            {
+              "text": "jurisdiction (of somebody/something) to do something"
+            },
+            {
+              "text": "within/outside somebody's jurisdiction"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "limited",
+                "universal",
+                "exclusive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + jurisdiction",
+              "items": [
+                "have",
+                "retain",
+                "exercise"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "beyond your jurisdiction",
+                "outside your jurisdiction",
+                "under jurisdiction"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "司法权；审判权；管辖权",
+            "en": "the official authority to make legal decisions about someone or something"
+          },
+          "examples": [
+            {
+              "en": "The court has jurisdiction over disputes arising under the contract.",
+              "zh": "该法院对合同产生的争议有管辖权。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "different"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "司法管辖区域",
+            "en": "a region or country governed by a particular set of laws"
+          },
+          "examples": [
+            {
+              "en": "The same agreement may be treated differently in another jurisdiction.",
+              "zh": "同一份协议在另一个司法管辖区可能会得到不同的处理。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}
