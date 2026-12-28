@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sewage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsuːɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsuːɪdʒ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "raw",
+                "untreated",
+                "treated"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sewage",
+              "items": [
+                "discharge",
+                "dump",
+                "pump"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "sewage + noun",
+              "items": [
+                "disposal",
+                "treatment",
+                "farm"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "污水；下水道中的污物",
+            "en": "used water and human waste carried away from buildings through sewers"
+          },
+          "examples": [
+            {
+              "en": "The town built a plant to treat sewage before it reaches the river.",
+              "zh": "镇上建了一座处理厂，在污水流入河流前进行处理。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
