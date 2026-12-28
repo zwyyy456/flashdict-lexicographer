@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "touched",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tʌtʃt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tʌtʃt"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "touched (by something)"
+            },
+            {
+              "text": "touched (that…)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "感动的；感激的",
+            "en": "feeling grateful or emotionally moved by something, especially by someone's kindness"
+          },
+          "examples": [
+            {
+              "en": "I was touched that my neighbours brought me dinner.",
+              "zh": "邻居们给我送来晚饭，我很感动。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "有点疯癫的",
+            "en": "slightly crazy"
+          },
+          "examples": [
+            {
+              "en": "They thought he was a little touched for talking to the trees.",
+              "zh": "他对着树说话，他们觉得他有点疯癫。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

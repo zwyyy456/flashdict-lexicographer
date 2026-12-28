@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "differ",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdɪfə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdɪfər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "differs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdɪfəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdɪfərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "differed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdɪfəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdɪfərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "differed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdɪfəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdɪfərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "differing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdɪfərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdɪfərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "A differs from B"
+            },
+            {
+              "text": "A and B differ (from each other)"
+            },
+            {
+              "text": "differ between A and B"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "enormously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "according to",
+                "among",
+                "between"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "不同；有区别",
+            "en": "to be different from someone or something"
+          },
+          "examples": [
+            {
+              "en": "The two plans differ in cost and duration.",
+              "zh": "这两个方案在费用和持续时间上有所不同。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "differ (with somebody) (about/on/over something)"
+            },
+            {
+              "text": "differ (as to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + differ",
+              "items": [
+                "agree to",
+                "beg to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "over",
+                "on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "意见不一致",
+            "en": "to have a different opinion from someone"
+          },
+          "examples": [
+            {
+              "en": "The researchers differ on the cause of the decline.",
+              "zh": "研究人员对下降的原因意见不一。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "agree to differ/disagree",
+          "senses": [
+            {
+              "definition": {
+                "zh": "同意各自保留不同意见",
+                "en": "to accept that you have different opinions and stop arguing about them"
+              },
+              "examples": [
+                {
+                  "en": "We decided to agree to disagree about the best route.",
+                  "zh": "对于哪条路线最好，我们决定各自保留意见。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "I beg to differ",
+          "senses": [
+            {
+              "definition": {
+                "zh": "恕我不敢苟同",
+                "en": "used to say politely that you disagree with what someone has just said"
+              },
+              "examples": [
+                {
+                  "en": "“Nobody can solve it.” “I beg to differ; Maya already has.”",
+                  "zh": "“没人能解决这个问题。”“恕我不敢苟同，玛雅已经解决了。”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
