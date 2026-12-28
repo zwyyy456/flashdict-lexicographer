@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "contradiction",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌkɒntrəˈdɪkʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌkɑːntrəˈdɪkʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "contradiction (between A and B)"
+            },
+            {
+              "text": "in contradiction to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "direct",
+                "flat"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in contradiction to",
+                "in contradiction with",
+                "contradiction between"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a contradiction in terms"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "不一致；矛盾；对立",
+            "en": "a lack of agreement between facts, ideas, actions, or other things"
+          },
+          "examples": [
+            {
+              "en": "There is a contradiction between what the label promises and what the product does.",
+              "zh": "标签上的承诺与产品的实际效果之间存在矛盾。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "contradiction of something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "反驳；驳斥",
+            "en": "the act of saying that someone else's statement is wrong, or an instance of this"
+          },
+          "examples": [
+            {
+              "en": "Her claim met with immediate contradiction from a witness.",
+              "zh": "她的说法立即遭到一位证人的反驳。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a contradiction in terms",
+          "senses": [
+            {
+              "definition": {
+                "zh": "自相矛盾的说法",
+                "en": "an expression whose words have meanings that oppose each other"
+              },
+              "examples": [
+                {
+                  "en": "To him, “honest fraud” was a contradiction in terms.",
+                  "zh": "在他看来，“诚实的欺诈”是一种自相矛盾的说法。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
