@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "debatable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈbeɪtəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈbeɪtəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "arguable"
+            },
+            {
+              "type": "synonym",
+              "text": "questionable"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "it is debatable whether…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "remain"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "very",
+                "somewhat"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "有争议的；尚无定论的",
+            "en": "not certain because people can have different opinions about it"
+          },
+          "examples": [
+            {
+              "en": "It is debatable whether the new road will reduce traffic.",
+              "zh": "新道路是否会减少交通流量尚有争议。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

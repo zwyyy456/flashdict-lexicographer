@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "limelight",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlaɪmlaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlaɪmlaɪt"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the limelight"
+            },
+            {
+              "text": "out of the limelight"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + limelight",
+              "items": [
+                "grab",
+                "hog",
+                "steal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into the limelight",
+                "in the limelight",
+                "out of the limelight"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "公众关注的中心",
+            "en": "a position of receiving a lot of public attention"
+          },
+          "examples": [
+            {
+              "en": "After the award, the young scientist found herself in the limelight.",
+              "zh": "获奖后，这位年轻科学家发现自己成了公众关注的焦点。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
