@@ -11,18 +11,19 @@ SUPPORTED_POS = set(json.loads((ASSETS / "entry.v4.schema.json").read_text(encod
 
 PROMPT = QUALITY + "\n" + """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
-按词元及牛津 O 原序逐义写，不漏、不并、不调序。朗文 L 仅补现有义项、短语、说明和其他词条均未覆盖的独立义，追加到对应 senses 末尾，仅增补义标 "source":"L数字"。搭配、语境或分义粗细不同不增补。
-首稿不写 explanation。下笔前先核对全词覆盖。逐项看朗文，已覆盖的保留，含义接近但遗漏重要范围的扩充原义，纯用法差异写入例句或说明，独立缺义才新增。核查词性、固定表达及跨条归属。不能仅凭相似断定完整覆盖。
+先通读两书，按牛津 O 的词元、义项、分组和短语理解分义依据，确定每义的范围及适用条件。按原序逐义写，不漏、不并、不拆、不调序。相近义保留原有分义依据，不人为制造区别。
+逐项对照朗文 L 和现有义、短语及跨条归属。已覆盖的保留，重要范围不足的扩充原义，纯用法差异融入例句或说明。核实词性与归属后，仅将独立缺义追加到对应 senses 末尾，仅增补义标 "source":"L数字"。
+义界确定后再写双语释义和原创例句，首稿不写 explanation。程序处理结构字段，不回传搭配表、同反义词、语法标签和词形。
 检查施受双方、方向、否定、过程与结果、可能与必然。删掉条件会让释义包含错误情形时保留，不堆百科细节。
 两书用于判定义界。先辨清相邻义的区别，再独立组织中英文。中文优先用自然、精确的对应词，必要时简释。两种语言都要保留对象、范围、程度、条件和语气。
-英文优先用 A2–B1 常用词。每义都写能独立理解的简明释义 definition.en，包括短语和习语。用短语概括核心含义，通常 8–18 词，简单概念可更短，准确表达所需时允许更长、用完整句或必要术语。按需说清类别与用途、动作与结果、状态或说话意图。
+英文优先用比目标词更易懂的 A2–B1 常用词。避免只用同样难或更难的近义词替代释义。每义都写能独立理解的简明释义 definition.en，包括短语和习语。用短语概括核心含义，通常 8–18 词，简单概念可更短，准确表达所需时允许更长、用完整句或必要术语。按需说清类别与用途、动作与结果、状态或说话意图。
 示范仅供学习写法。
 corkscrew → a tool with a metal spiral for pulling corks out of bottles
 fold → to bend something so that one part lies over another
 take a rain check → to say no to an invitation for now but leave open the chance of accepting later
 frankly → used to introduce an honest opinion that may upset someone
-每义至少一例，含目标词或屈折形式。原创场景，体现本义与自然搭配，符合语法和语域，译文准确自然。必要时在词元或义项加 notes 数组，元素如 {"type":"usage","zh":"…"}，type 也可用 common_mistake 或 distinction。
-逐例反选最贴切的义项，若属于邻义则重写，含混时补区分语境。固定表达展示实际形式。例译核对角色、方向、程度、条件、否定和结果。例句不能仅换姓名、数字或标点。
+原书例证仅用于判断义界、用法和句型。独立设计场景，不套改原句的人物、事件或情节。每义至少一例，含目标词或屈折形式。一例不足以展示重要的不同用途、句型或范围时，加互补例句，不靠换人换物凑数。例句体现本义与自然搭配，符合语法和语域，译文准确自然。必要时在词元或义项加 notes 数组，元素如 {"type":"usage","zh":"…"}，type 也可用 common_mistake 或 distinction。
+逐例反选最贴切的义项，若属于邻义则重写，含混时补区分语境。固定表达展示实际形式。例译核对角色、方向、程度、条件、否定和结果。例句须脱离原书情境独立成立。
 交稿前逐义修正。中英是否同义，例句能否辨义？避免循环释义、照搬或仅换词、调序、删拼原文。必要术语、固定表达及准确自然的常规短释可保留。准确性优先。只交最终 JSON。"""
 
 
@@ -45,7 +46,7 @@ def values(block, *kinds):
     return [value for kind in kinds for value in facts(source, kind)]
 
 
-def detail(block):
+def detail(block, writing=False):
     source = block.get("source", {})
     parts = values(block, "signpost", "grammar", "label", "region", "register", "fixed_expression",
                    "variant", "inflection", "ptppof", "ptof", "ppof", "presptof", "thirdpsof",
@@ -57,6 +58,10 @@ def detail(block):
     marks = values(block, "example_collocation")
     if marks:
         parts.append("例中片段 " + ", ".join(dict.fromkeys(marks)))
+    if writing:
+        return " · ".join(dict.fromkeys(parts))
+    for kind, label in (("synonym", "同义词"), ("antonym", "反义词")):
+        parts.extend(f"{label} {text}" for text in values(block, kind))
     for group in block.get("collocations", []):
         if group["kind"] == "group":
             parts.append(group["slot"] + " " + ", ".join(group["items"]))
@@ -65,20 +70,42 @@ def detail(block):
     return " · ".join(dict.fromkeys(parts))
 
 
-def boxes(block):
+def boxes(block, writing=False):
     source = block.get("source", {})
     for box in source.get("boxes", []):
-        if box.get("lines"):
+        if box.get("lines") and (not writing or box["type"] in ("grammar", "grambox", "usagebox", "hint", "f2nbox")):
             yield box["type"] + " " + " ".join(box["lines"])
         if box.get("errors"):
             yield "误例勿仿 " + " / ".join(e["text"] for e in box["errors"])
-    if source.get("terms"):
+    if not writing and source.get("terms"):
         yield "搭配 " + " | ".join(t["text"] for t in source["terms"])
 
 
 def fixed_phrases(group, sense):
     forms = values(sense, "fixed_expression") or values(group, "fixed_expression")
-    return [form for form in forms if len(form.split()) > 1]
+    return [form for form in forms if len(form.split()) > 1 or compound_heads(form)]
+
+
+def compound_heads(form):
+    parts = re.sub(r" etc\.?$", "", form).split("/")
+    return parts if all(re.fullmatch(r"[A-Za-z]+(?:-[A-Za-z]+)+", p) for p in parts) else []
+
+
+def verb_frame(doc, row):
+    """Only recognize explicit amount slots and attested passive frames."""
+    entry, group, sense = row
+    forms = fixed_phrases(group, sense)
+    if entry.get("pos") != ["verb"] or len(forms) != 1 or not sense["source"].get("definitions"):
+        return None
+    title = forms[0]
+    head = re.escape(doc["headword"])
+    if re.fullmatch(head + r" [£$€]\d[\d,.]*(?:/[£$€]\d[\d,.]*)* etc\.?", title):
+        return title
+    match = re.fullmatch(r"be (\w+) (?:\(\w+\) )?[a-z]+(?:/[a-z]+)+ etc (?:somebody|something)", title)
+    if match and any(match[1] == form["text"] for lex in doc["lexemes"] if matches_pos(lex, entry)
+                     for form in lex.get("inflections", {}).get("pastParticiple", [])):
+        return title
+    return None
 
 
 def missing_pos(doc, entry):
@@ -95,12 +122,14 @@ def missing_pos(doc, entry):
 
 
 def phrase_title(doc, group, sense):
-    """Auto-route only literal titles. Do not expand alternatives or templates."""
+    """Keep the attested title, including a single slot with parallel spellings."""
     forms = values(sense, "fixed_expression") or values(group, "fixed_expression")
     if len(forms) != 1 or not sense["source"].get("definitions"):
         return None
     title = forms[0]
     words = normalize(title).split()
+    if "/" in title and len(phrase_forms(title)) < 2:
+        return None
     head = normalize(doc["headword"])
     forms = {head}
     # A directly attested noun phrase can use a regular plural (the facilities).
@@ -110,9 +139,11 @@ def phrase_title(doc, group, sense):
             forms.add(head[:-1] + "ies")
         else:
             forms.add(head + ("es" if re.search("(s|x|z|ch|sh)$", head) else "s"))
+    tokens = normalize(title.replace("/", " ")).split()
     if (len(words) > 1 and forms.intersection(words)
-            and not {"etc", "somebody", "something", "sb", "sth"} & {w.removesuffix("'s") for w in words}
-            and re.fullmatch(r"[\w’' -]+", title)):
+            and not {"etc", "sb", "sth"} & {w.removesuffix("'s") for w in tokens}
+            and len([w for w in words if w.removesuffix("'s") not in {"somebody", "something"}]) >= 2
+            and re.fullmatch(r"[\w’' /-]+", title)):
         return title
     return None
 
@@ -122,10 +153,90 @@ def phrase_key(text):
     return " ".join(text.replace("’", "'").split())
 
 
+def phrase_forms(title):
+    """Compare alternatives only for matching. Never publish invented headings."""
+    key = phrase_key(title)
+    slots = [word for word in key.split() if "/" in word]
+    if len(slots) != 1 or not re.fullmatch(r"[A-Za-z]+(?:/[A-Za-z]+)+", slots[0]):
+        return {key}
+    return {key.replace(slots[0], word) for word in slots[0].split("/")}
+
+
 def matching_expressions(lex, title):
-    return [b for b in lex.get("expressions", [])
-            if any(phrase_key(part) == phrase_key(title)
-                   for form in [b["text"], *b.get("variants", [])] for part in form.split("|"))]
+    """Return all possible destinations and whether any match is only partial."""
+    wanted = phrase_forms(title)
+    matches = []
+    partial = False
+    for block in lex.get("expressions", []):
+        existing = {key for form in [block["text"], *block.get("variants", [])]
+                    for part in form.split("|") for key in phrase_forms(part)}
+        if wanted & existing:
+            matches.append(block)
+            partial = partial or not wanted.issubset(existing)
+    return matches, partial
+
+
+def existing_titles(lex, title):
+    # Some sources list complete questions, e.g. "no kidding?/are you kidding?".
+    alternatives = re.split(r"(?<=\?)/", title)
+    matches = []
+    for form in alternatives:
+        for key in dict.fromkeys((form, form.rstrip("?"))):
+            found, partial = matching_expressions(lex, key)
+            if partial:
+                return []
+            matches.extend(b for b in found if b not in matches)
+    return matches
+
+
+def addition_route(doc, row, lex):
+    """A route only authorizes a destination. The writer must still establish a missing meaning."""
+    entry, group, sense = row
+    if not matches_pos(lex, entry):
+        return None, "词性不匹配"
+    forms = fixed_phrases(group, sense)
+    if any(compound_heads(form) for form in forms):
+        return None, "复合词须查独立词条"
+    if not sense["source"].get("definitions"):
+        return None, "缺少独立释义"
+    if not forms:
+        return "add_sense", "主词义"
+    if frame := verb_frame(doc, row):
+        return "add_sense", "句型 " + frame
+    title = phrase_title(doc, group, sense)
+    if not title:
+        existing = existing_titles(lex, forms[0]) if len(forms) == 1 else []
+        if len(existing) == 1:
+            return "add_expression", existing[0]["text"]
+        if existing:
+            return None, "多个已有短语匹配，编纂须核实后直接写在对应已有短语末尾"
+        return None, "固定表达标题或归属不明确"
+    matches, partial = matching_expressions(lex, title)
+    if partial or len(matches) > 1:
+        return None, "固定表达与已有标题部分重合或有多个目标"
+    return "add_expression", title
+
+
+def addition_options(doc):
+    used = {s["source"]["node"] for *_, s in entries(doc) if s["source"]["book"] == "ldoce6"}
+    for code, row in supplements(doc).items():
+        if row[2]["source"]["node"] in used:
+            yield code, "已增补，不再追加"
+            continue
+        options = []
+        reason = "无对应词性"
+        for i, lex in enumerate(doc["lexemes"], 1):
+            if matches_pos(lex, row[0]):
+                op, reason = addition_route(doc, row, lex)
+                if op:
+                    options.append(f"{reason} {op} 词元{i}")
+        if not options and (pos := missing_pos(doc, row[0])):
+            op, reason = addition_route(doc, row, {"pos": pos})
+            if op == "add_sense":
+                options.append(f"牛津缺 {pos}，编纂可另增词元，修订限 manual")
+            elif op:
+                reason = "缺少对应词元"
+        yield code, " / ".join(options) or f"不可自动增补（{reason}），核对现义或交审核"
 
 
 def author_text(doc, hints=()):
@@ -136,46 +247,48 @@ def author_text(doc, hints=()):
         lines.append('只有短语或跨条引用的词元仍保留，主词无义时写 "senses":[]。独立成条的内容不在这里编写。')
     if any("senseGroups" in b for lex in doc["lexemes"] for b in [lex, *lex.get("expressions", [])]):
         lines.append("组仅供理解。同一词元或短语的各组按序连续写入同一个 senses。")
-    sources = supplements(doc)
-    for entry in doc.get("longman", []):
-        pos = missing_pos(doc, entry)
-        keys = [k for k, (e, g, s) in sources.items()
-                if e is entry and not fixed_phrases(g, s) and s["source"].get("definitions")]
-        if pos and keys:
-            lines.append(f'牛津缺 {pos} 词性。核实 {"、".join(keys)} 的独立用法后，在 lexemes 末尾另加'
-                         '一个 {"senses":[…]}，逐义标 source，不填 pos，不并入原词元。')
-    if any(fixed_phrases(g, s) for _, g, s in sources.values()):
-        lines.append("多词固定表达不算主词义。已有短语的独立缺义补在对应短语末尾，普通搭配只用于例句或说明。没有对应短语且不在以下自动归入清单的固定表达不要追加或自建，留待审核。")
-        titles = [f"{k} {title}" for k, (e, g, s) in sources.items()
-                  if (title := phrase_title(doc, g, s)) and any(matches_pos(l, e) for l in doc["lexemes"])]
-        if titles:
-            lines.append("以下短语若有未覆盖的独立含义，带 source 写在所属词元 senses 末尾，程序自动归入短语，"
-                         "无需新增 expressions 元素。" + "、".join(titles))
-    return "\n".join([*lines, "", "分义与用法参考", materials(doc, hints)])
+    if doc.get("longman"):
+        lines.append("逐条核对下列增补权限。只有核实为独立缺义才追加，禁止为搭配、变体或已有覆盖重复增补。"
+                     "add_sense 写在指定词元 senses 末尾，句型由程序保留。add_expression 也写在该词元 senses 末尾，"
+                     "程序自动归入短语。斜杠并列共用原题，每个 L 只交一次。"
+                     "只交 source、definition、examples 和必要 notes，不回传标题或操作名。"
+                     "牛津缺词性且允许增加时，在 lexemes 末尾另加一个 {\"senses\":[…]}，逐义标 source，不填 pos。"
+                     "无法归属的内容不自行建条，审核会逐项核对全部 L。")
+        lines.extend(f"{key} {hint}" for key, hint in addition_options(doc))
+    return "\n".join([*lines, "", "分义与用法参考", materials(doc, hints, writing=True)])
 
 
-def materials(doc, hints=()):
+def materials(doc, hints=(), *, writing=False):
+    seen = set()
+
+    def examples(sense):
+        for text in values(sense, "example_en"):
+            key = normalize(text)
+            if key and key not in seen:
+                seen.add(key)
+                yield "原书例证 " + text
+
     lines = ["词头 " + doc["headword"]]
     sources = supplements(doc)
     codes_by_node = {s["source"]["node"]: key for key, (_, _, s) in sources.items()}
     n = 0
     for k, lex in enumerate(doc["lexemes"], 1):
         ipa = ", ".join(x["ipa"] for x in lex.get("pronunciations", {}).get("uk", []))
-        lines.append(f"词元{k} {lex['pos']} {ipa} {detail(lex)}")
+        lines.append(f"词元{k} {lex['pos']} {ipa} {detail(lex, writing)}")
         if not sections(lex) and not lex.get("expressions") and not lex.get("relations"):
             keys = [key for key, (entry, _, _) in sources.items()
                     if entry["source"]["node"] in lex.get("longmanNodes", [])]
             lines.append("牛津仅有词头。按朗文 " + "、".join(keys) + " 补写本词性正文，每义标 source。")
-        lines.extend(boxes(lex))
+        lines.extend(boxes(lex, writing))
         for block in [lex, *lex.get("expressions", [])]:
             if block is not lex:
-                lines.append("短语 " + block["text"] + " " + detail(block))
-                lines.extend(boxes(block))
+                lines.append("短语 " + block["text"] + " " + detail(block, writing))
+                lines.extend(boxes(block, writing))
             for group in sections(block):
                 if group is not block:
                     label = group.get("pattern", group.get("label", {}).get("en", ""))
-                    lines.append("组 " + (label or "（无标题）") + " " + detail(group))
-                    lines.extend(boxes(group))
+                    lines.append("组 " + (label or "（无标题）") + " " + detail(group, writing))
+                    lines.extend(boxes(group, writing))
                 for sense in group["senses"]:
                     # During review the merged tree also contains Longman additions.
                     # Never present them as independent Oxford evidence.
@@ -184,8 +297,9 @@ def materials(doc, hints=()):
                         lines.append(f"正文已增补自 {code}，原义见下方朗文资料。")
                         continue
                     n += 1
-                    lines.append(f"O{n} " + detail(sense))
-                    lines.extend(boxes(sense))
+                    lines.append(f"O{n} " + detail(sense, writing))
+                    lines.extend(examples(sense))
+                    lines.extend(boxes(sense, writing))
         if refs := values(lex, "pvref"):
             lines.append("独立成条 " + ", ".join(refs))
         elif not sections(lex):
@@ -193,17 +307,18 @@ def materials(doc, hints=()):
                 lines.append("参见 " + link.get("lookup", link["text"]))
     codes = iter(sources)
     for entry in doc.get("longman", []):
-        lines.append("朗文 " + ", ".join(entry.get("pos", [])) + " " + detail(entry))
-        lines.extend(boxes(entry))
+        lines.append("朗文 " + ", ".join(entry.get("pos", [])) + " " + detail(entry, writing))
+        lines.extend(boxes(entry, writing))
         if not sections(entry):
             lines.extend(values(entry, "reference", "phrasal_verb"))
         for group in sections(entry):
             if group is not entry:
-                lines.extend(boxes(group))
-            prefix = detail(group) if group is not entry else ""
+                lines.extend(boxes(group, writing))
+            prefix = detail(group, writing) if group is not entry else ""
             for sense in group["senses"]:
-                lines.append(next(codes) + " " + " ".join(filter(None, (prefix, detail(sense)))))
-                lines.extend(boxes(sense))
+                lines.append(next(codes) + " " + " ".join(filter(None, (prefix, detail(sense, writing)))))
+                lines.extend(examples(sense))
+                lines.extend(boxes(sense, writing))
     if hints:
         lines.append("跨条候选仅供核义，同形异义仍可补。")
         lines.extend("· " + row for row in hints)
@@ -258,7 +373,8 @@ def validate_containers(doc):
         added.add(lex["pos"])
     for lex in doc["lexemes"]:
         for block in added_blocks(lex.get("expressions", [])):
-            if block["type"] != "phrase" or len(matching_expressions(lex, block["text"])) != 1:
+            matches, partial = matching_expressions(lex, block["text"])
+            if block["type"] != "phrase" or partial or len(matches) != 1:
                 raise ValueError("增补短语类型不符或标题重复")
 
 
@@ -295,7 +411,10 @@ def validate_additions(doc):
                 and sections(lex)[0]["senses"][0]["source"]["book"] == "ldoce6"
                 and entry["source"]["node"] not in lex.get("longmanNodes", [])):
             raise ValueError(f"{key} 与仅有词头的词元所匹配的朗文来源不符")
-        if block is lex and fixed_phrases(parent, sense):
+        frame = verb_frame(doc, (entry, parent, sense))
+        if frame and (block is not lex or {"text": frame} not in item.get("patterns", [])):
+            raise ValueError(f"{key} 应保留主词义句型 {frame}")
+        if block is lex and fixed_phrases(parent, sense) and not frame:
             raise ValueError(f"{key} 是多词固定表达，不能追加为主词义项")
         if new_phrase:
             owner = sense if values(sense, "fixed_expression") else parent
@@ -304,8 +423,14 @@ def validate_additions(doc):
             if (not matches_pos(lex, entry) or not title or phrase_key(block["text"]) != phrase_key(title)
                     or first and (origin(block) != origin(owner) or block["text"] != title)):
                 raise ValueError(f"{key} 与增补短语的固定表达或来源不符")
-        elif block is not lex and (title := phrase_title(doc, parent, sense)):
-            if block not in matching_expressions(lex, title):
+        elif block is not lex and fixed_phrases(parent, sense):
+            title = phrase_title(doc, parent, sense)
+            if not title:
+                forms = fixed_phrases(parent, sense)
+                if len(forms) != 1 or compound_heads(forms[0]):
+                    raise ValueError(f"{key} 固定表达归属不明")
+                title = forms[0]
+            if block not in existing_titles(lex, title):
                 raise ValueError(f"{key} 与目标短语的固定表达不符")
         if group is not block:
             if (group is not block["senseGroups"][-1] or {"label", "pattern", "source"} & group.keys()
@@ -316,7 +441,7 @@ def validate_additions(doc):
     return used
 
 
-def added_sense(row):
+def added_sense(doc, row):
     entry, group, sense = row
     result = {"source": deepcopy(sense["source"])}
     # A child refines its parent's constraint. Do not borrow sibling facts,
@@ -334,6 +459,8 @@ def added_sense(row):
                 constraints[k] = v
     if constraints:
         result["grammar"] = constraints
+    if frame := verb_frame(doc, row):
+        result["patterns"] = [{"text": frame}]
     add_labels(result)
     return result
 
@@ -379,8 +506,13 @@ def phrase_block(doc, lex, row):
     _, group, sense = row
     title = phrase_title(doc, group, sense)
     if not title:
-        raise ValueError("多词固定表达缺少明确标题或释义，不能自动增补短语")
-    matches = matching_expressions(lex, title)
+        op, reason = addition_route(doc, row, lex)
+        if op != "add_expression":
+            raise ValueError(f"不能自动增补短语，{reason}")
+        return existing_titles(lex, fixed_phrases(group, sense)[0])[0]
+    matches, partial = matching_expressions(lex, title)
+    if partial:
+        raise ValueError(f"固定表达 {title} 与已有短语仅部分重合，须核实归属")
     if len(matches) > 1:
         raise ValueError(f"固定表达 {title} 对应多个短语，请指定已有短语")
     if matches:
@@ -389,6 +521,46 @@ def phrase_block(doc, lex, row):
     block = dict(type="phrase", text=title, source=origin(owner))
     lex.setdefault("expressions", []).append(block)
     return block
+
+
+def normalize_additions(doc, raw):
+    reply = deepcopy(raw)
+    changes = []
+    sources = supplements(doc)
+
+    def remove_echo(item, title):
+        for key in ("title", "phrase", "expression", "text"):
+            if isinstance(item.get(key), str) and phrase_key(item[key]) == phrase_key(title):
+                changes.append(dict(tag=key, duplicate=item.pop(key)))
+
+    if not isinstance(reply, dict) or not isinstance(reply.get("lexemes"), list):
+        return reply, changes
+    for i, (lex, draft) in enumerate(zip(doc["lexemes"], reply["lexemes"]), 1):
+        if (not isinstance(draft, dict) or not isinstance(draft.get("senses"), list)
+                or not isinstance(draft.get("expressions", []), list)):
+            continue
+        for block, item in zip(lex.get("expressions", []), draft.get("expressions", [])):
+            if isinstance(item, dict):
+                remove_echo(item, block["text"])
+        # Never remove, reorder, or rewrite any of the original Oxford positions.
+        count = len(list(leaves(lex)))
+        rows = draft["senses"][:count]
+        for j, row in enumerate(draft["senses"][count:], count + 1):
+            code = row.get("source") if isinstance(row, dict) else None
+            if isinstance(code, str) and code in sources:
+                _, group, sense = sources[code]
+                title = phrase_title(doc, group, sense)
+                op, reason = addition_route(doc, sources[code], lex)
+                if title and op == "add_expression":
+                    remove_echo(row, title)
+                elif not op and fixed_phrases(group, sense) and matches_pos(lex, sources[code][0]):
+                    require_fields(row, {"source", "definition", "examples"},
+                                   {"source", "definition", "examples", "notes"}, f"词元{i} 第{j}义 {code}")
+                    changes.append(dict(code=code, lexeme=i, position=j, reason=reason, held=row))
+                    continue
+            rows.append(row)
+        draft["senses"] = rows
+    return reply, changes
 
 
 def merge(doc, reply):
@@ -432,14 +604,20 @@ def merge(doc, reply):
                 required = {"definition", "examples"}
                 if j >= len(old):
                     required.add("source")
-                require_fields(row, required, required | {"notes", "explanation"}, f"{where} 第{j+1}义")
+                location = f"{where} 第{j+1}义"
+                if isinstance(row, dict) and isinstance(row.get("source"), str):
+                    location += " " + row["source"]
+                require_fields(row, required, required | {"notes", "explanation"}, location)
                 if j < len(old):
                     target = old[j]
                     add_labels(target)
                 else:
-                    evidence = supplement_row(index, row, where)
-                    target = added_sense(evidence)
-                    if block is lex and fixed_phrases(*evidence[1:]):
+                    evidence = supplement_row(index, row, location)
+                    target = added_sense(doc, evidence)
+                    op, reason = addition_route(doc, evidence, lex)
+                    if block is lex and fixed_phrases(*evidence[1:]) and not op:
+                        raise ValueError(f"{where} 第{j+1}义 {row['source']} 固定表达不可追加，{reason}，保留原义交审核")
+                    if block is lex and op == "add_expression":
                         routed.append((evidence, target))
                     else:
                         append_sense(block, target)

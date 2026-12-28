@@ -1,4 +1,4 @@
 interface:
   display_name: "FlashDict 学习词典编纂"
-  short_description: "单轮编纂 FlashDict 英汉学习词典，生成词条 JSON 与 HTML"
-  default_prompt: "用 $flashdict-lexicographer 逐词编纂并交付指定词条的 JSON 和 HTML。"
+  short_description: "沿用牛津分义，核对朗文，编写双语释义与原创例句，生成词条 JSON 与 HTML"
+  default_prompt: "用 $flashdict-lexicographer 沿用牛津分义，按来源权限核对朗文缺义，编写双语释义和原创例句，交付 JSON 和 HTML。"

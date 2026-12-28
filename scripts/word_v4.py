@@ -15,7 +15,7 @@ from tempfile import NamedTemporaryFile
 from jsonschema import Draft202012Validator, ValidationError
 
 from export_editorial import ASSETS, connect, filename, trees, validator, word_draft
-from mode_b import author_text, entries, fixed_phrases, merge, product, supplements
+from mode_b import author_text, compound_heads, entries, fixed_phrases, merge, normalize_additions, product, supplements
 from render_v4 import render
 
 ROOT = ASSETS.parent
@@ -23,8 +23,19 @@ EDITORIAL = validator()
 FINAL = Draft202012Validator(json.loads((ASSETS / "entry.v4.schema.json").read_text(encoding="utf8")))
 
 
+def unique_fields(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("JSON 中存在重复键，请合并重复字段")
+    return obj
+
+
+def parse_json(text):
+    return json.loads(text, object_pairs_hook=unique_fields)
+
+
 def read(path):
-    return json.loads(path.read_text(encoding="utf8"))
+    return parse_json(path.read_text(encoding="utf8"))
 
 
 def write(path, value):
@@ -43,7 +54,8 @@ def cross_hints(doc, ox, index):
     seen = set()
     for key, (_, group, sense) in supplements(doc).items():
         for text in fixed_phrases(group, sense):
-            targets = {(t.root, t.root, t.lookup) for t in trees(ox, "oaldpe", text)}
+            targets = {(t.root, t.root, t.lookup) for term in compound_heads(text) or [text]
+                       for t in trees(ox, "oaldpe", term)}
             if index:
                 for entry, node, page in index.execute("""
                         SELECT DISTINCT p.entry,p.node,p.lookup FROM meaning m
@@ -116,12 +128,15 @@ def build(work, word, *, reply=_FROM_FILE, core_only=False):
     source = work / "jobs" / path.stem / "source.json"
     if reply is not _FROM_FILE and source.exists():
         raise FileExistsError(f"{word}: 已有回稿，请使用原任务")
-    used = merge(doc, read(source) if reply is _FROM_FILE else reply)
+    normalized, changes = normalize_additions(doc, read(source) if reply is _FROM_FILE else reply)
+    used = merge(doc, normalized)
     if core_only and any("explanation" in sense for *_, sense in entries(doc)):
         raise ValueError("本轮只编写核心词条，请移除 explanation，保留释义和例句")
     EDITORIAL.validate(doc)
     out = product(doc)
     FINAL.validate(out)
+    if changes:
+        write(source.parent / "build/normalization.json", changes)
     if reply is not _FROM_FILE:
         write(source, reply)
     write(path, doc)

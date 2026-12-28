@@ -60,7 +60,8 @@ def usage(item):
     links = []
     for ref in item.get("relations", []):
         target = quote(ref.get("lookup", ref["text"]), safe="")
-        links.append(f'<a href="entry://{target}">{escape(ref["text"])}</a>')
+        label = {"synonym": "同义词 ", "antonym": "反义词 "}.get(ref["type"], "")
+        links.append(f'{label}<a href="entry://{target}">{escape(ref["text"])}</a>')
     return result + tag("related-senses", " · ".join(links))
 
 

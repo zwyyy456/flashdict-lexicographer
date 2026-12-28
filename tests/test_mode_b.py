@@ -267,6 +267,33 @@ class ModeBTests(unittest.TestCase):
         merge(doc, dict(lexemes=[dict(senses=rows)]))
         self.assertEqual([b["text"] for b in product(doc)["lexemes"][0]["expressions"]], ["the Mob", "the mob"])
 
+    def test_shared_slash_title_is_one_sourced_expression(self):
+        title = "bob/dunk/dip for apples"
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">apple</h1>
+        <span class="pos">noun</span></div><div class="sense"><span class="def">fruit</span></div></div>"""
+        lm = f"""<div class="entry"><div class="entryhead"><span class="hwd">apple</span>
+        <span class="pos">noun</span></div><div class="sense"><span class="lexunit">{title}</span>
+        <span class="def">play a game</span></div></div>"""
+        self.books({"apple": ox}, {"apple": lm})
+        draft = prepare(self.root, "apple", self.root)
+        prompt = (self.root / "jobs/apple/author.txt").read_text()
+        self.assertIn("L1 " + title, prompt.split("分义与用法参考")[0])
+        from mode_b import author_text, phrase_block
+        lex = draft["lexemes"][0]
+        lex["expressions"] = [dict(text="dip for apples", senses=[])]
+        self.assertNotIn("L1 " + title, author_text(draft).split("分义与用法参考")[0])
+        with self.assertRaisesRegex(ValueError, "部分重合"):
+            phrase_block(draft, lex, supplements(draft)["L1"])
+        reply = dict(lexemes=[dict(senses=[body("苹果"), body("咬苹果", source="L1")])])
+        doc, used = build(self.root, "apple", reply=reply)
+        self.assertEqual(used, {"L1"})
+        block, = doc["lexemes"][0]["expressions"]
+        self.assertEqual(block["text"], title)
+        self.assertIn(title, (self.root / "preview/apple.html").read_text())
+        block["text"] = "bob for apples"
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(doc)
+
     def test_missing_pos_is_sourced_from_a_single_longman_entry(self):
         ox = """<div class="entry"><div class="webtop"><h1 class="headword">familiar</h1>
         <span class="pos">adjective</span></div><div class="sense"><span class="def">known</span>
@@ -403,6 +430,39 @@ class ModeBTests(unittest.TestCase):
         FINAL.validate(product(doc))
         self.assertEqual(doc["lexemes"][0]["pos"], "adjective, adverb")
 
+    def test_oxford_relation_belongs_to_its_sense_only(self):
+        ref = """<span class="xrefs" xt="opp"><a class="Ref" href="entry://pass-by#one">
+                 <span class="xr-g"><span class="xh">pass by</span></span></a></span>"""
+        ox = OX.replace("to try</span>", "to try</span>" + ref).replace(
+            "to check</span>", 'to check</span><span class="x">' + ref + '</span>')
+        self.books({"test": ox})
+        prepare(self.root, "test", self.root)
+        build(self.root, "test", reply=self.reply)
+        senses = [s for *_, s in entries(read(self.root / "dictionary/test.json"))]
+        self.assertEqual(senses[0]["relations"], [dict(type="antonym", text="pass by", lookup="pass-by")])
+        self.assertNotIn("relations", senses[1])
+        self.assertIn('反义词 <a href="entry://pass-by">pass by</a>', (self.root / "preview/test.html").read_text())
+
+    def test_author_receives_scoped_examples(self):
+        ox = OX.replace("to try</span>", """to try</span>
+            <span class="x">We <span class="cl">test it</span> daily.</span>
+            <span class="x">They <span class="cl">test it</span> now.</span>
+            <span class="x">We <span class="cl">test for</span> leaks.</span>
+            <span class="x">We <span class="cl">test against</span> a rule.</span>""")
+        lm = LM.replace("to challenge</span>", """to challenge</span>
+            <span class="example"><span class="expen">We test it daily.</span></span>""")
+        self.books({"test": ox}, {"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        text = (self.root / "jobs/test/author.txt").read_text()
+        self.assertEqual(text.count("原书例证 We test it daily."), 1)
+        self.assertIn("原书例证 We test for leaks.", text)
+        self.assertNotIn("They test it now.", text)
+        self.assertNotIn("test against a rule", text)
+        self.reply["lexemes"][0]["senses"].pop()
+        build(self.root, "test", reply=self.reply)
+        self.assertNotIn("test for leaks", (self.root / "dictionary/test.json").read_text())
+        self.assertIn("example_en", [f["kind"] for f in next(entries(doc))[-1]["source"]["facts"]])
+
     def test_empty_longman_markup_and_local_expression_pronunciation(self):
         ox = OX.replace('<span class="pos">verb</span>',
                         '<span class="pos">adjective</span><span class="pos">determiner</span>')
@@ -420,6 +480,9 @@ class ModeBTests(unittest.TestCase):
         entry, = doc["longman"]
         self.assertNotIn("pos", entry)
         self.assertEqual([t["text"] for t in entry["source"]["terms"]], ["test case"])
+        text = (self.root / "jobs/test/author.txt").read_text()
+        self.assertNotIn("test case", text)
+        self.assertIn("误例勿仿 error", text)
         box, = entry["senses"][0]["source"]["boxes"]
         self.assertEqual([e["text"] for e in box["errors"]], ["error"])
         self.reply["lexemes"][0]["senses"].pop()

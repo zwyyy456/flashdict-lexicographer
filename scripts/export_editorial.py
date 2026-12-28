@@ -278,8 +278,21 @@ class Tree:
         for size in ("3000", "5000"):
             if a.get("ox"+size) == "y":
                 add(levels, "wordLists", "Oxford"+size)
+        example_frames = set()
+        frame = ""
         for row in self.members[i]:
             k, c, val, node = row["kind"], row["cls"], row["value"], row["id"]
+            # Only a leaf's own examples can illustrate it. Boxes and run-ons
+            # are partitioned out in Tree.__init__; never promote a child's text.
+            if k == "pattern":
+                frame = val or ""
+            if k == "example_en" and val and row["sense_id"] == i and row["box_id"] is None:
+                cues = [n["value"] for n in self.under(row) if n["kind"] == "example_collocation" and n["value"]]
+                cue = normalize(frame or " ".join(cues))
+                if not example_frames or (len(example_frames) == 1 and cue and cue not in example_frames):
+                    add(source, "facts", dict(node=node, kind=k, text=val))
+                    example_frames.add(cue)
+                continue
             if k == "run_on":
                 for n in self.under(row):
                     if n["kind"] == "derivative" and n["value"]:
@@ -307,6 +320,17 @@ class Tree:
                     href = attrs(n).get("href", "")
                     if href.startswith("entry://"):
                         add(ref, "targets", href[8:])
+                        # Only explicit Oxford links scoped to this sense are publishable.
+                        if (ox and row["parent_id"] == i and self.rows[i]["kind"] == "sense"
+                                and ref["kind"] in ("syn", "opp") and n["cls"] == "Ref"):
+                            heads = [tidy(self.text(x)) for x in self.under(n) if x["cls"] == "xh"]
+                            lookup = href[8:].split("#")[0]
+                            if len(heads) == 1 and heads[0] and lookup:
+                                relation = dict(type="synonym" if ref["kind"] == "syn" else "antonym",
+                                                text=heads[0])
+                                if lookup != heads[0]:
+                                    relation["lookup"] = lookup
+                                add(result, "relations", relation)
                 if ref["text"]:
                     add(source, "facts", ref)
                 continue

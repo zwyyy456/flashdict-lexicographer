@@ -9,42 +9,15 @@ import csv
 import fcntl
 import hashlib
 from io import StringIO
-import json
 from pathlib import Path
 
-from export_editorial import filename, leaves
-from mode_b import fixed_phrases, merge, phrase_key, phrase_title, product, supplements, entries
-from word_v4 import EDITORIAL, FINAL, build, read, write
+from export_editorial import filename
+from mode_b import merge, normalize_additions, product, entries
+from word_v4 import EDITORIAL, FINAL, build, parse_json, read, write
 
 
 def normalize_reply(doc, raw):
-    reply = deepcopy(raw)
-    changes = []
-    sources = supplements(doc)
-
-    def remove_echo(item, title):
-        for key in ("title", "phrase", "expression", "text"):
-            if isinstance(item.get(key), str) and phrase_key(item[key]) == phrase_key(title):
-                changes.append(dict(tag=key, duplicate=item.pop(key)))
-
-    for lex, draft in zip(doc["lexemes"], reply["lexemes"]):
-        for block, item in zip(lex.get("expressions", []), draft.get("expressions", [])):
-            remove_echo(item, block["text"])
-        # Never remove, reorder, or rewrite any of the original Oxford positions.
-        count = len(list(leaves(lex)))
-        rows = draft["senses"][:count]
-        for row in draft["senses"][count:]:
-            code = row.get("source")
-            if code in sources:
-                _, group, sense = sources[code]
-                title = phrase_title(doc, group, sense)
-                if title:
-                    remove_echo(row, title)
-                elif fixed_phrases(group, sense):
-                    changes.append(dict(code=code, held=row))
-                    continue
-            rows.append(row)
-        draft["senses"] = rows
+    reply, changes = normalize_additions(doc, raw)
     if not changes:
         raise ValueError("没有可安全恢复的标题或暂存项")
     trial = deepcopy(doc)
@@ -87,7 +60,7 @@ def recover(work, word, apply):
     doc = read(work / "editorial" / name)
     if doc["headword"] != word:
         raise ValueError("底稿词头不符")
-    reply, changes = normalize_reply(doc, json.loads(rejected["text"]))
+    reply, changes = normalize_reply(doc, parse_json(rejected["text"]))
     held = work / "held.tsv"
     updated = held_text(held, word, changes)
     if apply:

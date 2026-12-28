@@ -32,7 +32,7 @@ def change(doc, rows, patch, keys, issues):
             raise ValueError("缺少对应的朗文来源")
         if bool(fixed_phrases(*row[1:])) != (op == "add_expression"):
             raise ValueError("固定表达归属待复核")
-        new = added_sense(row)
+        new = added_sense(doc, row)
         new.update(definition=value["definition"], examples=value["examples"])
         if any(s["definition"] == new["definition"] for *_, s in entries(doc)):
             raise ValueError("已有相同释义")
