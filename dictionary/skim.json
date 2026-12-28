@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "skim",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "skɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "skɪm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "skims",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skɪmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skɪmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "skimmed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skɪmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skɪmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "skimmed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skɪmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skɪmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "skimming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈskɪmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈskɪmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "skim off"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "skim something off/from something"
+            },
+            {
+              "text": "skim something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "撇去液体表面的油脂、乳脂等；撇净液体表面",
+            "en": "to remove fat, cream or other material from the surface of a liquid"
+          },
+          "examples": [
+            {
+              "en": "Skim the foam from the soup before serving it.",
+              "zh": "上汤前先撇去表面的泡沫。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "skim along/over, etc. something"
+            },
+            {
+              "text": "skim something"
+            },
+            {
+              "text": "skim something across, over, etc. something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "barely",
+                "only",
+                "low"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across",
+                "over"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "skim the surface"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both",
+            "voice": "no_passive"
+          },
+          "definition": {
+            "zh": "（使）快速轻轻掠过表面，偶尔触及或不触及表面",
+            "en": "to move, or make something move, quickly and lightly over a surface, touching it little or not at all"
+          },
+          "examples": [
+            {
+              "en": "The insect skimmed across the pond.",
+              "zh": "那只昆虫掠过池塘水面。"
+            },
+            {
+              "en": "The children skimmed flat stones across the water.",
+              "zh": "孩子们用扁平的石头打水漂。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "skim through/over something"
+            },
+            {
+              "text": "skim something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "浏览，略读以寻找要点或某一信息",
+            "en": "to read something quickly to find its main points or a particular piece of information"
+          },
+          "examples": [
+            {
+              "en": "I skimmed the instructions before assembling the shelf.",
+              "zh": "组装架子之前，我浏览了一遍说明书。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "skim something (from something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "长期多次窃取少量钱款",
+            "en": "to steal small amounts of money repeatedly over a period of time"
+          },
+          "examples": [
+            {
+              "en": "The manager skimmed cash from the register for months.",
+              "zh": "经理几个月来一直从收银机里偷取少量现金。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "skim (something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "非法复制信用卡电子信息以便盗用",
+            "en": "to copy credit card information electronically and illegally in order to use it"
+          },
+          "examples": [
+            {
+              "en": "A device on the cash machine skimmed customers' cards.",
+              "zh": "自动取款机上的一个装置盗取了客户的银行卡信息。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

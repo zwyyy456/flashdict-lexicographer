@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "specification",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌspesɪfɪˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌspesɪfɪˈkeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "detailed",
+                "full"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + specification",
+              "items": [
+                "develop",
+                "draw up",
+                "write"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "according to the/​your specifications",
+                "to the/​your specifications"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "规格，规范；关于某物如何设计或制造的详细说明",
+            "en": "a description giving details of the design of something or the way it is made or is intended to be made"
+          },
+          "examples": [
+            {
+              "en": "The parts must meet the manufacturer's specifications.",
+              "zh": "这些零件必须符合制造商的规格要求。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "具体说明，明确列出所需或所要求的内容",
+            "en": "a clear statement of what is needed or wanted"
+          },
+          "examples": [
+            {
+              "en": "The job specification lists the skills applicants need.",
+              "zh": "职位说明列出了申请者需要具备的技能。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
