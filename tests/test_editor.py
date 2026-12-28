@@ -1,0 +1,149 @@
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import Mock
+
+import batch
+from audit_contract import validate_audit
+from decision_contract import issues_for, validate_plan
+from editor import edit_word
+from llm import Usage
+from mode_b import entries, phrase_title
+from patches import apply
+from pipeline import audit_word, teacher_text, unique_fields
+from quality import QUALITY
+from recover_held import held_text, recover
+from test_batch import AUDIT, REPLY
+from test_mode_b import ModeBTests as _Fixture
+from word_v4 import build, prepare, read, write
+
+books = _Fixture.books
+del _Fixture
+
+
+class EditorTests(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        books(self)
+        prepare(self.root, "test", self.root)
+        self.doc, _ = build(self.root, "test", reply=REPLY)
+        self.issue = dict(n=1, level="verify", field="definition", target="definition.zh",
+                          evidence=["O1"], qualityPriority="P0", original="试", reason="核对", suggestion="尝试")
+        self.issues = {"F1": self.issue}
+        self.plan = dict(headword="test", decisions={"F1": ["accept", "P0", "O1 支持", ["P1"]]},
+                         patches={"P1": ["replace_definition", 1, {"zh": "尝试"}]}, risks=[])
+
+    def test_editor_replays_without_new_request(self):
+        client = Mock()
+        client.settings.repair_retries = 0
+        client.settings.model = "mock"
+        client.settings.reasoning_effort = "high"
+        client.complete.side_effect = [json.dumps(dict(AUDIT, findings=[self.issue])), json.dumps(self.plan)]
+        args = self.root, "test", self.root, None, True, client, Usage()
+        audit_word(*args)
+        edit_word(*args)
+        self.assertEqual(edit_word(*args)["status"], "skipped")
+        self.assertEqual(client.complete.call_count, 2)
+        self.assertEqual(read(self.root / "editorial/test.json"), self.doc)
+        new = read(self.root / "revised/editorial/test.json")
+        self.assertEqual(next(entries(new))[-1]["definition"]["zh"], "尝试")
+        for path in ("jobs/test/author.txt", "checks/test.audit.txt", "jobs/test/edit/prompt.txt"):
+            self.assertIn(QUALITY, (self.root / path).read_text())
+        self.assertIn(QUALITY, teacher_text(new))
+        self.assertNotIn('"qualityPriority"', (self.root / "jobs/test/edit/prompt.txt").read_text())
+        next(entries(new))[-1]["definition"]["zh"] = "旧版"
+        write(self.root / "editorial/test.json", new)
+        with self.assertRaises(ValueError):
+            edit_word(*args)
+
+    def test_missing_rejected_or_orphan(self):
+        for value in ({}, {"F1": ["reject", "P0", "x", ["P1"]]},
+                      {"F1": ["defer", "P0", "x", []]}, {"F1": ["partial", "P0", "x", []]}):
+            with self.assertRaises(ValueError):
+                validate_plan(dict(self.plan, decisions=value), "test", self.issues)
+
+    def test_atomic_and_unauthorized(self):
+        for bad in (["update_usage", 1, {"source": {}}], ["replace_definition", 2, {"en": "bad"}],
+                    ["replace_definition", 1, {"en": ""}], ["remove_sense", 1, None]):
+            updated, records = apply(self.doc, dict(self.plan["patches"], P2=bad),
+                                     {"P1": ["F1"], "P2": ["F1"]}, self.issues)
+            self.assertEqual(self.doc, updated)
+            self.assertTrue(all(r["status"] == "blocked_by_structure" for r in records.values()))
+
+    def test_evidence_and_version(self):
+        report = dict(headword="test", overlap=[], held=[])
+        for extra in (dict(evidence=["L99"]), dict(target="examples[1].zh"), dict(qualityPriority="high")):
+            with self.assertRaises(ValueError):
+                validate_audit(dict(findings=[dict(self.issue, **extra)], decisions={}), 3, report, doc=self.doc)
+        old = {k: v for k, v in self.issue.items() if k not in ("target", "qualityPriority", "evidence")}
+        data = dict(headword="test", version=2, findings=[old], decisions={})
+        self.assertNotIn("level", issues_for(self.doc, report, data)["F1"])
+
+    def test_source_bound_addition_preserves_later_target(self):
+        issues = {"L1": dict(n=0, field="sense"), "F1": dict(n=3, field="definition")}
+        extra = dict(source="L1", definition=dict(en="to challenge", zh="考验"),
+                     examples=[dict(en="This tested his skill.", zh="这考验了他的能力。")])
+        patches = {"P1": ["add_sense", 1, extra], "P2": ["replace_definition", 3, {"zh": "试探反应"}]}
+        doc, records = apply(self.doc, patches, {"P1": ["L1"], "P2": ["F1"]}, issues)
+        senses = [s for *_, s in entries(doc)]
+        self.assertEqual([s["definition"]["zh"] for s in senses], ["试", "测", "考验", "试探反应"])
+        self.assertEqual(records["P2"]["source"]["node"], senses[3]["source"]["node"])
+        for bad in ("L9", "L1"):
+            same, result = apply(doc, {"P1": ["add_sense", 1, dict(extra, source=bad)]}, {"P1": ["L1"]}, issues)
+            self.assertEqual(same, doc)
+            self.assertEqual(result["P1"]["status"], "blocked_by_structure")
+
+    def test_example_index_and_usage_scope(self):
+        issues = {"F1": dict(n=1, field="example", target="examples[0].zh"), "F2": dict(n=2, field="usage")}
+        patches = {"P1": ["replace_example", 1, {"index": 0, "zh": "每天测试。"}],
+                   "P2": ["update_usage", 2, {"source": None}]}
+        doc, records = apply(self.doc, patches, {"P1": ["F1"], "P2": ["F2"]}, issues)
+        self.assertEqual(next(entries(doc))[-1]["examples"][0]["zh"], "每天测试。")
+        self.assertEqual(records["P2"]["status"], "blocked_by_structure")
+
+    def test_preserve_held_columns_and_deduplicate(self):
+        path = self.root / "held.tsv"
+        write(path, "source\theadword\tinfo\nL1\ttest\told\n")
+        new = held_text(path, "test", [dict(code=k, held={}) for k in ("L1", "L2", "L2")])
+        self.assertEqual(new.splitlines(), ["source\theadword\tinfo", "L1\ttest\told", "L2\ttest\t"])
+
+    def test_recover_echo_only_when_prompt_matches(self):
+        from pipeline import fingerprint
+        folder = self.root / "another"
+        prepare(folder, "test", self.root)
+        job = folder / "jobs/test"
+        prompt = (job / "author.txt").read_text().replace("输出纯 JSON 至 source.json", "直接返回纯 JSON", 1)
+        raw = json.loads(json.dumps(REPLY))
+        raw["lexemes"][0]["expressions"][0]["title"] = "test the water"
+        rejected = job / "build/rejected.json"
+        write(folder / "failed/build/test.json", dict(word="test", error="回稿校验失败"))
+        write(rejected, dict(text=json.dumps(raw), prompt="stale"))
+        with self.assertRaises(ValueError):
+            recover(folder, "test", True)
+        write(rejected, dict(text=json.dumps(raw), prompt=fingerprint(prompt)))
+        self.assertEqual(recover(folder, "test", False), ["重复标题"])
+        self.assertFalse((job / "source.json").exists())
+        recover(folder, "test", True)
+        self.assertEqual(read(job / "source.json"), REPLY)
+        self.assertEqual(read(folder / "recovery/test.json")["rejected"], read(rejected))
+
+    def test_language_target(self):
+        patch = {"P1": ["replace_definition", 1, {"en": "to try"}]}
+        doc, report = apply(self.doc, patch, {"P1": ["F1"]}, self.issues)
+        self.assertEqual(self.doc, doc)
+        self.assertEqual(report["P1"]["status"], "blocked_by_structure")
+
+    def test_duplicate_issue_id(self):
+        with self.assertRaises(ValueError):
+            unique_fields([("F1", []), ("F1", [])])
+
+    def test_plural_phrase_requires_attested_noun(self):
+        d = dict(headword="facility", longman=[dict(pos=["noun"], source=dict(node=1))])
+        sense = dict(source=dict(entry=1, definitions=dict(en=["restroom"]),
+                                 facts=[dict(kind="fixed_expression", text="the facilities")]))
+        self.assertEqual(phrase_title(d, {}, sense), "the facilities")
+        d["longman"][0]["pos"] = ["verb"]
+        self.assertIsNone(phrase_title(d, {}, sense))

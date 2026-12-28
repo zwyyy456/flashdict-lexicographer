@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["jsonschema>=4.18,<5"]
 # ///
-"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、校对或重试。"""
+"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、校对、裁定修订或重试。"""
 import argparse
 from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
@@ -17,13 +17,15 @@ import time
 import tomllib
 
 ROOT = Path(__file__).resolve().parent
-sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "flashdict-proofreader/scripts")]
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "flashdict-proofreader/scripts"),
+                str(ROOT / "flashdict-editor/scripts")]
+from editor import edit_word
 from export_editorial import filename
 from llm import Client, Settings, Usage
 from pipeline import audit_word, compile_word, explain, explain_word
 from word_v4 import read, write
 
-OPERATIONS = {"build": compile_word, "explain": explain_word, "audit": audit_word}
+OPERATIONS = {"build": compile_word, "explain": explain_word, "audit": audit_word, "edit": edit_word}
 
 
 @dataclass(frozen=True)
@@ -63,8 +65,11 @@ def run_job(job, args, client):
     usage = Usage()
     operation = OPERATIONS[job.action]
     try:
-        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain"))
-        result = operation(args.work, job.word, job.db, job.index, resume, client, usage)
+        resume = args.resume or (args.action == "retry" and job.action in ("build", "explain", "edit"))
+        if args.replay:
+            result = edit_word(args.work, job.word, job.db, job.index, True, None, usage, replay=True)
+        else:
+            result = operation(args.work, job.word, job.db, job.index, resume, client, usage)
     except Exception as exc:
         # A broken word must not discard the other workers' results.
         result = dict(status="failed", error=explain(exc), error_type=type(exc).__name__)
@@ -93,7 +98,7 @@ def run(args, settings):
     if not tasks:
         print("没有待重试的失败词。")
         return 0
-    client = None if args.dry_run else Client(settings, args.key_file)
+    client = None if args.dry_run or args.replay else Client(settings, args.key_file)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     folder = args.work / "runs" / stamp
     folder.mkdir(parents=True)
@@ -149,7 +154,10 @@ def main(argv=None):
     parser.add_argument("--concurrency", type=int)
     parser.add_argument("--resume", action="store_true", help="复用已有任务，跳过已完成项")
     parser.add_argument("--dry-run", action="store_true", help="只准备本地题面，不调用模型")
+    parser.add_argument("--replay", action="store_true", help="edit 仅使用已保存的裁定方案离线重建候选")
     args = parser.parse_intermixed_args(argv)
+    if args.replay and (args.action != "edit" or args.dry_run):
+        parser.error("--replay 仅用于 edit，不能和 --dry-run 同用")
     try:
         options = tomllib.loads(args.config.read_text(encoding="utf8"))
         for key in ("model", "base_url"):
