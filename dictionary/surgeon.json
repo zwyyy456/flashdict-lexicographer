@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "surgeon",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɜːdʒən"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɜːrdʒən"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "distinguished",
+                "eminent",
+                "leading"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + surgeon",
+              "items": [
+                "be",
+                "work as",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "surgeon + verb",
+              "items": [
+                "operate",
+                "perform something",
+                "insert something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the surgeon’s knife"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "外科医生",
+            "en": "a doctor trained to perform operations"
+          },
+          "examples": [
+            {
+              "en": "The surgeon removed the damaged tissue.",
+              "zh": "外科医生切除了受损组织。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
