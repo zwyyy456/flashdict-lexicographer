@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "remand",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈmɑːnd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈmænd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "remands",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈmɑːndz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈmændz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "remanded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈmɑːndɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈmændɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "remanded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈmɑːndɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈmændɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "remanding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈmɑːndɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈmændɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "usually passive"
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "be remanded (+ adv./prep.)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Remand is used with these nouns as the subject:",
+              "items": [
+                "magistrate"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（法院）将（某人）还押或准予保释候审",
+            "en": "to send someone away from court to wait for a later trial, in custody or on bail"
+          },
+          "examples": [
+            {
+              "en": "The accused was remanded in custody until the trial.",
+              "zh": "被告被还押候审。"
+            },
+            {
+              "en": "She was remanded on bail and returned home.",
+              "zh": "她获准保释候审，回到了家。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "（美）将（案件）发回另一法院审理",
+            "en": "to send a legal case back to a court, usually a lower court, for further action"
+          },
+          "examples": [
+            {
+              "en": "The appeals court remanded the case for a new trial.",
+              "zh": "上诉法院将案件发回重审。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈmɑːnd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈmænd"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on remand"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + remand",
+              "items": [
+                "be held on"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "remand + noun",
+              "items": [
+                "centre",
+                "home",
+                "prisoner"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on remand"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "审前羁押；审前在押期",
+            "en": "the keeping of a person in prison while awaiting trial, or the time spent there"
+          },
+          "examples": [
+            {
+              "en": "He spent three months on remand before his trial began.",
+              "zh": "开庭前，他被羁押了三个月。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
