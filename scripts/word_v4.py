@@ -39,7 +39,7 @@ def write(path, value):
 
 def cross_hints(doc, ox, index):
     """Only query a specific Longman expression. Never dump component matches."""
-    own = {lex["source"]["node"] for lex in doc["lexemes"]}
+    own = {lex["source"]["node"] for lex in doc["lexemes"] if lex["source"]["book"] == "oaldpe"}
     seen = set()
     for key, (_, group, sense) in supplements(doc).items():
         for text in fixed_phrases(group, sense):
@@ -100,16 +100,30 @@ def publish(work, doc):
     write(preview / (stem + ".html"), page)
 
 
-def build(work, word):
+_FROM_FILE = object()
+
+
+def build(work, word, *, reply=_FROM_FILE, core_only=False):
+    """Use a saved draft or persist an API reply only after both schemas pass."""
     path = work / "editorial" / filename(word)
     doc = read(path)
     EDITORIAL.validate(doc)
     if doc["headword"] != word:
         raise ValueError("词头和文件不符")
-    used = merge(doc, read(work / "jobs" / path.stem / "source.json"))
+    # A completed reference-only word has no definitions to signal a previous build.
+    if (work / "dictionary" / path.name).exists():
+        raise ValueError("已有正文或成品，请直接编辑 editorial 并重新导出")
+    source = work / "jobs" / path.stem / "source.json"
+    if reply is not _FROM_FILE and source.exists():
+        raise FileExistsError(f"{word}: 已有回稿，请使用原任务")
+    used = merge(doc, read(source) if reply is _FROM_FILE else reply)
+    if core_only and any("explanation" in sense for *_, sense in entries(doc)):
+        raise ValueError("本轮只编写核心词条，请移除 explanation，保留释义和例句")
     EDITORIAL.validate(doc)
     out = product(doc)
     FINAL.validate(out)
+    if reply is not _FROM_FILE:
+        write(source, reply)
     write(path, doc)
     publish(work, out)
     return doc, used

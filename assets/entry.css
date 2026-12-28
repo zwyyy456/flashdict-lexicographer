@@ -21,6 +21,11 @@
 .fd-dict .sense-number{position:absolute;left:12px;top:1.05em;color:var(--rust);font:italic 1.05em/1.4 var(--serif)}
 .fd-dict .def-zh{font-size:1.05em;line-height:1.45}
 .fd-dict .def-en{font:1.05em/1.45 var(--serif);margin:3px 0 0}
+.fd-dict .explanation{display:grid;grid-template-columns:47px minmax(0,1fr);margin-top:12px}
+.fd-dict .explanation-more{margin-top:10px}
+.fd-dict .explanation-more>summary{cursor:pointer;color:var(--accent);font-size:.86em;line-height:1.8;width:fit-content}
+.fd-dict .explanation-more[open]>summary{margin-bottom:6px}
+.fd-dict .explanation-en{font:1em/1.55 var(--serif);padding:8px 14px;background:var(--wash);border-left:2px solid var(--accent)}
 .fd-dict .grammar{gap:6px;margin-top:9px}
 .fd-dict .grammar:empty{display:none}
 .fd-dict .grammar span{font-size:0.78em;padding:2px 8px;border-radius:4px;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
@@ -49,7 +54,7 @@
 .fd-dict .sense{padding:1em .15em}
 .fd-dict .sense-number{position:static;margin-right:10px}
 .fd-dict :is(.lexeme-header,.expression-header){padding:14px 12px}
-.fd-dict :is(.patterns,.examples,.collocations){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
+.fd-dict :is(.patterns,.examples,.collocations,.explanation){grid-template-columns:39px minmax(0,1fr);margin-top:13px}
 .fd-dict .inflections{gap:6px 12px}
 .fd-dict .def-zh{font-size:1.05em}
 }

@@ -14,6 +14,14 @@ def tag(cls, body, element="div"):
     return f'<{element} class="{cls}">{body}</{element}>' if body else ""
 
 
+def render_explanation(note):
+    body = tag("explanation-en", escape(note["en"]))
+    if note.get("priority") == "medium":
+        return tag("explanation-more", "<summary>查看讲解</summary>" + body, "details")
+    # Entries published before display priorities were introduced stay visible.
+    return tag("explanation", "<h5>讲解</h5>" + body)
+
+
 def badges(item):
     result = []
     for k, v in item.get("grammar", {}).items():
@@ -56,16 +64,25 @@ def usage(item):
     return result + tag("related-senses", " · ".join(links))
 
 
+def pronunciations(item):
+    spans = []
+    for region, items in item.get("pronunciations", {}).items():
+        parts = ["英" if region == "uk" else "美"]
+        for pron in items:
+            if label := pron.get("condition", pron.get("form")):
+                parts.append(label)
+            parts.append("/" + pron["ipa"] + "/")
+        spans.append(tag("pronunciation", escape(" ".join(parts)), "span"))
+    return "".join(spans)
+
+
 def render(doc):
     counter = count(1)
     body = tag("entry-header", tag("headword", escape(doc["headword"]), "h1") +
                tag("variants", escape(" / ".join(doc.get("variants", [])))) + usage(doc), "header")
     for lex in doc["lexemes"]:
         pos = lex["pos"].replace("_", " ")
-        head = tag("pos", escape(pos), "h2")
-        for region, items in lex.get("pronunciations", {}).items():
-            head += tag("pronunciation", ("英 " if region == "uk" else "美 ") + " ".join(
-                escape(p.get("condition", p.get("form", "")) + " /" + p["ipa"] + "/") for p in items), "span")
+        head = tag("pos", escape(pos), "h2") + pronunciations(lex)
         forms = "".join(tag("inflection", FORMS[k] + " " + escape(" / ".join(x["text"] for x in vs)))
                         for k, vs in lex.get("inflections", {}).items())
         main = tag("lexeme-header", tag("lexeme-title", head) + tag("inflections", forms) + usage(lex), "header")
@@ -88,6 +105,8 @@ def render(doc):
                     card = tag("card-context", escape(context) + shared)
                     card += tag("sense-number", str(next(counter)), "span")
                     card += tag("def-zh", escape(definition["zh"])) + tag("def-en", escape(definition["en"]))
+                    if "explanation" in sense:
+                        card += render_explanation(sense["explanation"])
                     examples = "".join(tag("example", tag("ex-en", escape(ex["en"])) +
                                            tag("ex-zh", escape(ex["zh"]))) for ex in sense["examples"])
                     text += tag("sense", card + tag("examples", "<h5>例句</h5>" + examples) + usage(sense), "section")
@@ -97,7 +116,7 @@ def render(doc):
             if block is lex:
                 main += content
             else:
-                header = tag("expression-text", escape(block["text"]), "h3") + usage(block)
+                header = tag("expression-text", escape(block["text"]), "h3") + pronunciations(block) + usage(block)
                 phrases += tag("expression", tag("expression-header", header, "header") + content)
         body += tag("lexeme", main + tag("expressions", phrases))
     return tag("fd-dict entry", body, "article")

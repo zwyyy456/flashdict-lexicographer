@@ -1,15 +1,19 @@
 """Exercise the v4 file boundary with small, local dictionary records."""
-from contextlib import closing
+from contextlib import closing, redirect_stderr
 from copy import deepcopy
+from io import StringIO
 from pathlib import Path
 import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
+import proofread
+import word_v4
 from mode_b import entries, merge, product, supplements, values
 from word_v4 import EDITORIAL, FINAL, build, prepare, publish, read, write
 from proofread import audit, review
@@ -87,6 +91,35 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "不一致"):
             review(self.root, edited, "score")
 
+    def test_optional_explanation_follows_definition_in_main_extra_and_phrase(self):
+        self.books()
+        prepare(self.root, "test", self.root)
+        item = self.reply["lexemes"][0]
+        item["senses"][0]["explanation"] = {"en": "A < B & C"}
+        item["senses"][2]["explanation"] = {"en": "to challenge"}
+        item["expressions"][0]["senses"][0]["explanation"] = {"en": "to assess interest"}
+        edited, _ = build(self.root, "test", reply=self.reply)
+        final = read(self.root / "dictionary/test.json")
+        self.assertEqual(product(edited), final)
+        self.assertNotIn("explanation", list(entries(final))[1][-1])
+        page = (self.root / "preview/test.fragment.html").read_text()
+        self.assertEqual(page.count('class="explanation-en"'), 3)
+        self.assertLess(page.index('class="def-en"'), page.index("A &lt; B &amp; C"))
+        self.assertLess(page.index("A &lt; B &amp; C"), page.index('class="examples"'))
+
+    def test_explanation_cannot_replace_definition_or_include_extra_fields(self):
+        self.books()
+        doc = prepare(self.root, "test", self.root)
+        next(entries(doc))[-1]["explanation"] = {"en": "This needs a definition."}
+        self.assertFalse(EDITORIAL.is_valid(doc))
+        edited, _ = build(self.root, "test", reply=self.reply)
+        for value in ("text", {}, {"en": "  "}, {"zh": "讲解"}, {"en": "Text", "zh": "讲解"},
+                      {"en": "Text", "priority": "low"}, {"priority": "high"}):
+            with self.subTest(value=value):
+                next(entries(edited))[-1]["explanation"] = value
+                self.assertFalse(EDITORIAL.is_valid(edited))
+                self.assertFalse(FINAL.is_valid(product(edited)))
+
     def test_reject_unowned_fields_missing_rows_and_ambiguous_additions(self):
         self.books()
         doc = prepare(self.root, "test", self.root)
@@ -123,6 +156,137 @@ class ModeBTests(unittest.TestCase):
         del edited["lexemes"][0]["expressions"]
         self.assertFalse(FINAL.is_valid(product(edited)))
 
+    def test_reference_only_oxford_lexeme(self):
+        ref = """<div class="entry"><div class="webtop"><h1 class="headword">tear</h1>
+        <span class="pos">verb</span></div><ul class="pvrefs"><li>
+        <a class="Ref" href="entry://tear-up#second"><span class="xh">tear up</span><span
+        class="xhm">2</span></a></li></ul></div>"""
+        self.books({"tear": ref, "test": OX})
+        doc = prepare(self.root, "tear", self.root)
+        job = self.root / "jobs/tear"
+        self.assertIn("独立成条 tear up", (job / "author.txt").read_text())
+        write(job / "source.json", dict(lexemes=[dict(senses=[])]))
+        edited, _ = build(self.root, "tear")
+        self.assertEqual(list(entries(edited)), [])
+        facts = edited["lexemes"][0]["source"]["facts"]
+        self.assertEqual([f["targets"] for f in facts if f["kind"] == "pvref"], [["tear-up#second"]])
+        page = (self.root / "preview/tear.html").read_text()
+        self.assertIn('href="entry://tear%20up"', page)
+        self.assertNotIn('class="sense"', page)
+        with self.assertRaisesRegex(ValueError, "已有正文"):
+            build(self.root, "tear")
+        doc["lexemes"][0]["relations"][0]["type"] = "see_also"
+        self.assertFalse(EDITORIAL.is_valid(doc))
+        self.assertFalse(FINAL.is_valid(product(doc)))
+
+    def test_additions_use_separate_main_and_expression_sequences(self):
+        self.books(lm={"test": LM.replace("test for", "test the water")})
+        prepare(self.root, "test", self.root)
+        self.reply["lexemes"][0]["expressions"][0]["senses"].append(body("试水", source="L3"))
+        write(self.root / "jobs/test/source.json", self.reply)
+        doc, used = build(self.root, "test")
+        self.assertEqual(used, {"L1", "L3"})
+        doc["lexemes"][0]["expressions"][0]["senses"].reverse()
+        with self.assertRaisesRegex(ValueError, "末尾"):
+            product(doc)
+
+    def test_fixed_subsenses_share_a_phrase_and_keep_their_own_register(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">asleep</h1>
+        <span class="pos">adjective</span></div><div class="sense"><span class="def">sleeping</span>
+        </div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">asleep</span>
+        <span class="pos">adjective</span><span class="gram">[not before noun]</span></div>
+        <div class="sense"><span class="lexunit">fall asleep</span>
+        <div class="subsense"><span class="def">start sleeping</span></div>
+        <div class="subsense"><span class="registerlab">literary</span>
+        <span class="def">die</span></div></div></div>"""
+        self.books({"asleep": ox}, {"asleep": lm})
+        prepare(self.root, "asleep", self.root)
+        self.assertIn("L2 fall asleep", (self.root / "jobs/asleep/author.txt").read_text())
+        reply = dict(lexemes=[dict(senses=[body("睡着的"), body("入睡", source="L1"), body("长眠", source="L2")])])
+        edited, used = build(self.root, "asleep", reply=reply)
+        self.assertEqual(used, {"L1", "L2"})
+        lex, = product(edited)["lexemes"]
+        self.assertEqual(len(lex["senses"]), 1)
+        phrase, = lex["expressions"]
+        self.assertEqual(phrase["text"], "fall asleep")
+        self.assertNotIn("source", phrase)
+        first, second = phrase["senses"]
+        self.assertNotIn("labels", first)
+        self.assertNotIn("grammar", second)
+        self.assertEqual(second["labels"]["register"], ["literary"])
+        self.assertEqual(second["definition"]["zh"], "长眠")
+        edited["lexemes"][0]["expressions"][0]["text"] = "half asleep"
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(edited)
+
+    def test_routed_fixed_expression_reuses_existing_title_after_oxford_rows(self):
+        lm = LM.replace("test for</span>", 'test the water</span><span class="def">try it first</span>')
+        self.books(lm={"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        self.reply["lexemes"][0]["senses"].append(body("试水", source="L3"))
+        merge(doc, self.reply)
+        phrase, = product(doc)["lexemes"][0]["expressions"]
+        self.assertEqual([s["definition"]["zh"] for s in phrase["senses"]], ["试探", "试水"])
+
+    def test_case_distinguishes_phrases_and_alternatives_are_not_invented(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">mob</h1>
+        <span class="pos">noun</span></div><div class="sense"><span class="def">a crowd</span></div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">mob</span>
+        <span class="pos">noun</span></div>""" + "".join(
+            f'<div class="sense"><span class="lexunit">{title}</span><span class="def">a group</span></div>'
+            for title in ("the Mob", "the mob", "a/the mob")) + "</div>"
+        self.books({"mob": ox}, {"mob": lm})
+        doc = prepare(self.root, "mob", self.root)
+        rows = [body("人群"), body("黑手党", source="L1"), body("民众", source="L2")]
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            merge(deepcopy(doc), dict(lexemes=[dict(senses=[*rows, body("不明", source="L3")])]))
+        merge(doc, dict(lexemes=[dict(senses=rows)]))
+        self.assertEqual([b["text"] for b in product(doc)["lexemes"][0]["expressions"]], ["the Mob", "the mob"])
+
+    def test_missing_pos_is_sourced_from_a_single_longman_entry(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">familiar</h1>
+        <span class="pos">adjective</span></div><div class="sense"><span class="def">known</span>
+        </div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">familiar</span>
+        <span class="pos">noun</span><span class="gram">[countable]</span></div>
+        <div class="sense"><span class="def">a magical animal</span></div></div>"""
+        self.books({"familiar": ox}, {"familiar": lm})
+        doc = prepare(self.root, "familiar", self.root)
+        self.assertIn("牛津缺 noun", (self.root / "jobs/familiar/author.txt").read_text())
+        adjective = dict(senses=[body("熟悉的")])
+        noun = dict(senses=[body("魔宠", source="L1")])
+        reply = dict(lexemes=[adjective, noun])
+        for extra in (dict(senses=[]), dict(senses=[body("无来源")]), dict(noun, pos="noun")):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                merge(deepcopy(doc), dict(lexemes=[adjective, extra]))
+        for pos in ([], ["noun", "verb"], ["adjective"], ["phrasal verb"]):
+            draft = deepcopy(doc)
+            draft["longman"][0]["pos"] = pos
+            with self.subTest(pos=pos), self.assertRaisesRegex(ValueError, "词性"):
+                merge(draft, reply)
+        mixed = deepcopy(doc)
+        other = deepcopy(mixed["longman"][0])
+        other["source"]["node"] += 100
+        other["senses"][0]["source"]["node"] += 100
+        mixed["longman"].append(other)
+        another = body("另一个名词", source="L2")
+        with self.assertRaisesRegex(ValueError, "来源不符"):
+            merge(deepcopy(mixed), dict(lexemes=[adjective, dict(senses=[*noun["senses"], another])]))
+        with self.assertRaisesRegex(ValueError, "词性重复"):
+            merge(mixed, dict(lexemes=[adjective, noun, dict(senses=[another])]))
+        edited, used = build(self.root, "familiar", reply=reply)
+        self.assertEqual(used, {"L1"})
+        published = product(edited)
+        self.assertEqual([l["pos"] for l in published["lexemes"]], ["adjective", "noun"])
+        added = published["lexemes"][1]
+        self.assertNotIn("source", added)
+        self.assertNotIn("longmanNodes", added)
+        self.assertEqual(added["senses"][0]["grammar"], {"countability": "countable"})
+        edited["lexemes"].reverse()
+        with self.assertRaisesRegex(ValueError, "末尾"):
+            product(edited)
+
     def test_phrasal_verb_shared_page_and_embedded_longman_senses(self):
         base = OX.replace("test</h1>", 'take<span class="hm">1</span></h1>').replace(
             '</div>', '<span class="pvrefs"><a class="Ref" href="entry://take-off#pv">take off</a></span></div>', 1)
@@ -153,3 +317,92 @@ class ModeBTests(unittest.TestCase):
         merge(doc, reply)
         FINAL.validate(product(doc))
         self.assertEqual(doc["lexemes"][0]["pos"], "adjective, adverb")
+
+    def test_empty_longman_markup_and_local_expression_pronunciation(self):
+        ox = OX.replace('<span class="pos">verb</span>',
+                        '<span class="pos">adjective</span><span class="pos">determiner</span>')
+        ox = ox.replace('<span class="idm">test the water</span>', """
+            <div class="webtop"><span class="idm">test the water</span>
+            <span class="phonetics"><div class="phons_br"><span class="phon">/test/</span>
+            <span class="phon">/test2/</span></div></span></div>""")
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">test</span>
+            <span class="pos"> </span></div><div class="collobox"><span class="collo"> </span>
+            <span class="collo">test case</span></div><div class="sense">
+            <div class="grambox"><span class="badexa"></span><span class="badexa">error</span>
+            </div></div></div>"""
+        self.books({"test": ox}, {"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        entry, = doc["longman"]
+        self.assertNotIn("pos", entry)
+        self.assertEqual([t["text"] for t in entry["source"]["terms"]], ["test case"])
+        box, = entry["senses"][0]["source"]["boxes"]
+        self.assertEqual([e["text"] for e in box["errors"]], ["error"])
+        self.reply["lexemes"][0]["senses"].pop()
+        write(self.root / "jobs/test/source.json", self.reply)
+        build(self.root, "test")
+        lex, = read(self.root / "dictionary/test.json")["lexemes"]
+        self.assertEqual(lex["pos"], "adjective, determiner")
+        self.assertNotIn("pronunciations", lex)
+        self.assertEqual(lex["expressions"][0]["pronunciations"]["uk"], [{"ipa": "test"}, {"ipa": "test2"}])
+        self.assertIn("/test/ /test2/", (self.root / "preview/test.html").read_text())
+
+    def test_untitled_frames_keep_senses_and_do_not_promote_variants(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test out</h1>
+            <span class="pos">phrasal verb</span></div><div class="pv-g">
+            <span class="v">test something</span><div class="sense"></div></div>
+            <div class="pv-g"><span class="pv">test it out</span><div class="sense"></div></div></div>"""
+        self.books({"test-out": ox})
+        doc = prepare(self.root, "test out", self.root)
+        first, second = doc["lexemes"][0]["senseGroups"]
+        self.assertNotIn("pattern", first)
+        self.assertEqual(values(first, "variant"), ["test something"])
+        self.assertEqual(second["pattern"], "test it out")
+        self.assertEqual(len(list(entries(doc))), 2)
+
+    def test_header_only_phrasal_links_require_a_unique_attested_frame(self):
+        def header(word, content=""):
+            return (f'<div class="entry"><div class="webtop"><h1 class="headword">{word}</h1>'
+                    f'<span class="pos">phrasal verb</span></div>{content}</div>')
+        ox = OX.replace('class="def">to try', 'class="cf">test something at/on somebody')
+        empty = '<div class="pv-g"><span class="pv">test away/off (for something)</span></div>'
+        other = '<div class="pv-g"><span class="pv">test off/away (for something)</span><div class="sense"></div></div>'
+        self.books({"test": ox, "test-at": header("test at"), "test-of": header("test of"),
+                    "test-away": header("test away", empty), "test-off": header("test off", other)})
+        for word, target in [("test at", "test"), ("test away", "test off")]:
+            doc = prepare(self.root, word, self.root)
+            merge(doc, {"lexemes": [{"senses": []}]})
+            FINAL.validate(product(doc))
+            ref, = doc["lexemes"][0]["relations"]
+            self.assertEqual(ref.get("lookup", ref["text"]), target)
+            self.assertFalse(list(entries(doc)))
+        with self.assertRaises(word_v4.ValidationError):
+            prepare(self.root, "test of", self.root)
+
+    def test_duplicate_headers_and_abbreviation_expansion(self):
+        header = '<div class="entry"><div class="webtop"><h1 class="headword">test</h1><span class="pos">verb</span></div></div>'
+        abbr = """<div class="entry"><div class="webtop"><h1 class="headword">ET</h1>
+            <span class="pos">abbreviation</span><span class="xrefs" xt="eq">=
+            <a class="Ref" href="entry://example-term">example term</a></span></div></div>"""
+        self.books({"test": OX + header, "et": abbr})
+        doc = prepare(self.root, "test", self.root)
+        self.assertEqual(len(doc["lexemes"]), 1)
+        self.assertEqual(len(doc["oxfordHeaders"]), 1)
+        self.assertNotIn("oxfordHeaders", product(doc))
+        abbr = prepare(self.root, "ET", self.root)
+        FINAL.validate(product(abbr))
+        self.assertEqual(abbr["lexemes"][0]["relations"], [dict(type="expansion", text="example term")])
+
+    def test_missing_oxford_pos_content_requires_longman_body(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
+            <span class="pos">verb</span></div></div>"""
+        self.books({"test": ox, "other": OX.replace("test</h1>", "other</h1>")})
+        doc = prepare(self.root, "test", self.root)
+        self.assertFalse(FINAL.is_valid(product(doc)))
+        with self.assertRaisesRegex(ValueError, "补写正文"):
+            merge(deepcopy(doc), {"lexemes": [{"senses": []}]})
+        merge(doc, {"lexemes": [{"senses": [body("考验", source="L1")]}]})
+        FINAL.validate(product(doc))
+        self.assertEqual(doc["lexemes"][0]["senses"][0]["source"], supplements(doc)["L1"][2]["source"])
+        doc["lexemes"][0]["longmanNodes"] = [99999]
+        with self.assertRaisesRegex(ValueError, "来源不符"):
+            product(doc)

@@ -6,6 +6,7 @@
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
+from copy import deepcopy
 import json
 from pathlib import Path
 import re
@@ -131,7 +132,7 @@ class Tree:
                 self.members[scope].append(row)
                 owner[i] = scope
         self.pos = [n["value"].lstrip(", ") for n in self.members[self.root]
-                    if n["kind"] == "pos" and self.parent(n) in ("entryhead", "webtop")]
+                    if n["kind"] == "pos" and n["value"] and self.parent(n) in ("entryhead", "webtop")]
         head = next(n for n in self.members[self.root] if n["kind"] == "headword")
         self.word = tidy(self.text(head, {"hm"}))
 
@@ -190,7 +191,7 @@ class Tree:
         if kind == "hint" and (line := tidy(self.text(row, omit))):
             box["lines"] = [line]
         for n in self.under(row):
-            if n["kind"] == "incorrect_example":
+            if n["kind"] == "incorrect_example" and n["value"]:
                 add(box, "errors", dict(node=n["id"], text=n["value"]))
         return box
 
@@ -224,7 +225,7 @@ class Tree:
                 slot = None
             elif n["kind"] == "section_title":
                 slot = tidy(self.text(n))
-            elif n["kind"] == "collocation":
+            elif n["kind"] == "collocation" and n["value"]:
                 key = (meaning, slot, n["value"])
                 term = terms.setdefault(key, dict(text=n["value"]))
                 if meaning:
@@ -294,7 +295,8 @@ class Tree:
             if k == "phrasal_references":
                 for ref in self.under(row):
                     if ref["cls"] == "Ref":
-                        text = tidy(self.text(ref))
+                        # A homograph number belongs to the source target, not the lookup spelling.
+                        text = tidy(self.text(ref, {"xhm"}))
                         add(result, "relations", dict(type="phrasal_verb", text=text))
                         add(source, "facts", dict(node=ref["id"], kind="pvref", text=text,
                                                   targets=[attrs(ref)["href"].removeprefix("entry://")]))
@@ -362,7 +364,8 @@ class Tree:
             if en and zh:
                 result["label"] = dict(en=en, zh=zh)
         elif kind == "phrasal_verb":
-            result["pattern"] = self.first(i, "expression_title")
+            if title := self.first(i, "expression_title"):
+                result["pattern"] = title
         elif kind == "idiom":
             result.update(type="idiom", text=self.first(i, "expression_title"))
         for child in self.groups[i]:
@@ -418,7 +421,7 @@ def trees(db, book, word):
 
 
 def sections(block):
-    # A lexeme can own only expressions, and a Longman entry only a reference.
+    # Header-only and cross-reference entries have no local sense sequence.
     return [block] if "senses" in block else block.get("senseGroups", [])
 
 
@@ -465,6 +468,8 @@ def hints(sense, forms):
 
 def lexeme_pairs(doc):
     for lex in doc["lexemes"]:
+        if lex.get("source", {}).get("book") == "ldoce6":
+            continue
         pos = lex["pos"]
         matches = [e for e in doc.get("longman", []) if matches_pos(lex, e)]
         basis, match = "pos", pos
@@ -535,19 +540,134 @@ def align(doc):
                 add(items[dst], "longmanCandidates", dict(node=src, basis=basis, match=match))
 
 
+def resolve_phrasal_header(ox, word, lex, verbs):
+    """Link an empty phrasal page only when another Oxford entry supplies its frame."""
+    parts = word.split()
+    if len(parts) != 2:
+        return
+    base, particle = parts
+    groups = sections(lex)
+    if not groups:
+        # A construction like "train something at/on ..." belongs to the base verb.
+        matches = []
+        for tree in verbs:
+            if tree.pos != ["verb"]:
+                continue
+            for row in tree.rows.values():
+                if (row["kind"] != "pattern" or not row["sense_id"] or row["box_id"]
+                        or row["expression_id"] or not row["value"]):
+                    continue
+                tokens = row["value"].split()
+                if (len(tokens) >= 3 and tokens[0] == base and tokens[1] in ("somebody", "something")
+                        and particle in tokens[2].split("/")):
+                    matches.append((tree, row))
+        if len(matches) == 1:
+            tree, row = matches[0]
+            add(lex, "relations", dict(type="expression", text=row["value"], lookup=base))
+            target = tree.lookup
+            if anchor := tree.origin(row["sense_id"]).get("anchor"):
+                target += "#" + anchor
+            add(lex["source"], "facts", dict(kind="pattern_ref", node=row["id"], text=row["value"],
+                                             targets=[target]))
+        return
+    if len(groups) != 1 or "senses" in groups[0]:
+        return
+    # A title-only frame may reverse the particles of a populated sibling page.
+    group = groups[0]
+    title = group.get("pattern", "")
+    match = re.fullmatch(r"(\S+) (\w+)/(\w+)( .*)?", title)
+    if not match or (match[1], match[2]) != (base, particle) or match[3] == particle:
+        return
+    sibling = base + " " + match[3]
+    mirror = sibling + "/" + particle + (match[4] or "")
+    targets = [t.origin(i) for t in trees(ox, "oaldpe", sibling) if t.pos == ["phrasal verb"]
+               for i in t.groups[t.root] if t.first(i, "expression_title") == mirror
+               and any(t.rows[j]["kind"] == "sense" for j in t.groups[i])]
+    if len(targets) == 1:
+        target = targets[0]["lookup"]
+        if anchor := targets[0].get("anchor"):
+            target += "#" + anchor
+        add(lex, "relations", dict(type="phrasal_verb", text=sibling))
+        add(lex, "patterns", dict(text=title))
+        add(lex["source"], "facts", dict(kind="pattern_ref", node=group["source"]["node"],
+                                         text=title, targets=[target]))
+        del lex["senseGroups"]
+
+
+def resolve_word_headers(doc):
+    """Distinguish redirects, redundant headers and a missing POS with Longman evidence."""
+    complete = [lex for lex in doc["lexemes"] if sections(lex) or lex.get("expressions") or lex.get("relations")]
+    if len(complete) == len(doc["lexemes"]):
+        return
+    kept = []
+    for lex in doc["lexemes"]:
+        if lex in complete:
+            kept.append(lex)
+            continue
+        src = lex["source"]
+        expansions = [f for f in src.get("facts", []) if f["kind"] == "eq" and len(f.get("targets", [])) == 1]
+        if lex["pos"] == "abbreviation" and len(expansions) == 1:
+            lex["relations"] = [dict(type="expansion", text=expansions[0]["text"].removeprefix("=").strip())]
+        else:
+            covered = {p for other in complete if other["source"]["lookup"] == src["lookup"]
+                       and other.get("pronunciations") == lex.get("pronunciations")
+                       for p in other["pos"].split(", ")}
+            if set(lex["pos"].split(", ")) <= covered:
+                add(doc, "oxfordHeaders", src)
+                continue
+            matches = [other for other in doc.get("longman", []) if len(other.get("pos", [])) == 1
+                       and matches_pos(lex, other) and any(s["source"].get("definitions") for s in leaves(other))]
+            if len(matches) == 1:
+                lex["longmanNodes"] = [matches[0]["source"]["node"]]
+        kept.append(lex)
+    doc["lexemes"] = kept
+
+
+def oxford_lexemes(tree):
+    if tree.pos:
+        return [tree.oxford(tree.root)]
+    # Some numerals put the POS on each main sense instead of the header.
+    # Require the complete number + noun pattern, ignoring nested examples.
+    labels = []
+    for i in tree.groups[tree.root]:
+        if tree.rows[i]["kind"] == "idiom":
+            continue
+        if tree.rows[i]["kind"] != "sense":
+            return []
+        local = [r["value"] for r in tree.members[i] if r["kind"] == "pos"
+                 and (r["parent_id"] == i or tree.parent(r) == "sensetop")]
+        if len(local) != 1:
+            return []
+        labels.append(local[0])
+    if labels[:1] != ["number"] or set(labels[1:]) != {"noun"}:
+        return []
+    root = tree.oxford(tree.root)
+    phrases = root.pop("expressions", [])
+    senses = root.pop("senses")
+    number = dict(root, pos="numeral", senses=senses[:1])
+    noun = dict(deepcopy(root), pos="noun", senses=senses[1:])
+    plural = tree.word.removesuffix("y") + ("ies" if tree.word.endswith("y") else "s")
+    for phrase in phrases:
+        target = noun if plural in phrase["text"].split() else number
+        target.setdefault("expressions", []).append(phrase)
+    return [number, noun]
+
+
 def word_draft(ox, lm, word):
     """Select all homographs, preserving the actual lookup key in each source."""
-    main = [t for t in trees(ox, "oaldpe", word) if t.pos]
+    main = [(tree, lex) for tree in trees(ox, "oaldpe", word) for lex in oxford_lexemes(tree)]
     if not main:
         raise ValueError(f"{word}: no Oxford lexeme with a POS and this spelling")
     doc = dict(schemaVersion=4, type="word", headword=word,
-               lexemes=[t.oxford(t.root) for t in main])
+               lexemes=[lex for _, lex in main])
     other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]
-    if all(t.pos == ["phrasal verb"] for t in main):
+    if all(tree.pos == ["phrasal verb"] for tree, _ in main):
         doc["type"] = "phrasal_verb"
         base = word.split()[0]
         verbs = trees(ox, "oaldpe", base)
         for lex in doc["lexemes"]:
+            if not sections(lex) or any("senses" not in g for g in sections(lex)):
+                resolve_phrasal_header(ox, word, lex, verbs)
             # Inflect only from a unique base entry that actually links to this phrase.
             bases = [t for t in verbs if any(
                 f["kind"] == "pvref" and f["text"] == word
@@ -559,6 +679,8 @@ def word_draft(ox, lm, word):
                      if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == word)
     if other:
         doc["longman"] = other
+    if doc["type"] == "word":
+        resolve_word_headers(doc)
     return doc
 
 

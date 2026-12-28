@@ -8,25 +8,62 @@
 
 多词词头按真实拼写传入，例如 `prepare "give up" "ice cream"`。查词时直撇号和弯撇号等同，保留大小写及空格与连字符的区别。复合词性共用原来的义项序列，`pos` 用逗号和空格分隔。
 
-题面里的 O 和 L 仅为本次任务的阅读序号。相邻分组连续回稿，模型无需复述组标题。带短语时按原序写进对应词元的 `expressions`，每个元素只含自己的 `senses`。只有短语的词元在回稿中保留 `"senses":[]`，底稿和成品省略空的主词序列。朗文仅有引用时保留线索，不分配 L 号。
+题面里的 O 和 L 仅为本次任务的阅读序号。相邻分组连续回稿，模型无需复述组标题。带内嵌短语时按原序写进对应词元的 `expressions`，每个元素只含自己的 `senses`。朗文仅有引用时保留线索，不分配 L 号。
 
-以 skewer 为例，第一词元是名词，第二词元是动词。朗文 L3 为动词补入讽刺义。
+牛津词元可能只有内嵌短语，或只有指向独立短语动词的引用。主词无义时回稿保留 `"senses":[]`，底稿和成品省略空的主词序列。例如 `while` 的动词词元通过 `relations` 指向 `while away`，无需为该引用另写释义。词头下全部词元都只有引用时，也按原顺序交回各词元。
+
+原书有些页面仅有词头、词性或句型。按题面区分以下情况。
+
+- 题面标明“参见”时，保留空主序列。缩写用 `expansion` 指向全称。短语动词空页只有在基础动词下找到唯一匹配句型，或在另一词头找到调换粒子顺序的同一句型和实际义项时，才建立引用。例如 `train at` 指回 `train`，`write away` 指向 `write off`。
+- 牛津只有词头、朗文有唯一匹配词元时，按题面指定的 L 号补写正文。例如 `jailbreak` 的动词义使用 `"source":"L2"`。该词元不能留空发布。
+- 同页无正文的重复词头，若其词性和读音已由完整词元覆盖，来源保存在底稿的 `oxfordHeaders` 中，不另占回稿位置。缺少标题但有义项的短语分组保留原序，省略 `pattern`，不拿变体充当标题。内嵌短语读音保留在短语自己的 `pronunciations` 中。
+
+## 先辨义，再独立编写
+
+先结合两书的中英文释义、词性、句型和搭配，判断哪些用法属于同一义项、哪些需要区分。沿用牛津的义序和层级。朗文可帮助发现遗漏，只有现有内容无法覆盖的独立含义才增补。
+
+每个义项的 `definition.en` 都用简明英文独立说明词义。首稿写好释义、例句和必要的中文说明即可发布。需要教师讲解时，另读成品，按[可选的教师讲解](api.md#可选的教师讲解)在容易误解的义项追加一句 A2–B1 难度的英文讲解 `explanation.en`。可从以下角度判断读者还会误解什么。
+
+1. 字面或否定关系容易使人读错、读反时，点明哪些字面意思不成立。
+2. 容易忽略礼貌、委婉、讽刺或隐含态度时，说明说话人借此传达的意思。
+3. 容易混淆相邻义时，给出可用于判断的语境线索或适用边界。
+
+每义只讲最有帮助的一点。核心含义须完整保留在释义里。常识或复述直接省略。讲解只在某种语境成立时，写明适用条件，区分可能与必然、动作发生与结果达成。不要把例句中的情形当作普遍规则，也不要把伴随的感受写成词义。无法准确限定时省略。
+
+有独立教学价值的讲解逐条标注 `explanation.priority`，按误读后果判断，不设每词配额。
+
+- `high` 默认展示。用于纠正否定读反、动作双方颠倒、按字面误解非字面表达、因介词或句型而误解含义，以及误判说话意图。
+- `medium` 按需展开。读者已能把握基本意思时，补充近义辨析、范围、程度、语气、地域、语域或搭配。
+
+下例为单个义项。
+
+```json
+{
+  "definition": {"zh":"婉拒这次邀请，保留以后接受的可能", "en":"to turn down an invitation for now but leave open the chance of accepting later"},
+  "explanation": {"en":"You can say this to show interest without promising to meet on a particular day.","priority":"medium"},
+  "examples": [{"en":"Can I take a rain check on lunch? I have to pick up my daughter.", "zh":"午饭能改天再约吗？我得去接女儿。"}]
+}
+```
+
+为每义选一个能体现区别的场景，从中概括适用于同类情境的解释。写完再用原书核对范围和限制。以 `skewer` 为例，名词既可指烹饪时固定食物的用具，也可用它检验食物是否熟透，两种用途合在同一义。动词的本义可用于食物以外的对象，也允许使用其他尖细物。朗文 L3 的尖锐批评义则需要单独补入。
 
 ```json
 {"lexemes":[
   {"senses":[
-    {"definition":{"zh":"串肉签","en":"a pointed stick used to hold food together during cooking"},"examples":[{"en":"The last piece of pepper slid off the skewer.","zh":"最后一块甜椒从串肉签上滑了下来。"}]}
+    {"definition":{"zh":"烹饪用的扦子，可用来串住食材或检查食物是否熟透","en":"a slender, pointed rod of wood or metal for holding food in place as it cooks or checking whether it is done"},"examples":[{"en":"I used a skewer to check the centre of the cake.","zh":"我用扦子试了试蛋糕中心是否烤熟。"}]}
   ]},
   {"senses":[
-    {"definition":{"zh":"用扦子串起","en":"to push a thin pointed stick through food"},"examples":[{"en":"Skewer the mushrooms in pairs.","zh":"把蘑菇两个一组串起来。"}]},
-    {"source":"L3","definition":{"zh":"尖锐地讽刺","en":"to make someone look foolish with a sharp criticism"},"examples":[{"en":"The cartoon skewers the mayor for closing the library.","zh":"这幅漫画辛辣地讽刺了市长关闭图书馆的做法。"}]}
+    {"definition":{"zh":"用扦子或其他尖细物刺穿、串起","en":"to pierce something with a skewer or a similar sharp, slender object"},"examples":[{"en":"She skewered the receipt on a metal spike by the till.","zh":"她把收据戳在收银机旁的金属尖针上。"}]},
+    {"source":"L3","definition":{"zh":"尖锐地批评某人，常以令人发笑的方式讽刺对方","en":"to criticize someone harshly, often in a way that amuses others"},"examples":[{"en":"The cartoon skewers the mayor for closing the library.","zh":"这幅漫画辛辣地讽刺了市长关闭图书馆的做法。"}]}
   ]}
 ]}
 ```
 
 - 原义项逐个回填。只有新增义可在所属序列末尾使用 L 号，不能重复或跨词性使用。同一序列若有分组，增补放在末尾无标题组。程序保留真实来源节点，按明确单一词性的朗文词头、父组、叶义项依次读取语法，更具体的同类约束优先。派生词的标注、例句内限制和局部变体不提升到主词。词形仅在原有范围生效，义项局部复数留在该义的来源资料。
-- 朗文多词固定表达可融入例句、说明或已有短语。默认查牛津同形独立词头。有同版结构库生成的跨条索引时，可在 prepare 前加 `--index 路径/phrases.sqlite` 查询两书共享表达，提示只供判断，不能自动认定同义。
-- build 将正文写入底稿并输出成品。结构校验不判断同长度换序或语义准确性。发布修订只需从底稿运行 publish。
+- **缺词性**。题面提示某一词性缺失时，确认该用法有独立含义，再在原有 `lexemes` 之后追加一个仅含 `senses` 和可选 `notes` 的词元。每义写 `source`，都须来自同一个词性明确的朗文词元。程序确定词性，复合词性已覆盖的部分不能重复添加。例如 `familiar` 的形容词义仍归原词元，L6 指与女巫生活在一起、有魔力的动物，单列为可数名词。已有牛津词头但没有正文时仍按原位置补写。
+- **固定表达**。已有短语的缺义可直接追加到对应短语的 `senses`。题面列出的可自动归入短语的义项也可带 L 号写在所属词元的 `senses` 末尾。程序从朗文叶义或父组读取标题，匹配该词元下的已有标题和变体，找不到时在末尾新建 `phrase`。匹配保留大小写。不要另填短语标题或增加回稿的 `expressions` 数量。例如 `asleep` 的 L3 是 `fall asleep` 委婉指去世的文学用法，成品只在短语下展示。普通搭配可融入例句或说明。多选标题和带占位词的句型不自动建短语。
+- 默认查牛津同形独立词头。有同版结构库生成的跨条索引时，可在 prepare 前加 `--index 路径/phrases.sqlite` 查询两书共享表达，提示只供判断，不能自动认定同义。
+- build 将正文写入底稿并输出成品。发布修订只需从底稿运行 publish。编纂、重发和校对均按底稿中的朗文叶节点核对增补义的来源、唯一性、词性、固定表达归属和追加位置。结构校验不判断同长度换序或语义准确性。
 
 ## 单独导出研究样本
 
@@ -40,13 +77,13 @@ uv run --script scripts/export_editorial.py work/structured_vocabulary work/v4/e
 
 ## 维护
 
-- 首次导出后只维护 editorial。源库记录原始材料，底稿保存取舍、对齐、原创内容和后续修订。重新导出会生成另一批初稿，不含已有修订。成品 JSON 及 HTML 从底稿生成。单独的样本导出脚本只生成底稿。v3.1 编译流程独立运行。
+- 首次导出后只维护 editorial。源库记录原始材料，底稿保存取舍、对齐、原创内容和后续修订。重新导出会生成另一批初稿，不含已有修订。成品 JSON 及 HTML 从底稿生成。单独的样本导出脚本只生成底稿。
 - `lexemes` 以牛津词元为起点。每个非空义项序列只选 `senses` 或 `senseGroups`。组只提供上下文。短语动词独立成条，保留分组的 `pattern`。原书引用能确定唯一基础动词时，底稿的 `inflectionBase` 指向该词元。成品可展开已核实的词形或省略，不能携带来源指针。
 - `source` 保存查询键、原库节点和可用的锚点。`definitions` 是参考释义。`facts` 中的 scope 限定标注的原始位置，例句中的多个搭配片段不能直接连写。`boxes` 留教学附栏与单列的错误示例。`inherited` 留原库 fk 标记，不提升为本义级别。数字节点仅对当前两份结构库有效。
 - 根级 `longman` 保存朗文证据。带子义项的父节点提供分组上下文，普通义项穿插时用无标题组保序。词频只附在对应的朗文词元。主词只列出内嵌短语动词的出处，另选的短语条目才展开正文。
 - `source.terms` 在同一来源范围内按原义项标题、搭配槽位和文本去重，`occurrences` 列出每个原位置。`senseNode` 仅由该朗文词元内的显式 Meaning 编号确定。牛津搭配保留槽位、原片段和截断状态。
 - `longmanCandidates` 是待核线索。研究样本导出时才生成这些候选。日常编纂只按词性和必要的读音线索匹配词元，词元级 `longmanNodes` 记录用于关联词频的节点。义项级对应可在校对时确认。对应关系允许粒度不同，不能自动复制全部限制或合并义项。未命中的资料仍留在来源层。
-- 编者在叶义项写 `definition` 和 `examples`，两者一起提交。必要的辨析、易错说明写在对应范围的 `notes`。源库释义、附栏和误例均不自动填入成品。成品不含内部编号、来源、排序权重或制卡定位。跨条关系用 `text` 查词，真实查词键有别时另给 `lookup`。
+- 编者在叶义项写 `definition` 和 `examples`，两者一起提交。可选的 `explanation.en` 在成品中位于释义与例句之间，校对时单独检测它与两书英文释义的重合。必要的中文辨析、易错说明写在对应范围的 `notes`。源库释义、附栏和误例均不自动填入成品。成品不含内部编号、来源、排序权重或制卡定位。跨条关系用 `text` 查词，真实查词键有别时另给 `lookup`。
 
 ## 可选的逐义对齐研究
 

@@ -37,6 +37,12 @@
       "items": { "$ref": "entry.v4.schema.json#/$defs/note" },
       "minItems": 1
     },
+    "oxfordHeaders": {
+      "description": "同页已有对应词性的完整词元时，单独保留无正文的重复词头来源。",
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" },
+      "minItems": 1
+    },
     "longman": {
       "type": "array",
       "items": { "$ref": "#/$defs/longmanEntry" },
@@ -341,6 +347,7 @@
           "description": "人工确认的朗文对应节点，可多对多。候选不自动转入。"
         },
         "definition": { "$ref": "entry.v4.schema.json#/$defs/bilingual" },
+        "explanation": { "$ref": "entry.v4.schema.json#/$defs/explanation" },
         "examples": {
           "type": "array",
           "items": { "$ref": "entry.v4.schema.json#/$defs/bilingual" },
@@ -351,6 +358,7 @@
       "required": ["source"],
       "dependentRequired": {
         "definition": ["examples"],
+        "explanation": ["definition"],
         "examples": ["definition"]
       }
     },
@@ -418,6 +426,7 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
+        "pronunciations": { "$ref": "entry.v4.schema.json#/$defs/pronunciations" },
         "grammar": { "$ref": "entry.v4.schema.json#/$defs/grammar" },
         "labels": { "$ref": "entry.v4.schema.json#/$defs/labels" },
         "levels": { "$ref": "entry.v4.schema.json#/$defs/levels" },
@@ -499,7 +508,17 @@
       ]
     },
     "lexeme": {
-      "$ref": "entry.v4.schema.json#/$defs/lexemeContent",
+      "anyOf": [
+        { "$ref": "entry.v4.schema.json#/$defs/lexemeContent" },
+        {
+          "description": "仅底稿可等待已匹配的朗文词元补入正文，成品仍须通过 lexemeContent。",
+          "required": ["longmanNodes"],
+          "not": { "anyOf": [
+            { "required": ["senses"] }, { "required": ["senseGroups"] },
+            { "required": ["expressions"] }, { "required": ["relations"] }
+          ] }
+        }
+      ],
       "type": "object",
       "additionalProperties": false,
       "properties": {

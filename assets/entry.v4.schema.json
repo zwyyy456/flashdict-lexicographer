@@ -80,6 +80,7 @@
         "noun, verb",
         "noun, determiner",
         "adjective, adverb",
+        "adjective, determiner",
         "adjective, pronoun",
         "adjective, noun",
         "adjective, exclamation",
@@ -105,6 +106,15 @@
         "preposition, conjunction",
         "numeral, determiner"
       ]
+    },
+    "explanation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": { "$ref": "#/$defs/text" },
+        "priority": { "enum": ["high", "medium"] }
+      },
+      "required": ["en"]
     },
     "bilingual": {
       "type": "object",
@@ -464,6 +474,7 @@
         "type": {
           "enum": [
             "phrasal_verb",
+            "expansion",
             "expression",
             "synonym",
             "antonym",
@@ -517,6 +528,7 @@
           "uniqueItems": true
         },
         "definition": { "$ref": "#/$defs/bilingual" },
+        "explanation": { "$ref": "#/$defs/explanation" },
         "examples": {
           "type": "array",
           "items": { "$ref": "#/$defs/bilingual" },
@@ -573,6 +585,7 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
+        "pronunciations": { "$ref": "#/$defs/pronunciations" },
         "grammar": { "$ref": "#/$defs/grammar" },
         "labels": { "$ref": "#/$defs/labels" },
         "levels": { "$ref": "#/$defs/levels" },
@@ -640,7 +653,36 @@
       "anyOf": [
         { "required": ["senses"] },
         { "required": ["senseGroups"] },
-        { "required": ["expressions"] }
+        { "required": ["expressions"] },
+        {
+          "required": ["relations"],
+          "properties": {
+            "relations": {
+              "contains": { "properties": { "type": { "const": "phrasal_verb" } } }
+            }
+          }
+        },
+        {
+          "required": ["pos", "relations"],
+          "properties": {
+            "pos": { "const": "abbreviation" },
+            "relations": {
+              "contains": { "properties": { "type": { "const": "expansion" } } }
+            }
+          }
+        },
+        {
+          "required": ["pos", "relations"],
+          "properties": {
+            "pos": { "const": "verb" },
+            "relations": {
+              "contains": {
+                "required": ["lookup"],
+                "properties": { "type": { "const": "expression" } }
+              }
+            }
+          }
+        }
       ],
       "not": { "required": ["senses", "senseGroups"] }
     },

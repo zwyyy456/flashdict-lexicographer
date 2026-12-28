@@ -20,6 +20,7 @@ function createSpec() {
     },
     classMap: {
       ".def-en": "flashdict-def-en",
+      ".explanation-en": "flashdict-explanation-en",
       ".def-zh": "flashdict-def-zh-cn",
       ".ex-en": "flashdict-example-en",
       ".ex-zh": "flashdict-example-zh-cn"
