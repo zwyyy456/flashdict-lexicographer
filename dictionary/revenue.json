@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "revenue",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrevənjuː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrevənuː"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "receipts",
+              "lookup": "receipt"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "annual",
+                "yearly",
+                "expected"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + revenue",
+              "items": [
+                "depend on",
+                "need",
+                "rely on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "revenue + verb",
+              "items": [
+                "be derived from something",
+                "come from something",
+                "go up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "revenue + noun",
+              "items": [
+                "stream",
+                "share"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "revenue from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "loss of revenue",
+                "a source of revenue"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "财政收入；税收；营业收入",
+            "en": "money received by a government from taxes or by an organization from its business"
+          },
+          "examples": [
+            {
+              "en": "The town uses tax revenue to maintain its parks.",
+              "zh": "镇上用税收维护公园。"
+            },
+            {
+              "en": "The museum earns revenue from ticket sales.",
+              "zh": "博物馆通过售票获得收入。"
+            }
+          ],
+          "explanation": {
+            "en": "Revenue is money received before costs are taken away.",
+            "priority": "medium"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常作不可数名词，也可用复数 revenues，如 lost revenues（损失的收入）、tax revenues（税收收入）。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
