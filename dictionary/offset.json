@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "offset",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɒfset"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɔːfset"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "offsets",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɒfsets"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɔːfsets"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "offset",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɒfset"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɔːfset"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "offset",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɒfset"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɔːfset"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "offsetting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɒfsetɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɔːfsetɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "offset something"
+            },
+            {
+              "text": "offset something against something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "largely",
+                "substantially",
+                "completely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + offset",
+              "items": [
+                "help (to)"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "by"
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "抵消；弥补；用……抵扣",
+            "en": "to use one cost, payment or effect to reduce or cancel another"
+          },
+          "examples": [
+            {
+              "en": "Savings on rent offset the higher travel costs.",
+              "zh": "节省的租金抵消了较高的交通费用。"
+            },
+            {
+              "en": "She can offset some business expenses against tax.",
+              "zh": "她可以用部分业务开支抵扣税款。"
+            }
+          ],
+          "explanation": {
+            "en": "In ‘offset A against B’, A is used to reduce or cancel the effect of B, such as reducing the tax payable.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "衬托",
+            "en": "to make something look better by being close to it and different"
+          },
+          "examples": [
+            {
+              "en": "The dark frame offsets the bright painting.",
+              "zh": "深色画框衬托出色彩鲜艳的画。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "进行碳补偿；抵消碳排放",
+            "en": "to compensate for carbon emissions by supporting activities that reduce or remove them"
+          },
+          "examples": [
+            {
+              "en": "The company pays for forest restoration to offset emissions from its flights.",
+              "zh": "公司出资恢复森林，以抵消其飞行产生的碳排放。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɒfset"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɔːfset"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "胶印的",
+            "en": "relating to printing that transfers ink from a plate to a rubber surface and then to paper"
+          },
+          "examples": [
+            {
+              "en": "The magazine is produced using offset printing.",
+              "zh": "这本杂志采用胶印印刷。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
