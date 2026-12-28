@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "batch",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bætʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bætʃ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in batches"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "small",
+                "whole"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the batch",
+                "batch of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "一批，一组一起到达或一起处理的人或物",
+            "en": "a group of people or things that arrive together or are dealt with as a group"
+          },
+          "examples": [
+            {
+              "en": "The clinic sees patients in batches of ten.",
+              "zh": "诊所每批接诊十名病人。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "small",
+                "whole"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the batch",
+                "batch of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "一批生产或制作的量",
+            "en": "an amount of food, medicine or other goods made at one time"
+          },
+          "examples": [
+            {
+              "en": "He baked a batch of muffins for the picnic.",
+              "zh": "他烤了一批松饼带去野餐。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "batch + noun",
+              "items": [
+                "job",
+                "file",
+                "program"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "计算机批处理的一组作业",
+            "en": "a set of computer jobs processed together"
+          },
+          "examples": [
+            {
+              "en": "The computer processes the batch overnight.",
+              "zh": "计算机在夜间处理这一批作业。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bætʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bætʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "batches",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbætʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbætʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "batched",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bætʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bætʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "batched",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bætʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bætʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "batching",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbætʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbætʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "batch (something)"
+            }
+          ],
+          "definition": {
+            "zh": "把事物分组以便处理",
+            "en": "to put things into groups so they can be dealt with together"
+          },
+          "examples": [
+            {
+              "en": "We batch the orders by delivery area.",
+              "zh": "我们按配送区域将订单分批处理。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
