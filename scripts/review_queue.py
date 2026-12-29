@@ -57,10 +57,11 @@ def route(record, held, issues):
     return "先查证", "证据待核"
 
 
-def collect(work, analysis=None):
-    raw = rows(work / "reports/queue.tsv")
+def collect(work, analysis=None, *, reports=None):
+    reports = reports or work / "reports"
+    raw = rows(reports / "queue.tsv")
     indexed = defaultdict(list)
-    for issue in rows(work / "reports/issues.tsv"):
+    for issue in rows(reports / "issues.tsv"):
         for patch in issue.get("补丁", "").split(","):
             if patch:
                 indexed[issue["词头"], patch].append(issue)
@@ -95,10 +96,10 @@ def collect(work, analysis=None):
     return items
 
 
-def routing_report(work):
+def routing_report(work, reports=None):
     """Give every new batch a conservative first pass, without closing anything."""
-    items = collect(work)
-    table(work / "reports/routing.tsv", ["事项号", "词头", "建议", "问题", "依据"],
+    items = collect(work, reports=reports)
+    table((reports or work / "reports") / "routing.tsv", ["事项号", "词头", "建议", "问题", "依据"],
           ([key, item["word"], item["stage"], item["category"], item["note"]]
            for key, item in items.items()))
 

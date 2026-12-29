@@ -1,6 +1,7 @@
 """Resume Oxford 3000 or an isolated random batch with the local Codex CLI."""
 
 import argparse
+import subprocess
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -18,9 +19,12 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
 parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独立批次目录")
 parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
+parser.add_argument("--rolling", type=int, choices=range(1, 7), help="定稿后立即处理，指定后处理并发组数")
 parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
 options = parser.parse_args()
 random_batch = options.random3000
+if options.rolling and not (random_batch and options.finish):
+    parser.error("--rolling 需 --random3000 --finish")
 if options.publish_and_commit and not (random_batch and options.finish):
     parser.error("自动发布需 --random3000 --finish")
 if options.batch_dir and not random_batch:
@@ -312,10 +316,19 @@ if __name__ == "__main__":
     require_chatgpt("/opt/homebrew/bin/codex", environment())
     os.umask(0o077)
     W.mkdir(parents=True, exist_ok=True)
+    worker = None
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if options.rolling and not (W / "release/closure.json").exists():
+            with (W.parent / "followup.log").open("ab") as log:
+                worker = subprocess.Popen(
+                    [sys.executable, "-B", str(root / "scripts/rolling.py"), "--batch-dir", str(W.parent),
+                     "--parallel", str(options.rolling)], env=environment(), stdin=subprocess.DEVNULL,
+                    stdout=log, stderr=subprocess.STDOUT)
         process()
     if options.finish:
+        if worker and worker.wait():
+            progress("提前处理已中断，整批验收将复用已核实结果并补齐剩余任务")
         # batch.main takes the same exclusive lock and verifies the whole word list.
         if batch.main(["finish", "--codex", "--work", str(W), "--words", str(scope), "--index", str(idx),
                        "--teaching", "--resume"]):

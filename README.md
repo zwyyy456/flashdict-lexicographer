@@ -81,6 +81,14 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 
 进度见 `work/random3000/progress.md`。中断后用同一条命令续跑。`--finish` 在分组定稿后继续使用独立 Codex 会话查证、修订、补编和验收。查证仅接受有网页访问记录的来源。后续批次用 `random3000.py --output 目录` 另存，并向分组脚本传入同一 `--batch-dir 目录`。仅需定稿时省略两个选项。`--publish-and-commit` 仅在整批结案后按组发布，补编词另组，在本地 main 提交新增 JSON，不推送。冲突会停止发布并保留已有文件。
 
+加 `--rolling 4` 可在主流程之外并行处理最多 4 组。每组定稿后开始查证，由不同子代理修订和验收。最多一组同时补编原词表外的词头。进度见批次目录下的 `followup.md`。整批验收会重新核对跨组归属、补编覆盖和版本，只复用材料与任务仍一致的结果。
+
+已带 `--finish` 运行的随机批次也能中途接入。另开一个终端运行以下命令，把目录改成当前批次。每批只启动一个后处理进程。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/rolling.py --batch-dir work/random3000 --parallel 4
+```
+
 ## 发布正式词典
 
 Git 追踪根目录 `dictionary/` 下按词头编码的 v4 JSON。每词一份，跨批次共用。FlashDict 构建时直接读取这里的文件。底稿、预览、报告和临时产物保留在 `work/`。词典发布可用 `dictionary-v1.0.0` 这样的 Git 标签标记。

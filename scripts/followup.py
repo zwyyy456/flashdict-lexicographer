@@ -203,7 +203,28 @@ def verdicts(reply, cases, candidate):
     return reply
 
 
+def search_request(word, case, origin, folder):
+    query = SEARCH + "\n" + compact([word, case])
+    return query, folder / "search" / (digest([origin, query]) + ".json")
+
+
+def save_notes(path, origin, query, notes):
+    write(path, dict(query=query, notes=notes, stamp=digest([origin, query, notes])))
+
+
 def resolve(doc, cases, db, client, usage, folder):
+    # A later group may sort before this one. Keep the model's IDs local and
+    # translate them back to the current ledger only after replaying validation.
+    if cases and getattr(client, "backend", None) == "codex-cli":
+        order = sorted(cases, key=lambda k: compact(cases[k]) if cases[k].get("coverage") else "")
+        keys = {f"Q{i:03}": key for i, key in enumerate(order, 1)}
+        local = {key: cases[value] for key, value in keys.items()}
+        candidate, *results = resolve_local(doc, local, db, client, usage, folder)
+        return (candidate, *({keys[k]: v for k, v in result.items()} for result in results))
+    return resolve_local(doc, cases, db, client, usage, folder)
+
+
+def resolve_local(doc, cases, db, client, usage, folder):
     """Cache only independently accepted answers. Replay all structural checks on resume."""
     if not cases:
         return doc, {}, {}, {}
@@ -215,12 +236,11 @@ def resolve(doc, cases, db, client, usage, folder):
         if case.get("local"):
             evidence[key] = []
             continue
-        query = SEARCH + "\n" + compact([word, case])
-        path = folder / "search" / (digest([origin, query]) + ".json")
+        query, path = search_request(word, case, origin, folder)
         paths[key] = path
         if not path.exists():
             notes = client.search(query, usage)
-            write(path, dict(query=query, notes=notes, stamp=digest([origin, query, notes])))
+            save_notes(path, origin, query, notes)
         record = read(path)
         evidence[key] = record["notes"]
         if not evidence[key] or record.get("stamp") != digest([origin, query, evidence[key]]):

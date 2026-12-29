@@ -98,7 +98,29 @@ def settle(work, out, dictionary, items, results, links, versions, model):
     return summary
 
 
+def route_cases(items, cases, link):
+    for key, item in items.items():
+        word, stage = item["word"], item["stage"]
+        record = item["records"][0]
+        if stage == "另行补编":
+            link(word, key, record["raw"]["关联"], item["note"], record["raw"]["编号或义序"])
+        elif stage != "本轮略过":
+            cases[word][key] = dict(question=item["note"], issues=record["issues"],
+                                    detail=record["raw"], local=item["category"] == "原创性复核")
+
+
 def produce(args, settings, run):
+    if args.dry_run or not getattr(args, "codex", False):
+        return _produce(args, settings, run)
+    # The upstream group runner may have launched the rolling workers separately.
+    # Keep their checkpoint writes and whole-batch replay mutually exclusive.
+    import fcntl
+    with (args.work / ".rolling.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        return _produce(args, settings, run)
+
+
+def _produce(args, settings, run):
     words = [*args.headwords]
     if args.words:
         words.extend(args.words.read_text(encoding="utf-8-sig").splitlines())
@@ -107,6 +129,10 @@ def produce(args, settings, run):
         raise ValueError("请指定完整批次词表")
     root = args.work
     release = root / "release"
+    rolling = root / "rolling/plan.json"
+    incremental = getattr(args, "codex", False) and rolling.is_file()
+    if incremental and read(rolling)["words"] != digest(words):
+        raise ValueError("滚动处理清单与当前批次不一致")
     db = args.db or ROOT / "work/structured_vocabulary"
     stages = ["build", *(["explain", "quiz"] if args.teaching else []), "audit", "edit", "recheck", "finalize"]
     if args.dry_run:
@@ -152,14 +178,7 @@ def produce(args, settings, run):
         batches[work] = items
         owners.update(dict.fromkeys(batch, work))
         refresh(work, work / "closure", dest / "dictionary")
-        for key, item in items.items():
-            word, stage = item["word"], item["stage"]
-            record = item["records"][0]
-            if stage == "另行补编":
-                link(word, key, record["raw"]["关联"], item["note"], record["raw"]["编号或义序"])
-            elif stage != "本轮略过":
-                cases[word][key] = dict(question=item["note"], issues=record["issues"],
-                                        detail=record["raw"], local=item["category"] == "原创性复核")
+        route_cases(items, cases, link)
 
     def process(word):
         owner = owners[word]
@@ -198,7 +217,22 @@ def produce(args, settings, run):
                 raise ValueError("补编数超过 --max-extra 上限，未结案")
             if missing:
                 normal = [w for w in missing if has_entry(db, w)]
-                if normal:
+                if incremental:
+                    if args.teaching:
+                        from oxford3000_batch.early_extras import compile_extras
+                        unfinished = [w for w in normal if not (
+                            release / "batches" / digest([w])[:16] / "final/reports" / filename(w)).is_file()]
+                        for start in range(0, len(unfinished), 30):
+                            group = unfinished[start:start+30]
+                            complete = compile_extras(root, group, db, args.index, 0, print)
+                            if set(group) != complete:
+                                raise ValueError(f"补编未通过，需续跑 {sorted(set(group) - complete)}")
+                    for word in normal:
+                        work = release / "batches" / digest([word])[:16]
+                        if not (work / "final/reports" / filename(word)).is_file():
+                            core(work, [word])
+                        register(work, [word])
+                elif normal:
                     work = release / "batches" / digest(normal)[:16]
                     core(work, normal)
                     register(work, normal)

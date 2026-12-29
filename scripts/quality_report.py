@@ -49,15 +49,19 @@ def verify_publication(folder, name, doc):
         raise ValueError(f"{name} HTML 不一致")
 
 
-def summarize(work):
+def summarize(work, *, names=None, output=None):
+    if names is not None and output is None:
+        raise ValueError("分组汇总需要独立报告目录")
     counters = {k: Counter() for k in ("counts", "levels", "priority", "fields", "tasks", "verdict",
                 "editorPriority", "acceptedPriority", "appliedPriority", "operations", "blocked", "blockCategories", "teacher", "recheck")}
     counts = counters["counts"]
     per_word = {}
-    review, queue, usage = [], [], costs(work, per_word)
+    review, queue, usage = [], [], costs(work, per_word) if names is None else {}
     words = []
     edited = (work / "decisions").is_dir()
-    for path in sorted((work / "editorial").glob("*.json")):
+    paths = ((work / "editorial").glob("*.json") if names is None else
+             (work / "editorial" / name for name in names))
+    for path in sorted(paths):
         name = path.stem
         doc, r, a, issues, frozen = load_audit(path)
         word = doc["headword"]
@@ -169,13 +173,13 @@ def summarize(work):
             review.append(line)
     if not counts["words"]:
         raise ValueError("未找到底稿")
-    report_dir = work / "reports"
-    report_dir.mkdir(exist_ok=True)
+    report_dir = output or work / "reports"
+    report_dir.mkdir(parents=True, exist_ok=True)
     header = "词头 编号 原义序 字段 等级 审核优先级 依据 建议"
     table(report_dir / "issues.tsv", header + (" 裁定 裁定优先级 理由 补丁 落地 定稿" if edited else ""), review)
     table(report_dir / "words.tsv", "词头 义项 意见 已应用补丁 编纂用量 讲解用量 反选用量 审核用量 裁定用量 复核用量 单补丁裁定用量", words)
     table(report_dir / "queue.tsv", "词头 类型 编号或义序 关联 复核依据", queue)
-    routing_report(work)
+    routing_report(work, report_dir)
     for action, total in usage.items():
         total["perWord"] = round(total["tokens"] / counts["words"], 1)
         if action == "edit" and counts["applied"]:
