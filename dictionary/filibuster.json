@@ -121,7 +121,7 @@
         ]
       },
       "grammar": {
-        "transitivity": "intransitive"
+        "transitivity": "both"
       },
       "pos": "verb",
       "senses": [
@@ -134,6 +134,15 @@
             {
               "en": "Several senators filibustered to delay the proposal.",
               "zh": "几位参议员以冗长发言拖延该提案的审议。"
+            },
+            {
+              "en": "Opponents filibustered the bill until the session ended.",
+              "zh": "反对者以冗长发言阻挠议案表决，直到会期结束。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "filibuster a bill"
             }
           ]
         }

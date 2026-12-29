@@ -53,14 +53,6 @@
             },
             {
               "kind": "group",
-              "slot": "sin + noun",
-              "items": [
-                "tax",
-                "bin"
-              ]
-            },
-            {
-              "kind": "group",
               "slot": "preposition",
               "items": [
                 "sin against",
@@ -71,11 +63,9 @@
               "kind": "group",
               "slot": "phrases",
               "items": [
-                "the forgiveness of sin",
                 "the forgiveness of sins",
                 "the seven deadly sins"
-              ],
-              "truncated": true
+              ]
             }
           ],
           "levels": {
@@ -104,49 +94,11 @@
           "collocations": [
             {
               "kind": "group",
-              "slot": "adjective",
-              "items": [
-                "cardinal",
-                "deadly",
-                "mortal"
-              ],
-              "truncated": true
-            },
-            {
-              "kind": "group",
-              "slot": "verb + sin",
-              "items": [
-                "commit",
-                "confess",
-                "repent"
-              ],
-              "truncated": true
-            },
-            {
-              "kind": "group",
-              "slot": "sin + noun",
-              "items": [
-                "tax",
-                "bin"
-              ]
-            },
-            {
-              "kind": "group",
-              "slot": "preposition",
-              "items": [
-                "sin against",
-                "sin of"
-              ]
-            },
-            {
-              "kind": "group",
               "slot": "phrases",
               "items": [
                 "the forgiveness of sin",
-                "the forgiveness of sins",
-                "the seven deadly sins"
-              ],
-              "truncated": true
+                "a life of sin"
+              ]
             }
           ],
           "levels": {
@@ -172,54 +124,6 @@
           ]
         },
         {
-          "collocations": [
-            {
-              "kind": "group",
-              "slot": "adjective",
-              "items": [
-                "cardinal",
-                "deadly",
-                "mortal"
-              ],
-              "truncated": true
-            },
-            {
-              "kind": "group",
-              "slot": "verb + sin",
-              "items": [
-                "commit",
-                "confess",
-                "repent"
-              ],
-              "truncated": true
-            },
-            {
-              "kind": "group",
-              "slot": "sin + noun",
-              "items": [
-                "tax",
-                "bin"
-              ]
-            },
-            {
-              "kind": "group",
-              "slot": "preposition",
-              "items": [
-                "sin against",
-                "sin of"
-              ]
-            },
-            {
-              "kind": "group",
-              "slot": "phrases",
-              "items": [
-                "the forgiveness of sin",
-                "the forgiveness of sins",
-                "the seven deadly sins"
-              ],
-              "truncated": true
-            }
-          ],
           "grammar": {
             "countability": "countable",
             "number": "usually_singular"
@@ -319,7 +223,7 @@
         },
         {
           "type": "idiom",
-          "text": "(as) miserable/ugly as sin",
+          "text": "(as) miserable/ugly/guilty as sin",
           "senses": [
             {
               "labels": {
@@ -328,13 +232,62 @@
                 ]
               },
               "definition": {
-                "zh": "非常痛苦、难看或内疚",
-                "en": "very unhappy, ugly or guilty"
+                "en": "extremely unhappy",
+                "zh": "难过极了"
+              },
+              "examples": [
+                {
+                  "en": "She looked as miserable as sin when the last guest left.",
+                  "zh": "最后一位客人离开时，她看上去难过极了。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "(as) miserable as sin"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "extremely ugly",
+                "zh": "难看极了"
+              },
+              "examples": [
+                {
+                  "en": "My old boots are ugly as sin, but they keep my feet dry.",
+                  "zh": "我的旧靴子难看极了，可穿着它们脚不会湿。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "(as) ugly as sin"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "feeling extremely guilty",
+                "zh": "内疚极了"
               },
               "examples": [
                 {
                   "en": "He felt as guilty as sin after breaking his promise.",
                   "zh": "他违背诺言后感到愧疚极了。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "(as) guilty as sin"
                 }
               ]
             }

@@ -191,19 +191,15 @@
                 },
                 {
                   "text": "scrape something + adv./prep."
+                },
+                {
+                  "text": "scrape against/along something"
+                },
+                {
+                  "text": "scrape something on/against something"
                 }
               ],
               "collocations": [
-                {
-                  "kind": "group",
-                  "slot": "adverb",
-                  "items": [
-                    "carefully",
-                    "gently",
-                    "away"
-                  ],
-                  "truncated": true
-                },
                 {
                   "kind": "group",
                   "slot": "preposition",
@@ -213,13 +209,6 @@
                     "on"
                   ],
                   "truncated": true
-                },
-                {
-                  "kind": "group",
-                  "slot": "phrases",
-                  "items": [
-                    "scrape something clean"
-                  ]
                 }
               ],
               "levels": {
@@ -228,16 +217,20 @@
                 }
               },
               "grammar": {
-                "transitivity": "transitive"
+                "transitivity": "both"
               },
               "definition": {
-                "zh": "擦伤；刮坏",
-                "en": "to accidentally rub against something and slightly damage or hurt it"
+                "en": "to slide against a rough or hard surface and suffer slight damage, or to hurt or damage something this way",
+                "zh": "（在粗糙或坚硬的表面上）擦碰受损；擦伤，刮坏"
               },
               "examples": [
                 {
                   "en": "I scraped my elbow when I slipped on the steps.",
                   "zh": "我在台阶上滑倒时擦伤了胳膊肘。"
+                },
+                {
+                  "en": "The hull scraped against the rocks and lost a little paint.",
+                  "zh": "船身擦过岩石，蹭掉了一点漆。"
                 }
               ]
             }

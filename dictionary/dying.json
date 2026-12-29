@@ -19,18 +19,6 @@
       "pos": "adjective",
       "senses": [
         {
-          "collocations": [
-            {
-              "kind": "group",
-              "slot": "Dying is used with these nouns:",
-              "items": [
-                "breed",
-                "father",
-                "fire"
-              ],
-              "truncated": true
-            }
-          ],
           "grammar": {
             "position": "only_before_noun"
           },
@@ -46,21 +34,6 @@
             {
               "en": "I will treasure that letter to my dying day.",
               "zh": "我会一辈子珍藏那封信。"
-            }
-          ]
-        },
-        {
-          "grammar": {
-            "number": "plural_only"
-          },
-          "definition": {
-            "zh": "垂死的人；临终者",
-            "en": "people who are close to death"
-          },
-          "examples": [
-            {
-              "en": "Volunteers sit with the dying and their families.",
-              "zh": "志愿者陪伴临终者及其家人。"
             }
           ]
         },
@@ -117,7 +90,56 @@
             }
           ]
         }
+      ],
+      "collocations": [
+        {
+          "kind": "group",
+          "slot": "Dying is used with these nouns:",
+          "items": [
+            "breed",
+            "father",
+            "fire"
+          ],
+          "truncated": true
+        }
       ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "垂死的人；临终者",
+            "en": "people who are close to death"
+          },
+          "examples": [
+            {
+              "en": "Volunteers sit with the dying and their families.",
+              "zh": "志愿者陪伴临终者及其家人。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "the dying"
+            }
+          ]
+        }
+      ],
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdaɪɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdaɪɪŋ"
+          }
+        ]
+      }
     }
   ]
 }

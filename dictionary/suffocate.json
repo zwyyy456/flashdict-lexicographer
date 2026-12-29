@@ -86,9 +86,6 @@
           }
         ]
       },
-      "grammar": {
-        "transitivity": "both"
-      },
       "pos": "verb",
       "senses": [
         {
@@ -110,7 +107,10 @@
               "en": "Smoke suffocated several animals in the barn.",
               "zh": "烟雾使谷仓里的几只动物窒息而死。"
             }
-          ]
+          ],
+          "grammar": {
+            "transitivity": "both"
+          }
         },
         {
           "grammar": {
@@ -124,6 +124,26 @@
             {
               "en": "Excessive rules can suffocate a small business.",
               "zh": "过多的规定会阻碍小企业发展。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "be suffocating"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "en": "to feel that you cannot get enough air, especially in a hot, crowded place",
+            "zh": "（尤指在闷热拥挤的地方）感到憋闷，喘不过气来"
+          },
+          "examples": [
+            {
+              "en": "Can we open a window? I’m suffocating in here.",
+              "zh": "能开扇窗吗？这里闷得我快喘不过气了。"
             }
           ]
         }

@@ -87,19 +87,33 @@
         ]
       },
       "grammar": {
-        "transitivity": "intransitive"
+        "transitivity": "both"
       },
       "pos": "verb",
       "senses": [
         {
           "definition": {
-            "zh": "劝诱他人接受自己的信仰或主张，尤指宗教或政治信仰",
-            "en": "to try to persuade people to accept your beliefs, especially religious or political ones"
+            "en": "to urge others to adopt your faith or political views",
+            "zh": "劝人改信自己的宗教或接受自己的政治主张（常含贬义）"
           },
           "examples": [
             {
               "en": "The group sends volunteers abroad to proselytize.",
               "zh": "该团体派志愿者到国外传教。"
+            },
+            {
+              "en": "Parents objected to attempts to proselytize their children at school.",
+              "zh": "家长们反对有人试图在学校劝他们的孩子入教。"
+            }
+          ],
+          "labels": {
+            "attitude": [
+              "disapproving"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "proselytize somebody"
             }
           ]
         }
