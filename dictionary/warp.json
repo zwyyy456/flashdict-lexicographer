@@ -143,9 +143,6 @@
           }
         ]
       },
-      "grammar": {
-        "number": "singular_only"
-      },
       "pos": "noun",
       "senses": [
         {
@@ -167,7 +164,10 @@
               "en": "She tightened the warp before weaving the cloth.",
               "zh": "织布前，她拉紧了经线。"
             }
-          ]
+          ],
+          "grammar": {
+            "number": "singular_only"
+          }
         },
         {
           "grammar": {
@@ -181,6 +181,30 @@
             {
               "en": "A warp in the board left a gap along the edge.",
               "zh": "木板的一处翘曲使边缘留下了一条缝。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "warp speed",
+          "senses": [
+            {
+              "definition": {
+                "en": "a speed faster than light in science fiction, or an extremely fast pace in ordinary speech",
+                "zh": "（科幻中的）超光速；极快的速度"
+              },
+              "examples": [
+                {
+                  "en": "The spacecraft jumped to warp speed.",
+                  "zh": "飞船一下子进入了超光速飞行状态。"
+                },
+                {
+                  "en": "News of the deal spread at warp speed.",
+                  "zh": "交易的消息飞速传开。"
+                }
+              ]
             }
           ]
         }

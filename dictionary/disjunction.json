@@ -33,14 +33,34 @@
               "en": "There is a disjunction between the company's promises and its actions.",
               "zh": "这家公司的承诺与行动之间存在脱节。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "a combination of statements linked by “or”, true if any one of them is true",
+            "zh": "析取，用“或”连接多个命题，至少一项为真时整体为真"
+          },
+          "examples": [
+            {
+              "en": "The disjunction “P or Q” is false only if neither statement is true.",
+              "zh": "只有当 P 和 Q 都为假时，析取命题“P 或 Q”才为假。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "domain": [
+              "logic"
+            ]
+          }
         }
-      ],
-      "labels": {
-        "register": [
-          "formal"
-        ]
-      }
+      ]
     }
   ]
 }

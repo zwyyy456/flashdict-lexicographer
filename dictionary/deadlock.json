@@ -101,6 +101,26 @@
               "zh": "前门装了这种门锁，所以即使从屋内开门也需要钥匙。"
             }
           ]
+        },
+        {
+          "definition": {
+            "en": "a state in which tasks cannot continue because each is waiting for another to finish or release a resource",
+            "zh": "死锁，多个任务互相等待对方完成或释放资源，导致谁也无法继续的状态"
+          },
+          "examples": [
+            {
+              "en": "The two tasks reached a deadlock because each held a file the other needed.",
+              "zh": "两个任务各自占用了对方所需的文件，陷入死锁。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "domain": [
+              "computing"
+            ]
+          }
         }
       ]
     }

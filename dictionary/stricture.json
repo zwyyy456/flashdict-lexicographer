@@ -36,7 +36,12 @@
               "en": "The report contained strictures on the company's treatment of staff.",
               "zh": "报告严厉批评了公司对待员工的方式。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
         },
         {
           "patterns": [
@@ -59,14 +64,39 @@
               "en": "Financial strictures prevented the theatre from hiring more actors.",
               "zh": "财务限制使剧院无法聘请更多演员。"
             }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "a place where a passage inside the body has become abnormally narrow",
+            "zh": "（体内管道的）狭窄，狭窄部位"
+          },
+          "examples": [
+            {
+              "en": "The scan revealed a stricture in the small intestine.",
+              "zh": "扫描显示小肠有一处狭窄。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "domain": [
+              "medicine"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "a urethral stricture"
+            }
           ]
         }
-      ],
-      "labels": {
-        "register": [
-          "formal"
-        ]
-      }
+      ]
     }
   ]
 }

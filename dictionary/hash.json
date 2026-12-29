@@ -77,6 +77,31 @@
               "zh": "输入密码，然后按井号键。"
             }
           ]
+        },
+        {
+          "definition": {
+            "en": "a value of a set length calculated from data according to a mathematical rule",
+            "zh": "哈希值，散列值，按一定规则从数据算出的定长数值"
+          },
+          "examples": [
+            {
+              "en": "The app compares file hashes to find possible duplicates.",
+              "zh": "应用通过比较文件的哈希值，找出可能重复的文件。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "domain": [
+              "computing"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "a file hash"
+            }
+          ]
         }
       ],
       "expressions": [
@@ -194,7 +219,29 @@
           "text": "hash out"
         }
       ],
-      "pos": "verb"
+      "pos": "verb",
+      "senses": [
+        {
+          "definition": {
+            "en": "to calculate a fixed-length value from data using a hash function",
+            "zh": "用哈希函数对（数据）进行散列处理"
+          },
+          "examples": [
+            {
+              "en": "The program hashes each file before adding it to the index.",
+              "zh": "程序先对每个文件进行哈希处理，再将它加入索引。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "domain": [
+              "computing"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

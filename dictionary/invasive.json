@@ -25,14 +25,10 @@
             }
           },
           "definition": {
-            "zh": "侵袭性的；迅速扩散且难以控制的",
+            "zh": "迅速蔓延且难以控制的",
             "en": "spreading quickly and difficult to stop"
           },
           "examples": [
-            {
-              "en": "Tests showed that the cancer was invasive.",
-              "zh": "检查显示这种癌症具有侵袭性。"
-            },
             {
               "en": "The invasive vine quickly took over the garden.",
               "zh": "这种蔓生植物迅速扩散，长满了花园。"
@@ -52,15 +48,25 @@
             }
           },
           "definition": {
-            "zh": "有创的；需要切入身体的",
-            "en": "involving cutting into the body"
+            "en": "involving entry into the body, for example through a cut, a needle or a medical instrument",
+            "zh": "（医疗操作）有创的，需切开、穿刺或将器械伸入体内的"
           },
           "examples": [
             {
               "en": "The doctor recommended a less invasive procedure.",
-              "zh": "医生建议采用创伤较小的手术。"
+              "zh": "医生建议采用一种创伤较小的医疗操作。"
             }
-          ]
+          ],
+          "patterns": [
+            {
+              "text": "an invasive procedure"
+            }
+          ],
+          "labels": {
+            "domain": [
+              "medicine"
+            ]
+          }
         },
         {
           "definition": {
@@ -83,6 +89,34 @@
             {
               "en": "She found the reporter's questions about her family invasive.",
               "zh": "她觉得记者关于她家庭的问题侵犯了她的隐私。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "growing into nearby tissue beyond the place where the cancer started",
+            "zh": "（癌症）浸润性的，已侵入周围组织的"
+          },
+          "examples": [
+            {
+              "en": "The test showed that the tumour was invasive.",
+              "zh": "检查显示肿瘤已侵入周围组织。"
+            }
+          ],
+          "labels": {
+            "domain": [
+              "medicine"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "invasive cancer"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "这里强调癌细胞已侵入周围组织，不能仅从 invasive 判断生长速度。"
             }
           ]
         }

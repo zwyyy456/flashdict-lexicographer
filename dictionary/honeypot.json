@@ -16,9 +16,6 @@
           }
         ]
       },
-      "grammar": {
-        "number": "usually_singular"
-      },
       "pos": "noun",
       "senses": [
         {
@@ -31,14 +28,37 @@
               "en": "The seaside village becomes a tourist honeypot in summer.",
               "zh": "这个海滨村庄在夏天成为游客云集的地方。"
             }
-          ]
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "grammar": {
+            "number": "usually_singular"
+          }
+        },
+        {
+          "definition": {
+            "en": "a system or file deliberately set up to attract intruders so their activity can be observed",
+            "zh": "蜜罐，为吸引入侵者并观察其活动而特设的诱饵系统或文件"
+          },
+          "examples": [
+            {
+              "en": "The security team found unusual activity on one of its honeypots.",
+              "zh": "安全团队在一个蜜罐中发现了异常活动。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "domain": [
+              "computer security"
+            ]
+          }
         }
-      ],
-      "labels": {
-        "region": [
-          "British English"
-        ]
-      }
+      ]
     }
   ]
 }

@@ -106,7 +106,12 @@
               "en": "The unfair ruling inflamed the crowd.",
               "zh": "不公正的裁决激怒了人群。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
         },
         {
           "patterns": [
@@ -123,14 +128,34 @@
               "en": "Rumours inflamed the dispute between the two communities.",
               "zh": "谣言加剧了两个社区之间的争端。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "to cause redness, pain or swelling in body tissue, or to develop these signs",
+            "zh": "使（身体组织等）发炎；（组织等）发炎"
+          },
+          "examples": [
+            {
+              "en": "Dust can inflame the lining of the nose.",
+              "zh": "灰尘可能使鼻黏膜发炎。"
+            }
+          ],
+          "labels": {
+            "domain": [
+              "medicine"
+            ]
+          },
+          "grammar": {
+            "transitivity": "both"
+          }
         }
-      ],
-      "labels": {
-        "register": [
-          "formal"
-        ]
-      }
+      ]
     }
   ]
 }

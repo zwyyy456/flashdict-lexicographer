@@ -378,7 +378,12 @@
               "en": "The landlord breached the terms of the lease.",
               "zh": "房东违反了租约条款。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
         },
         {
           "patterns": [
@@ -400,14 +405,39 @@
               "en": "The flood breached the river bank and reached the fields.",
               "zh": "洪水冲破河岸，淹到了田地。"
             }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "to get into a protected system or network without permission",
+            "zh": "突破防护，未经许可进入（系统或网络）"
+          },
+          "examples": [
+            {
+              "en": "The company confirmed that its network had been breached.",
+              "zh": "公司证实其网络遭到入侵。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "domain": [
+              "computing"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "breach a network"
+            }
           ]
         }
-      ],
-      "labels": {
-        "register": [
-          "formal"
-        ]
-      }
+      ]
     }
   ]
 }

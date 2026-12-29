@@ -16,21 +16,9 @@
           }
         ]
       },
-      "grammar": {
-        "countability": "uncountable"
-      },
       "pos": "noun",
       "senses": [
         {
-          "collocations": [
-            {
-              "kind": "group",
-              "slot": "Platinum is used before these nouns:",
-              "items": [
-                "blonde"
-              ]
-            }
-          ],
           "definition": {
             "zh": "铂；白金",
             "en": "a valuable silver-grey metal used in jewellery and industry"
@@ -40,7 +28,10 @@
               "en": "The necklace is made of platinum and diamonds.",
               "zh": "这条项链由铂金和钻石制成。"
             }
-          ]
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
         },
         {
           "grammar": {
@@ -60,6 +51,26 @@
             {
               "type": "usage",
               "zh": "白金销量的具体标准因国家或地区而异。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "platinum blonde",
+          "senses": [
+            {
+              "definition": {
+                "en": "a shade of blonde so light that it looks almost white",
+                "zh": "近乎银白的浅金色（发色）"
+              },
+              "examples": [
+                {
+                  "en": "She dyed her hair platinum blonde for the role.",
+                  "zh": "为了这个角色，她把头发染成了近乎银白的浅金色。"
+                }
+              ]
             }
           ]
         }
