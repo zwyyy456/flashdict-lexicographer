@@ -209,7 +209,7 @@ def resolve(doc, cases, db, client, usage, folder):
         return doc, {}, {}, {}
     word = doc["headword"]
     cfg = client.settings
-    origin = [cfg.base_url, cfg.model, cfg.reasoning_effort]
+    origin = [getattr(client, "backend", cfg.base_url), cfg.model, cfg.reasoning_effort]
     evidence, paths = {}, {}
     for key, case in cases.items():
         if case.get("local"):

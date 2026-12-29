@@ -12,6 +12,7 @@ import subprocess
 import time
 
 import batch
+from codex_client import environment
 from llm import Settings, Usage
 from word_v4 import write
 
@@ -126,7 +127,8 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False):
     usage = Usage(requests=1)
     errors, kinds, tools, raw = [], Counter(), Counter(), []
     try:
-        proc = subprocess.run(cmd, input=prompt, text=True, cwd=folder, capture_output=True, timeout=10800)
+        proc = subprocess.run(cmd, input=prompt, text=True, cwd=folder, env=environment(),
+                              capture_output=True, timeout=10800)
         code = proc.returncode
         errors.append(proc.stderr.lower())
         for line in proc.stdout.splitlines():

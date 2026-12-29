@@ -16,13 +16,17 @@ from word_v4 import write
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
-parser.add_argument("--finish", action="store_true", help="整批定稿后通过配置的 API 自动查证、修订、补编和结案")
+parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独立批次目录")
+parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
 parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
 options = parser.parse_args()
 random_batch = options.random3000
 if options.publish_and_commit and not (random_batch and options.finish):
-    parser.error("自动发布需 --random3000 --finish，结案会使用配置的模型 API")
-W = root / "work" / ("random3000" if random_batch else "oxford3000") / "production"
+    parser.error("自动发布需 --random3000 --finish")
+if options.batch_dir and not random_batch:
+    parser.error("--batch-dir 仅用于 --random3000")
+folder = options.batch_dir or root / "work" / ("random3000" if random_batch else "oxford3000")
+W = folder.resolve() / "production"
 group_dir = W.parent / ("groups" if random_batch else "balanced")
 progress_path = W.parent / "progress.md" if random_batch else W / "progress.md"
 published = set()
@@ -277,7 +281,9 @@ def process():
         raise ValueError("分组清单不符")
     for log in sorted(W.glob("runs/*/results.jsonl")):
         for line in log.read_text().splitlines():
-            account(json.loads(line))
+            row = json.loads(line)
+            if not row.get("dry_run"):
+                account(row)
     if random_batch:
         bad.clear()  # Each explicit restart grants a fresh retry budget.
     progress("已加载分组和本地记录")
@@ -302,6 +308,8 @@ def process():
 
 
 if __name__ == "__main__":
+    from codex_client import environment, require_chatgpt
+    require_chatgpt("/opt/homebrew/bin/codex", environment())
     os.umask(0o077)
     W.mkdir(parents=True, exist_ok=True)
     with (W / ".batch.lock").open("a") as lock:
@@ -309,7 +317,7 @@ if __name__ == "__main__":
         process()
     if options.finish:
         # batch.main takes the same exclusive lock and verifies the whole word list.
-        if batch.main(["finish", "--work", str(W), "--words", str(scope), "--index", str(idx),
+        if batch.main(["finish", "--codex", "--work", str(W), "--words", str(scope), "--index", str(idx),
                        "--teaching", "--resume"]):
             progress("尚未结案，详见 release/closure.json")
             raise SystemExit(1)

@@ -7,7 +7,7 @@ import sys
 
 from export_editorial import MissingLexeme, connect, filename, word_draft
 from followup import resolve
-from llm import Client, Usage
+from llm import Usage, make_client
 from mode_b import entries, product
 from publish_dictionary import verified
 from quality_report import summarize, verify_publication
@@ -207,7 +207,7 @@ def produce(args, settings, run):
                 dirty.update(missing)
                 dirty.update(w for w in cases if w in owners and w in results and cases[w].keys() != results[w][0].keys())
             if not client and any(cases.get(w) for w in dirty):
-                client = Client(settings, args.key_file)
+                client = make_client(args, settings)
             pending = sorted(dirty)
             dirty.clear()
             status("running", phase="followup", total=len(owners), checked=len(versions))

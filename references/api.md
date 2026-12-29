@@ -23,6 +23,10 @@
 
 ## 整批自动运行
 
+整批或分步命令可加 `--codex` 全程使用已登录 ChatGPT 的 Codex CLI。该模式不读取 API 密钥，禁止 `--key-file`，忽略 OPENAI 环境变量。常规请求使用独立只读会话，查证时开启内置网页搜索。未登录、额度不足、引用未匹配网页访问记录时保留未解决事项，绝不切换到 API。批量分组使用 `scripts/oxford3000_batch/run.py --random3000 --batch-dir 目录 --finish`，各组各阶段由新子代理完成，定稿后自动使用 Codex 模式接续。
+
+以下为另行授权的 API 模式。
+
 ```sh
 W=work/new-batch
 LIST=tests/ordinary20.txt

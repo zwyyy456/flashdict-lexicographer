@@ -4,10 +4,10 @@
 
 ## 整批自动编纂
 
-准备[结构库](references/structure.md)，设置 `OPENAI_API_KEY` 和 `OPENAI_MODEL`。使用支持文本生成和联网检索的服务，调用和搜索会产生费用。每批指定独立工作目录和完整词表。
+准备[结构库](references/structure.md)，用 ChatGPT 账户登录 Codex CLI。下例全程使用 Codex 额度和内置网页搜索，无需 API 密钥。每批指定独立工作目录和完整词表。
 
 ```sh
-uv run --script batch.py produce --work work/new-batch --words tests/ordinary20.txt --resume --index work/phrase_index/phrases.sqlite
+uv run --script batch.py produce --codex --work work/new-batch --words tests/ordinary20.txt --resume --index work/phrase_index/phrases.sqlite
 ```
 
 程序依次编纂、校对、裁定、复核、定稿，再查证疑点、修订和补编。已有同版本整批定稿时把 `produce` 换成 `finish`。仅查看计划加 `--dry-run`，需要讲解和反选加 `--teaching`。详见[运行说明](references/api.md#整批自动运行)。
@@ -79,7 +79,7 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --finish --publish-and-commit
 ```
 
-进度见 `work/random3000/progress.md`。中断后用同一条命令续跑。`--finish` 在分组定稿后用上述 API 完成整批查证、修订和补编，需另配密钥与模型。仅需 CLI 定稿时省略两个选项。`--publish-and-commit` 仅在整批结案后按组发布，补编词另组，在本地 main 提交新增 JSON，不推送。冲突会停止发布并保留已有文件。
+进度见 `work/random3000/progress.md`。中断后用同一条命令续跑。`--finish` 在分组定稿后继续使用独立 Codex 会话查证、修订、补编和验收。查证仅接受有网页访问记录的来源。后续批次用 `random3000.py --output 目录` 另存，并向分组脚本传入同一 `--batch-dir 目录`。仅需定稿时省略两个选项。`--publish-and-commit` 仅在整批结案后按组发布，补编词另组，在本地 main 提交新增 JSON，不推送。冲突会停止发布并保留已有文件。
 
 ## 发布正式词典
 

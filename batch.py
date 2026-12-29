@@ -22,7 +22,7 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "flashdict-proofreader/scripts
 from editor import edit_word
 from recheck import finalize_word, recheck_word
 from export_editorial import filename
-from llm import Client, Settings, Usage
+from llm import Settings, Usage, make_client
 from pipeline import audit_word, compile_word, explain, explain_word, quiz_word
 from word_v4 import read, write
 
@@ -111,7 +111,7 @@ def run(args, settings):
     args.scopes = {p: {word.strip() for word in p.read_text(encoding="utf-8-sig").splitlines()}
                    for p in {job.scope for job in tasks if job.scope}}
     local = all(job.action == "finalize" for job in tasks)
-    client = None if args.dry_run or args.replay or local else Client(settings, args.key_file)
+    client = None if args.dry_run or args.replay or local else make_client(args, settings)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     folder = args.work / "runs" / stamp
     folder.mkdir(parents=True)
@@ -159,6 +159,7 @@ def main(argv=None):
     parser.add_argument("headwords", nargs="*")
     parser.add_argument("--words", type=Path, help="UTF-8 词表，每行一个词头")
     parser.add_argument("--config", type=Path, default=ROOT / "config.toml")
+    parser.add_argument("--codex", action="store_true", help="仅使用已登录 ChatGPT 的 Codex CLI，禁止 API 回退")
     parser.add_argument("--key-file", type=Path, help="单行密钥文件，优先于 OPENAI_API_KEY")
     parser.add_argument("--model", help="本次运行的模型名")
     parser.add_argument("--reasoning-effort", help="模型推理强度，如 medium")
@@ -173,15 +174,20 @@ def main(argv=None):
     parser.add_argument("--dry-run", action="store_true", help="只准备本地题面，不调用模型")
     parser.add_argument("--replay", action="store_true", help="edit 仅使用已保存的裁定方案离线重建候选")
     args = parser.parse_intermixed_args(argv)
+    if args.codex and args.key_file:
+        parser.error("--codex 不接受 --key-file")
     if args.max_extra < 0 or (args.teaching and args.action not in ("produce", "finish")):
         parser.error("--max-extra 须非负，--teaching 仅用于 produce 或 finish")
     if args.replay and (args.action != "edit" or args.dry_run):
         parser.error("--replay 仅用于 edit，不能和 --dry-run 同用")
     try:
         options = tomllib.loads(args.config.read_text(encoding="utf8"))
-        for key in ("model", "base_url"):
-            if "OPENAI_" + key.upper() in os.environ:
-                options[key] = os.environ["OPENAI_" + key.upper()]
+        if args.codex:
+            options.update(model="gpt-6.2-sol", reasoning_effort="high", pricing={})
+        else:
+            for key in ("model", "base_url"):
+                if "OPENAI_" + key.upper() in os.environ:
+                    options[key] = os.environ["OPENAI_" + key.upper()]
         for key in ("model", "reasoning_effort", "concurrency"):
             if getattr(args, key) is not None:
                 options[key] = getattr(args, key)

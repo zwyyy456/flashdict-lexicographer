@@ -79,6 +79,13 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def make_client(args, settings):
+    if getattr(args, "codex", False):
+        from codex_client import CodexClient
+        return CodexClient(settings)
+    return Client(settings, args.key_file)
+
+
 class Client:
     def __init__(self, settings, key_file=None):
         self.settings = settings
