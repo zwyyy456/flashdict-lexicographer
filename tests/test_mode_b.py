@@ -127,6 +127,50 @@ class ModeBTests(unittest.TestCase):
         scope_usage(doc)
         self.assertEqual(doc, before)
 
+    def test_reviewed_additions_keep_evidence_out_of_the_dictionary(self):
+        self.books(ox={"test": OX.replace('<div class="shcut-g">', '').replace('</li></div>', '</li>')})
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        source = dict(book="review", lookup="test", node=5, pos="verb",
+                      url="https://example.org/test", reason="查证动词")
+        senses = doc["lexemes"][0]["senses"]
+        senses.append(body("补义", source=source))
+        EDITORIAL.validate(doc)
+        result = product(doc)
+        FINAL.validate(result)
+        self.assertEqual(result["lexemes"][0]["senses"][-1], body("补义"))
+        for key, value in [("lookup", "other"), ("pos", "noun"), ("url", ""), ("reason", " ")]:
+            with patch.dict(source, {key: value}), self.assertRaisesRegex(ValueError, "查证"):
+                product(doc)
+        senses.append(deepcopy(senses[-1]))
+        with self.assertRaisesRegex(ValueError, "查证"):
+            product(doc)
+        senses.pop()
+        senses.insert(0, senses.pop())
+        with self.assertRaisesRegex(ValueError, "末尾"):
+            product(doc)
+
+    def test_reviewed_new_pos_and_phrase_are_bound_to_source(self):
+        self.books()
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        source = dict(book="review", lookup="test", node=9, pos="noun",
+                      url="https://example.org/test", reason="查证名词")
+        lex = dict(source=source, pos="noun", senses=[body("检查", source=source)])
+        doc["lexemes"].append(lex)
+        phrase = dict(source=dict(source, title="final test", node=10), type="phrase", text="final test")
+        phrase["senses"] = [body("最后检查", source=phrase["source"])]
+        lex["expressions"] = [phrase]
+        EDITORIAL.validate(doc)
+        FINAL.validate(product(doc))
+        with patch.dict(phrase, text="other test"), self.assertRaisesRegex(ValueError, "查证"):
+            product(doc)
+        with patch.dict(lex, pos="verb"), self.assertRaisesRegex(ValueError, "重复"):
+            product(doc)
+        lex["senses"][0]["source"] = dict(source, node=23)
+        with self.assertRaisesRegex(ValueError, "同来源"):
+            product(doc)
+
     def test_manual_title_needs_exact_source_and_stays_editorial(self):
         from mode_b import added_sense, origin
         lm = LM.replace("test for</span>", 'test (something) now</span><span class="def">do this</span>')

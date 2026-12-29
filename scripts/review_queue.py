@@ -103,7 +103,7 @@ def routing_report(work):
            for key, item in items.items()))
 
 
-def decision(item, event, work, dictionary):
+def decision(item, event, work, dictionary, previous=None):
     """Only explicit, evidence-backed decisions close items. Research never publishes."""
     action = event["action"]
     if not event["reason"].strip():
@@ -112,7 +112,15 @@ def decision(item, event, work, dictionary):
     result = {"event": event, "item": digest(item)}
     if action == "skip" and stage == "本轮略过":
         result["status"] = "已关闭"
-    elif action == "fix" and ACTIONS[stage] == "待修订":
+    elif ((action == "fix" and ACTIONS[stage] == "待修订")
+          or (action == "adjudicate" and stage == "先查证")):
+        if action == "adjudicate":
+            prior = previous or {}
+            evidence = prior.get("research", prior.get("event", {}))
+            if (evidence.get("action") != "research" or evidence.get("outcome") == "证据不足"
+                    or event["evidence"] != evidence["evidence"]):
+                raise ValueError("须关联已完成的独立查证")
+            result["research"] = evidence
         name = filename(item["word"])
         before = read(work / "final/dictionary" / name)
         current = read(dictionary / name)
@@ -121,6 +129,12 @@ def decision(item, event, work, dictionary):
                 event["digest"] != digest(current) or not event["evidence"].strip()):
             raise ValueError(f"{name} 未修订、证据缺失或已换版")
         result.update(status="已修订", before=digest(before))
+        for target, expected in event.get("linked", {}).items():
+            linked = read(dictionary / filename(target))
+            FINAL.validate(linked)
+            if (linked["headword"] != target or digest(linked) != expected
+                    or not any(r.get("lookup", r["text"]) == target for r in current.get("relations", []))):
+                raise ValueError(f"{target} 关联词条或版本不符")
     elif action == "expand" and stage == "另行补编":
         targets = event["targets"]
         if not isinstance(targets, list) or not targets or not all(
@@ -155,7 +169,7 @@ def refresh(work, out, dictionary, analysis=None, events=()):
         if key not in items or key in seen:
             raise ValueError(f"未知或重复事项 {key}")
         seen.add(key)
-        record = decision(items[key], event, work, dictionary)
+        record = decision(items[key], event, work, dictionary, current.get(key))
         if current.get(key) != record:
             state["history"].append(record)
             current[key] = record
@@ -168,17 +182,20 @@ def refresh(work, out, dictionary, analysis=None, events=()):
         event = record.get("event", {})
         status = record.get("status", ACTIONS[stage])
         if status == "已修订":
-            path = dictionary / filename(word)
-            if not path.is_file() or digest(read(path)) != event["digest"]:
-                status = "词条已变化，待复核"
+            for target, expected in [(word, event["digest"]), *event.get("linked", {}).items()]:
+                path = dictionary / filename(target)
+                if not path.is_file() or digest(read(path)) != expected:
+                    status = "词条已变化，待复核"
         sources = item["records"]
         data.append([key, word, stage, item["category"], status, ",".join(str(s["index"]) for s in sources),
                      item["note"], event.get("reason", ""), event.get("evidence", "")])
         if stage == "先查证":
             evidence = list(dict.fromkeys(text for s in sources for text in
                             [s["raw"]["复核依据"], *(i["依据"] for i in s["issues"])] if text))
+            check = record.get("research", event)
             research.append([key, word, item["category"], status, " / ".join(evidence),
-                             *(event.get(k, "") for k in ("reviewer", "evidence", "scope", "outcome", "reason"))])
+                             *(check.get(k, "") for k in ("reviewer", "evidence", "scope", "outcome", "reason")),
+                             event["reason"] if "research" in record else ""])
             if item["category"] == "潜在缺义" and status == "待查证":
                 tasks.append(dict(id=key, word=word, questions=evidence,
                                   previous=event.get("reason", ""), action="research"))
@@ -191,7 +208,7 @@ def refresh(work, out, dictionary, analysis=None, events=()):
     table(out / "items.tsv", HEADER, data)
     table(out / "pending.tsv", HEADER, [r for r in data if r[4] not in ("已关闭", "已修订", "已列入扩充")])
     table(out / "research.tsv", ["事项号", "词头", "分类", "状态", "待核问题", "查证人", "独立证据",
-                                 "适用范围", "结论", "理由"], research)
+                                 "适用范围", "结论", "理由", "裁定"], research)
     table(out / "expansion.tsv", ["目标", "事项号", "来源词头", "进度", "补编范围"],
           ([t, ",".join(keys), ",".join(sorted({items[k]["word"] for k in keys})),
             "已有同名词条，核对义项" if (dictionary / filename(t)).exists() else "待补编",

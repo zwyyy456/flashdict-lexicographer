@@ -55,6 +55,25 @@
   },
   "required": ["schemaVersion", "headword", "type", "lexemes"],
   "$defs": {
+    "editorialSource": {
+      "oneOf": [
+        { "$ref": "#/$defs/source" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "book": { "const": "review" },
+            "lookup": { "$ref": "entry.v4.schema.json#/$defs/text" },
+            "pos": { "$ref": "entry.v4.schema.json#/$defs/pos" },
+            "node": { "type": "integer", "minimum": 1, "description": "独立查证事项号的数字部分" },
+            "url": { "type": "string", "pattern": "^https://[^/\\s]+/\\S+$" },
+            "reason": { "$ref": "entry.v4.schema.json#/$defs/text" },
+            "title": { "$ref": "entry.v4.schema.json#/$defs/text" }
+          },
+          "required": ["book", "lookup", "pos", "node", "url", "reason"]
+        }
+      ]
+    },
     "origin": {
       "type": "object",
       "additionalProperties": false,
@@ -333,7 +352,7 @@
           "minItems": 1,
           "uniqueItems": true
         },
-        "source": { "$ref": "#/$defs/source" },
+        "source": { "$ref": "#/$defs/editorialSource" },
         "longmanCandidates": {
           "type": "array",
           "items": { "$ref": "#/$defs/candidate" },
@@ -462,7 +481,7 @@
           "minItems": 1,
           "uniqueItems": true
         },
-        "source": { "$ref": "#/$defs/source" },
+        "source": { "$ref": "#/$defs/editorialSource" },
         "longmanCandidates": {
           "type": "array",
           "items": { "$ref": "#/$defs/candidate" },
@@ -557,7 +576,7 @@
           "minItems": 1,
           "uniqueItems": true
         },
-        "source": { "$ref": "#/$defs/source" },
+        "source": { "$ref": "#/$defs/editorialSource" },
         "longmanCandidates": {
           "type": "array",
           "items": { "$ref": "#/$defs/candidate" },

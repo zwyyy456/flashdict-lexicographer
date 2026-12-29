@@ -106,3 +106,31 @@ class ReviewQueueTests(unittest.TestCase):
         self.assertEqual(self.refresh(*events)["targets"], 1)
         self.assertEqual(rows(self.out / "expansion.tsv")[0]["事项号"], "Q005,Q006")
         self.assertEqual((self.out / "targets.txt").read_text(), "test out\n")
+
+    def test_adjudication_preserves_evidence_and_checks_linked_entry(self):
+        other = dict(self.entry, headword="test out")
+        updated = dict(self.entry, relations=[dict(type="phrasal_verb", text="test out")])
+        write(self.dictionary / "test.json", updated)
+        path = self.dictionary / "test%20out.json"
+        write(path, other)
+        case = dict(id="Q003", action="research", reviewer="复核人", scope="短语动词",
+                    evidence="独立来源", outcome="证据不足", reason="待核对")
+        revise = dict(id="Q003", action="adjudicate", evidence="独立来源", reason="补充短语",
+                      digest=digest(updated), linked={"test out": digest(other)})
+        with self.assertRaisesRegex(ValueError, "独立查证"):
+            self.refresh(revise)
+        self.refresh(case)
+        with self.assertRaisesRegex(ValueError, "独立查证"):
+            self.refresh(revise)
+        self.refresh(dict(case, outcome="建议修订", reason="已证实"))
+        with self.assertRaisesRegex(ValueError, "独立查证"):
+            self.refresh(dict(revise, evidence="另一个来源"))
+        with self.assertRaisesRegex(ValueError, "关联词条"):
+            self.refresh(dict(revise, linked={"test out": "old"}))
+        self.refresh(revise)
+        self.assertEqual(self.refresh(revise)["status"]["已修订"], 1)
+        self.assertEqual(len(read(self.out / "ledger.json")["history"]), 3)
+        record, = rows(self.out / "research.tsv")
+        self.assertEqual((record["理由"], record["裁定"]), ("已证实", "补充短语"))
+        write(path, dict(other, variants=["Test out"]))
+        self.assertEqual(self.refresh()["status"]["词条已变化，待复核"], 1)

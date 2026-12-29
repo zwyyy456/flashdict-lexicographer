@@ -405,8 +405,15 @@ def origin(block):
 
 def added_blocks(blocks):
     started = False
+    reviewed = False
     for block in blocks:
-        if block["source"]["book"] == "ldoce6":
+        if block["source"]["book"] == "review":
+            reviewed = True
+            if not block.get("senses") or any(s["source"] != block["source"] for s in block["senses"]):
+                raise ValueError("查证增补必须有同来源的独立义项")
+        elif reviewed:
+            raise ValueError("查证增补必须放在序列末尾")
+        elif block["source"]["book"] == "ldoce6":
             started = True
             yield block
         elif started:
@@ -427,6 +434,9 @@ def validate_containers(doc):
             raise ValueError("增补词元需要独立的主词义项")
         added.add(lex["pos"])
     for lex in doc["lexemes"]:
+        if lex["source"]["book"] == "review" and any(
+                other is not lex and lex["pos"] in other["pos"].split(", ") for other in doc["lexemes"]):
+            raise ValueError("查证增补词性重复")
         for block in added_blocks(lex.get("expressions", [])):
             matches, partial = matching_expressions(lex, block["text"])
             if block["type"] != "phrase" or partial or len(matches) != 1:
@@ -451,12 +461,30 @@ def validate_additions(doc):
     validate_containers(doc)
     by_node = {row[2]["source"]["node"]: (key, row) for key, row in supplements(doc).items()}
     used = {}
+    reviewed = set()
+    last_reviewed_block = None
     # entries() visits each main or expression sequence contiguously.
     last_added_block = None
     for lex, block, group, item in entries(doc):
         source = item["source"]
         new_lex = lex["source"]["book"] == "ldoce6"
         new_phrase = block is not lex and block["source"]["book"] == "ldoce6"
+        if source["book"] == "review":
+            title = block.get("text") if block is not lex else None
+            review_key = (source["node"], lex["pos"])
+            if (source.get("lookup") != doc["headword"] or source.get("pos") != lex["pos"]
+                    or not source.get("reason", "").strip() or not source.get("url", "").startswith("https://")
+                    or source.get("title") != title or group is not block or not item.get("examples")
+                    or not item.get("definition") or review_key in reviewed):
+                raise ValueError("查证增补的来源、归属或正文不符")
+            if title and (block["source"] != source or block["type"] != "phrase"
+                          or len(matching_expressions(lex, title)[0]) != 1):
+                raise ValueError("查证短语的归属不明或重复")
+            reviewed.add(review_key)
+            last_reviewed_block = block
+            continue
+        if block is last_reviewed_block:
+            raise ValueError("查证增补必须放在序列末尾")
         if source["book"] != "ldoce6":
             if new_lex or new_phrase:
                 raise ValueError("增补词元或短语只能包含朗文增补义")
