@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import time
 from urllib.parse import urlsplit
 
+import cli_slots
 from word_v4 import parse_json
 
 
@@ -102,8 +103,9 @@ class CodexClient:
                     raise RuntimeError(self.blocked)
                 usage.requests += 1
                 try:
-                    response = subprocess.run([*cmd, "-"], cwd=tmp, env=self.env, input=question,
-                                              text=True, capture_output=True, timeout=max(300, cfg.timeout_seconds))
+                    with cli_slots.slot():
+                        response = subprocess.run([*cmd, "-"], cwd=tmp, env=self.env, input=question,
+                                                  text=True, capture_output=True, timeout=max(300, cfg.timeout_seconds))
                 except subprocess.TimeoutExpired:
                     usage.missing_usage += 1
                 else:

@@ -305,10 +305,13 @@ def process():
 
 
 if __name__ == "__main__":
+    import cli_slots
     from codex_client import environment, require_chatgpt
     require_chatgpt("/opt/homebrew/bin/codex", environment())
     os.umask(0o077)
     W.mkdir(parents=True, exist_ok=True)
+    if random_batch:
+        cli_slots.configure(W)
     worker = None
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -316,7 +319,8 @@ if __name__ == "__main__":
             with (W.parent / "followup.log").open("ab") as log:
                 worker = subprocess.Popen(
                     [sys.executable, "-B", "-u", str(root / "scripts/rolling.py"), "--batch-dir", str(W.parent),
-                     "--parallel", str(options.rolling), "--retry-parallel", str(options.retry_parallel)],
+                     "--parallel", str(options.rolling), "--retry-parallel", str(options.retry_parallel),
+                     "--acceptance"],
                     env=environment(), stdin=subprocess.DEVNULL,
                     stdout=log, stderr=subprocess.STDOUT)
         process()

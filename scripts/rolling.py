@@ -347,33 +347,42 @@ def watch(work, groups, client, parallel, db, index, *, ready=None):
 
 
 def main():
+    import cli_slots
     from phase_limits import PhaseLimits
     from codex_client import environment
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--batch-dir", type=Path, required=True)
     parser.add_argument("--parallel", type=int, default=10)
     parser.add_argument("--retry-parallel", type=int, choices=range(5), default=0)
+    parser.add_argument("--acceptance", action="store_true", help="用共享额度提前分组验收")
     args = parser.parse_args()
     folder = args.batch_dir.resolve()
     work = folder / "production"
     groups = {int(p.stem):p.read_text().splitlines() for p in sorted((folder / "groups").glob("*.txt"))}
     if not 1 <= args.parallel <= 10 or any(not 1 <= len(ws) <= 30 for ws in groups.values()):
         parser.error("每组须为 1–30 词，并发数 1–10")
-    worker = None
+    cli_slots.configure(work)
+    workers = []
 
     def ready():
-        nonlocal worker
-        if args.retry_parallel:
-            with (folder / "retry.log").open("ab") as output:
+        def launch(name, script, flags):
+            with (folder / (name + ".log")).open("ab") as output:
                 worker = subprocess.Popen(
-                    [sys.executable, "-B", "-u", str(ROOT / "scripts/retry_rolling.py"),
-                     "--batch-dir", str(folder), "--parallel", str(args.retry_parallel)],
+                    [sys.executable, "-B", "-u", str(ROOT / "scripts" / script),
+                     "--batch-dir", str(folder), *flags],
                     stdin=subprocess.DEVNULL, stdout=output, stderr=subprocess.STDOUT, env=environment())
-                write(folder / "retry.pid", str(worker.pid))
+                workers.append(worker)
+                write(folder / (name + ".pid"), str(worker.pid))
+
+        if args.retry_parallel:
+            launch("retry", "retry_rolling.py", ["--parallel", str(args.retry_parallel)])
+        if args.acceptance:
+            launch("acceptance", "acceptance.py", [] if args.retry_parallel else ["--no-retry"])
 
     with (work / ".rolling.lock").open("a") as lock:
         # Do not replay old first-pass results while an earlier retry worker drains.
-        with (work / ".retry.lock").open("a") as retry:
+        with (work / ".acceptance.lock").open("a") as acceptance, (work / ".retry.lock").open("a") as retry:
+            fcntl.flock(acceptance, fcntl.LOCK_EX | fcntl.LOCK_NB)
             fcntl.flock(retry, fcntl.LOCK_EX | fcntl.LOCK_NB)
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         client = CodexClient(Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
@@ -381,8 +390,10 @@ def main():
         write(folder / "followup.pid", str(os.getpid()))
         watch(work, groups, client, args.parallel, ROOT / "work/structured_vocabulary",
               ROOT / "work/phrase_index/phrases.sqlite", ready=ready)
-    if worker and worker.wait():
-        raise RuntimeError("重试进程提前退出，请检查 retry.log")
+    # Workers poll the first-pass lock. Always release it before waiting for them.
+    codes = [worker.wait() for worker in workers]
+    if any(codes):
+        raise RuntimeError("重试或验收进程提前退出，请检查对应日志")
 
 
 if __name__ == "__main__":

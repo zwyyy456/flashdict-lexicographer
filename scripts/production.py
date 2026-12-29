@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from copy import copy
+from dataclasses import replace
 import sys
 
 from export_editorial import MissingLexeme, connect, filename, word_draft
@@ -12,7 +13,7 @@ from mode_b import entries, product
 from publish_dictionary import verified
 from quality_report import summarize, verify_publication
 from review_queue import collect, digest, refresh, rows
-from word_v4 import ROOT, publish, read, write
+from word_v4 import ASSETS, ROOT, publish, read, write
 
 
 def frozen(work, words):
@@ -109,13 +110,75 @@ def route_cases(items, cases, link):
                                     detail=record["raw"], local=item["category"] == "原创性复核")
 
 
+def _reuse_preview(staged, dest, name, doc, entry):
+    """The staged HTML is only an optimization. Its inputs and content must still match."""
+    try:
+        stamp = read(staged / "stamps" / name)
+        files = [name[:-5] + suffix for suffix in (".html", ".fragment.html")]
+        html = [(staged / "preview" / part).read_text(encoding="utf8") for part in files]
+    except (OSError, ValueError):
+        return False
+    if stamp != {"stamp": digest([doc, entry, html])}:
+        return False
+    write(dest / "dictionary" / name, entry)
+    for part, text in zip(files, html):
+        write(dest / "preview" / part, text)
+    for asset in ("entry.css", "flashdict_simple_extract_spec.js"):
+        write(dest / "preview" / asset, (ASSETS / asset).read_text(encoding="utf8"))
+    return True
+
+
+def check_word(root, dest, owner, word, cases, db, client):
+    """Replay one word against the caller's current cases. Never close a batch here."""
+    name = filename(word)
+    cost = Usage()
+    try:
+        if owner:
+            doc = read(owner / "final/editorial" / name)
+            report = read(owner / "final/reports" / name)
+        else:
+            doc = dict(schemaVersion=4, type="word", headword=word, lexemes=[])
+            report = dict(headword=word, adopted=[], held={}, blocked=[])
+        if doc["headword"] != word or report["headword"] != word:
+            raise ValueError(f"{word} 底稿或定稿报告的词头不符")
+        tasks = {k: dict(case) for k, case in cases.items()}
+        locate(tasks, doc, owner)
+        updated, plan, check, evidence = resolve(doc, tasks, db, client, cost,
+                                                  root / "release/jobs" / name[:-5])
+        entry = product(updated)
+        staged = root / "rolling/acceptance/staged"
+        write(dest / "editorial" / name, updated)
+        reused = (dest == root / "release/final" and staged.is_dir()
+                  and _reuse_preview(staged, dest, name, updated, entry))
+        if not reused:
+            publish(dest, entry)
+        # IDs can change between the group and whole-batch ledgers.
+        report = dict(report, followup=plan, verification=check, sources=evidence)
+        write(dest / "reports" / name, report)
+        verify_publication(dest, name[:-5], updated)
+        proof = digest([updated, report])
+        version = digest(entry)
+        if digest(verified(dest, name, proof=proof)) != version:
+            raise ValueError(f"{word} 成品版本变化")
+        if dest == staged:
+            html = [(dest / "preview" / (name[:-5] + suffix)).read_text(encoding="utf8")
+                    for suffix in (".html", ".fragment.html")]
+            write(dest / "stamps" / name, {"stamp": digest([updated, entry, html])})
+        return (plan, check, evidence), version, proof, cost, None
+    except Exception as exc:
+        return None, None, None, cost, str(exc)[:500] or type(exc).__name__
+
+
 def produce(args, settings, run):
     if args.dry_run or not getattr(args, "codex", False):
         return _produce(args, settings, run)
     # The upstream group runner may have launched the rolling workers separately.
     # Keep their checkpoint writes and whole-batch replay mutually exclusive.
     import fcntl
-    with (args.work / ".retry.lock").open("a") as retry, (args.work / ".rolling.lock").open("a") as lock:
+    with ((args.work / ".acceptance.lock").open("a") as acceptance,
+          (args.work / ".retry.lock").open("a") as retry,
+          (args.work / ".rolling.lock").open("a") as lock):
+        fcntl.flock(acceptance, fcntl.LOCK_EX)
         fcntl.flock(retry, fcntl.LOCK_EX)
         fcntl.flock(lock, fcntl.LOCK_EX)
         return _produce(args, settings, run)
@@ -140,6 +203,16 @@ def _produce(args, settings, run):
         plan = " → ".join(stages) if args.action == "produce" else "已有定稿"
         print(f"{len(words)} 词，{plan} → 查证、修订、补编、验收 → {release}")
         return 0
+
+    admission = root / "rolling/acceptance/plan.json"
+    if args.action == "finish" and getattr(args, "codex", False) and admission.is_file():
+        plan = read(admission)
+        parallel = plan.get("parallel") if isinstance(plan, dict) else None
+        if (type(parallel) is not int or not 1 <= parallel <= 20
+                or plan != dict(words=digest(words), parallel=parallel)):
+            raise ValueError("提前验收清单与当前批次或并发上限不一致")
+        # The earlier queues have released all permits. Honor an explicit lower CLI cap.
+        settings = replace(settings, concurrency=min(parallel, getattr(args, "concurrency", None) or parallel))
 
     usage = Usage()
     receipt = release / "closure.json"
@@ -182,29 +255,7 @@ def _produce(args, settings, run):
         route_cases(items, cases, link)
 
     def process(word):
-        owner = owners[word]
-        name = filename(word)
-        cost = Usage()
-        try:
-            if owner:
-                doc = read(owner / "final/editorial" / name)
-                report = read(owner / "final/reports" / name)
-            else:
-                doc = dict(schemaVersion=4, type="word", headword=word, lexemes=[])
-                report = dict(headword=word, adopted=[], held={}, blocked=[])
-            tasks = {k: dict(case) for k, case in cases.get(word, {}).items()}
-            locate(tasks, doc, owner)
-            updated, plan, check, evidence = resolve(doc, tasks, db, client, cost,
-                                                      release / "jobs" / name[:-5])
-            entry = product(updated)
-            write(dest / "editorial" / name, updated)
-            publish(dest, entry)
-            report = dict(report, followup=plan, verification=check, sources=evidence)
-            write(dest / "reports" / name, report)
-            verify_publication(dest, name[:-5], updated)
-            return (plan, check, evidence), digest(entry), digest([updated, report]), cost, None
-        except Exception as exc:
-            return None, None, None, cost, str(exc)[:500]
+        return check_word(root, dest, owners[word], word, cases.get(word, {}), db, client)
 
     status("running")
     try:

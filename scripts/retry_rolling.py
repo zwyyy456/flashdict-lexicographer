@@ -173,6 +173,7 @@ def watch(work, groups, client, parallel, db):
 
 
 if __name__ == "__main__":
+    import cli_slots
     from phase_limits import PhaseLimits
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--batch-dir", type=Path, required=True)
@@ -180,6 +181,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     directory = args.batch_dir.resolve()
     work = directory / "production"
+    cli_slots.configure(work)
     groups = {int(p.stem): p.read_text().splitlines() for p in sorted((directory / "groups").glob("*.txt"))}
     with (work / ".retry.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)

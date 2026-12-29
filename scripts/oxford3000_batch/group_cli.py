@@ -13,6 +13,7 @@ import subprocess
 import time
 
 import batch
+import cli_slots
 from codex_client import environment
 from llm import Settings, Usage
 from word_v4 import write
@@ -126,12 +127,13 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
     ]
     if not delegate:
         cmd[2:2] = ["--ephemeral", "--disable", "multi_agent"]
-    start = datetime.now(timezone.utc)
     usage = Usage(requests=1)
     errors, kinds, tools, raw = [], Counter(), Counter(), []
     try:
-        proc = subprocess.run(cmd, input=prompt, text=True, cwd=folder, env=environment(),
-                              capture_output=True, timeout=10800)
+        with cli_slots.slot():
+            start = datetime.now(timezone.utc)
+            proc = subprocess.run(cmd, input=prompt, text=True, cwd=folder, env=environment(),
+                                  capture_output=True, timeout=10800)
         code = proc.returncode
         errors.append(proc.stderr.lower())
         for line in proc.stdout.splitlines():
