@@ -112,6 +112,29 @@ def decision(item, event, work, dictionary, previous=None):
     result = {"event": event, "item": digest(item)}
     if action == "skip" and stage == "本轮略过":
         result["status"] = "已关闭"
+    elif action == "retain" and stage == "先查证":
+        prior = previous or {}
+        check = prior.get("research", prior.get("event", {}))
+        if (check.get("action") != "research" or check["outcome"] not in ("建议保留", "证据不足")
+                or event["evidence"] != check["evidence"]):
+            raise ValueError("保留原稿须关联查证结论")
+        current = read(dictionary / filename(item["word"]))
+        FINAL.validate(current)
+        if current["headword"] != item["word"] or event["digest"] != digest(current):
+            raise ValueError("保留的成品版本不符")
+        result.update(status="已保留", research=check)
+    elif action == "complete" and stage == "另行补编":
+        prior = previous or {}
+        plan = prior.get("plan", prior.get("event", {}))
+        if (plan.get("action") != "expand" or not isinstance(event.get("published"), dict)
+                or set(event["published"]) != set(plan["targets"]) or not event["evidence"].strip()):
+            raise ValueError("须逐项核对全部补编目标")
+        for target, expected in event["published"].items():
+            entry = read(dictionary / filename(target))
+            FINAL.validate(entry)
+            if entry["headword"] != target or digest(entry) != expected:
+                raise ValueError(f"{target} 补编成品版本不符")
+        result.update(status="已补编", plan=plan)
     elif ((action == "fix" and ACTIONS[stage] == "待修订")
           or (action == "adjudicate" and stage == "先查证")):
         if action == "adjudicate":
@@ -176,16 +199,22 @@ def refresh(work, out, dictionary, analysis=None, events=()):
 
     tasks = []
     data, research, expansion = [], [], defaultdict(list)
+    statuses = {}
     for key, item in items.items():
         word, stage = item["word"], item["stage"]
         record = current.get(key, {})
         event = record.get("event", {})
         status = record.get("status", ACTIONS[stage])
-        if status == "已修订":
-            for target, expected in [(word, event["digest"]), *event.get("linked", {}).items()]:
-                path = dictionary / filename(target)
-                if not path.is_file() or digest(read(path)) != expected:
-                    status = "词条已变化，待复核"
+        versions = []
+        if status in ("已修订", "已保留"):
+            versions = [(word, event["digest"]), *event.get("linked", {}).items()]
+        elif status == "已补编":
+            versions = event["published"].items()
+        for target, expected in versions:
+            path = dictionary / filename(target)
+            if not path.is_file() or digest(read(path)) != expected:
+                status = "词条已变化，待复核"
+        statuses[key] = status
         sources = item["records"]
         data.append([key, word, stage, item["category"], status, ",".join(str(s["index"]) for s in sources),
                      item["note"], event.get("reason", ""), event.get("evidence", "")])
@@ -199,20 +228,22 @@ def refresh(work, out, dictionary, analysis=None, events=()):
             if item["category"] == "潜在缺义" and status == "待查证":
                 tasks.append(dict(id=key, word=word, questions=evidence,
                                   previous=event.get("reason", ""), action="research"))
-        for target in event.get("targets", []) if status == "已列入扩充" else []:
+        plan = record.get("plan", event)
+        for target in plan["targets"] if plan.get("action") == "expand" else []:
             if key not in expansion[target]:
                 expansion[target].append(key)
     counts = dict(Counter(row[4] for row in data))
     write(ledger, state)
     write(out / "research-tasks.json", tasks)
     table(out / "items.tsv", HEADER, data)
-    table(out / "pending.tsv", HEADER, [r for r in data if r[4] not in ("已关闭", "已修订", "已列入扩充")])
+    table(out / "pending.tsv", HEADER, [r for r in data if r[4] not in ("已关闭", "已修订", "已保留", "已补编", "已列入扩充")])
     table(out / "research.tsv", ["事项号", "词头", "分类", "状态", "待核问题", "查证人", "独立证据",
                                  "适用范围", "结论", "理由", "裁定"], research)
     table(out / "expansion.tsv", ["目标", "事项号", "来源词头", "进度", "补编范围"],
           ([t, ",".join(keys), ",".join(sorted({items[k]["word"] for k in keys})),
+            "已补编" if all(statuses[k] == "已补编" for k in keys) else
             "已有同名词条，核对义项" if (dictionary / filename(t)).exists() else "待补编",
-            " / ".join(dict.fromkeys(current[k]["event"]["reason"] for k in keys))]
+            " / ".join(dict.fromkeys(current[k].get("plan", current[k]["event"])["reason"] for k in keys))]
            for t, keys in sorted(expansion.items())))
     write(out / "targets.txt", "".join(t + "\n" for t in sorted(expansion) if not (dictionary / filename(t)).exists()))
     summary = dict(records=sum(len(item["records"]) for item in items.values()),

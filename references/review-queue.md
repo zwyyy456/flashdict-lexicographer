@@ -28,6 +28,8 @@ uv run --script scripts/review_queue.py --work work/random3000/production \
 | research | 先查证 | `reviewer`、`evidence`、`scope`、`outcome`。结论为建议修订、建议保留或证据不足 |
 | adjudicate | 查证后已定稿的修订 | 在已有查证建议上另行裁定。`evidence` 沿用查证来源，`digest` 指向已发布成品。另立词头时，`linked` 记录关联词头及其成品摘要，原词须有对应的顶层关联 |
 | expand | 另行补编 | `targets` 为原书中可独立编纂的词头数组，多个来源可指向同一目标 |
+| retain | 查证后保留原文 | 查证结论为建议保留或证据不足时，填写原查证的 `evidence`、具体理由和已核对成品的 `digest` |
+| complete | 补编成品已发布 | 沿用已登记的目标，核对实际覆盖后提供 `evidence`，并在 `published` 中按词头记录每个目标的成品摘要。缺少目标或版本不符时不能结案 |
 
 ## 独立查证与补编
 
@@ -39,6 +41,8 @@ uv run --script scripts/review_queue.py --work work/random3000/production \
 独立查证通过后，先核对大小写、词形和跨词条归属。可用原书独立词头时优先沿用原书底稿。确需在原书范围外补义时，由责任编辑在定稿副本末尾追加，避免改写原书节点。新增义项的 `source` 填写 `book: "review"`、`lookup`（成品词头）、`node`（事项号的数字部分）、`pos`、`url` 和 `reason`。新增词元或短语与其义项使用相同来源，短语还须填写与标题一致的 `title`。同一事项在每个词性下只能新增一个义项。查证信息只保存在底稿和裁定记录中。正常制词回稿仍只能使用原有的朗文增补权限。
 
 核对双语释义、例句、标签范围和新增重合，校验并发布后再导入 adjudicate 记录。重复导入不追加相同裁定。原词或关联词条发生变化时，事项会重新标为待复核。
+
+分组词元的查证增补义放在末尾独立的无标题组，避免继承旧组的限制。保留或补编结案后，刷新时也会核对所登记的版本。检查补编进度时查看 `expansion.tsv`，同名文件存在仍须核对义项。
 
 `items.tsv` 汇总所有事项及原始序号，`pending.tsv` 列出仍需处理的事项，`summary.json` 汇总数量。以上过程文件保存在 Git 忽略的 `work/` 目录，迁移机器时应一并备份。
 

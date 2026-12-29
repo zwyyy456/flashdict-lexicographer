@@ -472,9 +472,13 @@ def validate_additions(doc):
         if source["book"] == "review":
             title = block.get("text") if block is not lex else None
             review_key = (source["node"], lex["pos"])
+            if group is not block and (group is not block["senseGroups"][-1]
+                                       or set(group) != {"senses"}
+                                       or group["senses"][0]["source"]["book"] != "review"):
+                raise ValueError("查证增补须使用末尾独立无标题组")
             if (source.get("lookup") != doc["headword"] or source.get("pos") != lex["pos"]
                     or not source.get("reason", "").strip() or not source.get("url", "").startswith("https://")
-                    or source.get("title") != title or group is not block or not item.get("examples")
+                    or source.get("title") != title or not item.get("examples")
                     or not item.get("definition") or review_key in reviewed):
                 raise ValueError("查证增补的来源、归属或正文不符")
             if title and (block["source"] != source or block["type"] != "phrase"
@@ -531,7 +535,10 @@ def validate_additions(doc):
             if block not in existing_titles(lex, title):
                 raise ValueError(f"{key} 与目标短语的固定表达不符")
         if group is not block:
-            if (group is not block["senseGroups"][-1] or {"label", "pattern", "source"} & group.keys()
+            groups = block["senseGroups"]
+            # A separate reviewed group may follow the final Longman group.
+            last = -2 if groups[-1]["senses"][0]["source"]["book"] == "review" else -1
+            if (group is not groups[last] or {"label", "pattern", "source"} & group.keys()
                     or group["senses"][0]["source"]["book"] != "ldoce6"):
                 raise ValueError(f"{key} 应放在末尾无标题组")
         used[node] = key

@@ -107,6 +107,43 @@ class ReviewQueueTests(unittest.TestCase):
         self.assertEqual(rows(self.out / "expansion.tsv")[0]["事项号"], "Q005,Q006")
         self.assertEqual((self.out / "targets.txt").read_text(), "test out\n")
 
+    def test_retention_needs_evidence_and_tracks_the_reviewed_version(self):
+        path = self.dictionary / "test.json"
+        write(path, self.entry)
+        decision = dict(id="Q003", action="retain", evidence="词典", reason="证据仅限短语",
+                        digest=digest(self.entry))
+        with self.assertRaisesRegex(ValueError, "查证"):
+            self.refresh(decision)
+        self.refresh(dict(id="Q003", action="research", reviewer="复核人", scope="单词",
+                          evidence="词典", outcome="证据不足", reason="仅见短语"))
+        with self.assertRaisesRegex(ValueError, "版本"):
+            self.refresh(dict(decision, digest="old"))
+        self.refresh(decision)
+        self.assertEqual(self.refresh(decision)["status"]["已保留"], 1)
+        self.assertEqual(read(self.out / "research-tasks.json"), [])
+        write(path, dict(self.entry, variants=["Test"]))
+        self.assertEqual(self.refresh()["status"]["词条已变化，待复核"], 1)
+
+    def test_expansion_needs_verified_versions_of_all_planned_targets(self):
+        other = dict(self.entry, headword="test out")
+        path = self.dictionary / "test%20out.json"
+        write(path, other)
+        self.refresh(dict(id="Q005", action="expand", targets=["test out", "test"], reason="补齐"))
+        done = dict(id="Q005", action="complete", reason="已逐义查验", evidence="例句对照",
+                    published={"test out": digest(other)})
+        with self.assertRaisesRegex(ValueError, "全部补编"):
+            self.refresh(done)
+        done["published"]["test"] = digest(self.entry)
+        write(self.dictionary / "test.json", self.entry)
+        self.refresh(done)
+        self.assertEqual(self.refresh(done)["status"]["已补编"], 1)
+        self.assertEqual(len(read(self.out / "ledger.json")["history"]), 2)
+        self.assertTrue(all(r["进度"] == "已补编" for r in rows(self.out / "expansion.tsv")))
+        write(path, dict(other, variants=["Test out"]))
+        self.assertEqual(self.refresh()["status"]["词条已变化，待复核"], 1)
+        with self.assertRaisesRegex(ValueError, "版本"):
+            self.refresh(done)
+
     def test_adjudication_preserves_evidence_and_checks_linked_entry(self):
         other = dict(self.entry, headword="test out")
         updated = dict(self.entry, relations=[dict(type="phrasal_verb", text="test out")])

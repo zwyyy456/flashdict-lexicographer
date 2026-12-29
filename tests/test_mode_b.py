@@ -150,6 +150,23 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "末尾"):
             product(doc)
 
+    def test_reviewed_sense_in_grouped_entry_has_its_own_final_group(self):
+        self.books()
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        source = dict(book="review", lookup="test", node=3, pos="verb",
+                      url="https://example.org/test", reason="核实新义")
+        groups = doc["lexemes"][0]["senseGroups"]
+        group = dict(senses=[body("新义", source=source)])
+        groups.append(group)
+        EDITORIAL.validate(doc)
+        FINAL.validate(product(doc))
+        with patch.dict(group, pattern="other"), self.assertRaisesRegex(ValueError, "无标题组"):
+            product(doc)
+        groups.insert(0, groups.pop())
+        with self.assertRaisesRegex(ValueError, "末尾"):
+            product(doc)
+
     def test_reviewed_new_pos_and_phrase_are_bound_to_source(self):
         self.books()
         doc = prepare(self.root, "test", self.root)
