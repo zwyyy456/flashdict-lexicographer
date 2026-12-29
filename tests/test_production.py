@@ -73,6 +73,18 @@ class ProductionTests(TestCase):
         with self.assertRaises(ValueError):
             publish(self.release, self.work / "published")
 
+    def test_prior_editor_decision_is_revalidated_on_resume(self):
+        from unittest.mock import patch
+        import followup
+        self.http.side_effect = [*initial(), search(), reply(FIX), reply(PASS)]
+        with patch.object(followup, "EDIT", followup.PREVIOUS_EDIT):
+            receipt = self.flow()
+        self.assertEqual(self.flow(action="finish")["versions"], receipt["versions"])
+        self.assertEqual(self.http.call_count, 6)
+        saved = next((self.release / "jobs/test").glob("*/accepted.json"))
+        write(saved, dict(read(saved), stamp="invalid"))
+        self.assertIn("验收记录不符", self.flow(action="finish", expected=1)["error"])
+
     def test_missing_source_remains_open_then_resumes(self):
         self.http.side_effect = [*initial(), search(None)]
         self.flow(expected=1)
@@ -101,6 +113,12 @@ class ProductionTests(TestCase):
         self.assertFalse((self.release / "final/dictionary/test.json").exists())
 
     def test_cross_entry_actual_sense_and_source(self):
+        self.cross_entry_flow(["test out"])
+
+    def test_one_decision_requires_both_target_versions(self):
+        self.cross_entry_flow(["test out", "test for"])
+
+    def cross_entry_flow(self, targets):
         def service(req, **kwargs):
             if req.full_url.endswith("/responses"):
                 return search()
@@ -113,16 +131,17 @@ class ProductionTests(TestCase):
                     "fix", "独立短语动词", 1, [["entry", 0, {"type": "phrasal_verb"}], ["add", 0, sense]]]
                 return reply({k: row for k in key})
             return next(original)
-        original = iter([*initial(), reply({"Q001": ["target", "归属短语动词", 1, ["test out"]]}), reply(PASS)])
+        original = iter([*initial(), reply({"Q001": ["target", "归属短语动词", 1, targets]}), reply(PASS)])
         self.http.side_effect = service
         receipt = self.flow()
-        self.assertEqual(receipt["extra"], 1)
+        self.assertEqual(receipt["extra"], len(targets))
+        self.assertEqual(receipt["dependencies"]["test"], targets)
         self.assertEqual(receipt["outcomes"], {"已补编": 1})
         target = read(self.release / "final/editorial/test%20out.json")
         self.assertEqual(target["lexemes"][0]["source"]["url"], URL)
         self.flow("--resume")
         self.assertEqual(len(read(self.work / "closure/ledger.json")["history"]), 2)
-        report = self.release / "final/reports/test%20out.json"
+        report = self.release / "final/reports" / batch.filename(targets[-1])
         write(report, dict(read(report), sources={}))
         with self.assertRaisesRegex(ValueError, "证据已变化"):
             publish(self.release, self.work / "published", ["test"])
@@ -198,6 +217,27 @@ class ProductionTests(TestCase):
             apply_plan(before, {"A": {"targets": [2]}}, sources, {"A": FIX["Q001"]}, self.work)
         with self.assertRaises(ValueError):
             verdicts({"A": ["pass", "同名", 0]}, {"A": {"coverage": True}}, before)
+
+    def test_group_title_and_new_lexeme_pronunciation_keep_their_scope(self):
+        from followup import apply_plan
+        self.http.side_effect = [reply(fixture.REPLY), reply(fixture.AUDIT)]
+        self.flow()
+        before = read(self.work / "final/editorial/test.json")
+        pronunciation = {"uk": [{"ipa": "test"}]}
+        title = dict(en="check a result", zh="检验结果")
+        noun = dict(pos="noun", pronunciations=pronunciation,
+                    definition=dict(en="a task to assess a skill", zh="测验"),
+                    examples=[dict(en="The test starts soon.", zh="测验即将开始。")])
+        sources = {"A": [{"url": URL}]}
+        changes = [["group", 1, {"label": title}], ["add", 0, noun]]
+        after = apply_plan(before, {"A": {}}, sources, {"A": ["fix", "查证", 1, changes]}, self.work)
+        self.assertEqual(after["lexemes"][0]["senseGroups"][0]["label"], title)
+        lex = after["lexemes"][-1]
+        self.assertEqual(lex["pronunciations"], pronunciation)
+        self.assertNotIn("pronunciations", lex["senses"][0])
+        with self.assertRaisesRegex(ValueError, "未授权字段"):
+            apply_plan(before, {"A": {}}, sources, {"A": ["fix", "错层", 1,
+                       [["add", 1, {"pronunciations": pronunciation}]]]}, self.work)
 
     def test_equal_polish_rolls_back_without_search(self):
         plan = dict(headword="test", decisions={"F1": ["accept", "P2", "可读性", ["P1"]]},

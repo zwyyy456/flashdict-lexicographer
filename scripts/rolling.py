@@ -193,7 +193,8 @@ def process_group(work, group, cases, owners, client, db, *, feedback=None, refe
     for word, (doc, plan, checks, evidence_map) in results.items():
         for key, (action, reason, cite, changes) in plan.items():
             if action == "target":
-                targets.append([word, key, changes[0], reason, evidence_map[key][cite-1]["url"]])
+                targets.extend([word, key, target, reason, evidence_map[key][cite-1]["url"]]
+                               for target in changes)
         name = filename(word)
         # Never write to the original final tree or to the release assembly.
         out = work / "rolling/candidates"

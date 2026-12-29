@@ -69,14 +69,17 @@ def settle(work, out, dictionary, items, results, links, versions, model):
             continue
         plan, checks, sources = results[word]
         if (word, key) in links:
-            target, task, why, evidence = links[word, key]
-            _, proof, cited = results[target]
-            _, reason, n = proof[task]
-            cite = results[target][0][task][2]
-            url = cited[task][cite-1]["url"]
-            first.append(dict(id=key, action="expand", targets=[target], reason=why, evidence=evidence))
-            last.append(dict(id=key, action="complete", published={target: versions[target]},
-                             reason=f"{target} 第{n}义，{reason}", evidence=url))
+            targets, task, why, evidence = links[word, key]
+            reasons, urls = [], []
+            for target in targets:
+                decisions, proof, cited = results[target]
+                _, reason, n = proof[task]
+                cite = decisions[task][2]
+                urls.append(cited[task][cite-1]["url"])
+                reasons.append(f"{target} 第{n}义，{reason}")
+            first.append(dict(id=key, action="expand", targets=targets, reason=why, evidence=evidence))
+            last.append(dict(id=key, action="complete", published={t: versions[t] for t in targets},
+                             reason="；".join(reasons), evidence=" ".join(urls)))
             continue
         action, reason, cite, _ = plan[key]
         evidence = sources[key][cite-1]["url"] if cite else "本地两书与正文对照"
@@ -246,7 +249,8 @@ def _produce(args, settings, run):
         if not target or target == word or target != " ".join(target.split()):
             raise ValueError(f"{word} 补编目标不符")
         task = "C" + digest([word, key])[:16]
-        links[word, key] = target, task, why, evidence
+        targets, *_ = links.setdefault((word, key), ([], task, why, evidence))
+        targets.append(target)
         cases[target][task] = dict(coverage=True, origin=word, question=why, evidence=evidence)
 
     def register(work, batch):
@@ -320,11 +324,12 @@ def _produce(args, settings, run):
                 for key, (action, why, cite, changes) in plan.items():
                     prior = links.get((word, key))
                     if prior:
-                        if action != "target" or changes[0] != prior[0]:
+                        if action != "target" or changes != prior[0]:
                             raise ValueError(f"{word} 补编归属不一致")
                     elif action == "target":
-                        link(word, key, changes[0], why, notes[key][cite-1]["url"])
-                        dirty.add(changes[0])
+                        for target in changes:
+                            link(word, key, target, why, notes[key][cite-1]["url"])
+                            dirty.add(target)
         if failures:
             raise ValueError(f"{len(failures)} 词未通过，详见 {receipt}。{next(iter(failures.values()))}")
         if set(versions) != owners.keys() or {p.name for p in (dest / "dictionary").glob("*.json")} != {
@@ -339,8 +344,8 @@ def _produce(args, settings, run):
             summary = settle(work, work / "closure", dest / "dictionary", items, results, links, versions, settings.model)
             counts.update(summary["status"])
         dependencies = defaultdict(list)
-        for (word, key), (target, *_) in links.items():
-            dependencies[word].append(target)
+        for (word, key), (targets, *_) in links.items():
+            dependencies[word].extend(targets)
         status("closed", versions=versions, proofs=proofs, dependencies=dependencies,
                outcomes=dict(counts), extra=len(versions)-len(words),
                batches=[str(w.relative_to(root)) for w in batches])
