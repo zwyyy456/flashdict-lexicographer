@@ -10,6 +10,7 @@ import time
 
 _pool = None
 _SHARED = "FLASHDICT_CLI_SHARED_POOL"
+_ORDER = ("regular", "final", "guest_regular", "guest_final")
 
 
 def _claim(file):
@@ -36,8 +37,10 @@ class _Pool:
         # Existing workers read only regular/final in the numbered files. Guest
         # waiters need distinct names so they cannot block the owner's final pass.
         self.ticket = ("guest_" if guest else "") + self.role
-        order = ("regular", "final", "guest_regular", "guest_final")
-        self.before = order[:order.index(self.ticket)]
+        self.before = _ORDER[:_ORDER.index(self.ticket)]
+        self.base = total
+        self.held = 0
+        self.loans = []
         with self.guard():
             capacity = self.folder / "capacity"
             if capacity.exists() and capacity.read_text() != str(total):
@@ -64,8 +67,14 @@ class _Pool:
                     count += 1
         return count
 
+    def marker(self, role):
+        file = NamedTemporaryFile(dir=self.folder, prefix=f"waiting-{role}-")
+        fcntl.flock(file, fcntl.LOCK_EX)
+        return file
+
     def reserve(self):
-        if any(self.waiting(role) for role in self.before):
+        priority = _ORDER if self.held >= self.base else self.before
+        if any(self.waiting(role) for role in priority):
             return None
         for path in self.paths:
             file = path.open("a+")
@@ -85,13 +94,21 @@ class _Pool:
                 with self.guard():
                     permit = self.reserve()
                     if permit is not None:
+                        # Loans belong to the process, independent of which call
+                        # finishes first. Old workers still see regular permits.
+                        self.held += 1
+                        if self.held > self.base:
+                            self.loans.append(self.marker("loan"))
                         if ticket:
                             ticket.close()
                             ticket = None
                         break
-                    if ticket is None:
-                        ticket = NamedTemporaryFile(dir=self.folder, prefix=f"waiting-{self.ticket}-")
-                        fcntl.flock(ticket, fcntl.LOCK_EX)
+                    # A speculative call must never queue ahead of actual work.
+                    if self.held >= self.base and ticket:
+                        ticket.close()
+                        ticket = None
+                    elif self.held < self.base and ticket is None:
+                        ticket = self.marker(self.ticket)
                 time.sleep(0.1)
             yield
         finally:
@@ -100,6 +117,9 @@ class _Pool:
                     if ticket:
                         ticket.close()
                     if permit:
+                        if self.loans:
+                            self.loans.pop().close()
+                        self.held -= 1
                         permit.close()
 
     def snapshot(self):
@@ -112,9 +132,17 @@ class _Pool:
                         counts[file.read()] += 1
             active = sum(counts.values())
             guest = self.ticket != self.role
+            borrowed = self.waiting("loan")
+            if borrowed:
+                counts["borrowed"] = borrowed
+            waiting = {role: self.waiting(role) for role in _ORDER}
+            if self.base < self.total:
+                queued = sum(waiting.values())
+                target = max(self.base, self.held + self.total - active - queued)
+                counts.update(main=self.held, base=self.base, target=target, queued=queued)
             return dict(capacity=self.total, active=active, available=self.total - active,
-                        waiting_regular=self.waiting("regular") + (self.waiting("guest_regular") if guest else 0),
-                        waiting_final=self.waiting("final") + (self.waiting("guest_final") if guest else 0),
+                        waiting_regular=waiting["regular"] + (waiting["guest_regular"] if guest else 0),
+                        waiting_final=waiting["final"] + (waiting["guest_final"] if guest else 0),
                         **counts)
 
 
@@ -138,6 +166,19 @@ def configure(work, total=20, *, final=False, share_with=None):
 
 def snapshot():
     return _pool.snapshot() if _pool else {}
+
+
+@contextmanager
+def elastic_main(base):
+    """Only the main group dispatcher may borrow. Restore normal priority for finish."""
+    pool = _pool
+    if not 1 <= base < pool.total or pool.role != "regular":
+        raise ValueError("无效的主编纂基础额度")
+    pool.base = base
+    try:
+        yield
+    finally:
+        pool.base = pool.total
 
 
 @contextmanager

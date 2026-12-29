@@ -90,7 +90,7 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 
 | 流程 | 默认并发上限 | 进度 | 队列与限流状态（相对批次目录） |
 | --- | --- | --- | --- |
-| 主编纂 | `--parallel 6` | `progress.md` | `production/queues.json` |
+| 主编纂 | 基础 6 组，空闲时最多 20 组 | `progress.md` | `production/queues.json`、`production/elastic.json` |
 | 查证、修订、独立验收和补编 | `--rolling 10` | `followup.md` | `production/rolling/progress.json` |
 | 提前重试 | `--retry-parallel 4` | `retry.md` | `production/rolling/retry/progress.json` |
 | 分组验收 | 借用空闲名额，最多 20 路 | `acceptance.md` | `production/rolling/acceptance/progress.json` |
@@ -99,7 +99,9 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 
 定稿组立即进入后处理。查证通过独立 Codex 会话核对网页访问记录，修订和验收交给不同子代理。补编最多占用一个后处理位置。提前重试按原因分组，每组最多 4 词，每词一次。
 
-同一随机批次的所有流程共享 20 个 Codex CLI 名额。首轮交稿后按组核对词条、证据和成品，已通过的词只在本地复验。未通过的词等待重试结果，仍有疑问时可借用空闲名额逐词独立查证、修订和验收。上游有任务排队时优先取得下一空位，正在运行的调用会正常完成。没有可派发任务或正在限流时，并发可以低于 20。
+随机批次共享池最多同时运行 20 个 Codex CLI 调用。主编纂默认从 6 组起步，按空位增派。后处理、重试或验收排队时，主编纂暂停借用，已有会话正常交稿后让出名额。可用 `--parallel 6 --max-parallel 12` 调整范围，单独指定 `--parallel` 保持固定上限。没有可派发任务或正在限流时，并发可以低于 20。
+
+首轮交稿后按组核对词条、证据和成品，已通过的词只在本地复验。未通过的词等待重试结果，仍有疑问时逐词独立查证、修订和验收。
 
 提前验收结果暂存在 `production/rolling/acceptance/`。整批验收等待所有提前任务结束，可使用全部 20 个名额。它会重放校验，按全批编号核对证据、补编归属和依赖版本。只有整批清单和所有事项均通过，`production/release/closure.json` 才会标为 `closed`。
 

@@ -12,6 +12,7 @@ from types import SimpleNamespace
 root = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(root))
 import batch
+import cli_slots
 from oxford3000_batch.group_cli import run_group
 from oxford3000_batch.stage_queues import dispatch, retry_delay, stage_caps
 from word_v4 import write
@@ -25,17 +26,23 @@ parser.add_argument("--finish", action="store_true", help="整批定稿后继续
 parser.add_argument("--rolling", type=int, choices=range(11), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
 parser.add_argument("--retry-parallel", type=int, choices=range(5), help="提前重试并发组数，默认 4，0 关闭")
 parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
-parser.add_argument("--parallel", type=int, help="随机批次主流程同时运行的组数上限，默认 6")
+parser.add_argument("--parallel", type=int, help="主编纂基础组数，默认 6，单独指定时固定并发上限")
+parser.add_argument("--max-parallel", type=int, help="主编纂借用空位后的上限，默认调度范围为 6 至 20 组")
 parser.add_argument("--stage-limit", action="append", default=[], metavar="STAGE=N",
                     help="设置单环节并发上限，例如 --stage-limit audit=3，可重复")
 options = parser.parse_args()
 random_batch = options.random3000
-if not random_batch and (options.parallel is not None or options.stage_limit):
-    parser.error("--parallel 和 --stage-limit 仅适用于 --random3000")
+if not random_batch and (options.parallel is not None or options.max_parallel is not None or options.stage_limit):
+    parser.error("--parallel、--max-parallel 和 --stage-limit 仅适用于 --random3000")
+if options.max_parallel is None:
+    options.max_parallel = options.parallel if options.parallel is not None else 20
 if options.parallel is None:
     options.parallel = 6
+if not 1 <= options.parallel <= options.max_parallel <= 20:
+    parser.error("主编纂需满足 1 ≤ 基础组数 ≤ 并发上限 ≤ 20")
+elastic = options.parallel < options.max_parallel
 try:
-    caps = stage_caps(batch.OPERATIONS, options.parallel, options.stage_limit)
+    caps = stage_caps(batch.OPERATIONS, options.max_parallel, options.stage_limit)
 except ValueError as exc:
     parser.error(str(exc))
 if (options.rolling is not None or options.retry_parallel is not None) and not (random_batch and options.finish):
@@ -111,7 +118,7 @@ def progress(message):
         "",
         message,
         "",
-        *([f"并发上限 · 主编纂 {options.parallel} 组 · 后处理 {options.rolling} 组 · 重试 {options.retry_parallel} 组", ""]
+        *([f"主编纂基础 {options.parallel} 组，最多 {options.max_parallel} 组 · 后处理上限 {options.rolling} 组 · 重试上限 {options.retry_parallel} 组", ""]
           if random_batch else []),
         *[active[i] for i in sorted(active)],
         "",
@@ -285,8 +292,18 @@ def process():
             with lock_progress:
                 progress(message)
 
-        dispatch(groups, actions, done, bad, options.parallel, caps, run, log,
-                 lambda state: write(W / "queues.json", state))
+        # Allow rolling workers to reconstruct their queues before lending spare slots.
+        ready = time.monotonic() + (10 if options.rolling else 0)
+
+        def capacity():
+            slots = cli_slots.snapshot()
+            target = options.parallel if time.monotonic() < ready else min(options.max_parallel, slots["target"])
+            write(W / "elastic.json", dict(slots, target=target, maximum=options.max_parallel,
+                                           updated=now().isoformat()))
+            return target
+
+        dispatch(groups, actions, done, bad, options.max_parallel, caps, run, log,
+                 lambda state: write(W / "queues.json", state), capacity=capacity if elastic else None)
     else:
         with ThreadPoolExecutor(max_workers=3) as pool:
             for attempt in range(1, 4):
@@ -309,7 +326,6 @@ def process():
 
 
 if __name__ == "__main__":
-    import cli_slots
     from codex_client import environment, require_chatgpt
     require_chatgpt("/opt/homebrew/bin/codex", environment())
     os.umask(0o077)
@@ -330,7 +346,11 @@ if __name__ == "__main__":
                      "--acceptance"],
                     env=environment(), stdin=subprocess.DEVNULL,
                     stdout=log, stderr=subprocess.STDOUT)
-        process()
+        if random_batch and elastic:
+            with cli_slots.elastic_main(options.parallel):
+                process()
+        else:
+            process()
     if options.finish:
         if worker and worker.wait():
             progress("提前处理已中断，整批验收将复用已核实结果并补齐剩余任务")

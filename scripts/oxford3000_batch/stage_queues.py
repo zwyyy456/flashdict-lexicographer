@@ -51,7 +51,7 @@ def stage_caps(actions, parallel, overrides):
     return caps
 
 
-def dispatch(groups, actions, done, bad, parallel, caps, run, log, report):
+def dispatch(groups, actions, done, bad, parallel, caps, run, log, report, *, capacity=None):
     """Only the scheduler moves groups between queues. Each group has one writer."""
     queues = {s: [] for s in actions}
     windows = {s: Window(caps[s]) for s in actions}
@@ -106,7 +106,8 @@ def dispatch(groups, actions, done, bad, parallel, caps, run, log, report):
         while True:
             now = time.monotonic()
             wake = None
-            while len(active) < parallel:
+            limit = min(parallel, capacity()) if capacity else parallel
+            while len(active) < limit:
                 for _ in actions:
                     stage = order[0]
                     order.rotate(-1)
@@ -127,6 +128,10 @@ def dispatch(groups, actions, done, bad, parallel, caps, run, log, report):
                             cap=caps[s], cooldown=max(0, windows[s].until - now)) for s in actions})
             timeout = None if wake is None else max(0, wake - time.monotonic())
             if active:
+                # Other processes can free permits while every main group is busy.
+                if capacity:
+                    interval = 1 if limit < parallel and any(queues.values()) else 5
+                    timeout = min(interval, timeout) if timeout is not None else interval
                 completed, _ = wait(active, timeout=timeout, return_when=FIRST_COMPLETED)
                 for future in completed:
                     receive(future)

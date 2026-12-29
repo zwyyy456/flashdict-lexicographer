@@ -115,6 +115,23 @@ class StageTests(TestCase):
         self.assertEqual(len(self.messages), 3)
         self.assertFalse(self.done["finalize"])
 
+    def test_spare_capacity_is_used_before_first_group_finishes(self):
+        paired = Barrier(2, timeout=4)
+        limits = iter([1, 2])
+
+        def run(i, stage, words):
+            if stage == "build":
+                paired.wait()
+            self.done[stage].update(words)
+            return None, None
+
+        dispatch({1: ["a"], 2: ["b"]}, self.actions, self.done, self.bad, 2,
+                 stage_caps(self.actions, 2, ["audit=1"]), run, self.messages.append,
+                 self.history.append, capacity=lambda: next(limits, 1))
+        self.assertEqual([s["build"]["active"] for s in self.history[:2]], [1, 2])
+        self.assertTrue(all(s["audit"]["active"] <= 1 for s in self.history))
+        self.assertEqual(self.done["finalize"], {"a", "b"})
+
     def test_future_batch_defaults_and_explicit_override(self):
         from pathlib import Path
         import runpy
@@ -132,6 +149,10 @@ class StageTests(TestCase):
             with patch("sys.argv", args), patch("sys.path", list(sys.path)):
                 options = runpy.run_path(str(script))["options"]
             self.assertEqual((options.parallel, options.rolling, options.retry_parallel), (6, 10, 4))
+            self.assertEqual(options.max_parallel, 20)
+            with patch("sys.argv", [*args, "--parallel", "3"]), patch("sys.path", list(sys.path)):
+                options = runpy.run_path(str(script))["options"]
+            self.assertEqual((options.parallel, options.max_parallel), (3, 3))
             with patch("sys.argv", [*args, "--rolling", "0"]), patch("sys.path", list(sys.path)):
                 options = runpy.run_path(str(script))["options"]
             self.assertEqual((options.rolling, options.retry_parallel), (0, 0))
