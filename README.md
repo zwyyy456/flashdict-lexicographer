@@ -71,7 +71,7 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.py
 ```
 
-候选词为两库共同收录的纯小写英文字母词头，排除 Oxford 3000（忽略大小写）和根目录 `dictionary/` 已有词头。按随机顺序检查底稿、朗文资料和可编写义项，补足后再打乱，固定为 100 组，每组 30 词。保留 `seed.txt`、`selection.json`、`words.txt` 和 `groups/`。复现抽样需要相同的输入库、已有正式词表和校验规则。续跑直接使用已保存的清单。
+候选词为两库共同收录的纯小写英文字母词头，排除 Oxford 3000（忽略大小写）和根目录 `dictionary/` 已有词头。按随机顺序检查底稿、朗文资料和可编写义项，补足后再打乱。默认分 100 组，每组 30 词。末批给 `scripts/random3000.py` 加 `--remaining`，收齐剩余合格词头，最多 3,000 个，最后一组可少于 30 词。保留 `seed.txt`、`selection.json`、`words.txt` 和 `groups/`。复现抽样需要相同的输入库、已有正式词表和校验规则。续跑直接使用已保存的清单。
 
 如果之前的批次还未发布，抽样时对每个旧目录加一次 `--exclude-batch`。程序会排除该批主词表和当时已知的补编目标，并在新目录的 `exclusions.json` 保存排除清单。后续新增的补编目标仍可能跨批重复，发布前需核对冲突。
 

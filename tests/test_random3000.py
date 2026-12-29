@@ -12,11 +12,40 @@ from test_mode_b import OX, LM, body
 from extract_structure import extract
 from word_v4 import build, prepare, read, write
 from publish_dictionary import publish, publish_group
-from random3000 import select
+from random3000 import load_groups, select
 from oxford3000_batch.group_cli import execute
 
 
 class SelectionTests(unittest.TestCase):
+    def test_last_batch_exhausts_candidates_and_checks_partial_group(self):
+        def check(word):
+            if word == "reject":
+                raise ValueError("no senses")
+        pool = [f"word{i}" for i in range(39)] + ["reject"]
+        words, rejected = select(pool, 42, check, count=None)
+        self.assertEqual(set(words), set(pool) - {"reject"})
+        self.assertEqual(rejected, {"reject": "no senses"})
+        with self.assertRaises(ValueError):
+            select(["reject"], 42, check, count=None)
+        with self.assertRaises(ValueError):
+            select(map(str, range(3001)), 42, check, count=None)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            write(folder / "words.txt", "\n".join(words))
+            write(folder / "groups/001.txt", "\n".join(words[:30]))
+            write(folder / "groups/002.txt", "\n".join(words[30:]))
+            with self.assertRaises(ValueError):
+                load_groups(folder)
+            write(folder / "selection.json", dict(remaining=True, selected=39, candidates=40, rejected=rejected))
+            self.assertEqual(load_groups(folder), {1: words[:30], 2: words[30:]})
+            write(folder / "groups/002.txt", "\n".join(words[30:-1]))
+            with self.assertRaises(ValueError):
+                load_groups(folder)
+            write(folder / "groups/002.txt", "\n".join(words[30:]))
+            write(folder / "groups/003.txt", "unexpected")
+            with self.assertRaises(ValueError):
+                load_groups(folder)
+
     def test_reproducible_random_groups_and_replacements(self):
         def check(w):
             if int(w) < 100:

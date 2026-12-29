@@ -15,6 +15,7 @@ import batch
 import cli_slots
 from oxford3000_batch.group_cli import run_group
 from oxford3000_batch.stage_queues import dispatch, retry_delay, stage_caps
+from random3000 import load_groups
 from word_v4 import write
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -65,7 +66,8 @@ group_dir = W.parent / ("groups" if random_batch else "balanced")
 progress_path = W.parent / "progress.md" if random_batch else W / "progress.md"
 published = set()
 scope = W.parent / "words.txt"
-groups = {i: (group_dir / f"{i:03}.txt").read_text().splitlines() for i in range(1 if random_batch else 2, 101)}
+groups = (load_groups(W.parent)
+          if random_batch else {i: (group_dir / f"{i:03}.txt").read_text().splitlines() for i in range(2, 101)})
 words = [word for g in groups.values() for word in g]
 db = root / "work/structured_vocabulary"
 idx = root / "work/phrase_index/phrases.sqlite"
@@ -114,7 +116,7 @@ def account(r):
 def progress(message):
     complete = sum(set(ws) <= done["finalize"] for ws in groups.values())
     lines = [
-        "# Random 3000 · 第 001–100 组" if random_batch else "# Oxford 3000 · 第 002–100 组",
+        f"# Random {len(words)} · 第 001–{len(groups):03} 组" if random_batch else "# Oxford 3000 · 第 002–100 组",
         "",
         message,
         "",
@@ -271,9 +273,7 @@ def process_oxford_group(i, attempt):
 def process():
     first = [] if random_batch else (group_dir / "001.txt").read_text().splitlines()
     if (
-        len(words) != (3000 if random_batch else 2951)
-        or (random_batch and (any(len(ws) != 30 for ws in groups.values())
-                              or words != scope.read_text().splitlines()))
+        (not random_batch and len(words) != 2951)
         or len(group_of) != len(words)
         or set(first) & set(words)
         or set(words + first) != args.scopes[scope]

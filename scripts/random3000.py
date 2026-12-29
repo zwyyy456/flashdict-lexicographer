@@ -1,4 +1,4 @@
-"""Prepare an independent, reproducible 100 × 30 batch outside Oxford 3000."""
+"""Prepare a reproducible batch of up to 3,000 words outside Oxford 3000."""
 import argparse
 from contextlib import closing
 from pathlib import Path
@@ -67,13 +67,40 @@ def select(pool, seed, check, count=3000):
             rejected[word] = str(error)[:250]
             continue
         chosen.append(word)
+        if count is None and len(chosen) > 3000:
+            raise ValueError("剩余合格词头超过 3000 个，请先抽取整批")
         if len(chosen) == count:
-            rng.shuffle(chosen)
-            return chosen, rejected
-    raise ValueError(f"合格词头不足 {count} 个，只找到 {len(chosen)} 个")
+            break
+    if not chosen:
+        raise ValueError("没有合格词头")
+    if count is not None and len(chosen) < count:
+        raise ValueError(f"合格词头不足 {count} 个，只找到 {len(chosen)} 个")
+    rng.shuffle(chosen)
+    return chosen, rejected
 
 
-def prepare_batch(folder, seed, exclude=()):
+def load_groups(folder):
+    """Only an explicitly exhausted selection may end in a partial batch."""
+    path = folder / "selection.json"
+    meta = read(path) if path.is_file() else {}
+    size = 3000
+    if meta.get("remaining") is True:
+        size = meta["selected"]
+        if type(size) is not int or not 1 <= size <= 3000 or size + len(meta["rejected"]) != meta["candidates"]:
+            raise ValueError("末批选词数量不符")
+    words = (folder / "words.txt").read_text().splitlines()
+    if len(words) != size or len(set(words)) != size or not all(words):
+        raise ValueError("词表数量不符或含重复词头")
+    directory = folder / "groups"
+    groups = {i // 30 + 1: words[i:i + 30] for i in range(0, size, 30)}
+    expected = {directory / f"{i:03}.txt": members for i, members in groups.items()}
+    if set(directory.glob("*.txt")) != expected.keys() or any(
+            path.read_text().splitlines() != members for path, members in expected.items()):
+        raise ValueError("分组清单不符")
+    return groups
+
+
+def prepare_batch(folder, seed, exclude=(), *, remaining=False):
     db = ROOT / "work/structured_vocabulary"
     snapshot = {}
     pool = candidates(db, ROOT / "dictionary", exclude=exclude, snapshot=snapshot)
@@ -89,14 +116,15 @@ def prepare_batch(folder, seed, exclude=()):
             if not doc.get("longman") or not any(entries(doc)):
                 raise ValueError("缺少朗文资料或可编写的义项")
 
-        chosen, rejected = select(pool, seed, check)
+        chosen, rejected = select(pool, seed, check, None if remaining else 3000)
     for name in ("editorial", "jobs"):
         (production / name).mkdir(parents=True)
     for word in chosen:
         for path in (Path("editorial") / filename(word), Path("jobs") / word):
             (staging / path).rename(production / path)
-    write(folder / "selection.json", dict(seed=seed, candidates=len(pool), rejected=rejected))
-    for i in range(100):
+    write(folder / "selection.json", dict(seed=seed, candidates=len(pool), rejected=rejected,
+                                          remaining=remaining, selected=len(chosen)))
+    for i in range((len(chosen) + 29) // 30):
         group = chosen[30 * i:30 * (i + 1)]
         write(folder / "groups" / f"{i + 1:03}.txt", "\n".join(group) + "\n")
     write(folder / "words.txt", "\n".join(chosen) + "\n")
@@ -107,7 +135,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", type=int, default=secrets.randbits(63))
     parser.add_argument("--output", type=Path, default=ROOT / "work/random3000")
+    parser.add_argument("--remaining", action="store_true", help="末批收齐剩余合格词头，最多 3000 个")
     parser.add_argument("--exclude-batch", type=Path, action="append", default=[],
                         help="额外排除已抽样批次的词表和补编目标，可重复")
     args = parser.parse_args()
-    prepare_batch(args.output, args.seed, args.exclude_batch)
+    prepare_batch(args.output, args.seed, args.exclude_batch, remaining=args.remaining)

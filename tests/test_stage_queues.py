@@ -142,9 +142,10 @@ class StageTests(TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             (folder / "groups").mkdir()
-            for i in range(1, 101):
-                (folder / "groups" / f"{i:03}.txt").write_text(f"word{i}\n")
-            (folder / "words.txt").write_text("".join(f"word{i}\n" for i in range(1, 101)))
+            words = [f"word{i}\n" for i in range(3000)]
+            for i in range(100):
+                (folder / "groups" / f"{i+1:03}.txt").write_text("".join(words[30*i:30*i+30]))
+            (folder / "words.txt").write_text("".join(words))
             args = [str(script), "--batch-dir", tmp, "--random3000", "--finish"]
             with patch("sys.argv", args), patch("sys.path", list(sys.path)):
                 options = runpy.run_path(str(script))["options"]
