@@ -11,15 +11,18 @@ import subprocess
 
 from export_editorial import filename
 from mode_b import product
+from review_queue import digest
 from word_v4 import ROOT, EDITORIAL, FINAL, read, write
 
 
-def verified(final, name):
+def verified(final, name, *, proof=None):
     doc = read(final / "editorial" / name)
     EDITORIAL.validate(doc)
     entry = read(final / "dictionary" / name)
     FINAL.validate(entry)
     report = read(final / "reports" / name)
+    if proof is not None and digest([doc, report]) != proof:
+        raise ValueError(f"{name} 结案后底稿或复核证据已变化")
     if (filename(entry["headword"]) != name or report["headword"] != entry["headword"]
             or not {"adopted", "held", "blocked"} <= report.keys() or product(doc) != entry):
         raise ValueError(f"{name} 词头、定稿报告或底稿与成品不一致")
@@ -28,15 +31,42 @@ def verified(final, name):
 
 def publish(work, destination, words=None, *, dry_run=False, replace=False):
     final = work / "final"
+    receipt = work / "closure.json"
+    expected = None
+    if (work / "release/closure.json").exists():
+        raise ValueError("请从已结案的 release 目录发布")
+    if receipt.exists() or work.name == "release":
+        manifest = read(receipt)
+        if manifest["state"] != "closed":
+            raise ValueError("批次尚未结案")
+        expected = {filename(w): v for w, v in manifest["versions"].items()}
+        if expected.keys() != {p.name for p in (final / "dictionary").glob("*.json")}:
+            raise ValueError("结案后成品清单已变化")
     names = ([filename(w) for w in words] if words is not None else
              sorted(p.name for p in (final / "dictionary").glob("*.json")))
     if not names or len(set(names)) != len(names):
         raise ValueError("定稿清单为空或有重复词头")
     if destination.is_symlink():
         raise ValueError("拒绝写入符号链接目录")
+    if expected is not None and words is not None:
+        # A group can depend on a target from another group. Revalidate that
+        # target without including it in this group's Git commit.
+        queue = list(words)
+        seen = set(queue)
+        while queue:
+            for target in manifest["dependencies"].get(queue.pop(), []):
+                if target in seen:
+                    continue
+                name = filename(target)
+                if digest(verified(final, name, proof=manifest["proofs"][name])) != expected[name]:
+                    raise ValueError(f"{target} 补编版本已变化")
+                seen.add(target)
+                queue.append(target)
     changes, conflicts = {}, []
     for name in names:
-        entry = verified(final, name)
+        entry = verified(final, name, proof=manifest["proofs"][name] if expected is not None else None)
+        if expected is not None and digest(entry) != expected.get(name):
+            raise ValueError(f"{name} 结案后成品已变化")
         path = destination / name
         if path.is_symlink():
             raise ValueError(f"拒绝覆盖符号链接 {path}")

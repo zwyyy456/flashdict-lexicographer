@@ -1,4 +1,4 @@
-"""One canonical instruction block shared by all four requests."""
+"""One canonical instruction block shared by all editorial roles."""
 from pathlib import Path
 
 QUALITY = (Path(__file__).resolve().parents[1] / "references/quality.md").read_text(encoding="utf8").strip()

@@ -16,16 +16,16 @@ from word_v4 import write
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
-parser.add_argument("--publish-and-commit", action="store_true", help="随机组定稿后发布并在 main 本地提交")
+parser.add_argument("--finish", action="store_true", help="整批定稿后通过配置的 API 自动查证、修订、补编和结案")
+parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
 options = parser.parse_args()
 random_batch = options.random3000
-if options.publish_and_commit and not random_batch:
-    parser.error("仅随机词表可自动发布")
+if options.publish_and_commit and not (random_batch and options.finish):
+    parser.error("自动发布需 --random3000 --finish，结案会使用配置的模型 API")
 W = root / "work" / ("random3000" if random_batch else "oxford3000") / "production"
 group_dir = W.parent / ("groups" if random_batch else "balanced")
 progress_path = W.parent / "progress.md" if random_batch else W / "progress.md"
 published = set()
-publication_errors = {}
 scope = W.parent / "words.txt"
 groups = {i: (group_dir / f"{i:03}.txt").read_text().splitlines() for i in range(1 if random_batch else 2, 101)}
 words = [word for g in groups.values() for word in g]
@@ -99,8 +99,6 @@ def progress(message):
             f"- {group_of[word]:03} {word} · {labels[stage]} · {n} 次失败"
             for (stage, word), n in bad.items()
         ]
-    for i, error in publication_errors.items():
-        lines.append(f"- 第 {i:03} 组待发布 · {error}")
     write(progress_path, "\n".join(lines) + "\n")
     print(now().astimezone().isoformat(timespec="seconds"), message, flush=True)
 
@@ -264,18 +262,6 @@ def process_group(i, attempt):
             break
     with lock_progress:
         active.pop(i, None)
-        if options.publish_and_commit and set(ws) <= done["finalize"] and i not in published:
-            from publish_dictionary import publish_group
-            try:
-                commit = publish_group(W, i, ws)
-                write(W / "published" / f"{i:03}.json", dict(commit=commit, words=ws))
-            except Exception as exc:
-                publication_errors[i] = str(exc)
-                progress(f"第 {i:03} 组发布暂停，其他组继续")
-            else:
-                published.add(i)
-                publication_errors.pop(i, None)
-                progress(f"第 {i:03} 组已发布并提交")
 
 
 def process():
@@ -294,13 +280,6 @@ def process():
             account(json.loads(line))
     if random_batch:
         bad.clear()  # Each explicit restart grants a fresh retry budget.
-    if options.publish_and_commit:
-        for i, ws in groups.items():
-            receipt = W / "published" / f"{i:03}.json"
-            if receipt.exists():
-                if json.loads(receipt.read_text())["words"] != ws or not set(ws) <= done["finalize"]:
-                    raise ValueError(f"第 {i:03} 组发布记录与清单不符")
-                published.add(i)
     progress("已加载分组和本地记录")
     with ThreadPoolExecutor(max_workers=3) as pool:
         for attempt in ([3] if random_batch else range(1, 4)):
@@ -308,14 +287,15 @@ def process():
             if len(done["finalize"]) == len(words):
                 break
     if len(done["finalize"]) == len(words):
+        if options.finish:
+            progress("整批已定稿，正在核对查证、修订和补编")
+            return
         progress("全部词头已定稿，正在汇总质量报告")
         from quality_report import summarize
 
         summarize(W)
         progress("全部定稿完成。成品位于 production/final/dictionary，待处理意见见 reports/queue.tsv。"
                  if random_batch else "第 002–100 组全部完成。成品位于 final/dictionary，待处理意见位于 reports/queue.tsv。")
-        if publication_errors:
-            raise SystemExit(1)
     else:
         progress(f"本轮已结束，仍有 {len(words)-len(done['finalize'])} 个词待处理，详情见 failed 目录。")
         raise SystemExit(1)
@@ -327,3 +307,29 @@ if __name__ == "__main__":
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         process()
+    if options.finish:
+        # batch.main takes the same exclusive lock and verifies the whole word list.
+        if batch.main(["finish", "--work", str(W), "--words", str(scope), "--index", str(idx),
+                       "--teaching", "--resume"]):
+            progress("尚未结案，详见 release/closure.json")
+            raise SystemExit(1)
+        progress("已结案，交付目录为 release/final")
+        if options.publish_and_commit:
+            from publish_dictionary import publish_group
+            with (W / ".batch.lock").open("a") as lock:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                release = W / "release"
+                manifest = json.loads((release / "closure.json").read_text())
+                extra = sorted(set(manifest["versions"]) - set(words))
+                targets = dict(groups)
+                if extra:
+                    targets[max(targets) + 1] = extra
+                for i, ws in targets.items():
+                    try:
+                        commit = publish_group(release, i, ws)
+                    except Exception as exc:
+                        progress(f"第 {i:03} 组发布暂停，{exc}")
+                        raise
+                    write(release / "published" / f"{i:03}.json", dict(commit=commit, words=ws))
+                    published.add(i)
+                    progress(f"第 {i:03} 组已发布并提交")

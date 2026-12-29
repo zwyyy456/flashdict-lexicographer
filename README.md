@@ -2,7 +2,19 @@
 
 英汉学习词典编纂工具。可用 Python 调用模型 API 批量编纂，也可用 Codex Skill 逐词编写和调试。两种方式共用 v4 精简模式 B，程序整理牛津十和朗文六的结构化材料，回填并校验正文，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。
 
-## API 批量编纂
+## 整批自动编纂
+
+准备[结构库](references/structure.md)，设置 `OPENAI_API_KEY` 和 `OPENAI_MODEL`。使用支持文本生成和联网检索的服务，调用和搜索会产生费用。每批指定独立工作目录和完整词表。
+
+```sh
+uv run --script batch.py produce --work work/new-batch --words tests/ordinary20.txt --resume --index work/phrase_index/phrases.sqlite
+```
+
+程序依次编纂、校对、裁定、复核、定稿，再查证疑点、修订和补编。已有同版本整批定稿时把 `produce` 换成 `finish`。仅查看计划加 `--dry-run`，需要讲解和反选加 `--teaching`。详见[运行说明](references/api.md#整批自动运行)。
+
+结案以 `release/closure.json` 中的 `closed` 为准。交付 `release/final/`，原始定稿和过程记录留在工作目录。失败后用原命令续跑，未结案不能发布。普通批次不自动写入正式词典或提交 Git。
+
+## API 分步编纂
 
 先准备[两份结构库](references/structure.md)。在仓库根目录运行以下命令可离线生成 20 个普通词的题面，无需密钥。批处理使用 Python 3.11+，支持 macOS 和 Linux。
 
@@ -64,10 +76,10 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.
 确认本机 `/opt/homebrew/bin/codex` 已登录。下面的命令使用 Codex 额度，最多三组并行。每组依次编纂、讲解、反选、审核、修订、复核。有模型任务时，各阶段由独立 CLI 会话调度新子代理。按规则无需处理的词由本地程序跳过。失败只补未完成的词，整组通过再进入下一阶段，定稿在本地完成。
 
 ```sh
-uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --publish-and-commit
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --finish --publish-and-commit
 ```
 
-进度见 `work/random3000/progress.md`。中断后用同一条命令续跑，保留 `production/` 中各阶段文件和日志。若只需要在工作目录定稿，省略 `--publish-and-commit`。启用该选项时，每组 30 词全部定稿后自动校验，在本地 `main` 分支单独提交本组新增 JSON，不推送。遇到正式词条冲突时保留原文件，在进度页记录待发布组。全部定稿后汇总 `production/reports/queue.tsv` 中的待处理意见。
+进度见 `work/random3000/progress.md`。中断后用同一条命令续跑。`--finish` 在分组定稿后用上述 API 完成整批查证、修订和补编，需另配密钥与模型。仅需 CLI 定稿时省略两个选项。`--publish-and-commit` 仅在整批结案后按组发布，补编词另组，在本地 main 提交新增 JSON，不推送。冲突会停止发布并保留已有文件。
 
 ## 发布正式词典
 
@@ -76,7 +88,7 @@ Git 追踪根目录 `dictionary/` 下按词头编码的 v4 JSON。每词一份�
 以下命令预览指定组的新增文件和修订差异。去掉 `--dry-run` 才写入，手动发布不执行 Git 提交。若指定工作目录已有全部定稿，可省略 `--words` 来发布该目录中的全部定稿。
 
 ```sh
-uv run --script scripts/publish_dictionary.py --work work/random3000/production --words work/random3000/groups/001.txt --dry-run
+uv run --script scripts/publish_dictionary.py --work work/random3000/production/release --words work/random3000/groups/001.txt --dry-run
 ```
 
 发布前校验 `final/` 中的成品、底稿、词头和定稿报告。已有同名词内容不一致时整批停止，确认差异后可显式使用 `--replace` 修订。发布不会删除其他词条。

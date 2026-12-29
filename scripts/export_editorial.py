@@ -769,11 +769,15 @@ def scope_links(ox, word, lex):
             phrase.pop("collocations", None)
 
 
+class MissingLexeme(ValueError):
+    """No matching Oxford entry. Do not confuse malformed source data with absence."""
+
+
 def word_draft(ox, lm, word):
     """Select all homographs, preserving the actual lookup key in each source."""
     main = [(tree, lex) for tree in trees(ox, "oaldpe", word) for lex in oxford_lexemes(tree)]
     if not main:
-        raise ValueError(f"{word}: no Oxford lexeme with a POS and this spelling")
+        raise MissingLexeme(f"{word}: no Oxford lexeme with a POS and this spelling")
     doc = dict(schemaVersion=4, structureVersion=1, type="word", headword=word,
                lexemes=[lex for _, lex in main])
     other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]

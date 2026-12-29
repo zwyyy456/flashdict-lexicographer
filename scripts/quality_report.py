@@ -99,6 +99,10 @@ def summarize(work):
                     raise ValueError(f"{word} 定稿与复核不符，请重新 finalize")
                 verify_publication(dest, name, result)
                 adopted = set(selection["adopted"])
+                # A better patch may still have rolled back with a related change.
+                for pid in selection["held"]:
+                    if pid not in changes or answers.get(pid, [None])[0] == "better":
+                        queue.append([word, "recheck", pid, "linked", "关联补丁整组回退，核对原问题"])
                 counts.update(finalizedWords=1, finalPatches=len(adopted), finalHeld=len(selection["held"]),
                               finalNewOverlap=len(published["newOverlap"]),
                               finalizedCandidates=len(adopted) + len(selection["held"]))
@@ -154,7 +158,8 @@ def summarize(work):
                 if done:
                     counts["appliedIssues"] += 1
                     counters["appliedPriority"][impact] += 1
-                if verdict == "defer":
+                if verdict == "defer" or (verdict == "reject" and level == "verify"
+                        and priority == "P0" and issue["field"] in ("sense", "phrase", "structure")):
                     queue.append([word, "defer", key, impact, reason])
                 final_status = ""
                 if ids and adopted is not None:

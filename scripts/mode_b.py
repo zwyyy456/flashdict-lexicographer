@@ -8,20 +8,9 @@ from export_editorial import (SUPPORTED_POS, add, canonical_pos, facts, grammar,
 
 PROMPT = QUALITY + "\n" + """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
-先通读两书，按牛津 O 的词元、义项、分组和短语理解分义依据，确定每义的范围及适用条件。按原序逐义写，不漏、不并、不拆、不调序。相近义保留原有分义依据，不人为制造区别。
-逐项对照朗文 L 和现有义、短语及跨条归属。已覆盖的保留，重要范围不足的扩充原义，纯用法差异融入例句或说明。核实词性与归属后，仅将独立缺义追加到对应 senses 末尾，仅增补义标 "source":"L数字"。
-义界确定后再写双语释义和原创例句，首稿不写 explanation。程序处理结构字段，不回传搭配表、同反义词、语法标签和词形。
-检查施受双方、方向、否定、过程与结果、可能与必然。删掉条件会让释义包含错误情形时保留，不堆百科细节。
-两书用于判定义界。先辨清相邻义的区别，再独立组织中英文。中文优先用自然、精确的对应词，必要时简释。两种语言都要保留对象、范围、程度、条件和语气。
-英文优先用比目标词更易懂的 A2–B1 常用词。避免只用同样难或更难的近义词替代释义。每义都写能独立理解的简明释义 definition.en，包括短语和习语。用短语概括核心含义，通常 8–18 词，简单概念可更短，准确表达所需时允许更长、用完整句或必要术语。按需说清类别与用途、动作与结果、状态或说话意图。
-示范仅供学习写法。
-corkscrew → a tool with a metal spiral for pulling corks out of bottles
-fold → to bend something so that one part lies over another
-take a rain check → to say no to an invitation for now but leave open the chance of accepting later
-frankly → used to introduce an honest opinion that may upset someone
-原书例证仅用于判断义界、用法和句型。独立设计场景，不套改原句的人物、事件或情节。每义至少一例，含目标词或屈折形式。一例不足以展示重要的不同用途、句型或范围时，加互补例句，不靠换人换物凑数。例句体现本义与自然搭配，符合语法和语域，译文准确自然。必要时在词元或义项加 notes 数组，元素如 {"type":"usage","zh":"…"}，type 也可用 common_mistake 或 distinction。
-逐例反选最贴切的义项，若属于邻义则重写，含混时补区分语境。固定表达展示实际形式。例译核对角色、方向、程度、条件、否定和结果。例句须脱离原书情境独立成立。
-交稿前逐义修正。中英是否同义，例句能否辨义？避免循环释义、照搬或仅换词、调序、删拼原文。必要术语、固定表达及准确自然的常规短释可保留。准确性优先。只交最终 JSON。"""
+按牛津 O 的词元、组、义和短语原序写，不合并、删拆或重排。逐项核对朗文 L 与跨条归属。重要用法优先融入现义，仅独立缺义按增补权限追加到对应 senses 末尾，标 "source":"L数字"。
+中释自然精确，英释优先 A2–B1，避免循环和生僻同义词。每义至少一例，含目标形式。不同重要用法加互补例句。逐例反选并核对例译，避免套改原书。
+必要的 notes 用 [{"type":"usage","zh":"…"}]，type 也可为 common_mistake 或 distinction。首稿不写 explanation。词形、标签、搭配表和关系由程序处理。"""
 
 
 def entries(doc):
@@ -269,7 +258,7 @@ def author_text(doc, hints=()):
     if any("senseGroups" in b for lex in doc["lexemes"] for b in [lex, *lex.get("expressions", [])]):
         lines.append("组仅供理解。同一词元或短语的各组按序连续写入同一个 senses。")
     if doc.get("longman"):
-        lines.append("逐条核对下列增补权限。只有核实为独立缺义才追加，禁止为搭配、变体或已有覆盖重复增补。"
+        lines.append("下列权限仅说明如何增补。只追加确有必要且未覆盖的独立义，不为搭配、变体或罕见细分另立义项。"
                      "add_sense 写在指定词元 senses 末尾，句型由程序保留。add_expression 也写在该词元 senses 末尾，"
                      "程序自动归入短语。斜杠并列共用原题，每个 L 只交一次。"
                      "只交 source、definition、examples 和必要 notes，不回传标题或操作名。"

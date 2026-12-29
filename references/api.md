@@ -1,6 +1,10 @@
 # API 编纂与校对
 
-[batch.py](../batch.py) 从本地结构库准备题面，每个词头独立请求一次。正常编纂只发送本词的 `author.txt`，将文件交稿要求换成直接返回纯 JSON。校对需单独运行，会发送本词正文、参考材料及本地核查线索。使用有权处理这些材料的服务，运行前确认实际地址。测试与手工编纂仍可全程离线。
+编纂、教师讲解、审核、裁定修订和独立复核共用[质量标准](quality.md)。先判断原稿能否通过验收，再对实质问题判级。审核允许零意见。旧意见若只涉及可选优化，裁定用 `reject`，复核两版均达标且无实质改善时用 `same`。
+
+编纂会复用已准备的 `author.txt`。更新指令后用新工作目录准备新题面，保留原批次的输入和结果。
+
+[batch.py](../batch.py) 从本地结构库准备题面，每个词头独立请求一次。正常编纂只发送本词的 `author.txt`，将文件交稿要求换成直接返回纯 JSON。分步模式下校对需单独运行，会发送本词正文、参考材料及本地核查线索。使用有权处理这些材料的服务，运行前确认实际地址。测试与手工编纂仍可全程离线。
 
 ## 配置
 
@@ -8,7 +12,7 @@
 
 | 设置 | 默认值 | 用途 |
 | --- | --- | --- |
-| `base_url` | `https://api.openai.com/v1` | 服务根路径，程序追加 `/chat/completions`。环境变量 `OPENAI_BASE_URL` 优先。远端使用 HTTPS，本机回环地址可用 HTTP |
+| `base_url` | `https://api.openai.com/v1` | 服务根路径，常规请求追加 `/chat/completions`，独立检索追加 `/responses`。环境变量 `OPENAI_BASE_URL` 优先。远端使用 HTTPS，本机回环地址可用 HTTP |
 | `model` | 留空 | 按 `--model`、环境变量 `OPENAI_MODEL`、配置文件的顺序选取 |
 | `reasoning_effort` | 留空 | 留空时不传该字段。支持推理强度的模型可用 `--reasoning-effort medium` 覆盖 |
 | `concurrency` | 3 | 同时处理的词数，可用 `--concurrency 10` 覆盖 |
@@ -16,6 +20,21 @@
 | `timeout_seconds` | 180 | 单次网络操作超时秒数 |
 | `network_retries` | 2 | 连接错误、超时、HTTP 408、429、5xx 的额外重试次数，指数退避，支持秒数形式的 Retry-After |
 | `repair_retries` | 1 | JSON 或结构校验失败后，携带同词题面、上次回稿和错误提示重新交稿的次数 |
+
+## 整批自动运行
+
+```sh
+W=work/new-batch
+LIST=tests/ordinary20.txt
+uv run --script batch.py produce --work "$W" --words "$LIST" --resume --dry-run
+uv run --script batch.py produce --work "$W" --words "$LIST" --resume --index work/phrase_index/phrases.sqlite
+```
+
+- `produce` 顺序运行 build、audit、edit、recheck、finalize 和结案。加 `--teaching` 会在审核前追加 explain 和 quiz。准备好的任务加 `--resume`，使用同版库、题面和模型。没有同版短语索引可省略 `--index`，此时跨条检索范围较窄。
+- `finish` 接续整批定稿，先重放裁定、复核和定稿。词表必须与工作目录一致。该模式下 `--teaching` 仅影响新补编词。旧版提示词的历史批次请保留原版本作回放。
+- 独立查证使用同一服务和模型的 [Responses 网页搜索](https://developers.openai.com/api/docs/guides/tools-web-search/)。服务需返回检索完成记录和 HTTPS 网页引用。会向服务发送词头和相关意见，检索结果供后续独立请求使用。估价只含已配置的 token 单价，不含搜索工具费。闭环阶段当次用量见 `release/closure.json` 的 `followupUsage`，常规阶段按各自工作目录的 runs 统计。
+- 默认最多额外编入 100 个词头，可用 `--max-extra` 调整。重复目标合并，补编产生的新意见也须验收。校验失败和未通过的改稿按 `repair_retries` 限次修正。缺证据、未启动、超限、版本不符或复核失败均返回非零，详见[结案与待办](review-queue.md)。修复后重跑原命令，已验收内容按输入和证据指纹复用。
+- 整批模式的 `--dry-run` 只显示计划。正式运行后从 `"$W/release"` 发布，先用 `uv run --script scripts/publish_dictionary.py --work "$W/release" --dry-run` 核对差异。
 
 ## 逐步运行
 
@@ -43,7 +62,7 @@ uv run --script batch.py explain --work "$W" --words tests/ordinary20.txt --resu
 ```
 
 - 题面只包含教师指令和标了临时义序的成品，不附两书的原始资料。可在 `jobs/<词头>/explain/prompt.txt` 查看。回稿形如 `[{"n":2,"en":"…","priority":"medium"}]`，`[]` 表示无需讲解，也算处理成功。
-- 同一次请求先决定讲什么，再标记展示优先级。`high` 默认展示，`medium` 在独立页面和嵌入片段中用原生 `details` 折叠，点击“查看讲解”展开。两级都保留在 JSON 中。低价值讲解直接省略。旧成品未标优先级的讲解继续默认展示。
+- 只在读完正文仍容易误解或误用时追加讲解，再标记展示优先级。`high` 默认展示，`medium` 在独立页面和嵌入片段中用原生 `details` 折叠，点击“查看讲解”展开。两级都保留在 JSON 中。低价值讲解直接省略。旧成品未标优先级的讲解继续默认展示。
 - 程序只向指定义项追加 `explanation.en` 和 `explanation.priority`。新回稿缺少优先级、使用其他等级、义序越界、重复、覆盖既有讲解或提交其他字段都会被拒绝。校验通过且有新增时更新底稿、成品和预览，首轮 `source.json` 保留原样。要比较不同指令，请从未加讲解的同一份底稿和成品分别运行。
 - `--resume` 按题面指纹复用 `explain/result.json`，包括空结果。省略时重新判断尚无讲解的义项。全部义项已有讲解时直接跳过。人工改稿后先用 `publish` 同步底稿和成品，再运行讲解阶段。
 
@@ -100,8 +119,8 @@ uv run --script batch.py audit --work "$W" --words "$D/words.txt" --resume \
 | 保留重合 R | `["keep","none",null,"依据",""]` |
 | 朗文已覆盖 | `["covered",成品义序]` |
 | 其他成品已有对应义 | `["elsewhere","目标词头","依据"]` |
-| 原书另有归属，当前成品待补 | `["supplement",["目标词头"],"依据"]` |
-| 纯引用或不必单列的细节 | `["omit","依据"]` |
+| 原书另有归属，当前成品缺常见含义或重要用法 | `["supplement",["目标词头"],"依据"]` |
+| 纯引用、非必要的罕见用法或可选细节 | `["omit","依据"]` |
 | 改写 R、增补 L 或待查 | [rewrite、add 或 verify，等级，质量优先级，依据，建议] |
 | 扩充现义 L | [merge，等级，质量优先级，依据，建议，成品义序] |
 

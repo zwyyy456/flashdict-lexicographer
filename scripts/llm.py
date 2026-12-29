@@ -1,4 +1,4 @@
-"""Stateless Chat Completions client. One shared rate limit, per-job accounting."""
+"""Stateless editing and cited web research with a shared rate limit."""
 from dataclasses import dataclass, field
 from http.client import HTTPException
 import json
@@ -101,13 +101,10 @@ class Client:
                 raise RuntimeError(self.blocked)
             self.next_request = time.monotonic() + 60 / self.settings.requests_per_minute
 
-    def complete(self, messages, usage):
+    def post(self, endpoint, payload, usage):
         cfg = self.settings
-        payload = dict(model=cfg.model, messages=messages)
-        if cfg.reasoning_effort:
-            payload["reasoning_effort"] = cfg.reasoning_effort
         data = json.dumps(payload, ensure_ascii=False).encode()
-        req = Request(cfg.base_url.rstrip("/") + "/chat/completions", data=data,
+        req = Request(cfg.base_url.rstrip("/") + endpoint, data=data,
                       headers={"Content-Type": "application/json", "Authorization": "Bearer " + self.key})
         for attempt in range(cfg.network_retries + 1):
             self.wait()
@@ -136,7 +133,47 @@ class Client:
             body = json.loads(raw)
         except ValueError:
             body = None
-        usage.record(body.get("usage") if isinstance(body, dict) else None)
+        if not isinstance(body, dict):
+            usage.missing_usage += 1
+            raise RuntimeError("API 未返回 JSON 对象")
+        return body
+
+    def search(self, prompt, usage):
+        body = self.post("/responses", dict(model=self.settings.model, input=prompt,
+                         tools=[dict(type="web_search")], tool_choice="required", store=False), usage)
+        counts = body.get("usage") or {}
+        usage.record(dict(prompt_tokens=counts.get("input_tokens"), completion_tokens=counts.get("output_tokens"),
+                          prompt_tokens_details=counts.get("input_tokens_details")))
+        output = body.get("output") or []
+        if body.get("status") != "completed" or not any(
+                o.get("type") == "web_search_call" and o.get("status") == "completed" for o in output):
+            raise ValueError("独立检索未完成")
+        notes = []
+        for message in output:
+            if message.get("type") != "message":
+                continue
+            for part in message["content"]:
+                if part.get("type") != "output_text" or not part["text"].strip():
+                    continue
+                for citation in part.get("annotations", []):
+                    if citation.get("type") != "url_citation":
+                        continue
+                    url = citation["url"]
+                    address = urlsplit(url)
+                    if (address.scheme == "https" and address.hostname and address.username is None
+                            and address.path.strip("/") and not any(c.isspace() for c in url)):
+                        notes.append(dict(url=url, text=part["text"]))
+        if not notes:
+            raise ValueError("检索没有可核实的网页引用")
+        return notes
+
+    def complete(self, messages, usage):
+        cfg = self.settings
+        payload = dict(model=cfg.model, messages=messages)
+        if cfg.reasoning_effort:
+            payload["reasoning_effort"] = cfg.reasoning_effort
+        body = self.post("/chat/completions", payload, usage)
+        usage.record(body.get("usage"))
         try:
             choice = body["choices"][0]
             text = choice["message"]["content"]

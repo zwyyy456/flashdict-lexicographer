@@ -347,13 +347,22 @@ def local_coverage(work, refs, scope):
                 if other["headword"] != head or product(other) != read(published):
                     raise ValueError(f"跨条目标 {head} 的成品与底稿不符")
                 compiled[head] = list(entries(other))
+            elif not path.exists() and not published.exists() and (ROOT / "dictionary" / path.name).is_file():
+                other = read(ROOT / "dictionary" / path.name)
+                FINAL.validate(other)
+                if other["headword"] != head:
+                    raise ValueError(f"正式词头与文件不符 {head}")
+                compiled[head] = list(entries(other))
         rows = compiled[head]
         ref["compiled"] = rows is not None
         nodes = {m["node"] for m in ref["meanings"]}
         ref["compiledMeanings"] = []
         for n, (_, block, group, sense) in enumerate(rows or [], 1):
-            direct = sense["source"]["book"] == ref["book"] and sense["source"]["node"] in nodes
+            source = sense.get("source", {})
+            direct = source.get("book") == ref["book"] and source["node"] in nodes
             titles = [block.get("text"), group.get("pattern"), *[x["text"] for x in sense.get("patterns", [])]]
+            if not source and "text" not in block:
+                titles.append(head)
             if direct or ref["title"] in titles:
                 ref["compiledMeanings"].append(dict(n=n, definition=sense["definition"],
                                                      match="source" if direct else "title"))

@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["jsonschema>=4.18,<5"]
 # ///
-"""批量编纂 FlashDict v4 词条，可单独追加教师讲解、反选、校对、裁定修订、独立复核、离线定稿或重试。"""
+"""produce 自动编纂至结案，finish 从整批定稿接续。也可单独运行各阶段。"""
 import argparse
 from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
@@ -150,12 +150,12 @@ def run(args, settings):
     print(folder / "summary.json")
     if summary["unstarted"]:
         print("已停止提交新任务。请检查密钥、权限、模型和地址，再用原命令加 --resume 续跑。", file=sys.stderr)
-    return int(bool(counts["failed"]))
+    return int(bool(counts["failed"] or summary["unstarted"]))
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=[*OPERATIONS, "retry"])
+    parser.add_argument("action", choices=[*OPERATIONS, "retry", "produce", "finish"])
     parser.add_argument("headwords", nargs="*")
     parser.add_argument("--words", type=Path, help="UTF-8 词表，每行一个词头")
     parser.add_argument("--config", type=Path, default=ROOT / "config.toml")
@@ -168,9 +168,13 @@ def main(argv=None):
     parser.add_argument("--scope", type=Path, help="audit 编纂范围词表，默认沿用 --words")
     parser.add_argument("--concurrency", type=int)
     parser.add_argument("--resume", action="store_true", help="复用已有任务，跳过已完成项")
+    parser.add_argument("--teaching", action="store_true", help="整批生产时增加讲解和例句反选")
+    parser.add_argument("--max-extra", type=int, default=100, help="额外补编的词头上限，默认 100")
     parser.add_argument("--dry-run", action="store_true", help="只准备本地题面，不调用模型")
     parser.add_argument("--replay", action="store_true", help="edit 仅使用已保存的裁定方案离线重建候选")
     args = parser.parse_intermixed_args(argv)
+    if args.max_extra < 0 or (args.teaching and args.action not in ("produce", "finish")):
+        parser.error("--max-extra 须非负，--teaching 仅用于 produce 或 finish")
     if args.replay and (args.action != "edit" or args.dry_run):
         parser.error("--replay 仅用于 edit，不能和 --dry-run 同用")
     try:
@@ -198,6 +202,9 @@ def main(argv=None):
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             except BlockingIOError:
                 parser.error("工作目录已有批处理在运行")
+            if args.action in ("produce", "finish"):
+                from production import produce
+                return produce(args, settings, run)
             return run(args, settings)
     except (OSError, TypeError, ValueError, KeyError) as exc:
         parser.error(str(exc))

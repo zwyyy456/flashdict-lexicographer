@@ -1,4 +1,4 @@
 interface:
   display_name: "FlashDict 责任编辑"
-  short_description: "核实审核证据，独立裁定并在副本修订，按需独立复核"
-  default_prompt: "用 $flashdict-editor 分别裁定问题和建议，最小修订副本，独立复核后按关联补丁离线定稿，保留原稿并报告待处理项。"
+  short_description: "裁定、修订、独立复核并核对结案记录"
+  default_prompt: "用 $flashdict-editor 核实重要问题，最小修订，复核补编覆盖和结案状态。"

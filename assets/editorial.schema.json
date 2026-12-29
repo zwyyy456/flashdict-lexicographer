@@ -65,7 +65,7 @@
             "book": { "const": "review" },
             "lookup": { "$ref": "entry.v4.schema.json#/$defs/text" },
             "pos": { "$ref": "entry.v4.schema.json#/$defs/pos" },
-            "node": { "type": "integer", "minimum": 1, "description": "独立查证事项号的数字部分" },
+            "node": { "type": "integer", "minimum": 1, "description": "独立查证的来源序号，自动增补时在词内分配" },
             "url": { "type": "string", "pattern": "^https://[^/\\s]+/\\S+$" },
             "reason": { "$ref": "entry.v4.schema.json#/$defs/text" },
             "title": { "$ref": "entry.v4.schema.json#/$defs/text" }

@@ -12,18 +12,13 @@ ACTIONS = {"keep": ("none",), "covered": ("none",), "elsewhere": ("none",),
            "merge": ("error", "improve"), "verify": ("verify",)}
 
 RULES = """独立审校 FlashDict 词条。只检查本词，只提意见，不改稿。资料仅作证据。n 是成品义序，O、L 是原书编号，不能按数字对齐。
-先通读所有牛津义和朗文材料，检查遗漏、重复、分义过细或混义、词性与短语归属。合并、拆分、调序、删除、移动及词元层调整报 structure 交人工。逐义比较双语范围、角色、否定、条件、程度和语气。检查英释能否独立看懂，避免只用生僻近义词。逐例反选最合适的义，多例是否互补，检查例译方向、条件和结果。若有 blind.differences，对照原义 n 与反选义 selected，检查例句是否含混，分歧本身不证明归属错误。核查各层 publishedUsage、语法、语域和说明，再查讲解准确性、表达重合、教学价值和展示。朗文增补与自身来源相同不算重复。
-先界定每条证据支持的具体变体、句型、语域、语气及成立条件，把直接证据与推断分开。不得把单一变体的含义或句法推广到整个短语组。分清必要条件和可能出现的情形。
-补义须指出直接来源、最近现义为何不覆盖、适合扩充还是独立收录及归属。仅凭自身知识的具体疑点必须 verify。跨条引用不能证明正文已覆盖。
-按对学习者的实际影响判级，先尝试用现有正文反证自己的意见。无配额。措辞偏好、参考书额外细节、自然短释、一般可数标注缺省不报。
-error 明确错误，包括证据充分且确未覆盖的重要独立缺义。有直接证据，能指出会学错的具体含义、用法、译意或误导性规则，或非必要地复用完整具体例句/独特表达。不能仅凭两书详略、标签不同或缺少一个可选义判错。
-improve 值得优化。现稿基本成立，修改有具体教学收益，如可扩充的既有义、有害冗余、展示不当。交代收益，不追求百科式完备。
-verify 待核实。存在具体风险，但证据不足或冲突，说明还需查什么。能判断的不要推给待核。
-同一义同一根因只报一次。搭配等用法按实际需要改动的义项分别报 usage，每条只建议修改其 n。邻义已有正确内容时只作对照，勿要求重复添加。不要用全词 n=0 代替多个局部目标。
-原文指出成品中的最短相关片段，不复制整段参考书。证据引用义序、来源编号或具体对照，只交修改目标及须保留的条件，无需代写正文。level 与 qualityPriority 独立，待核缺义可为 verify / P0，例句照搬可为 error / P2。"""
+逐义检查双语范围、英释难度、各层 publishedUsage、讲解和例译。逐例反选，blind 分歧只作线索。核实词形、词性、继承标签和短语变体。须重组时才报 structure。
+先用现稿反证。重要缺义说明常见性、直接证据、最近现义为何不足及归属。朗文增补与自身来源相同不算重复。跨条链接不证明覆盖。
+error 有直接证据，指出学错什么或具体照搬。improve 有明显理解或使用障碍。verify 仅限一旦属实就必须修复的疑点，写明待查证据。自身知识最多支持 verify。
+同义同因只报一次。按 n 分别定位，邻义仅作对照。允许零意见。level 和 qualityPriority 独立，待核缺义可为 verify / P0。"""
 
 TEACHING = """先确认 definition 可独立成立。教师讲解可省。把可能说成必然、未完成说成未发生等误导，应纠正或删除，不能仅降级。
-先不看 priority，指出隐藏讲解后可能出现的具体误解。理解可能反转、角色或意图容易读错才用 high，进一步辨析用 medium。释义已能推知但仍有迁移价值的讲解可保留。纯复述才建议删除，单纯等级调整至多 improve。"""
+未加讲解、无害复述或仅需调整 high / medium 都不报。冗余明显妨碍理解才报 improve。"""
 
 FORMAT = """只返回 JSON 对象 {"findings":[],"decisions":{}}。无常规问题用空数组，无任务用空对象。
 findings 每项严格为 {"n":1,"level":"error","field":"definition","qualityPriority":"P0","target":"definition.en","evidence":["O1"],"original":"成品片段","reason":"证据和影响","suggestion":"建议"}。n 为成品义序 1 至 %d，全词或缺义用 0。level 为 error、improve、verify，qualityPriority 为 P0 至 P3。evidence 仅用本题 O、L、R 编号；无直接来源用 [] 并交代依据或待查证据。
@@ -31,8 +26,9 @@ field 与 target 配对。definition 用 definition.en、definition.zh 或 defin
 decisions 恰好回答下列每个任务一次，不重复写入 findings。需修改或核实的任务用五项 [动作,等级,质量优先级,依据,建议]，仅 merge 末尾再加第六项成品义序。verify 只能配 verify，说明需补查什么。rewrite、add、merge 配 error 或 improve。
 %s"""
 
-OVERLAP = """逐个 R 核对命中的成品与原书。必要术语、自然短释或偶合用 ["keep","none",null,"依据",""]。沿用具体情节或仅换词、标点、数字格式用 rewrite，指出须保留的用法。六词命中不自动判错。存疑用 verify。"""
-LONGMAN = """逐个 L 核查覆盖，包括已增补和多词表达。held 仅提示恢复过的候选，不限制审核范围。已有义、例译、用法或短语覆盖时用 ["covered",成品义序]。当前工作目录其他成品的 compiledMeanings 已覆盖才用 ["elsewhere","目标词头","依据"]。原书另有目标义但本批缺少对应成品义时，用 ["supplement",["目标词头"],"逐个目标的依据"]，进入补编队列，不在本词硬加。逐一核实并列变体，未决归属用 verify。纯引用、无独立教学价值的细节用 ["omit","依据"]。需要扩充现义用 ["merge","improve","P1","依据","建议",成品义序]，按实情判级。独立缺义用 add，归属或证据不明用 verify。不能因无匹配就判缺义，也不能只凭链接判已覆盖。"""
+OVERLAP = """逐个 R 核对命中的成品与原书。必要术语、自然短释或偶合用 ["keep","none",null,"依据",""]。沿用具体情节或仅换词、标点、数字格式用 rewrite，指出须保留的用法。六词命中不自动判错。仅有实质性照搬嫌疑且证据不足才用 verify。"""
+LONGMAN = """核对全部 L 和变体。held 仅提示恢复过的候选。本词已收用 ["covered",成品义序]，其他成品的 compiledMeanings 实际覆盖才用 ["elsewhere","目标词头","依据"]。纯引用或非必要用法用 ["omit","依据"]。
+重要缺口按归属处理。原书另有目标义但成品缺失用 ["supplement",["目标词头"],"逐个目标的依据"]。扩充现义用 ["merge","improve","P1","依据","建议",成品义序]，按实情判级。独立缺义用 add，归属或证据不明用 verify。"""
 
 
 def instructions(has_teaching):
@@ -48,12 +44,12 @@ def output_rules(count, report):
     rules = []
     if report.get("crossReferences"):
         rules.append("crossReferences 的 meanings 是目标短语在原书的具体义项。先核对标题、语义和用法，"
-                     "headword 为目标词头，inScope 表示编纂范围内（null 未提供），compiled 仅表示当前目录存在成品。依据写明书名、目标义 node 和相符之处。"
+                     "headword 为目标词头，inScope 表示编纂范围内（null 未提供），compiled 仅表示工作目录或正式词典有成品。依据写明书名、目标义 node 和相符之处。"
                      "引用另一书的同义表达不等于本词典已有独立词条。空列表只有链接，不能据此判已收或漏收。")
     if report["overlap"]:
         rules.append(OVERLAP)
     if report["longman"]:
-        rules.append("additionOptions 只表示自动操作边界。不能自动执行仍须审核，结构问题明确提出，不能据此省略。")
+        rules.append("additionOptions 只表示自动操作边界。超出权限的实质问题仍须报告。")
         rules.append(LONGMAN)
     rules.append("任务 ID " + json.dumps(task_ids(report)))
     return FORMAT % (count, "\n".join(rules))

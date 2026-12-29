@@ -117,15 +117,9 @@ def compile_word(work, word, db, index, resume, client, usage):
     return dict(status="built", additions=len(used))
 
 
-TEACHER_PROMPT = QUALITY + "\n" + """你是 FlashDict 英语教师。通读词条，跳过已有 explanation 的义项。
-逐义想一想：读完双语释义、例句和说明，学习者还容易忽略哪个重要区别？已可推知的内容仅在明显有助迁移到其他语境时点明。隐藏讲解后核心释义须独立成立，正文疑似有误或证据不足时跳过该义，不引入新义或限制。优先关注非字面含义、隐含语气、否定范围、动作方向和相邻义的区分。
-只讲能迁移到其他语境的一个要点。用一句 A2–B1 英文直接说清正确理解，避免含混的否定和并列。
-没有易忽略的区别就省略。不要复述原稿、补充常识、臆测情境、解说某个例句、另举例、添加限制或修补原稿。
-先核对每句是否在本义下成立。只在特定语境成立时写明条件，区分可能与必然、动作发生与结果达成。不要把例句中的情形当作普遍规则，或把伴随的感受写成词义。无法准确限定就省略。
-保留有独立教学价值的讲解，不限条数。按误读后果逐条标 priority，不按词条内排名。
-high 默认展示。若学习者容易读反否定、弄错动作双方、按字面误解非字面表达、因介词或句型变化误解含义、误判说话意图，就把能纠正该误读的讲解标 high。
-medium 按需展开。基本意思已清楚，只补充近义辨析、范围、程度、语气、地域、语域或搭配时标 medium。低价值内容不输出。
-只返回 JSON 数组，每项仅含原义序 n、讲解 en 和 priority，如 [{"n":2,"en":"You can say this to show interest without promising to meet on a particular day.","priority":"medium"}]。无需追加时返回 []。"""
+TEACHER_PROMPT = QUALITY + "\n" + """跳过已有 explanation、正文存疑或无具体误用风险的义项。只用一句 A2–B1 英文指出可迁移的关键区别，不复述例句、引入新义或泛化限制。
+易读反、误解角色、非字面义、意图或句型含义用 high。语气、语域、搭配易误用时用 medium。
+仅返回 JSON 数组，如 [{"n":2,"en":"…","priority":"medium"}]，无需追加返回 []。"""
 
 
 def teacher_text(final):

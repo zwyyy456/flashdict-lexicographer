@@ -109,10 +109,11 @@ def decision(item, event, work, dictionary, previous=None):
     if not event["reason"].strip():
         raise ValueError("须说明处理依据")
     stage = item["stage"]
+    reviewable = stage == "先查证" or ACTIONS[stage] == "待修订"
     result = {"event": event, "item": digest(item)}
     if action == "skip" and stage == "本轮略过":
         result["status"] = "已关闭"
-    elif action == "retain" and stage == "先查证":
+    elif action == "retain" and reviewable:
         prior = previous or {}
         check = prior.get("research", prior.get("event", {}))
         if (check.get("action") != "research" or check["outcome"] not in ("建议保留", "证据不足")
@@ -123,7 +124,7 @@ def decision(item, event, work, dictionary, previous=None):
         if current["headword"] != item["word"] or event["digest"] != digest(current):
             raise ValueError("保留的成品版本不符")
         result.update(status="已保留", research=check)
-    elif action == "complete" and stage == "另行补编":
+    elif action == "complete" and (stage == "另行补编" or reviewable):
         prior = previous or {}
         plan = prior.get("plan", prior.get("event", {}))
         if (plan.get("action") != "expand" or not isinstance(event.get("published"), dict)
@@ -158,13 +159,13 @@ def decision(item, event, work, dictionary, previous=None):
             if (linked["headword"] != target or digest(linked) != expected
                     or not any(r.get("lookup", r["text"]) == target for r in current.get("relations", []))):
                 raise ValueError(f"{target} 关联词条或版本不符")
-    elif action == "expand" and stage == "另行补编":
+    elif action == "expand" and (stage == "另行补编" or (reviewable and event.get("evidence", "").strip())):
         targets = event["targets"]
         if not isinstance(targets, list) or not targets or not all(
                 isinstance(t, str) and " ".join(t.split()) == t and t for t in targets):
             raise ValueError("需提供独立目标")
         result["status"] = "已列入扩充"
-    elif action == "research" and stage == "先查证":
+    elif action == "research" and reviewable:
         outcome = event["outcome"]
         if outcome not in ("证据不足", "建议修订", "建议保留"):
             raise ValueError("查证结论无效")
@@ -218,7 +219,7 @@ def refresh(work, out, dictionary, analysis=None, events=()):
         sources = item["records"]
         data.append([key, word, stage, item["category"], status, ",".join(str(s["index"]) for s in sources),
                      item["note"], event.get("reason", ""), event.get("evidence", "")])
-        if stage == "先查证":
+        if stage == "先查证" or "research" in record or event.get("action") == "research":
             evidence = list(dict.fromkeys(text for s in sources for text in
                             [s["raw"]["复核依据"], *(i["依据"] for i in s["issues"])] if text))
             check = record.get("research", event)
@@ -236,7 +237,7 @@ def refresh(work, out, dictionary, analysis=None, events=()):
     write(ledger, state)
     write(out / "research-tasks.json", tasks)
     table(out / "items.tsv", HEADER, data)
-    table(out / "pending.tsv", HEADER, [r for r in data if r[4] not in ("已关闭", "已修订", "已保留", "已补编", "已列入扩充")])
+    table(out / "pending.tsv", HEADER, [r for r in data if r[4] not in ("已关闭", "已修订", "已保留", "已补编")])
     table(out / "research.tsv", ["事项号", "词头", "分类", "状态", "待核问题", "查证人", "独立证据",
                                  "适用范围", "结论", "理由", "裁定"], research)
     table(out / "expansion.tsv", ["目标", "事项号", "来源词头", "进度", "补编范围"],
