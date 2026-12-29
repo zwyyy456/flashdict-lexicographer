@@ -73,10 +73,19 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.
 
 候选词为两库共同收录的纯小写英文字母词头，排除 Oxford 3000（忽略大小写）和根目录 `dictionary/` 已有词头。按随机顺序检查底稿、朗文资料和可编写义项，补足后再打乱，固定为 100 组，每组 30 词。保留 `seed.txt`、`selection.json`、`words.txt` 和 `groups/`。复现抽样需要相同的输入库、已有正式词表和校验规则。续跑直接使用已保存的清单。
 
+如果之前的批次还未发布，抽样时对每个旧目录加一次 `--exclude-batch`。程序会排除该批主词表和当时已知的补编目标，并在新目录的 `exclusions.json` 保存排除清单。后续新增的补编目标仍可能跨批重复，发布前需核对冲突。
+
 确认本机 `/opt/homebrew/bin/codex` 已用 ChatGPT 账户登录。以下命令使用 Codex 额度，按既有词表续跑，默认最多同时处理 20 组。新批次须将 `--batch-dir` 改成抽样时使用的目录。
 
 ```sh
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --batch-dir work/random3000 --finish
+```
+
+两批重叠运行时，新批次可用 `--share-slots-with` 借用旧批次的空位。旧批次已排队的调用优先，两个目录的词条、日志和验收记录独立保存。`acceptance.md` 中 Codex 占用为两批合计。续跑时沿用相同参数，保留旧批次的 `production/.cli_slots/` 目录。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.py --output work/random3000-03 --exclude-batch work/random3000 --exclude-batch work/random3000-02
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --batch-dir work/random3000-03 --share-slots-with work/random3000-02 --finish
 ```
 
 | 流程 | 默认并发上限 | 进度 | 队列与限流状态（相对批次目录） |

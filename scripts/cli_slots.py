@@ -1,12 +1,15 @@
-"""Share one batch's CLI budget across processes, lending idle slots to final checks."""
+"""Share a CLI budget across processes, lending idle slots to later batches."""
 from contextlib import contextmanager
 import fcntl
+import json
+import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 import time
 
 
 _pool = None
+_SHARED = "FLASHDICT_CLI_SHARED_POOL"
 
 
 def _claim(file):
@@ -18,13 +21,23 @@ def _claim(file):
 
 
 class _Pool:
-    def __init__(self, work, total, final):
+    def __init__(self, work, total, final, *, guest=False):
         if type(total) is not int or total < 1:
             raise ValueError("共享并发上限必须是正整数")
         self.folder = Path(work) / ".cli_slots"
-        self.folder.mkdir(parents=True, exist_ok=True)
+        if guest:
+            capacity = self.folder / "capacity"
+            if not capacity.is_file() or capacity.read_text() != str(total):
+                raise ValueError(f"找不到可复用的 {total} 路并发池：{self.folder}")
+        else:
+            self.folder.mkdir(parents=True, exist_ok=True)
         self.total = total
         self.role = "final" if final else "regular"
+        # Existing workers read only regular/final in the numbered files. Guest
+        # waiters need distinct names so they cannot block the owner's final pass.
+        self.ticket = ("guest_" if guest else "") + self.role
+        order = ("regular", "final", "guest_regular", "guest_final")
+        self.before = order[:order.index(self.ticket)]
         with self.guard():
             capacity = self.folder / "capacity"
             if capacity.exists() and capacity.read_text() != str(total):
@@ -52,7 +65,7 @@ class _Pool:
         return count
 
     def reserve(self):
-        if self.role == "final" and self.waiting("regular"):
+        if any(self.waiting(role) for role in self.before):
             return None
         for path in self.paths:
             file = path.open("a+")
@@ -77,7 +90,7 @@ class _Pool:
                             ticket = None
                         break
                     if ticket is None:
-                        ticket = NamedTemporaryFile(dir=self.folder, prefix=f"waiting-{self.role}-")
+                        ticket = NamedTemporaryFile(dir=self.folder, prefix=f"waiting-{self.ticket}-")
                         fcntl.flock(ticket, fcntl.LOCK_EX)
                 time.sleep(0.1)
             yield
@@ -98,15 +111,29 @@ class _Pool:
                         file.seek(0)
                         counts[file.read()] += 1
             active = sum(counts.values())
+            guest = self.ticket != self.role
             return dict(capacity=self.total, active=active, available=self.total - active,
-                        waiting_regular=self.waiting("regular"), waiting_final=self.waiting("final"),
+                        waiting_regular=self.waiting("regular") + (self.waiting("guest_regular") if guest else 0),
+                        waiting_final=self.waiting("final") + (self.waiting("guest_final") if guest else 0),
                         **counts)
 
 
-def configure(work, total=20, *, final=False):
-    """Call once at startup in each participating process, with the same work directory."""
+def configure(work, total=20, *, final=False, share_with=None):
+    """Scope the inherited pool to one production directory, including its workers."""
     global _pool
-    _pool = _Pool(work, total, final)
+    work = Path(work).resolve()
+    owner = None
+    if share_with is not None:
+        owner = (Path(share_with) / "production").resolve()
+    elif _SHARED in os.environ:
+        requester, shared = json.loads(os.environ[_SHARED])
+        if requester == str(work):
+            owner = Path(shared)
+    if owner == work:
+        raise ValueError("共享目标必须为另一批次")
+    _pool = _Pool(owner or work, total, final, guest=owner is not None)
+    if share_with is not None:
+        os.environ[_SHARED] = json.dumps([str(work), str(owner)])
 
 
 def snapshot():

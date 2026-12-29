@@ -157,3 +157,19 @@ class RollingTests(TestCase):
             extra.assert_called_once()
         status = read(self.work / "rolling/progress.json")
         self.assertEqual((status["capacity"], status["finished"], status["accepted"]), (10, 1, 1))
+
+    def test_specialist_reference_is_visible_to_editor_and_independent_checker(self):
+        cases, _ = rolling.inspect_group(self.work, 1, ["test"])
+        reference = {"test": {"linked": {"headword": "linked", "definition": "local evidence"}}}
+        replies = [({"test": json.dumps(v)}, {}, Usage()) for v in (FIX, PASS)]
+        with patch("oxford3000_batch.group_cli.delegate_prompts", side_effect=replies) as send:
+            result = rolling.process_group(self.work, 3001, cases, {"test": self.work}, self.client,
+                                           self.db, feedback={"test": "prior rejection"}, references=reference)
+        self.assertEqual(result["accepted"], ["test"])
+        editor, reviewer = [call.args[3]["test"] for call in send.call_args_list]
+        self.assertIn("local evidence", editor)
+        self.assertIn("local evidence", reviewer)
+        self.assertIn("prior rejection", editor)
+        self.assertNotIn("prior rejection", reviewer)
+        notes, = (self.work / "release/jobs/test/search").glob("*.json")
+        self.assertEqual(read(notes)["notes"], [dict(url=URL, text="to try")])

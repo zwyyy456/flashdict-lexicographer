@@ -106,7 +106,7 @@ def research(work, group, jobs, client, *, feedback=None):
     return sum(p.exists() for p in outstanding), len(outstanding)
 
 
-def revise(work, group, jobs, settings, db, *, feedback=None, limits=None):
+def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, references=None):
     """Synchronize only requests of the same role. No worker needs a shared model history."""
     from concurrent.futures import Future
     from queue import Queue
@@ -129,6 +129,8 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None):
         def complete(self, messages, usage):
             phase = "验收" if messages[0]["content"].startswith(CHECK) else "修订"
             prompt = "\n".join(m["content"] for m in messages)
+            if references and self.word in references:
+                prompt += "\n本地核实的独立词条，仅作归属与实际覆盖的核对材料，不作外部引文。\n" + compact(references[self.word])
             if feedback and phase == "修订":
                 prompt += "\n前次未通过的原因仅供排查，请根据原稿和已查证资料重新独立裁定。确属其他词头用 target，缺证据用 unknown。\n" + compact(feedback[self.word])
             response = Future()
@@ -177,7 +179,7 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None):
     return results, failures
 
 
-def process_group(work, group, cases, owners, client, db, *, feedback=None):
+def process_group(work, group, cases, owners, client, db, *, feedback=None, references=None):
     jobs = {word: prepare_word(work, owners[word], word, tasks) for word, tasks in cases.items()}
     if not jobs:
         return dict(accepted=[], failed={}, targets=[])
@@ -186,7 +188,7 @@ def process_group(work, group, cases, owners, client, db, *, feedback=None):
     except (RuntimeError, ValueError) as exc:
         log(f"第 {group:03} 组检索中断，使用已核实部分，{str(exc)[:150]}")
     results, failures = revise(work, group, jobs, client.settings, db, feedback=feedback,
-                               limits=getattr(client, "limits", None))
+                               limits=getattr(client, "limits", None), references=references)
     targets = []
     for word, (doc, plan, checks, evidence_map) in results.items():
         for key, (action, reason, cite, changes) in plan.items():

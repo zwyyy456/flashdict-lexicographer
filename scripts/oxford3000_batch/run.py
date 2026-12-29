@@ -19,6 +19,8 @@ from word_v4 import write
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
 parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独立批次目录")
+parser.add_argument("--share-slots-with", type=Path, metavar="BATCH_DIR",
+                    help="借用另一批次已有的 20 路并发池，优先完成对方已排队的调用")
 parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
 parser.add_argument("--rolling", type=int, choices=range(11), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
 parser.add_argument("--retry-parallel", type=int, choices=range(5), help="提前重试并发组数，默认 4，0 关闭")
@@ -48,6 +50,8 @@ if options.publish_and_commit and not (random_batch and options.finish):
     parser.error("自动发布需 --random3000 --finish")
 if options.batch_dir and not random_batch:
     parser.error("--batch-dir 仅用于 --random3000")
+if options.share_slots_with and not random_batch:
+    parser.error("--share-slots-with 仅用于 --random3000")
 folder = options.batch_dir or root / "work" / ("random3000" if random_batch else "oxford3000")
 W = folder.resolve() / "production"
 group_dir = W.parent / ("groups" if random_batch else "balanced")
@@ -311,7 +315,10 @@ if __name__ == "__main__":
     os.umask(0o077)
     W.mkdir(parents=True, exist_ok=True)
     if random_batch:
-        cli_slots.configure(W)
+        try:
+            cli_slots.configure(W, share_with=options.share_slots_with)
+        except ValueError as exc:
+            parser.error(str(exc))
     worker = None
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
