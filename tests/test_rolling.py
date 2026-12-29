@@ -140,3 +140,20 @@ class RollingTests(TestCase):
         path.mkdir(parents=True)
         with self.assertRaises(ValueError):
             retry.tasks_for(self.work, groups, 101, "new", links)
+
+    def test_resume_keeps_first_pass_and_supplement_receipts(self):
+        from phase_limits import PhaseLimits
+        groups = {1: ["test"]}
+        links = [("test", "Q001", "extra", "why", "proof")]
+        self.client.limits = PhaseLimits(10)
+        ready = Mock()
+        with patch.object(rolling, "inspect_group", return_value=({}, links)), \
+                patch.object(rolling, "process_group", return_value=dict(targets=[], accepted=[], failed={})) as main, \
+                patch.object(rolling, "process_extras", return_value=dict(targets=[], accepted=["extra"], failed={})) as extra:
+            for _ in range(2):
+                rolling.watch(self.work, groups, self.client, 10, self.db, None, ready=ready)
+            self.assertEqual(ready.call_count, 2)
+            main.assert_called_once()
+            extra.assert_called_once()
+        status = read(self.work / "rolling/progress.json")
+        self.assertEqual((status["capacity"], status["finished"], status["accepted"]), (10, 1, 1))

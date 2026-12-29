@@ -21,7 +21,7 @@ STAGES = {
 }
 
 
-def compile_extras(work, words, db, index, group, log):
+def compile_extras(work, words, db, index, group, log, *, limits=None):
     """Delegate each stage as a group, advancing only words that passed it."""
     words = list(dict.fromkeys(words))
     if len(words) > 30 or any(not w or w != " ".join(w.split()) for w in words):
@@ -72,15 +72,23 @@ def compile_extras(work, words, db, index, group, log):
                 for job in jobs:
                     on_row(*batch.run_job(job, for_job(job), None))
                 break
-            info, usage, reason = group_cli.run_group(
-                group, stage, model, jobs, args, on_row,
-                lambda ws: log(f"补编第 {group:03} 组 {stage} 第 {attempt} 次处理 {len(ws)} 词"),
-            )
+            def dispatch():
+                return group_cli.run_group(
+                    group, stage, model, jobs, args, on_row,
+                    lambda ws: log(f"补编第 {group:03} 组 {stage} 第 {attempt} 次处理 {len(ws)} 词"),
+                )
+
+            info, usage, reason = (limits.call(stage, dispatch, info=lambda result: result[0], retries=0)
+                                   if limits else dispatch())
             if info:
                 write(work / "rolling/extras" / f"{run}.json",
                       dict(call=info, reason=reason, usage=usage.report({})))
             if reason:
                 log(f"补编第 {group:03} 组 {stage} {reason}")
+                if limits:
+                    from phase_limits import throttled
+                    if throttled(info):
+                        continue
                 if reason not in (group_cli.NO_REPLY, group_cli.PARTIAL_REPLY):
                     return completed
         active = [w for w in active if w in passed]

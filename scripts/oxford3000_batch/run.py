@@ -12,19 +12,38 @@ from types import SimpleNamespace
 root = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(root))
 import batch
-from group_cli import NO_REPLY, PARTIAL_REPLY, run_group
+from oxford3000_batch.group_cli import run_group
+from oxford3000_batch.stage_queues import dispatch, retry_delay, stage_caps
 from word_v4 import write
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
 parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独立批次目录")
 parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
-parser.add_argument("--rolling", type=int, choices=range(1, 7), help="定稿后立即处理，指定后处理并发组数")
+parser.add_argument("--rolling", type=int, choices=range(11), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
+parser.add_argument("--retry-parallel", type=int, choices=range(5), help="提前重试并发组数，默认 4，0 关闭")
 parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
+parser.add_argument("--parallel", type=int, help="随机批次主流程同时运行的组数上限，默认 6")
+parser.add_argument("--stage-limit", action="append", default=[], metavar="STAGE=N",
+                    help="设置单环节并发上限，例如 --stage-limit audit=3，可重复")
 options = parser.parse_args()
 random_batch = options.random3000
-if options.rolling and not (random_batch and options.finish):
-    parser.error("--rolling 需 --random3000 --finish")
+if not random_batch and (options.parallel is not None or options.stage_limit):
+    parser.error("--parallel 和 --stage-limit 仅适用于 --random3000")
+if options.parallel is None:
+    options.parallel = 6
+try:
+    caps = stage_caps(batch.OPERATIONS, options.parallel, options.stage_limit)
+except ValueError as exc:
+    parser.error(str(exc))
+if (options.rolling is not None or options.retry_parallel is not None) and not (random_batch and options.finish):
+    parser.error("--rolling 和 --retry-parallel 需 --random3000 --finish")
+if options.rolling is None:
+    options.rolling = 10 if random_batch and options.finish else 0
+if options.retry_parallel is None:
+    options.retry_parallel = 4 if options.rolling else 0
+if options.retry_parallel and not options.rolling:
+    parser.error("提前重试需要启用首轮后处理")
 if options.publish_and_commit and not (random_batch and options.finish):
     parser.error("自动发布需 --random3000 --finish")
 if options.batch_dir and not random_batch:
@@ -88,6 +107,8 @@ def progress(message):
         "",
         message,
         "",
+        *([f"并发上限 · 主编纂 {options.parallel} 组 · 后处理 {options.rolling} 组 · 重试 {options.retry_parallel} 组", ""]
+          if random_batch else []),
         *[active[i] for i in sorted(active)],
         "",
         f"已定稿 {len(done['finalize']):,} / {len(words):,} 词，完成 {complete} / {len(groups)} 组。",
@@ -113,7 +134,7 @@ def progress(message):
 
 def run(i, stage, ws):
     start = now()
-    folder = W / "runs" / start.strftime("%Y%m%dT%H%M%S.%fZ")
+    folder = W / "runs" / (start.strftime("%Y%m%dT%H%M%S.%fZ") + f"-{i:03}-{stage}")
     folder.mkdir(parents=True)
     jobs = [batch.Job(stage, word, db, idx, scope if stage == "audit" else None) for word in ws]
     counts = collections.Counter()
@@ -164,6 +185,8 @@ def run(i, stage, ws):
             )
             if info:
                 retry_after = info.get("retry_after")
+                if "retry_after" in info and not blocked:
+                    blocked = "Codex CLI " + ",".join(info["signals"])
                 with lock_progress:
                     with (W / "calls.jsonl").open("a") as f:
                         f.write(json.dumps(info, ensure_ascii=False) + "\n")
@@ -199,35 +222,7 @@ def run(i, stage, ws):
     return blocked, retry_after
 
 
-def retry_delay(reason, consecutive, retry_after):
-    if reason == PARTIAL_REPLY:
-        return 0  # Each partial submission reduces the remaining workload.
-    if reason == NO_REPLY:
-        return (0, 60, 120, 240, 300)[min(consecutive - 1, 4)]
-    if any(k in reason for k in ("usage limit", "usage_limit", "quota")):
-        return retry_after or 1800
-    if any(k in reason for k in ("rate limit", "rate_limit")):
-        return retry_after or 300
-    if any(
-        k in reason
-        for k in (
-            "not supported",
-            "unexpected argument",
-            "not trusted",
-            "unrecognized",
-            "invalid value",
-            "permission denied",
-            "model is not available",
-            "not logged",
-            "unauthorized",
-            "operation not permitted",
-        )
-    ):
-        return 3600
-    return min(300, 15 * 2 ** min(consecutive - 1, 5))
-
-
-def process_group(i, attempt):
+def process_oxford_group(i, attempt):
     ws = groups[i]
     for j, stage in enumerate(actions):
         previous = None
@@ -245,20 +240,12 @@ def process_group(i, attempt):
                 break
             blocked, retry_after = run(i, stage, tasks)
             if not blocked:
-                if random_batch:
-                    continue  # Retry just the failed words up to the per-stage limit.
                 break
             with lock_progress:
                 if not any(w not in done[stage] and bad[stage, w] < attempt for w in tasks):
                     break
                 consecutive = consecutive + 1 if previous == blocked else 1
                 previous = blocked
-                if random_batch and blocked == NO_REPLY and consecutive >= 3:
-                    for word in tasks:
-                        if word not in done[stage]:
-                            bad[stage, word] = attempt
-                    progress(f"第 {i:03} 组连续三次未交稿，暂停本组")
-                    break
                 delay = retry_delay(blocked, consecutive, retry_after)
                 when = f"{delay} 秒后自动续跑" if delay else "立即重试未交词"
                 msg = f"第 {i:03} 组 · {labels[stage]} · {blocked}，{when}"
@@ -266,8 +253,6 @@ def process_group(i, attempt):
                 progress(msg)
             if delay:
                 time.sleep(delay)
-        if random_batch and not set(ws) <= done[stage]:
-            break
     with lock_progress:
         active.pop(i, None)
 
@@ -291,11 +276,19 @@ def process():
     if random_batch:
         bad.clear()  # Each explicit restart grants a fresh retry budget.
     progress("已加载分组和本地记录")
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        for attempt in ([3] if random_batch else range(1, 4)):
-            list(pool.map(lambda i: process_group(i, attempt), groups))
-            if len(done["finalize"]) == len(words):
-                break
+    if random_batch:
+        def log(message):
+            with lock_progress:
+                progress(message)
+
+        dispatch(groups, actions, done, bad, options.parallel, caps, run, log,
+                 lambda state: write(W / "queues.json", state))
+    else:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            for attempt in range(1, 4):
+                list(pool.map(lambda i: process_oxford_group(i, attempt), groups))
+                if len(done["finalize"]) == len(words):
+                    break
     if len(done["finalize"]) == len(words):
         if options.finish:
             progress("整批已定稿，正在核对查证、修订和补编")
@@ -322,8 +315,9 @@ if __name__ == "__main__":
         if options.rolling and not (W / "release/closure.json").exists():
             with (W.parent / "followup.log").open("ab") as log:
                 worker = subprocess.Popen(
-                    [sys.executable, "-B", str(root / "scripts/rolling.py"), "--batch-dir", str(W.parent),
-                     "--parallel", str(options.rolling)], env=environment(), stdin=subprocess.DEVNULL,
+                    [sys.executable, "-B", "-u", str(root / "scripts/rolling.py"), "--batch-dir", str(W.parent),
+                     "--parallel", str(options.rolling), "--retry-parallel", str(options.retry_parallel)],
+                    env=environment(), stdin=subprocess.DEVNULL,
                     stdout=log, stderr=subprocess.STDOUT)
         process()
     if options.finish:

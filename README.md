@@ -73,27 +73,25 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.
 
 候选词为两库共同收录的纯小写英文字母词头，排除 Oxford 3000（忽略大小写）和根目录 `dictionary/` 已有词头。按随机顺序检查底稿、朗文资料和可编写义项，补足后再打乱，固定为 100 组，每组 30 词。保留 `seed.txt`、`selection.json`、`words.txt` 和 `groups/`。复现抽样需要相同的输入库、已有正式词表和校验规则。续跑直接使用已保存的清单。
 
-确认本机 `/opt/homebrew/bin/codex` 已登录。下面的命令使用 Codex 额度，最多三组并行。每组依次编纂、讲解、反选、审核、修订、复核。有模型任务时，各阶段由独立 CLI 会话调度新子代理。按规则无需处理的词由本地程序跳过。失败只补未完成的词，整组通过再进入下一阶段，定稿在本地完成。
+确认本机 `/opt/homebrew/bin/codex` 已用 ChatGPT 账户登录。以下命令使用 Codex 额度，按既有词表续跑，默认最多同时处理 20 组。新批次须将 `--batch-dir` 改成抽样时使用的目录。
 
 ```sh
-uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --finish --publish-and-commit
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --batch-dir work/random3000 --finish
 ```
 
-进度见 `work/random3000/progress.md`。中断后用同一条命令续跑。`--finish` 在分组定稿后继续使用独立 Codex 会话查证、修订、补编和验收。查证仅接受有网页访问记录的来源。后续批次用 `random3000.py --output 目录` 另存，并向分组脚本传入同一 `--batch-dir 目录`。仅需定稿时省略两个选项。`--publish-and-commit` 仅在整批结案后按组发布，补编词另组，在本地 main 提交新增 JSON，不推送。冲突会停止发布并保留已有文件。
+| 流程 | 默认并发上限 | 进度 | 队列与限流状态（相对批次目录） |
+| --- | --- | --- | --- |
+| 主编纂 | `--parallel 6` | `progress.md` | `production/queues.json` |
+| 查证、修订、独立验收和补编 | `--rolling 10` | `followup.md` | `production/rolling/progress.json` |
+| 提前重试 | `--retry-parallel 4` | `retry.md` | `production/rolling/retry/progress.json` |
 
-加 `--rolling 4` 可在主流程之外并行处理最多 4 组。每组定稿后开始查证，由不同子代理修订和验收。最多一组同时补编原词表外的词头。进度见批次目录下的 `followup.md`。整批验收会重新核对跨组归属、补编覆盖和版本，只复用材料与任务仍一致的结果。
+主编纂的编纂、讲解、反选、审核、修订、复核、定稿各有独立队列。每组 30 词，整组通过才进入下一环节。远程环节分别派发新的子代理，失败只补未交或未通过的词。各环节共享主编纂总额度，可用 `--stage-limit audit=3 --stage-limit recheck=2` 等参数降低单环节上限。定稿在本地执行，默认一次一组。
 
-已带 `--finish` 运行的随机批次也能中途接入。另开一个终端运行以下命令，把目录改成当前批次。每批只启动一个后处理进程。
+定稿组立即进入后处理。查证通过独立 Codex 会话核对网页访问记录，修订和验收交给不同子代理。补编最多占用一个后处理位置。提前重试按原因分组，每组最多 4 词，每词一次。整批验收等待所有提前任务结束，复用有效结果，复核剩余事项和跨词条依赖。缺少证据的事项阻止结案。
 
-```sh
-uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/rolling.py --batch-dir work/random3000 --parallel 4
-```
+各流程按环节独立排队。临时限流时，受影响环节的并发减半，最低 1，优先遵守服务端等待时间。冷却后每连续成功 3 次恢复 1 个位置，直至上限。实际并发还取决于可用任务和账户额度。中断后用同一条命令续跑，已有结案记录时直接复查整批。
 
-首轮后处理启动后，可另开终端运行以下命令。重试程序持续接收已交稿组的失败词头，按原因分组，每组最多 4 词，每词提前重试一次。查证只采纳能核对访问记录的网页，上一轮意见只提供给查证和修订。重试进度见批次目录下的 `retry.md`，首轮统计保留在 `followup.md`。整批验收会等待重试结束，并重新核对未解决项。
-
-```sh
-uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/retry_rolling.py --batch-dir work/random3000 --parallel 3
-```
+省略 `--finish` 只运行至定稿。`--rolling 0` 关闭提前处理，`--retry-parallel 0` 只关闭提前重试。需要自动发布时加 `--publish-and-commit`，仅在整批结案后按组在本地 main 提交新增 JSON，补编另组，不推送。冲突时停止发布并保留已有文件。
 
 ## 发布正式词典
 

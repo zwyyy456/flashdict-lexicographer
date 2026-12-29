@@ -169,6 +169,9 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
             "quota",
             "rate limit",
             "rate_limit",
+            "http 429",
+            "status 429",
+            "too many requests",
             "not supported",
             "unrecognized",
             "invalid value",
@@ -207,7 +210,8 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
     reason = None
     if code or kinds["turn.failed"] or not kinds["turn.completed"]:
         reason = "Codex CLI %s %s" % (code, ",".join(signals) or "unspecified")
-    if any(s in signals for s in ("usage limit", "usage_limit", "quota", "rate limit", "rate_limit")):
+    if any(s in signals for s in ("usage limit", "usage_limit", "quota", "rate limit", "rate_limit",
+                                  "http 429", "status 429", "too many requests")):
         info["retry_after"] = retry_hint(text)
     return info, usage, reason
 

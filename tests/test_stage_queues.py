@@ -1,0 +1,137 @@
+"""Scheduling with in-memory group checkpoints, no model or network calls."""
+from collections import Counter
+from threading import Barrier
+import time
+from unittest import TestCase
+from unittest.mock import patch
+
+import batch
+from oxford3000_batch.stage_queues import dispatch, stage_caps, NO_REPLY, PARTIAL_REPLY
+
+
+class StageTests(TestCase):
+    actions = ["build", "audit", "finalize"]
+
+    def setUp(self):
+        self.done = {stage: set() for stage in self.actions}
+        self.bad = Counter()
+        self.history = []
+        self.messages = []
+
+    def start(self, groups, run, parallel=3, caps=()):
+        dispatch(groups, self.actions, self.done, self.bad, parallel,
+                 stage_caps(self.actions, parallel, caps), run, self.messages.append, self.history.append)
+
+    def test_invalid_caps(self):
+        for arg in ("audit=0", "typo=1", "audit", "build=4"):
+            with self.assertRaises(ValueError):
+                stage_caps(self.actions, 3, [arg])
+        with self.assertRaises(ValueError):
+            stage_caps(self.actions, 0, [])
+
+    def test_independent_limits_and_resume(self):
+        self.done["build"].update(["a", "b", "c"])
+        self.done["audit"].update(["a", "b"])
+        groups = {1: ["a"], 2: ["b"], 3: ["c"], 4: ["d"], 5: ["e"]}
+        barrier = Barrier(3)
+        seen = set()
+
+        def run(i, stage, words):
+            if stage not in seen:
+                seen.add(stage)
+                barrier.wait(timeout=3)
+            j = self.actions.index(stage)
+            if j:
+                self.assertTrue(set(groups[i]) <= self.done[self.actions[j-1]])
+            self.assertFalse(set(words) & self.done[stage])
+            self.done[stage].update(words)
+            return None, None
+
+        self.start(groups, run, caps=["build=1"])
+        self.assertEqual(self.done["finalize"], set("abcde"))
+        self.assertEqual([row["active"] for row in self.history[0].values()], [1, 1, 1])
+        for state in self.history:
+            self.assertLessEqual(sum(i["active"] for i in state.values()), 3)
+            self.assertTrue(all(i["active"] <= i["cap"] for i in state.values()))
+
+    def test_partial_and_exhausted_words(self):
+        calls = []
+
+        def run(i, stage, words):
+            calls.append((i, stage, words))
+            if words == ["a", "b"]:
+                self.done[stage].add("a")
+                return PARTIAL_REPLY, None
+            if words == ["b"]:
+                self.bad[stage, "b"] += 1
+            else:
+                self.done[stage].update(words)
+            return None, None
+
+        self.start({1: ["a", "b"], 2: ["c"]}, run)
+        self.assertEqual(self.done["finalize"], {"c"})
+        self.assertEqual([row[2] for row in calls if row[0] == 1], [["a", "b"]] + [["b"]] * 3)
+
+    def test_throttle_and_recovery_without_blocking_other_stage(self):
+        self.done["build"].add("b")
+        calls = []
+
+        def run(i, stage, words):
+            calls.append((i, stage, time.monotonic()))
+            if len(calls) == 1:
+                return "Codex CLI status 429", 0.05
+            self.done[stage].update(words)
+            return None, None
+
+        self.start({1: ["a"], 2: ["b"], 3: ["c"], 4: ["d"]}, run, parallel=1)
+        self.assertEqual(calls[1][:2], (2, "audit"))
+        self.assertGreaterEqual(min(t for _, s, t in calls[1:] if s == "build") - calls[0][2], 0.05)
+        self.history.clear()
+        calls.clear()
+        self.start({i: [str(i)] for i in range(12)}, run, parallel=4)
+        self.assertIn(2, [s["build"]["limit"] for s in self.history])
+        self.assertEqual(self.history[-1]["build"]["limit"], 4)
+        self.assertTrue(all(s["audit"]["limit"] == 4 for s in self.history))
+
+    def test_quota_cools_all_remote_stages_but_allows_finalization(self):
+        self.done["build"].update(["b", "c"])
+        self.done["audit"].add("c")
+        calls = []
+
+        def run(i, stage, words):
+            calls.append((i, stage))
+            if len(calls) == 1:
+                return "Codex CLI usage_limit", 0.05
+            self.done[stage].update(words)
+            return None, None
+
+        self.start({1: ["a"], 2: ["b"], 3: ["c"]}, run, parallel=1)
+        self.assertEqual(calls[1], (3, "finalize"))
+        self.assertEqual(self.done["finalize"], set("abc"))
+
+    def test_missing_reply_is_bounded(self):
+        with patch("oxford3000_batch.stage_queues.retry_delay", return_value=0):
+            self.start({1: ["a"]}, lambda *_: (NO_REPLY, None))
+        self.assertEqual(len(self.messages), 3)
+        self.assertFalse(self.done["finalize"])
+
+    def test_future_batch_defaults_and_explicit_override(self):
+        from pathlib import Path
+        import runpy
+        import sys
+        import tempfile
+        root = Path(batch.__file__).resolve().parent
+        script = root / "scripts/oxford3000_batch/run.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / "groups").mkdir()
+            for i in range(1, 101):
+                (folder / "groups" / f"{i:03}.txt").write_text(f"word{i}\n")
+            (folder / "words.txt").write_text("".join(f"word{i}\n" for i in range(1, 101)))
+            args = [str(script), "--batch-dir", tmp, "--random3000", "--finish"]
+            with patch("sys.argv", args), patch("sys.path", list(sys.path)):
+                options = runpy.run_path(str(script))["options"]
+            self.assertEqual((options.parallel, options.rolling, options.retry_parallel), (6, 10, 4))
+            with patch("sys.argv", [*args, "--rolling", "0"]), patch("sys.path", list(sys.path)):
+                options = runpy.run_path(str(script))["options"]
+            self.assertEqual((options.rolling, options.retry_parallel), (0, 0))

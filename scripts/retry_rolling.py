@@ -78,8 +78,9 @@ def watch(work, groups, client, parallel, db):
     if (work / "release/closure.json").exists():
         raise ValueError("总验收已接管")
     root = folder / "retry"
+    limits = getattr(client, "limits", None)
     reports, waiting, active, seen, done = {}, {}, {}, {}, {}
-    batch = 1000
+    batch = max([1000] + [int(p.name.split("-")[0]) for p in (folder / "calls").glob("[0-9]*-*.json")])
 
     def save(word, error, targets=()):
         group, reason = seen[word]
@@ -117,11 +118,12 @@ def watch(work, groups, client, parallel, db):
         pending = sorted(done.keys() - set(passed))
         current = {str(i): ws for i, ws in active.values()}
         stamp = datetime.now().astimezone().isoformat(timespec="seconds")
-        write(root / "progress.json", dict(total=len(seen), passed=passed, pending=pending,
+        write(root / "progress.json", dict(capacity=parallel, phases=limits.snapshot() if limits else {},
+                                           total=len(seen), passed=passed, pending=pending,
                                            active=current, queued=list(waiting), updated=stamp))
         lines = [f"# {work.parent.name} · 并行重试", "",
                  f"首轮未通过 {len(seen)} 词，重试通过 {len(passed)} 词，仍需整批复查 {len(pending)} 词。",
-                 f"正在处理 {sum(map(len, current.values()))} 词，排队 {len(waiting)} 词。", ""]
+                 f"并发上限 {parallel} 组，正在处理 {sum(map(len, current.values()))} 词，排队 {len(waiting)} 词。", ""]
         for i, words in current.items():
             lines.append(f"- 第 {i} 组 · " + "、".join(words))
         if pending:
@@ -133,8 +135,8 @@ def watch(work, groups, client, parallel, db):
         while True:
             upstream = running(work)
             scan()
-            if client.blocked:
-                raise RuntimeError(client.blocked)
+            if client.blocked or (limits and limits.blocked):
+                raise RuntimeError(client.blocked or limits.blocked)
             while waiting and len(active) < parallel:
                 buckets = defaultdict(list)
                 for word in waiting:
@@ -171,6 +173,7 @@ def watch(work, groups, client, parallel, db):
 
 
 if __name__ == "__main__":
+    from phase_limits import PhaseLimits
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--batch-dir", type=Path, required=True)
     parser.add_argument("--parallel", type=int, default=3, choices=range(1, 5))
@@ -181,4 +184,5 @@ if __name__ == "__main__":
     with (work / ".retry.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         client = rolling.CodexClient(rolling.Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
+        client.limits = PhaseLimits(args.parallel, log=rolling.log)
         watch(work, groups, client, args.parallel, rolling.ROOT / "work/structured_vocabulary")

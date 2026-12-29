@@ -4,7 +4,9 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 import fcntl
+import os
 from pathlib import Path
+import subprocess
 import sys
 import time
 
@@ -25,7 +27,7 @@ DIRECT = "每项首选一条最直接的权威来源。每个网页须分别独�
 
 
 def log(text):
-    print(datetime.now().astimezone().isoformat(timespec="seconds"), text, flush=True)
+    print(datetime.now().astimezone().isoformat(timespec="seconds") + " " + text, flush=True)
 
 
 def inspect_group(work, group, words):
@@ -81,7 +83,10 @@ def research(work, group, jobs, client, *, feedback=None):
         task = work / "rolling/web" / digest([origin, prompt])
         cost = Usage()
         log(f"第 {group:03} 组查证 {len(portion)} 项")
-        text, pages = client.invoke(prompt, cost, search=True)
+        limits = getattr(client, "limits", None)
+        def lookup():
+            return client.invoke(prompt, cost, search=True)
+        text, pages = limits.call("research", lookup, retries=2) if limits else lookup()
         write(task / "raw.json", dict(answer=text, opened=sorted(pages), usage=vars(cost)))
         answers = parse_json(text)
         if not isinstance(answers, dict):
@@ -101,7 +106,7 @@ def research(work, group, jobs, client, *, feedback=None):
     return sum(p.exists() for p in outstanding), len(outstanding)
 
 
-def revise(work, group, jobs, settings, db, *, feedback=None):
+def revise(work, group, jobs, settings, db, *, feedback=None, limits=None):
     """Synchronize only requests of the same role. No worker needs a shared model history."""
     from concurrent.futures import Future
     from queue import Queue
@@ -154,7 +159,11 @@ def revise(work, group, jobs, settings, db, *, feedback=None):
                 log(f"第 {group:03} 组派发独立子代理{phase} {len(pending)} 词")
                 try:
                     prompts = {w: task[0] for w, task in pending.items()}
-                    answers, info, _ = delegate_prompts(group, phase, settings, prompts)
+                    def dispatch():
+                        return delegate_prompts(group, phase, settings, prompts)
+                    stage = "revision" if phase == "修订" else "check"
+                    answers, info, _ = (limits.call(stage, dispatch, info=lambda r: r[1], retries=2)
+                                        if limits else dispatch())
                     write(work / "rolling/calls" / f"{group:03}-{time.time_ns()}.json", info)
                 except Exception as exc:
                     for _, response in pending.values():
@@ -176,7 +185,8 @@ def process_group(work, group, cases, owners, client, db, *, feedback=None):
         research(work, group, jobs, client, feedback=feedback)
     except (RuntimeError, ValueError) as exc:
         log(f"第 {group:03} 组检索中断，使用已核实部分，{str(exc)[:150]}")
-    results, failures = revise(work, group, jobs, client.settings, db, feedback=feedback)
+    results, failures = revise(work, group, jobs, client.settings, db, feedback=feedback,
+                               limits=getattr(client, "limits", None))
     targets = []
     for word, (doc, plan, checks, evidence_map) in results.items():
         for key, (action, reason, cite, changes) in plan.items():
@@ -194,7 +204,8 @@ def process_extras(work, group, incoming, client, db, index):
     from oxford3000_batch.early_extras import compile_extras
     from production import has_entry
     normal = [word for word in incoming if has_entry(db, word)]
-    completed = compile_extras(work, normal, db, index, group, log) if normal else set()
+    completed = compile_extras(work, normal, db, index, group, log,
+                               limits=getattr(client, "limits", None)) if normal else set()
     owners, cases, targets = {}, defaultdict(dict), []
     for word, requests in incoming.items():
         if word in normal and word not in completed:
@@ -215,7 +226,7 @@ def process_extras(work, group, incoming, client, db, index):
     return result
 
 
-def watch(work, groups, client, parallel, db, index):
+def watch(work, groups, client, parallel, db, index, *, ready=None):
     from concurrent.futures import wait, FIRST_COMPLETED
     folder = work / "rolling"
     words = [w for group in groups.values() for w in group]
@@ -228,6 +239,7 @@ def watch(work, groups, client, parallel, db, index):
     if marker.exists() and read(marker) != plan:
         raise ValueError("原始词表或分组已变更")
     write(marker, plan)
+    limits = getattr(client, "limits", None)
     all_words = set(words)
     scanned, done, active, incoming, consumed = set(), {}, {}, defaultdict(list), set()
     pending = {}
@@ -239,18 +251,31 @@ def watch(work, groups, client, parallel, db, index):
             if row[2] not in all_words and row not in incoming[row[2]]:
                 incoming[row[2]].append(row)
 
+    # First-pass receipts are written atomically, and retry has its own ledger.
+    # Reopening completed groups here would race the retry worker on the same words.
+    for path in sorted((folder / "results").glob("*.json")):
+        i = int(path.stem)
+        result = read(path)
+        done[i] = result
+        register(result.get("targets", []))
+        if i not in groups:
+            extra_id = max(extra_id, i)
+            consumed.update(result.get("accepted", []))
+            consumed.update(result.get("failed", {}))
+
     def progress():
         accepted = sum(len(row.get("accepted", [])) for row in done.values())
         failed = sum(len(row.get("failed", {})) for row in done.values())
         initial = sum(i in groups for i in done)
-        status = dict(scanned=len(scanned), total=len(groups), finished=initial, active=sorted(active.values()),
+        status = dict(capacity=parallel, phases=limits.snapshot() if limits else {},
+                      scanned=len(scanned), total=len(groups), finished=initial, active=sorted(active.values()),
                       queued=len(pending), extra=sorted(incoming), accepted=accepted, unresolved=failed)
         write(folder / "progress.json", status)
         write(work.parent / "followup.md", "\n".join([
             f"# {work.parent.name} · 定稿后处理", "",
             f"已分流 {len(scanned)} / {len(groups)} 组，已处理 {initial} 组。",
             f"修订或保留已通过独立验收 {accepted} 词，待复核 {failed} 词。",
-            f"排队 {len(pending)} 组，运行中 {sorted(active.values())}。编号大于 {max(groups)} 的为补编组。",
+            f"并发上限 {parallel} 组，排队 {len(pending)} 组，运行中 {sorted(active.values())}。编号大于 {max(groups)} 的为补编组。",
             f"另有 {len(incoming)} 个不在原词表的补编目标。", "",
             "本页只统计提前处理。最终结案由整批验收判定。",
             datetime.now().astimezone().isoformat(timespec="seconds"), ""]))
@@ -261,19 +286,23 @@ def watch(work, groups, client, parallel, db, index):
                 continue
             cases, links = inspect_group(work, i, members)
             register(links)
-            pending[i] = cases
+            if i not in done:
+                pending[i] = cases
             scanned.add(i)
             if len(scanned) % 10 == 0:
                 progress()
 
+    scan()
+    if ready:
+        ready()
     with ThreadPoolExecutor(max_workers=parallel) as pool:
-        last_scan = 0
+        last_scan = time.monotonic()
         while True:
             if len(scanned) < len(groups) and time.monotonic() - last_scan > 20:
                 scan()
                 last_scan = time.monotonic()
-            if client.blocked:
-                raise RuntimeError(client.blocked)
+            if client.blocked or (limits and limits.blocked):
+                raise RuntimeError(client.blocked or limits.blocked)
             while len(active) < parallel:
                 extra = sorted(incoming.keys() - consumed)[:30]
                 if extra and len(consumed) + len(extra) <= 100 and not any(i > max(groups) for i in active.values()):
@@ -318,23 +347,42 @@ def watch(work, groups, client, parallel, db, index):
 
 
 def main():
+    from phase_limits import PhaseLimits
+    from codex_client import environment
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--batch-dir", type=Path, required=True)
-    parser.add_argument("--parallel", type=int, default=3)
+    parser.add_argument("--parallel", type=int, default=10)
+    parser.add_argument("--retry-parallel", type=int, choices=range(5), default=0)
     args = parser.parse_args()
     folder = args.batch_dir.resolve()
     work = folder / "production"
     groups = {int(p.stem):p.read_text().splitlines() for p in sorted((folder / "groups").glob("*.txt"))}
-    if not 1 <= args.parallel <= 6 or any(not 1 <= len(ws) <= 30 for ws in groups.values()):
-        parser.error("每组须为 1–30 词，并发数 1–6")
+    if not 1 <= args.parallel <= 10 or any(not 1 <= len(ws) <= 30 for ws in groups.values()):
+        parser.error("每组须为 1–30 词，并发数 1–10")
+    worker = None
+
+    def ready():
+        nonlocal worker
+        if args.retry_parallel:
+            with (folder / "retry.log").open("ab") as output:
+                worker = subprocess.Popen(
+                    [sys.executable, "-B", "-u", str(ROOT / "scripts/retry_rolling.py"),
+                     "--batch-dir", str(folder), "--parallel", str(args.retry_parallel)],
+                    stdin=subprocess.DEVNULL, stdout=output, stderr=subprocess.STDOUT, env=environment())
+                write(folder / "retry.pid", str(worker.pid))
+
     with (work / ".rolling.lock").open("a") as lock:
         # Do not replay old first-pass results while an earlier retry worker drains.
         with (work / ".retry.lock").open("a") as retry:
             fcntl.flock(retry, fcntl.LOCK_EX | fcntl.LOCK_NB)
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         client = CodexClient(Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
+        client.limits = PhaseLimits(args.parallel, log=log)
+        write(folder / "followup.pid", str(os.getpid()))
         watch(work, groups, client, args.parallel, ROOT / "work/structured_vocabulary",
-              ROOT / "work/phrase_index/phrases.sqlite")
+              ROOT / "work/phrase_index/phrases.sqlite", ready=ready)
+    if worker and worker.wait():
+        raise RuntimeError("重试进程提前退出，请检查 retry.log")
 
 
 if __name__ == "__main__":
