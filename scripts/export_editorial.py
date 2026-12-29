@@ -17,6 +17,7 @@ from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
+SUPPORTED_POS = set(json.loads((ASSETS / "entry.v4.schema.json").read_text(encoding="utf8"))["$defs"]["pos"]["enum"])
 WORDS = "advice borrow expensive bank order match give go turn as if to refuse left bow".split()
 PHRASALS = ["give up", "go off"]
 NOTES = {"which_word", "synonyms", "mlt", "grammar", "british_american", "express",
@@ -72,6 +73,8 @@ def canonical_pos(pos):
 
 
 def matches_pos(lex, entry):
+    if any(ref["type"] == "inflection_of" for ref in lex.get("relations", [])):
+        return False
     return bool(set(lex["pos"].split(", ")).intersection(map(canonical_pos, entry.get("pos", []))))
 
 
@@ -84,6 +87,10 @@ def grammar(raw):
                "only before noun": ("position", "only_before_noun")}
     out = {}
     for label in raw:
+        if label.strip("[]") in ("uncountable, plural", "plural, uncountable"):
+            # Alternative uses in one source label, not two simultaneous constraints.
+            add(out, "restrictions", "also used in the plural")
+            label = "uncountable"
         for part in label.strip("[]").split(", "):
             if part not in mapping:
                 add(out, "restrictions", part)
@@ -647,9 +654,73 @@ def resolve_word_headers(doc):
     doc["lexemes"] = kept
 
 
+def repair_verb_table(word, forms):
+    """Recover a duplicated, mislabelled -ing row without guessing irregular forms."""
+    past = forms.get("past", [])
+    participle = forms.get("pastParticiple", [])
+    if forms.get("presentParticiple") or len(past) != 2 or past != participle:
+        return
+    stem = word.removesuffix("e")
+    if {f["text"] for f in past} != {stem + "ed", stem + "ing"}:
+        return
+    item = next(f for f in past if f["text"] == stem + "ing")
+    forms["presentParticiple"] = [item]
+    for slot in ("past", "pastParticiple"):
+        forms[slot] = [f for f in forms[slot] if f != item]
+
+
+def local_pos(tree, i):
+    return [r["value"] for r in tree.members[i] if r["kind"] == "pos"
+            and (r["parent_id"] == i or tree.parent(r) == "sensetop")]
+
+
+def split_uses(tree, root):
+    """Separate explicit local uses without copying header constraints or verb tables."""
+    extra, kept = [], []
+    for sense in root.get("senses", []):
+        src = sense["source"]
+        i = src["node"]
+        local = local_pos(tree, i)
+        variants = facts(src, "variant")
+        form = variants[0] if len(variants) == 1 else ""
+        pos = canonical_pos(local[0]) if len(local) == 1 else None
+        if not local and re.fullmatch(r"-[a-z]+", form) and any(
+                r["kind"] == "usage" and r["parent_id"] == i
+                and tidy(r["value"].strip("() ")) == "in adjectives" for r in tree.members[i]):
+            pos = "combining_form"
+        refs = [f for f in src.get("facts", []) if f["kind"] in
+                ("ptof", "ptppof", "ppof", "presptof", "thirdpsof")]
+        target = None
+        if (root["pos"] == "verb" and len(root["senses"]) > 1 and not src.get("definitions")
+                and len(refs) == 1 and len(refs[0].get("targets", [])) == 1):
+            target = refs[0]["targets"][0].split("#")[0]
+        if not target and (pos not in SUPPORTED_POS or pos == root["pos"]):
+            kept.append(sense)
+            continue
+        lex = dict(source=tree.origin(i), pos="verb" if target else pos, senses=[sense])
+        if target:
+            lex["relations"] = [dict(type="inflection_of", text=target)]
+        elif form and (pos == "combining_form" or form.casefold().rstrip("!") in
+                       (tree.word.casefold(), "the " + tree.word.casefold())):
+            add(sense, "patterns", dict(text=form))
+        if pos != "combining_form" and "pronunciations" in root:
+            lex["pronunciations"] = deepcopy(root["pronunciations"])
+        extra.append(lex)
+    if not extra:
+        return [root]
+    if kept:
+        root["senses"] = kept
+    else:
+        del root["senses"]
+    return [root, *extra] if kept or root.get("expressions") or root.get("relations") else extra
+
+
 def oxford_lexemes(tree):
     if tree.pos:
-        return [tree.oxford(tree.root)]
+        root = tree.oxford(tree.root)
+        if root["pos"] == "verb":
+            repair_verb_table(tree.word, root.get("inflections", {}))
+        return split_uses(tree, root)
     # Some numerals put the POS on each main sense instead of the header.
     # Require the complete number + noun pattern, ignoring nested examples.
     labels = []
@@ -658,8 +729,7 @@ def oxford_lexemes(tree):
             continue
         if tree.rows[i]["kind"] != "sense":
             return []
-        local = [r["value"] for r in tree.members[i] if r["kind"] == "pos"
-                 and (r["parent_id"] == i or tree.parent(r) == "sensetop")]
+        local = local_pos(tree, i)
         if len(local) != 1:
             return []
         labels.append(local[0])
@@ -677,12 +747,34 @@ def oxford_lexemes(tree):
     return [number, noun]
 
 
+def scope_links(ox, word, lex):
+    """Keep raw source evidence, even when the linked POS rules out a synonym."""
+    for sense in leaves(lex):
+        for ref in list(sense.get("relations", [])):
+            if ref["type"] not in ("synonym", "antonym"):
+                continue
+            targets = trees(ox, "oaldpe", ref["text"])
+            if (targets and all(t.pos for t in targets)
+                    and not any(matches_pos(lex, {"pos": p.split(", ")}) for t in targets for p in t.pos)
+                    and not any(local_pos(t, i) for t in targets for i in t.groups[t.root])):
+                sense["relations"].remove(ref)
+        if not sense.get("relations"):
+            sense.pop("relations", None)
+    for phrase in lex.get("expressions", []):
+        for group in list(phrase.get("collocations", [])):
+            if group.get("slot", "").casefold().startswith(word.casefold() + " is used "):
+                add(lex, "collocations", group)
+                phrase["collocations"].remove(group)
+        if not phrase.get("collocations"):
+            phrase.pop("collocations", None)
+
+
 def word_draft(ox, lm, word):
     """Select all homographs, preserving the actual lookup key in each source."""
     main = [(tree, lex) for tree in trees(ox, "oaldpe", word) for lex in oxford_lexemes(tree)]
     if not main:
         raise ValueError(f"{word}: no Oxford lexeme with a POS and this spelling")
-    doc = dict(schemaVersion=4, type="word", headword=word,
+    doc = dict(schemaVersion=4, structureVersion=1, type="word", headword=word,
                lexemes=[lex for _, lex in main])
     other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]
     if all(tree.pos == ["phrasal verb"] for tree, _ in main):
@@ -705,6 +797,14 @@ def word_draft(ox, lm, word):
         doc["longman"] = other
     if doc["type"] == "word":
         resolve_word_headers(doc)
+        for lex in doc["lexemes"]:
+            scope_links(ox, word, lex)
+            variants = facts(lex["source"], "variant")
+            if (len(doc["lexemes"]) == 1 and len(variants) == 1
+                    and not facts(lex["source"], "context_label")
+                    and set(facts(lex["source"], "label")) &
+                    {"(both British English)", "(both North American English)"}):
+                add(doc, "variants", variants[0])
     return doc
 
 

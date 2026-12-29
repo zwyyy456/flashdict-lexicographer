@@ -29,6 +29,8 @@ def badges(item):
             result.extend(v)
         elif k == "gradable":
             result.append("gradable" if v else "not gradable")
+        elif v == "both" and k in ("countability", "transitivity"):
+            result.append("countable and uncountable" if k == "countability" else "transitive and intransitive")
         else:
             result.append(v.replace("_", " "))
     for terms in item.get("labels", {}).values():
@@ -60,7 +62,7 @@ def usage(item):
     links = []
     for ref in item.get("relations", []):
         target = quote(ref.get("lookup", ref["text"]), safe="")
-        label = {"synonym": "同义词 ", "antonym": "反义词 "}.get(ref["type"], "")
+        label = {"synonym": "同义词 ", "antonym": "反义词 ", "inflection_of": "原形 "}.get(ref["type"], "")
         links.append(f'{label}<a href="entry://{target}">{escape(ref["text"])}</a>')
     return result + tag("related-senses", " · ".join(links))
 
@@ -77,6 +79,18 @@ def pronunciations(item):
     return "".join(spans)
 
 
+def expression_title(block):
+    # Keep search aliases in JSON without repeating permutations of the same slots.
+    title = block["text"]
+    slots = [set(token.split("/")) for token in title.split()]
+    shown = [title]
+    for variant in block.get("variants", []):
+        words = variant.split()
+        if len(words) != len(slots) or any(not set(w.split("/")) <= s for w, s in zip(words, slots)):
+            shown.append(variant)
+    return " | ".join(shown)
+
+
 def render(doc):
     counter = count(1)
     body = tag("entry-header", tag("headword", escape(doc["headword"]), "h1") +
@@ -90,6 +104,7 @@ def render(doc):
         phrases = ""
         for block in [lex, *lex.get("expressions", [])]:
             content = ""
+            title = expression_title(block) if block is not lex else ""
             for group in sections(block):
                 label = group.get("label", {})
                 heading = "　".join(filter(None, [group.get("pattern"), label.get("en"), label.get("zh")]))
@@ -97,7 +112,7 @@ def render(doc):
                 for sense in group["senses"]:
                     definition = sense["definition"]
                     # Standalone cards keep ancestor shells but lose their sibling headers.
-                    context = " · ".join(filter(None, (pos, block.get("text"), heading)))
+                    context = " · ".join(filter(None, (pos, title, heading)))
                     shared = badges(lex)
                     if block is not lex:
                         shared += badges(block)
@@ -117,7 +132,7 @@ def render(doc):
             if block is lex:
                 main += content
             else:
-                header = tag("expression-text", escape(block["text"]), "h3") + pronunciations(block) + usage(block)
+                header = tag("expression-text", escape(title), "h3") + pronunciations(block) + usage(block)
                 phrases += tag("expression", tag("expression-header", header, "header") + content)
         body += tag("lexeme", main + tag("expressions", phrases))
     return tag("fd-dict entry", body, "article")

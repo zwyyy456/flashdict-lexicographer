@@ -4,7 +4,7 @@ from copy import deepcopy
 from jsonschema import ValidationError
 
 from mode_b import (added_sense, addition_route, append_sense, entries, phrase_block,
-                    product, require_fields, supplements)
+                    product, require_fields, scope_usage, supplements)
 from word_v4 import EDITORIAL, FINAL
 
 USAGE = {"notes", "grammar", "labels", "patterns", "collocations"}
@@ -179,6 +179,7 @@ def apply(doc, patches, refs, issues):
                 changed.update(fields)
             if keys - covered:
                 raise ScopeError(f"关联补丁未覆盖审核目标 {sorted(keys - covered)}")
+            scope_usage(trial)
             EDITORIAL.validate(trial)
             FINAL.validate(product(trial))
         except (ValidationError, ValueError, TypeError, KeyError, IndexError) as e:

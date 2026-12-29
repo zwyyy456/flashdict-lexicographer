@@ -12,10 +12,11 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flashdict-proofreader/scripts"))
 from extract_structure import extract
+from export_editorial import grammar, repair_verb_table
 from extract_phrase_links import SCHEMA, assemble, read_source
 import proofread
 import word_v4
-from mode_b import entries, merge, product, supplements, values
+from mode_b import addition_options, entries, merge, product, scope_usage, supplements, values
 from word_v4 import EDITORIAL, FINAL, build, prepare, publish, read, write
 from proofread import audit, review
 
@@ -55,6 +56,134 @@ class ModeBTests(unittest.TestCase):
             with closing(sqlite3.connect(self.root / (book + ".sqlite"))) as db:
                 extract(db, book, [(key.encode(), text.encode()) for key, text in pages.items()])
                 db.commit()
+
+    def test_duplicate_ing_rows_move_with_ipa_only_for_regular_pairs(self):
+        ing = dict(text="racing", pronunciations={"uk": [{"ipa": "ˈreɪsɪŋ"}]})
+        rows = [dict(text="raced"), ing]
+        forms = dict(past=rows, pastParticiple=deepcopy(rows))
+        for other in (dict(past=rows), dict(forms, presentParticiple=[ing]),
+                      dict(forms, pastParticiple=[dict(text="raced")])):
+            before = deepcopy(other)
+            repair_verb_table("race", other)
+            self.assertEqual(other, before)
+        repair_verb_table("race", forms)
+        self.assertEqual(forms, dict(past=rows[:1], pastParticiple=rows[:1], presentParticiple=[ing]))
+
+    def test_local_pos_separates_uses_but_ignores_nested_labels(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
+        <span class="pos">adjective</span><span class="grammar">[only before noun]</span></div>
+        <div class="sense"><span class="x"><span class="pos">verb</span></span></div>
+        <div class="sense"><span class="v">the test</span><span class="pos">noun</span></div>
+        <div class="sense"><span class="v">-tested</span><span class="use">(in adjectives )</span></div>
+        </div>"""
+        self.books({"test": ox})
+        doc = prepare(self.root, "test", self.root)
+        adj, noun, suffix = doc["lexemes"]
+        self.assertEqual([adj["pos"], noun["pos"], suffix["pos"]], ["adjective", "noun", "combining_form"])
+        self.assertEqual(adj["grammar"]["position"], "only_before_noun")
+        for lex, form in [(noun, "the test"), (suffix, "-tested")]:
+            self.assertNotIn("grammar", lex)
+            self.assertEqual(lex["senses"][0]["patterns"], [{"text": form}])
+
+    def test_inflection_pointer_has_no_unrelated_verb_content(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
+        <span class="pos">verb</span><span class="grammar">[transitive]</span></div>
+        <div class="sense"><span class="def">to try</span></div>
+        <div class="sense"><span class="xrefs" xt="ptof">
+        <a class="Ref" href="entry://other#one">past tense of other</a></span></div></div>"""
+        self.books({"test": ox})
+        doc = prepare(self.root, "test", self.root)
+        main, pointer = doc["lexemes"]
+        self.assertEqual(pointer["relations"], [dict(type="inflection_of", text="other")])
+        self.assertNotIn("grammar", pointer)
+        self.assertIn("grammar", main)
+        self.assertNotIn("词元2", dict(addition_options(doc))["L1"])
+
+    def test_scoped_defaults_preserve_explicit_values_and_legacy_documents(self):
+        self.assertEqual(grammar(["[plural]"]), {"number": "plural_only"})
+        self.assertNotIn("number", grammar(["[uncountable, plural]"]))
+        self.books()
+        doc = prepare(self.root, "test", self.root)
+        lex = doc["lexemes"][0]
+        lex["grammar"] = {"transitivity": "intransitive"}
+        lex["labels"] = {"region": ["British English"], "sensitivity": ["offensive"]}
+        list(entries(doc))[1][-1]["labels"] = {"region": ["North American English"]}
+        legacy = deepcopy(doc)
+        del legacy["structureVersion"]
+        merge(legacy, self.reply)
+        self.assertIn("grammar", legacy["lexemes"][0])
+        merge(doc, self.reply)
+        self.assertNotIn("structureVersion", product(doc))
+        first, second, extra, phrase = [s for *_, s in entries(doc)]
+        self.assertEqual(lex["labels"], {"sensitivity": ["offensive"]})
+        self.assertNotIn("grammar", lex)
+        self.assertEqual(first["labels"]["region"], ["British English"])
+        self.assertEqual(second["labels"]["region"], ["North American English"])
+        self.assertEqual(first["grammar"]["transitivity"], "intransitive")
+        self.assertEqual(extra["grammar"]["transitivity"], "transitive")
+        self.assertNotIn("labels", extra)
+        self.assertNotIn("grammar", phrase)
+        before = deepcopy(doc)
+        scope_usage(doc)
+        self.assertEqual(doc, before)
+
+    def test_attested_article_frame_can_supply_missing_noun(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
+        <span class="pos">adjective</span></div><div class="sense"></div></div>"""
+        lm = """<div class="entry"><div class="entryhead"><span class="hwd">test</span>
+        <span class="pos">noun</span></div><div class="sense"><span class="lexunit">the test</span>
+        <span class="def">a trial</span></div></div>"""
+        self.books({"test": ox}, {"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        self.assertIn("牛津缺 noun", dict(addition_options(doc))["L1"])
+        merge(doc, dict(lexemes=[dict(senses=[body("测试的")]), dict(senses=[body("试验", source="L1")])]))
+        noun = doc["lexemes"][1]
+        self.assertEqual(noun["senses"][0].pop("patterns"), [dict(text="the test")])
+        with self.assertRaisesRegex(ValueError, "句型"):
+            product(doc)
+
+    def test_regional_pair_and_cross_pos_synonym(self):
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
+        <span class="pos">adjective</span><span class="v">tested</span>
+        <span class="labels">(both British English)</span></div>
+        <div class="sense"><span class="xrefs" xt="syn"><a class="Ref" href="entry://try#one">
+        <span class="xr-g"><span class="xh">try</span></span></a></span></div></div>"""
+        self.books({"test": ox, "try": OX.replace("test</h1>", "try</h1>")})
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, dict(lexemes=[dict(senses=[body("测试的")])]))
+        lex = doc["lexemes"][0]
+        self.assertEqual(doc["variants"], ["tested"])
+        self.assertEqual(lex["labels"]["region"], ["British English"])
+        self.assertNotIn("relations", lex["senses"][0])
+        self.assertTrue(values(lex["senses"][0], "syn"))
+
+    def test_present_participle_frame_requires_attested_spelling(self):
+        self.books(lm={"test": LM.replace("test for</span>",
+                                          "be testing</span><span class='def'>to be difficult</span>")})
+        doc = prepare(self.root, "test", self.root)
+        lex = doc["lexemes"][0]
+        self.assertNotIn("add_sense", dict(addition_options(doc))["L3"])
+        lex["inflections"] = {"presentParticiple": [dict(text="testing")]}
+        self.assertIn("add_sense", dict(addition_options(doc))["L3"])
+        self.reply["lexemes"][0]["senses"].append(body("有难度", source="L3"))
+        merge(doc, self.reply)
+        extra = lex["senseGroups"][-1]["senses"][-1]
+        self.assertEqual(extra["patterns"], [dict(text="be testing")])
+
+    def test_proofreader_flags_ambiguous_aliases_and_shared_tables(self):
+        self.books()
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        lex = doc["lexemes"][0]
+        for *_, sense in list(entries(doc))[:2]:
+            sense["collocations"] = [dict(kind="group", slot="noun", items=["object"])]
+        phrase = lex["expressions"][0]
+        phrase["text"] = "try/test the water"
+        lex["expressions"].append(dict(deepcopy(phrase), text="test/try the water"))
+        hints = proofread.check(doc, self.root)["structureHints"]
+        self.assertTrue(any("搭配表" in h for h in hints))
+        self.assertTrue(any("短语变体" in h for h in hints))
+        self.assertEqual(len(lex["expressions"]), 2)
 
     def test_prepare_merge_rebuild(self):
         self.books()

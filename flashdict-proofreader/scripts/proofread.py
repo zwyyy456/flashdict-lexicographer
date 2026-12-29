@@ -19,7 +19,8 @@ from jsonschema import ValidationError
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from audit_contract import VERSION, instructions, output_rules, validate_audit
 from export_editorial import connect, direct_rule, filename, normalize, sense_candidates, leaves, trees
-from mode_b import addition_options, compound_heads, fixed_phrases, entries, materials, product, supplements, validate_additions
+from mode_b import (addition_options, compound_heads, fixed_phrases, entries, materials,
+                    phrase_forms, product, supplements, validate_additions, values)
 from word_v4 import EDITORIAL, FINAL, ROOT, parse_json, read, write
 
 
@@ -79,7 +80,7 @@ def published_usage(lex, block, group, sense):
     if group is not block:
         scopes.append(("group", group))
     scopes.append(("sense", sense))
-    fields = ("pronunciations", "inflections", "grammar", "labels", "patterns", "collocations", "relations")
+    fields = ("pronunciations", "inflections", "grammar", "labels", "patterns", "collocations", "relations", "variants")
     return {name: {key: row[key] for key in fields if key in row}
             for name, row in scopes if any(key in row for key in fields)}
 
@@ -155,6 +156,50 @@ def audit_prompt(doc, report):
     return text
 
 
+def structure_hints(doc):
+    """Flag ambiguous evidence for the proofreader, without merging distinct meanings."""
+    phrases, collocations = {}, {}
+    for i, lex in enumerate(doc["lexemes"], 1):
+        if (doc["headword"] + "s" in values(lex, "variant") and
+                any(p["ipa"].endswith("z") and not p.get("condition")
+                    for pronunciations in lex.get("pronunciations", {}).values() for p in pronunciations)):
+            yield f"词元{i}有加 s 的变体，请核对以 /z/ 结尾的读音属于哪种拼写"
+    for n, (lex, block, group, sense) in enumerate(entries(doc), 1):
+        if block is not lex:
+            forms = frozenset(phrase_forms(block["text"]))
+            key = (id(lex), forms)
+            earlier, first = phrases.setdefault(key, (n, block))
+            if sense is next(leaves(block)):
+                if block is not first:
+                    yield f"第{earlier}、{n}义的短语变体相同，请核对是否重复收录"
+                for variant in values(block, "variant"):
+                    if variant not in block.get("variants", []) and variant not in block["text"]:
+                        yield f"第{n}义核对短语变体及其语域 {variant}"
+            continue
+        for variant in values(sense, "variant"):
+            if (variant.startswith(doc["headword"] + " ") and
+                    not any(variant in p["text"] for p in sense.get("patterns", []))):
+                yield f"第{n}义核对是否须展示完整形式 {variant}"
+        if sense.get("collocations"):
+            key = (id(lex), json.dumps(sense["collocations"], sort_keys=True))
+            earlier = collocations.setdefault(key, n)
+            if earlier != n:
+                yield f"第{earlier}、{n}义搭配表完全相同，请核对搭配是否适用于两义"
+        if lex["pos"] != "verb" or sense["source"]["book"] != "oaldpe":
+            continue
+        trans = sense.get("grammar", {}).get("transitivity", lex.get("grammar", {}).get("transitivity"))
+        if trans not in ("transitive", "intransitive"):
+            continue
+        for code, (entry, parent, other) in supplements(doc).items():
+            if entry["source"]["node"] not in lex.get("longmanNodes", []):
+                continue
+            if len(list(leaves(entry))) != 1 or len(list(leaves(lex))) != 1:
+                continue
+            labels = values(other, "grammar") or values(parent, "grammar") or values(entry, "grammar")
+            if any(re.search(r"\bintransitive\b", t) and re.search(r"\btransitive\b", t) for t in labels):
+                yield f"第{n}义只标 {trans}，请核对 {code} 的及物性和补语要求 {labels}"
+
+
 def check(doc, db):
     """Recompute review evidence from the current editorial, never from a stale job."""
     rows = list(entries(doc))
@@ -164,8 +209,11 @@ def check(doc, db):
         source = sense["source"]
         if source["book"] == "ldoce6":
             additions.append(dict(sense=i, node=source["node"], source=codes[source["node"]]))
-    return dict(headword=doc["headword"], additions=additions, overlap=overlap(doc, db),
-                longman=alignment_report(doc))
+    report = dict(headword=doc["headword"], additions=additions, overlap=overlap(doc, db),
+                  longman=alignment_report(doc))
+    if doc.get("structureVersion") and (hints := list(structure_hints(doc))):
+        report["structureHints"] = hints
+    return report
 
 
 def alignment_report(doc):

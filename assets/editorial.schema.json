@@ -7,6 +7,10 @@
     "schemaVersion": {
       "const": 4
     },
+    "structureVersion": {
+      "const": 1,
+      "description": "新底稿采用分义词性和来源范围规则。未标版本的历史底稿按原规则回放。"
+    },
     "headword": {
       "type": "string",
       "pattern": "\\S"

@@ -1,13 +1,10 @@
 """Build a single word's writing task, then merge only author-owned fields."""
 from copy import deepcopy
-import json
 import re
 
 from quality import QUALITY
-from export_editorial import (ASSETS, add, canonical_pos, facts, grammar, leaves, lexeme_pairs,
+from export_editorial import (SUPPORTED_POS, add, canonical_pos, facts, grammar, leaves, lexeme_pairs,
                               matches_pos, normalize, sections)
-
-SUPPORTED_POS = set(json.loads((ASSETS / "entry.v4.schema.json").read_text(encoding="utf8"))["$defs"]["pos"]["enum"])
 
 PROMPT = QUALITY + "\n" + """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
@@ -91,14 +88,27 @@ def compound_heads(form):
     return parts if all(re.fullmatch(r"[A-Za-z]+(?:-[A-Za-z]+)+", p) for p in parts) else []
 
 
-def verb_frame(doc, row):
-    """Only recognize explicit amount slots and attested passive frames."""
+def main_frame(doc, row):
+    """Recognize attested frames that belong on a main sense, not a separate idiom."""
     entry, group, sense = row
     forms = fixed_phrases(group, sense)
-    if entry.get("pos") != ["verb"] or len(forms) != 1 or not sense["source"].get("definitions"):
+    if len(forms) != 1 or not sense["source"].get("definitions"):
         return None
     title = forms[0]
     head = re.escape(doc["headword"])
+    if doc.get("structureVersion") and entry.get("pos") == ["noun"]:
+        if title == "the " + doc["headword"] and missing_pos(doc, entry):
+            return title
+        if re.fullmatch(r"an? [a-zA-Z]+(?:/[a-zA-Z]+)+ etc\.? " + head, title):
+            return "a/an … " + doc["headword"]
+    if entry.get("pos") != ["verb"]:
+        return None
+    if doc.get("structureVersion"):
+        if title == "be " + doc["headword"] and title.endswith("ed"):
+            return title
+        if any(title == "be " + f["text"] for lex in doc["lexemes"] if matches_pos(lex, entry)
+               for f in lex.get("inflections", {}).get("presentParticiple", [])):
+            return title
     if re.fullmatch(head + r" [£$€]\d[\d,.]*(?:/[£$€]\d[\d,.]*)* etc\.?", title):
         return title
     match = re.fullmatch(r"be (\w+) (?:\(\w+\) )?[a-z]+(?:/[a-z]+)+ etc (?:somebody|something)", title)
@@ -109,7 +119,14 @@ def verb_frame(doc, row):
 
 
 def missing_pos(doc, entry):
-    """Only an explicit, single Longman POS can extend the Oxford inventory."""
+    """Require a single, unambiguous missing POS."""
+    if (doc.get("structureVersion") and doc["type"] == "word"
+            and entry.get("pos") == ["adjective", "adverb"] and len(list(leaves(entry))) == 1):
+        existing = {pos for lex in doc["lexemes"] if lex["source"]["book"] == "oaldpe"
+                    for pos in lex["pos"].split(", ")}
+        if "adjective" in existing and "adverb" not in existing:
+            return "adverb"
+        return None
     if doc["type"] != "word" or len(entry.get("pos", [])) != 1:
         return None
     raw = entry["pos"][0]
@@ -201,7 +218,7 @@ def addition_route(doc, row, lex):
         return None, "缺少独立释义"
     if not forms:
         return "add_sense", "主词义"
-    if frame := verb_frame(doc, row):
+    if frame := main_frame(doc, row):
         return "add_sense", "句型 " + frame
     title = phrase_title(doc, group, sense)
     if not title:
@@ -230,7 +247,7 @@ def addition_options(doc):
                 op, reason = addition_route(doc, row, lex)
                 if op:
                     options.append(f"{reason} {op} 词元{i}")
-        if not options and (pos := missing_pos(doc, row[0])):
+        if pos := missing_pos(doc, row[0]):
             op, reason = addition_route(doc, row, {"pos": pos})
             if op == "add_sense":
                 options.append(f"牛津缺 {pos}，编纂可另增词元，修订限 manual")
@@ -330,6 +347,8 @@ def add_labels(block):
         for text in raw.strip("()").split(", "):
             if "English" in text:
                 key = "region"
+                if text in ("both British English", "both North American English"):
+                    text = text.removeprefix("both ")
             elif text in ("informal", "formal", "rather formal", "spoken", "slang", "literary",
                           "especially spoken", "written", "very informal", "very formal"):
                 key = "register"
@@ -342,6 +361,38 @@ def add_labels(block):
             else:
                 continue
             add(block.setdefault("labels", {}), key, text)
+
+
+def scope_usage(doc):
+    """Keep Oxford header restrictions on their own uses when a child diverges."""
+    if not doc.get("structureVersion"):
+        return
+    for lex in doc["lexemes"]:
+        for block in [lex, *lex.get("expressions", [])]:
+            if block["source"]["book"] != "oaldpe":
+                continue
+            rows = [(g, s) for g in sections(block) for s in g["senses"]]
+            original = [(g, s) for g, s in rows if s["source"]["book"] == "oaldpe"]
+            if not original:
+                continue
+            for field, keys in (("grammar", ("countability", "number", "transitivity", "position", "voice")),
+                                ("labels", ("region", "register", "attitude", "time"))):
+                header = block.get(field, {})
+                for key in keys:
+                    if key not in header:
+                        continue
+                    # An explicit local value takes precedence. Never rewrite a labelled group
+                    # or propagate a restriction into an unrelated supplemental sense.
+                    different = any(key in item.get(field, {}) and item[field][key] != header[key]
+                                    for g, s in original for item in (g, s) if item is not block)
+                    if not different and len(original) == len(rows):
+                        continue
+                    value = header.pop(key)
+                    for group, sense in original:
+                        if group is block or key not in group.get(field, {}):
+                            sense.setdefault(field, {}).setdefault(key, deepcopy(value))
+                if not header:
+                    block.pop(field, None)
 
 
 def origin(block):
@@ -411,7 +462,7 @@ def validate_additions(doc):
                 and sections(lex)[0]["senses"][0]["source"]["book"] == "ldoce6"
                 and entry["source"]["node"] not in lex.get("longmanNodes", [])):
             raise ValueError(f"{key} 与仅有词头的词元所匹配的朗文来源不符")
-        frame = verb_frame(doc, (entry, parent, sense))
+        frame = main_frame(doc, (entry, parent, sense))
         if frame and (block is not lex or {"text": frame} not in item.get("patterns", [])):
             raise ValueError(f"{key} 应保留主词义句型 {frame}")
         if block is lex and fixed_phrases(parent, sense) and not frame:
@@ -447,7 +498,9 @@ def added_sense(doc, row):
     # A child refines its parent's constraint. Do not borrow sibling facts,
     # guesses from text matches, or restrictions scoped to examples/variants.
     constraints = {}
-    scopes = [entry] if len(entry.get("pos", [])) == 1 and not fixed_phrases(group, sense) else []
+    frame = main_frame(doc, row)
+    inherit = not fixed_phrases(group, sense) or (doc.get("structureVersion") and frame)
+    scopes = [entry] if len(entry.get("pos", [])) == 1 and inherit else []
     if group is not entry:
         scopes.append(group)
     for scope in [*scopes, sense]:
@@ -459,9 +512,17 @@ def added_sense(doc, row):
                 constraints[k] = v
     if constraints:
         result["grammar"] = constraints
-    if frame := verb_frame(doc, row):
+    if frame:
         result["patterns"] = [{"text": frame}]
+        if doc.get("structureVersion") and frame == "be " + doc["headword"] and frame.endswith("ed"):
+            result.setdefault("grammar", {}).setdefault("voice", "passive_only")
     add_labels(result)
+    if doc.get("structureVersion"):
+        for scope in reversed(scopes):
+            parent = {"source": scope.get("source", {})}
+            add_labels(parent)
+            for key, labels in parent.get("labels", {}).items():
+                result.setdefault("labels", {}).setdefault(key, labels)
     return result
 
 
@@ -626,6 +687,7 @@ def merge(doc, reply):
             raise ValueError(f"{path}: 仅有词头，请按匹配的朗文来源补写正文")
         for evidence, target in routed:
             append_sense(phrase_block(doc, lex, evidence), target)
+    scope_usage(doc)
     return set(validate_additions(doc).values())
 
 
@@ -640,4 +702,4 @@ def product(doc):
             return {k: clean(v) for k, v in value.items()
                     if k not in ("source", "inflectionBase", "longmanCandidates", "longmanNodes")}
         return value
-    return clean({k: v for k, v in doc.items() if k not in ("longman", "oxfordHeaders")})
+    return clean({k: v for k, v in doc.items() if k not in ("longman", "oxfordHeaders", "structureVersion")})

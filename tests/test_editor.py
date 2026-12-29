@@ -177,6 +177,17 @@ class EditorTests(unittest.TestCase):
             self.assertEqual(same, doc)
             self.assertEqual(result["P1"]["status"], "blocked")
 
+    def test_usage_patch_moves_conflicting_header_to_unmodified_senses(self):
+        self.doc["lexemes"][0]["grammar"] = {"transitivity": "intransitive"}
+        patches = {"P1": ["update_usage", 1, {"grammar": {"transitivity": "both"}}]}
+        issues = {"F1": dict(n=1, field="usage")}
+        doc, records = apply(self.doc, patches, {"P1": ["F1"]}, issues)
+        self.assertEqual(records["P1"]["status"], "applied")
+        self.assertNotIn("grammar", doc["lexemes"][0])
+        self.assertEqual([s.get("grammar", {}).get("transitivity") for *_, s in entries(doc)],
+                         ["both", "intransitive", None])
+        self.assertIn("grammar", self.doc["lexemes"][0])
+
     def test_example_index_and_usage_scope(self):
         issues = {"F1": dict(n=1, field="example", target="examples[0].zh"), "F2": dict(n=2, field="usage")}
         patches = {"P1": ["replace_example", 1, {"index": 0, "zh": "每天测试。"}],
