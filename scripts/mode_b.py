@@ -97,7 +97,7 @@ def main_frame(doc, row):
     title = forms[0]
     head = re.escape(doc["headword"])
     if doc.get("structureVersion") and entry.get("pos") == ["noun"]:
-        if title == "the " + doc["headword"] and missing_pos(doc, entry):
+        if title in ("the " + doc["headword"], "play " + doc["headword"]) and missing_pos(doc, entry):
             return title
         if re.fullmatch(r"an? [a-zA-Z]+(?:/[a-zA-Z]+)+ etc\.? " + head, title):
             return "a/an … " + doc["headword"]
@@ -105,6 +105,8 @@ def main_frame(doc, row):
         return None
     if doc.get("structureVersion"):
         if title == "be " + doc["headword"] and title.endswith("ed"):
+            return title
+        if title == "be " + doc["headword"].removesuffix("e") + "ed" and missing_pos(doc, entry):
             return title
         if any(title == "be " + f["text"] for lex in doc["lexemes"] if matches_pos(lex, entry)
                for f in lex.get("inflections", {}).get("presentParticiple", [])):
@@ -126,6 +128,8 @@ def missing_pos(doc, entry):
                     for pos in lex["pos"].split(", ")}
         if "adjective" in existing and "adverb" not in existing:
             return "adverb"
+        if not existing.intersection(entry["pos"]):
+            return "adjective, adverb"
         return None
     if doc["type"] != "word" or len(entry.get("pos", [])) != 1:
         return None
@@ -429,6 +433,19 @@ def validate_containers(doc):
                 raise ValueError("增补短语类型不符或标题重复")
 
 
+def reviewed_title(doc, lex, parent, sense):
+    """Manual reviews can retain a single exact title with a directly attested head form."""
+    forms = fixed_phrases(parent, sense)
+    if (not doc.get("structureVersion") or len(forms) != 1 or compound_heads(forms[0])
+            or not sense["source"].get("definitions")):
+        return None
+    spellings = {doc["headword"].casefold()}
+    spellings.update(f["text"].casefold() for slot in lex.get("inflections", {}).values() for f in slot)
+    if spellings.intersection(re.findall(r"[a-z]+", forms[0].casefold())):
+        return forms[0]
+    return None
+
+
 def validate_additions(doc):
     """Recheck additions against Longman leaves even after manual edits."""
     validate_containers(doc)
@@ -470,6 +487,8 @@ def validate_additions(doc):
         if new_phrase:
             owner = sense if values(sense, "fixed_expression") else parent
             title = phrase_title(doc, parent, sense)
+            if not title and block.get("titleReview"):
+                title = reviewed_title(doc, lex, parent, sense)
             first = block is not last_added_block
             if (not matches_pos(lex, entry) or not title or phrase_key(block["text"]) != phrase_key(title)
                     or first and (origin(block) != origin(owner) or block["text"] != title)):
@@ -514,7 +533,8 @@ def added_sense(doc, row):
         result["grammar"] = constraints
     if frame:
         result["patterns"] = [{"text": frame}]
-        if doc.get("structureVersion") and frame == "be " + doc["headword"] and frame.endswith("ed"):
+        if (doc.get("structureVersion") and frame.endswith("ed")
+                and frame in ("be " + doc["headword"], "be " + doc["headword"].removesuffix("e") + "ed")):
             result.setdefault("grammar", {}).setdefault("voice", "passive_only")
     add_labels(result)
     if doc.get("structureVersion"):
@@ -700,6 +720,6 @@ def product(doc):
             return [clean(x) for x in value]
         if isinstance(value, dict):
             return {k: clean(v) for k, v in value.items()
-                    if k not in ("source", "inflectionBase", "longmanCandidates", "longmanNodes")}
+                    if k not in ("source", "inflectionBase", "longmanCandidates", "longmanNodes", "titleReview")}
         return value
     return clean({k: v for k, v in doc.items() if k not in ("longman", "oxfordHeaders", "structureVersion")})

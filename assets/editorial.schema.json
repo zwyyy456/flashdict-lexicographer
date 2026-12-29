@@ -430,6 +430,11 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
+        "titleReview": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "人工复核原书固定表达归属的依据。仅底稿保留。"
+        },
         "pronunciations": { "$ref": "entry.v4.schema.json#/$defs/pronunciations" },
         "grammar": { "$ref": "entry.v4.schema.json#/$defs/grammar" },
         "labels": { "$ref": "entry.v4.schema.json#/$defs/labels" },

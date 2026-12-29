@@ -127,6 +127,51 @@ class ModeBTests(unittest.TestCase):
         scope_usage(doc)
         self.assertEqual(doc, before)
 
+    def test_manual_title_needs_exact_source_and_stays_editorial(self):
+        from mode_b import added_sense, origin
+        lm = LM.replace("test for</span>", 'test (something) now</span><span class="def">do this</span>')
+        self.books(lm={"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        row = supplements(doc)["L3"]
+        sense = added_sense(doc, row)
+        sense.update(body("新义"))
+        block = dict(source=origin(row[2]), type="phrase", text="test (something) now", senses=[sense])
+        doc["lexemes"][0]["expressions"].append(block)
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(doc)
+        block["titleReview"] = "原书标题含可选宾语，已核对词头和词性"
+        EDITORIAL.validate(doc)
+        entry = product(doc)
+        FINAL.validate(entry)
+        self.assertNotIn("titleReview", entry["lexemes"][0]["expressions"][-1])
+        block["text"] = "test now"
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(doc)
+
+    def test_missing_pos_frames_require_matching_title_and_source_pos(self):
+        from mode_b import added_sense, main_frame, missing_pos
+        lex = dict(pos="adjective", source=dict(book="oaldpe"))
+        doc = dict(type="word", headword="test", structureVersion=1, lexemes=[lex])
+        fact = dict(kind="fixed_expression", text="play test")
+        sense = dict(source=dict(definitions=["a game"], facts=[fact]))
+        entry = dict(pos=["noun"], senses=[sense])
+        row = (entry, entry, sense)
+        self.assertEqual(main_frame(doc, row), "play test")
+        lex["pos"] = "noun"
+        self.assertIsNone(main_frame(doc, row))
+        entry["pos"] = ["verb"]
+        fact["text"] = "be tested"
+        self.assertEqual(added_sense(doc, row)["grammar"]["voice"], "passive_only")
+        fact["text"] = "be retested"
+        self.assertIsNone(main_frame(doc, row))
+        entry["pos"] = ["adjective", "adverb"]
+        self.assertEqual(missing_pos(doc, entry), "adjective, adverb")
+        lex["pos"] = "adjective"
+        self.assertEqual(missing_pos(doc, entry), "adverb")
+        entry["senses"].append(sense)
+        self.assertIsNone(missing_pos(doc, entry))
+
     def test_attested_article_frame_can_supply_missing_noun(self):
         ox = """<div class="entry"><div class="webtop"><h1 class="headword">test</h1>
         <span class="pos">adjective</span></div><div class="sense"></div></div>"""

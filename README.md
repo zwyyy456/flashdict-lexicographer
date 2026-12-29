@@ -134,6 +134,7 @@ uv run --python '>=3.11' --with 'jsonschema>=4.18,<5' --with 'lxml>=6,<7' python
 
 - [v4 编纂底稿与精简回稿](references/editorial.md) · [成品 Schema](assets/entry.v4.schema.json)
 - [复杂词校对方法](flashdict-proofreader/references/review.md)
+- [定稿后的审核队列、独立查证和补编](references/review-queue.md)
 - [独立提取朗文六与牛津十的原始层级、例句和引用](references/structure.md)
 
 ## 编纂调试与结构回归

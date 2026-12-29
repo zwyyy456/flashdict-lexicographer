@@ -11,6 +11,7 @@ sys.path[:0] = [str(ROOT / "flashdict-proofreader/scripts"), str(ROOT / "flashdi
 from editor import load_audit, load_revision
 from mode_b import entries, product
 from recheck import review_results, select_final
+from review_queue import routing_report
 from render_v4 import render
 from word_v4 import EDITORIAL, FINAL, read, write
 
@@ -169,6 +170,7 @@ def summarize(work):
     table(report_dir / "issues.tsv", header + (" 裁定 裁定优先级 理由 补丁 落地 定稿" if edited else ""), review)
     table(report_dir / "words.tsv", "词头 义项 意见 已应用补丁 编纂用量 讲解用量 反选用量 审核用量 裁定用量 复核用量 单补丁裁定用量", words)
     table(report_dir / "queue.tsv", "词头 类型 编号或义序 关联 复核依据", queue)
+    routing_report(work)
     for action, total in usage.items():
         total["perWord"] = round(total["tokens"] / counts["words"], 1)
         if action == "edit" and counts["applied"]:
