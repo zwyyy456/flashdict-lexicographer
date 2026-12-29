@@ -16,9 +16,6 @@
           }
         ]
       },
-      "grammar": {
-        "position": "only_before_noun"
-      },
       "pos": "adjective",
       "senses": [
         {
@@ -31,7 +28,10 @@
               "en": "Polar ice provides a habitat for many species.",
               "zh": "极地冰层为许多物种提供了栖息地。"
             }
-          ]
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          }
         },
         {
           "definition": {
@@ -43,7 +43,10 @@
               "en": "The experiment demonstrates polar attraction between magnets.",
               "zh": "这个实验演示了磁体之间的磁极相吸。"
             }
-          ]
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          }
         },
         {
           "labels": {
@@ -59,6 +62,31 @@
             {
               "en": "Her calm manner is the polar opposite of his impatience.",
               "zh": "她沉着的态度与他的急躁截然相反。"
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          }
+        },
+        {
+          "definition": {
+            "en": "having an uneven distribution of electrical charge, with one end slightly positive and the other slightly negative",
+            "zh": "（分子）有极性的，一端略带正电，另一端略带负电"
+          },
+          "examples": [
+            {
+              "en": "Water molecules are polar, with a slight negative charge near the oxygen atom.",
+              "zh": "水分子有极性，靠近氧原子的一端略带负电。"
+            }
+          ],
+          "labels": {
+            "domain": [
+              "chemistry"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "a polar molecule"
             }
           ]
         }
