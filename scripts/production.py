@@ -115,7 +115,8 @@ def produce(args, settings, run):
     # The upstream group runner may have launched the rolling workers separately.
     # Keep their checkpoint writes and whole-batch replay mutually exclusive.
     import fcntl
-    with (args.work / ".rolling.lock").open("a") as lock:
+    with (args.work / ".retry.lock").open("a") as retry, (args.work / ".rolling.lock").open("a") as lock:
+        fcntl.flock(retry, fcntl.LOCK_EX)
         fcntl.flock(lock, fcntl.LOCK_EX)
         return _produce(args, settings, run)
 

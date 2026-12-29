@@ -50,21 +50,34 @@ def prepare_word(work, owner, word, cases):
     return doc, tasks, work / "release/jobs" / name[:-5]
 
 
-def research(work, group, jobs, client):
+def research(work, group, jobs, client, *, feedback=None):
     origin = [client.backend, client.settings.model, client.settings.reasoning_effort]
-    queries = {}
+    queries, hints, previous = {}, {}, {}
     for doc, tasks, folder in jobs.values():
-        for case in tasks.values():
+        for ordinal, case in enumerate(tasks.values(), 1):
             if case.get("local"):
                 continue
             query, path = search_request(doc["headword"], case, origin, folder)
-            if not path.exists():
+            note = (feedback or {}).get(doc["headword"], "")
+            more = "独立验收未通过" in note and f"Q{ordinal:03}" in note
+            if not path.exists() or more:
                 queries[path] = query
+                hints[path] = note
+                if path.exists():
+                    saved = read(path)
+                    if saved["stamp"] != digest([origin, query, saved["notes"]]):
+                        raise ValueError("已有来源校验失败")
+                    previous[path] = saved["notes"]
     outstanding = list(queries)
     for first in range(0, len(outstanding), 6):
         portion = outstanding[first:first+6]
         prompts = {str(i): queries[path].split("\n")[-1] for i, path in enumerate(portion, 1)}
-        prompt = "\n".join([SEARCH, WEB, DIRECT, compact(prompts)])
+        instructions = [SEARCH, WEB, DIRECT]
+        if feedback:
+            instructions.append("根据上次缺口换来源查证，必要时查当代语料、地域和频率。区分实际证据与推断。"
+                                "上次意见仅为线索，不能作为证据。分项给出直接依据，可用多个来源。")
+            instructions.append(compact({str(i): hints[p] for i, p in enumerate(portion, 1)}))
+        prompt = "\n".join([*instructions, compact(prompts)])
         task = work / "rolling/web" / digest([origin, prompt])
         cost = Usage()
         log(f"第 {group:03} 组查证 {len(portion)} 项")
@@ -82,12 +95,13 @@ def research(work, group, jobs, client):
                 except ValueError:
                     continue
             if notes:
-                save_notes(path, origin, queries[path], notes)
+                saved = previous.get(path, [])
+                save_notes(path, origin, queries[path], saved + [n for n in notes if n not in saved])
         log(f"第 {group:03} 组已核对网页 {sum(p.exists() for p in portion)}/{len(portion)}")
     return sum(p.exists() for p in outstanding), len(outstanding)
 
 
-def revise(work, group, jobs, settings, db):
+def revise(work, group, jobs, settings, db, *, feedback=None):
     """Synchronize only requests of the same role. No worker needs a shared model history."""
     from concurrent.futures import Future
     from queue import Queue
@@ -110,6 +124,8 @@ def revise(work, group, jobs, settings, db):
         def complete(self, messages, usage):
             phase = "验收" if messages[0]["content"].startswith(CHECK) else "修订"
             prompt = "\n".join(m["content"] for m in messages)
+            if feedback and phase == "修订":
+                prompt += "\n前次未通过的原因仅供排查，请根据原稿和已查证资料重新独立裁定。确属其他词头用 target，缺证据用 unknown。\n" + compact(feedback[self.word])
             response = Future()
             requests.put((self.word, phase, prompt, response))
             return response.result()
@@ -152,15 +168,15 @@ def revise(work, group, jobs, settings, db):
     return results, failures
 
 
-def process_group(work, group, cases, owners, client, db):
+def process_group(work, group, cases, owners, client, db, *, feedback=None):
     jobs = {word: prepare_word(work, owners[word], word, tasks) for word, tasks in cases.items()}
     if not jobs:
         return dict(accepted=[], failed={}, targets=[])
     try:
-        research(work, group, jobs, client)
+        research(work, group, jobs, client, feedback=feedback)
     except (RuntimeError, ValueError) as exc:
         log(f"第 {group:03} 组检索中断，使用已核实部分，{str(exc)[:150]}")
-    results, failures = revise(work, group, jobs, client.settings, db)
+    results, failures = revise(work, group, jobs, client.settings, db, feedback=feedback)
     targets = []
     for word, (doc, plan, checks, evidence_map) in results.items():
         for key, (action, reason, cite, changes) in plan.items():
@@ -312,7 +328,10 @@ def main():
     if not 1 <= args.parallel <= 6 or any(not 1 <= len(ws) <= 30 for ws in groups.values()):
         parser.error("每组须为 1–30 词，并发数 1–6")
     with (work / ".rolling.lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        # Do not replay old first-pass results while an earlier retry worker drains.
+        with (work / ".retry.lock").open("a") as retry:
+            fcntl.flock(retry, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         client = CodexClient(Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
         watch(work, groups, client, args.parallel, ROOT / "work/structured_vocabulary",
               ROOT / "work/phrase_index/phrases.sqlite")

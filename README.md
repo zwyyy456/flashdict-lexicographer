@@ -89,6 +89,12 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/rolling.py --batch-dir work/random3000 --parallel 4
 ```
 
+首轮后处理启动后，可另开终端运行以下命令。重试程序持续接收已交稿组的失败词头，按原因分组，每组最多 4 词，每词提前重试一次。查证只采纳能核对访问记录的网页，上一轮意见只提供给查证和修订。重试进度见批次目录下的 `retry.md`，首轮统计保留在 `followup.md`。整批验收会等待重试结束，并重新核对未解决项。
+
+```sh
+uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/retry_rolling.py --batch-dir work/random3000 --parallel 3
+```
+
 ## 发布正式词典
 
 Git 追踪根目录 `dictionary/` 下按词头编码的 v4 JSON。每词一份，跨批次共用。FlashDict 构建时直接读取这里的文件。底稿、预览、报告和临时产物保留在 `work/`。词典发布可用 `dictionary-v1.0.0` 这样的 Git 标签标记。

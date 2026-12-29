@@ -74,3 +74,69 @@ class RollingTests(TestCase):
             inspect.assert_called_once_with(self.work, 1, ["test"])
             extra.assert_called_once()
             self.assertEqual(extra.call_args.args[2], {"new": [links[1]]})
+
+    def test_concurrent_retry_once_with_blind_check_and_final_reuse(self):
+        import retry_rolling as retry
+        groups = {1: ["test"]}
+        with patch.object(self.client, "invoke", return_value=("{}", set())):
+            rolling.watch(self.work, groups, self.client, 2, self.db, None)
+        path = self.work / "rolling/results/001.json"
+        original = read(path)
+        reason = original["failed"]["test"]
+        with patch("oxford3000_batch.group_cli.delegate_prompts",
+                   side_effect=[({"test": json.dumps(answer)}, {}, Usage()) for answer in (FIX, PASS)]) as send:
+            retry.watch(self.work, groups, self.client, 3, self.db)
+            retry.watch(self.work, groups, self.client, 3, self.db)
+            self.assertEqual(send.call_count, 2)
+            self.assertIn(reason, send.call_args_list[0].args[3]["test"])
+            self.assertNotIn(reason, send.call_args_list[1].args[3]["test"])
+        self.client.invoke.assert_called_once()
+        self.assertIn(reason, self.client.invoke.call_args.args[0])
+        self.assertEqual(read(path), original)
+        self.assertEqual(read(self.work / "rolling/retry/progress.json")["passed"], ["test"])
+        with patch("production.make_client", return_value=self.client):
+            self.assertEqual(batch.main(["finish", "test", "--codex", *self.opts]), 0)
+        self.assertEqual(read(self.work / "release/closure.json")["state"], "closed")
+        with self.assertRaises(ValueError):
+            retry.watch(self.work, groups, self.client, 3, self.db)
+
+    def test_retry_missing_evidence_keeps_pending(self):
+        import retry_rolling as retry
+        groups = {1: ["test"]}
+        self.client.invoke.return_value = ("{}", set())
+        with patch("oxford3000_batch.group_cli.delegate_prompts") as send:
+            rolling.watch(self.work, groups, self.client, 2, self.db, None)
+            retry.watch(self.work, groups, self.client, 3, self.db)
+            retry.watch(self.work, groups, self.client, 3, self.db)
+            send.assert_not_called()
+        self.assertEqual(self.client.invoke.call_count, 2)
+        progress = read(self.work / "rolling/retry/progress.json")
+        self.assertEqual(progress["pending"], ["test"])
+        self.assertFalse(progress["passed"])
+        self.assertFalse((self.work / "release/closure.json").exists())
+
+    def test_retry_only_adds_verified_evidence(self):
+        cases, _ = rolling.inspect_group(self.work, 1, ["test"])
+        jobs = {"test": rolling.prepare_word(self.work, self.work, "test", cases["test"])}
+        rolling.research(self.work, 1, jobs, self.client)
+        other = URL + "-other"
+        self.client.invoke.return_value = (json.dumps({"1": [
+            dict(url=other, text="other"), dict(url=URL+"-invented", text="no")]}), {other})
+        rolling.research(self.work, 1001, jobs, self.client,
+                         feedback={"test": "test 独立验收未通过 Q001 仍需查证"})
+        path, = (jobs["test"][2] / "search").glob("*.json")
+        self.assertEqual([r["url"] for r in read(path)["notes"]], [URL, other])
+
+    def test_retry_extra_requires_link_and_frozen_owner(self):
+        import retry_rolling as retry
+        groups = {1: ["test"]}
+        links = {"new": [("test", "Q005", "new", "why", "proof")]}
+        owner, tasks = retry.tasks_for(self.work, groups, 101, "new", links)
+        self.assertIsNone(owner)
+        self.assertEqual(list(tasks.values()), [dict(coverage=True, origin="test", question="why", evidence="proof")])
+        with self.assertRaises(ValueError):
+            retry.tasks_for(self.work, groups, 101, "test", links)
+        path = self.work / "release/batches" / rolling.digest(["new"])[:16]
+        path.mkdir(parents=True)
+        with self.assertRaises(ValueError):
+            retry.tasks_for(self.work, groups, 101, "new", links)
