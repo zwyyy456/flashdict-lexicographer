@@ -81,7 +81,7 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_batch/run.py --random3000 --batch-dir work/random3000 --finish
 ```
 
-两批重叠运行时，新批次可用 `--share-slots-with` 借用旧批次的空位。旧批次已排队的调用优先，两个目录的词条、日志和验收记录独立保存。`acceptance.md` 中 Codex 占用为两批合计。续跑时沿用相同参数，保留旧批次的 `production/.cli_slots/` 目录。
+多批重叠运行时，用 `--share-slots-with` 指向同一个旧批次，共享并发池。普通调用优先处理建池批次的队列，独立复查按等待顺序跨批分配。各批次独立保存词条、日志和验收记录。`acceptance.md` 中 Codex 占用为全池合计。续跑时沿用相同参数，保留建池批次的 `production/.cli_slots/` 目录。
 
 ```sh
 uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/random3000.py --output work/random3000-03 --exclude-batch work/random3000 --exclude-batch work/random3000-02
@@ -93,13 +93,15 @@ uv run --with 'jsonschema>=4.18,<5' --python '>=3.11' python scripts/oxford3000_
 | 主编纂 | 基础 6 组，空闲时最多 20 组 | `progress.md` | `production/queues.json`、`production/elastic.json` |
 | 查证、修订、独立验收和补编 | `--rolling 10` | `followup.md` | `production/rolling/progress.json` |
 | 提前重试 | `--retry-parallel 4` | `retry.md` | `production/rolling/retry/progress.json` |
-| 分组验收 | 借用空闲名额，最多 20 路 | `acceptance.md` | `production/rolling/acceptance/progress.json` |
+| 分组验收 | 独立复查全池保底 2 路，可扩至 20 路 | `acceptance.md` | `production/rolling/acceptance/progress.json` |
 
 主编纂的编纂、讲解、反选、审核、修订、复核、定稿各有独立队列。每组 30 词，整组通过才进入下一环节。远程环节分别派发新的子代理，失败只补未交或未通过的词。各环节共享主编纂总额度，可用 `--stage-limit audit=3 --stage-limit recheck=2` 等参数降低单环节上限。定稿在本地执行，默认一次一组。
 
 定稿组立即进入后处理。查证通过独立 Codex 会话核对网页访问记录，修订和验收交给不同子代理。补编最多占用一个后处理位置。提前重试按原因分组，每组最多 4 词，每词一次。
 
 随机批次共享池最多同时运行 20 个 Codex CLI 调用。主编纂默认从 6 组起步，按空位增派。后处理、重试或验收排队时，主编纂暂停借用，已有会话正常交稿后让出名额。可用 `--parallel 6 --max-parallel 12` 调整范围，单独指定 `--parallel` 保持固定上限。没有可派发任务或正在限流时，并发可以低于 20。
+
+有疑难词等待独立复查时，全池优先补足 2 路，满载时等在途调用结束后让位。只有 1 个复查请求时，其他环节可用 19 路，没有复查请求时可用全部 20 路。超出保底的复查请求可借用闲置名额。已派发词数含等待名额的任务，实际占用看共享池的 `final`。
 
 首轮交稿后按组核对词条、证据和成品，已通过的词只在本地复验。未通过的词等待重试结果，仍有疑问时逐词独立查证、修订和验收。
 

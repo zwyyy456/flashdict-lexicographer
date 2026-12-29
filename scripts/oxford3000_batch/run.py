@@ -22,7 +22,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--random3000", action="store_true", help="使用独立子代理运行随机词表")
 parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独立批次目录")
 parser.add_argument("--share-slots-with", type=Path, metavar="BATCH_DIR",
-                    help="借用另一批次已有的 20 路并发池，优先完成对方已排队的调用")
+                    help="共享已有的 20 路并发池，独立复查全池保底 2 路，空闲时借出")
 parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
 parser.add_argument("--rolling", type=int, choices=range(11), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
 parser.add_argument("--retry-parallel", type=int, choices=range(5), help="提前重试并发组数，默认 4，0 关闭")

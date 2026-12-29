@@ -10,7 +10,12 @@ import time
 
 _pool = None
 _SHARED = "FLASHDICT_CLI_SHARED_POOL"
-_ORDER = ("regular", "final", "guest_regular", "guest_final")
+_ORDER = ("regular", "guest_regular", "final", "guest_final")
+
+
+def final_floor(capacity):
+    # Keep one upstream slot in small pools, including single-slot test runs.
+    return min(2, capacity - 1)
 
 
 def _claim(file):
@@ -34,10 +39,7 @@ class _Pool:
             self.folder.mkdir(parents=True, exist_ok=True)
         self.total = total
         self.role = "final" if final else "regular"
-        # Existing workers read only regular/final in the numbered files. Guest
-        # waiters need distinct names so they cannot block the owner's final pass.
         self.ticket = ("guest_" if guest else "") + self.role
-        self.before = _ORDER[:_ORDER.index(self.ticket)]
         self.base = total
         self.held = 0
         self.loans = []
@@ -56,35 +58,70 @@ class _Pool:
             fcntl.flock(guard, fcntl.LOCK_EX)
             yield
 
-    def waiting(self, role):
-        count = 0
+    def waiters(self, role):
         for path in self.folder.glob(f"waiting-{role}-*"):
             with path.open("r") as file:
                 if _claim(file):
                     # A dead process cannot leave priority claims behind.
                     path.unlink()
                 else:
-                    count += 1
-        return count
+                    yield path
+
+    def waiting(self, role):
+        return sum(1 for _ in self.waiters(role))
 
     def marker(self, role):
         file = NamedTemporaryFile(dir=self.folder, prefix=f"waiting-{role}-")
         fcntl.flock(file, fcntl.LOCK_EX)
         return file
 
-    def reserve(self):
-        priority = _ORDER if self.held >= self.base else self.before
-        if any(self.waiting(role) for role in priority):
-            return None
+    def usage(self):
+        # Called under guard. No other process can acquire or release a permit
+        # between the scan and our claim.
+        counts = dict(regular=0, final=0)
+        free = []
         for path in self.paths:
-            file = path.open("a+")
-            if _claim(file):
-                file.truncate(0)
-                file.write(self.role)
-                file.flush()
-                return file
+            with path.open("a+") as file:
+                if _claim(file):
+                    free.append(path)
+                else:
+                    file.seek(0)
+                    counts[file.read()] += 1
+        return counts, free
+
+    def reserve(self, ticket=None):
+        counts, free = self.usage()
+        if not free:
+            return None
+        waiting = {role: list(self.waiters(role)) for role in _ORDER}
+        finals = waiting["final"] + waiting["guest_final"]
+        deficit = max(0, final_floor(self.total) - counts["final"])
+        if self.role == "final":
+            # Share the floor across batches. Oldest requests go first, even
+            # when a busy batch immediately queues the next phase of a word.
+            regular = len(waiting["regular"]) + len(waiting["guest_regular"])
+            available = min(len(free), max(deficit, len(free) - regular))
+            if available == 0:
+                return None
+            if len(finals) >= available:
+                finals.sort(key=lambda p: (p.stat().st_mtime_ns, p.name))
+                if ticket is None or Path(ticket.name) not in finals[:available]:
+                    return None
+        else:
+            if self.held >= self.base and any(waiting.values()):
+                return None
+            if self.ticket == "guest_regular" and waiting["regular"]:
+                return None
+            if len(free) <= min(deficit, len(finals)):
+                return None
+        file = free[0].open("a+")
+        if not _claim(file):
             file.close()
-        return None
+            return None
+        file.truncate(0)
+        file.write(self.role)
+        file.flush()
+        return file
 
     @contextmanager
     def acquire(self):
@@ -92,7 +129,7 @@ class _Pool:
         try:
             while True:
                 with self.guard():
-                    permit = self.reserve()
+                    permit = self.reserve(ticket)
                     if permit is not None:
                         # Loans belong to the process, independent of which call
                         # finishes first. Old workers still see regular permits.
@@ -124,14 +161,8 @@ class _Pool:
 
     def snapshot(self):
         with self.guard():
-            counts = dict(regular=0, final=0)
-            for path in self.paths:
-                with path.open("a+") as file:
-                    if not _claim(file):
-                        file.seek(0)
-                        counts[file.read()] += 1
-            active = sum(counts.values())
-            guest = self.ticket != self.role
+            counts, free = self.usage()
+            active = self.total - len(free)
             borrowed = self.waiting("loan")
             if borrowed:
                 counts["borrowed"] = borrowed
@@ -141,8 +172,8 @@ class _Pool:
                 target = max(self.base, self.held + self.total - active - queued)
                 counts.update(main=self.held, base=self.base, target=target, queued=queued)
             return dict(capacity=self.total, active=active, available=self.total - active,
-                        waiting_regular=waiting["regular"] + (waiting["guest_regular"] if guest else 0),
-                        waiting_final=waiting["final"] + (waiting["guest_final"] if guest else 0),
+                        waiting_regular=waiting["regular"] + waiting["guest_regular"],
+                        waiting_final=waiting["final"] + waiting["guest_final"],
                         **counts)
 
 

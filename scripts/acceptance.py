@@ -40,9 +40,10 @@ def occupied(path):
 
 
 def budget(slots, active):
-    """Don't claim work needed by upstream. The shared lock enforces this per call too."""
+    """Queue demand even when upstream occupies the entire shared pool."""
     upstream = slots["regular"] - slots.get("borrowed", 0)
-    return max(0, slots["capacity"] - upstream - slots["waiting_regular"] - active)
+    spare = slots["capacity"] - upstream - slots["waiting_regular"]
+    return max(0, max(cli_slots.final_floor(slots["capacity"]), spare) - active)
 
 
 def watch(work, groups, client, db, parallel=20, *, retry=True):
@@ -71,8 +72,13 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
             path = out / "receipts" / filename(word)
             if path.exists():
                 saved = read(path)
-                if saved.get("input") == digest([group, word, cases, reason]) and saved.get("error"):
-                    finished[word] = saved
+                if saved.get("input") == digest([group, word, cases, reason]):
+                    if saved.get("error"):
+                        finished[word] = saved
+                    else:
+                        # Recheck a completed review locally on restart before
+                        # spending any more of the shared review capacity.
+                        local.append(item)
                     return
             difficult.append(item)
         else:
@@ -158,7 +164,7 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
             f"逐词验收通过 {original:,} / {len(words):,} 词，整组通过 {complete} / {len(groups)} 组，另有补编通过 {extra} 词。",
             f"Codex 占用 {slots['active']} / {slots['capacity']} 路，其中上游 {slots['regular']} 路"
             f"（含主编纂借用 {slots.get('borrowed', 0)} 路），验收 {slots['final']} 路。",
-            f"等待重试回执 {len(deferred)} 词，独立复查中 {len(running)} 词，排队 {len(difficult)} 词。",
+            f"等待重试回执 {len(deferred)} 词，独立复查已派发 {len(running)} 词（含等待名额），排队 {len(difficult)} 词。",
             f"留待整批复查 {len(errors)} 词。", "、".join(errors), "",
             "跨词条依赖、版本和未解决事项由整批验收核对。结案以 production/release/closure.json 为准。", stamp, ""]))
 

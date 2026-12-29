@@ -1,5 +1,6 @@
 """An overlapping batch borrows permits without joining the earlier batch's queues."""
 from pathlib import Path
+from contextlib import ExitStack
 import os
 import subprocess
 import sys
@@ -62,16 +63,12 @@ with cli_slots.slot():
             self.assertEqual(cli_slots.snapshot()["regular"], 1)
             self.assertEqual(owner.snapshot()["active"], 0)
 
-    def test_guest_waiters_never_block_the_owner(self):
+    def test_owner_precedes_guests_for_regular_calls(self):
         cli_slots.configure(self.owner)
         owner = cli_slots._pool
-        cli_slots.configure(self.owner, final=True)
-        owner_final = cli_slots._pool
         cli_slots.configure(self.guest, share_with=self.owner.parent)
         guest = cli_slots._pool
-        cli_slots.configure(self.guest, final=True)
-        guest_final = cli_slots._pool
-        ordered = [owner, owner_final, guest, guest_final]
+        ordered = [owner, guest]
         for i, pending in enumerate(ordered):
             with self.subTest(pending=pending.ticket), owner.guard():
                 with tempfile.NamedTemporaryFile(dir=owner.folder, prefix=f"waiting-{pending.ticket}-") as file:
@@ -83,5 +80,50 @@ with cli_slots.slot():
                         else:
                             self.assertIsNotNone(permit)
                             permit.close()
-        with guest_final.acquire():
-            self.assertEqual(owner.snapshot()["final"], 1)
+
+    def test_floor_is_global_reclaimed_on_release_and_lent_back(self):
+        regular = cli_slots._Pool(self.owner, 20, False)
+        main = cli_slots._Pool(self.owner, 20, False, guest=True)
+        final = cli_slots._Pool(self.owner, 20, True)
+        review = cli_slots._Pool(self.owner, 20, True, guest=True)
+        with ExitStack() as held:
+            calls = [held.enter_context(ExitStack()) for _ in range(20)]
+            for call in calls:
+                call.enter_context(main.acquire())
+            self.assertEqual(regular.snapshot()["regular"], 20)
+            with regular.marker("regular"), review.marker("guest_final") as first, final.marker("final") as second:
+                os.utime(first.name, (1, 1))
+                calls[0].close()
+                with regular.guard():
+                    self.assertIsNone(regular.reserve())
+                    self.assertIsNone(final.reserve(second))
+                    one = held.enter_context(review.reserve(first))
+                first.close()
+                calls[1].close()
+                with regular.guard():
+                    self.assertIsNone(regular.reserve())
+                    two = held.enter_context(final.reserve(second))
+                second.close()
+                calls[2].close()
+                with regular.guard(), review.marker("guest_final") as extra:
+                    self.assertIsNone(review.reserve(extra))
+                    held.enter_context(regular.reserve())
+                self.assertEqual(regular.snapshot()["final"], 2)
+                one.close()
+                with regular.guard():
+                    held.enter_context(regular.reserve())
+                self.assertEqual(regular.snapshot()["regular"], 19)
+                two.close()
+            with main.acquire():
+                self.assertEqual(regular.snapshot()["regular"], 20)
+
+    def test_only_one_review_needed_leaves_nineteen_for_upstream(self):
+        regular = cli_slots._Pool(self.owner, 20, False)
+        review = cli_slots._Pool(self.owner, 20, True, guest=True)
+        with ExitStack() as held, review.marker("guest_final") as ticket:
+            for _ in range(19):
+                held.enter_context(regular.acquire())
+            with regular.guard():
+                self.assertIsNone(regular.reserve())
+                held.enter_context(review.reserve(ticket))
+            self.assertEqual(regular.snapshot()["active"], 20)

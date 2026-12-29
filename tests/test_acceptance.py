@@ -54,6 +54,8 @@ class AcceptanceTests(TestCase):
             self.assertEqual(self.check()["passed"], 1)
             self.assertEqual(send.call_count, 2)
         self.assertEqual(receipt, read(retry))
+        with patch("rolling.process_group", side_effect=AssertionError("duplicate review")):
+            self.assertEqual(self.check()["passed"], 1)
         with patch("production.make_client", return_value=self.client):
             self.assertEqual(batch.main(["finish", "test", "--codex", *self.opts]), 0)
         self.assertEqual(read(self.work / "release/closure.json")["state"], "closed")
@@ -66,10 +68,12 @@ class AcceptanceTests(TestCase):
         self.assertEqual(self.check()["passed"], 0)
         self.assertEqual(self.client.invoke.call_count, 3)
 
-    def test_allocate_only_unclaimed_capacity(self):
+    def test_queue_at_least_two_reviews_even_when_saturated(self):
         slots = dict(capacity=20, regular=18, waiting_regular=0)
         self.assertEqual(acceptance.budget(slots, 0), 2)
         self.assertEqual(acceptance.budget(slots, 2), 0)
         self.assertEqual(acceptance.budget(dict(slots, regular=4), 2), 14)
-        self.assertEqual(acceptance.budget(dict(slots, waiting_regular=3), 1), 0)
+        self.assertEqual(acceptance.budget(dict(slots, waiting_regular=3), 1), 1)
+        self.assertEqual(acceptance.budget(dict(slots, regular=20, waiting_regular=9), 0), 2)
+        self.assertEqual(acceptance.budget(dict(slots, regular=20, waiting_regular=9), 2), 0)
         self.assertEqual(acceptance.budget(dict(slots, regular=0), 0), 20)
