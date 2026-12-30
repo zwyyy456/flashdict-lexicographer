@@ -396,15 +396,20 @@ def added_blocks(blocks):
     started = False
     reviewed = False
     for block in blocks:
+        if "reviewSources" in block and block["source"]["book"] != "review":
+            raise ValueError("仅查证新增的词元可记录独立来源")
         if block["source"]["book"] == "review":
             reviewed = True
-            # The first sense anchors the block. Further senses from the same
-            # decision keep their own node, but cannot change the evidence.
+            # The first sense anchors the block. A different decision requires
+            # its own independent, ordered source record on the lexeme.
             source = block["source"]
             senses = block.get("senses")
-            if (not senses or senses[0]["source"] != source
-                    or any(s["source"] != dict(source, node=s["source"].get("node")) for s in senses[1:])):
+            if not senses or senses[0]["source"] != source:
                 raise ValueError("查证增补必须有同来源的独立义项")
+            separate = [s["source"] for s in senses[1:]
+                        if s["source"] != dict(source, node=s["source"].get("node"))]
+            if separate != block.get("reviewSources", []) or any(s["book"] != "review" for s in separate):
+                raise ValueError("查证增补与独立来源记录不符")
         elif reviewed:
             raise ValueError("查证增补必须放在序列末尾")
         elif block["source"]["book"] == "ldoce6":
@@ -412,6 +417,16 @@ def added_blocks(blocks):
             yield block
         elif started:
             raise ValueError("增补词元或短语只能放在原有序列末尾")
+
+
+def distinct_readings(left, right):
+    """Separate same-POS homographs only with distinct UK and US readings."""
+    for region in ("uk", "us"):
+        a, b = [{re.sub(r"[\s/ˈˌ.ː()]", "", item["ipa"]) for item in
+                 lex.get("pronunciations", {}).get(region, [])} for lex in (left, right)]
+        if not a or not b or "" in a | b or a & b:
+            return False
+    return True
 
 
 def validate_containers(doc):
@@ -428,9 +443,12 @@ def validate_containers(doc):
             raise ValueError("增补词元需要独立的主词义项")
         added.add(lex["pos"])
     for lex in doc["lexemes"]:
-        if lex["source"]["book"] == "review" and any(
-                other is not lex and lex["pos"] in other["pos"].split(", ") for other in doc["lexemes"]):
-            raise ValueError("查证增补词性重复")
+        if lex["source"]["book"] == "review":
+            for i, other in enumerate(doc["lexemes"], 1):
+                if (other is not lex and lex["pos"] in other["pos"].split(", ")
+                        and not distinct_readings(lex, other)):
+                    raise ValueError(f"查证增补词性重复。已有 {lex['pos']} 词元 {i}，补义用 add {i}，勿重复 pos。"
+                                     "同词性异读词元须有独立网页证据及明确不同的英美发音")
         for block in added_blocks(lex.get("expressions", [])):
             matches, partial = matching_expressions(lex, block["text"])
             if block["type"] != "phrase" or partial or len(matches) != 1:
@@ -752,6 +770,6 @@ def product(doc):
             return [clean(x) for x in value]
         if isinstance(value, dict):
             return {k: clean(v) for k, v in value.items()
-                    if k not in ("source", "inflectionBase", "longmanCandidates", "longmanNodes", "titleReview")}
+                    if k not in ("source", "reviewSources", "inflectionBase", "longmanCandidates", "longmanNodes", "titleReview")}
         return value
     return clean({k: v for k, v in doc.items() if k not in ("longman", "oxfordHeaders", "structureVersion")})

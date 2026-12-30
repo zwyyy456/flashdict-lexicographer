@@ -112,8 +112,16 @@ class _Pool:
                 return None
             if self.ticket == "guest_regular" and waiting["regular"]:
                 return None
-            if len(free) <= min(deficit, len(finals)):
+            available = len(free) - min(deficit, len(finals))
+            if available <= 0:
                 return None
+            # A new retry must not repeatedly win the race against a queued
+            # supplement or a different batch waiting in the same class.
+            regular = waiting[self.ticket]
+            if len(regular) >= available:
+                regular.sort(key=lambda p: (p.stat().st_mtime_ns, p.name))
+                if ticket is None or Path(ticket.name) not in regular[:available]:
+                    return None
         file = free[0].open("a+")
         if not _claim(file):
             file.close()
@@ -213,9 +221,14 @@ def elastic_main(base):
 
 
 @contextmanager
-def slot():
-    if _pool is None:
+def slot(*, final=False):
+    pool = _pool
+    if pool is None:
         yield
     else:
-        with _pool.acquire():
+        # A mixed finish process may run independent checks alongside editors.
+        # Do not change the role of any other thread or create another budget.
+        if final and pool.role != "final":
+            pool = _Pool(pool.folder.parent, pool.total, True, guest=pool.ticket.startswith("guest_"))
+        with pool.acquire():
             yield

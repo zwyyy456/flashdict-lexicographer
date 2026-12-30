@@ -1,5 +1,7 @@
-"""Compile one group of supplementary headwords in reusable single-word batches."""
+"""Compile supplementary headwords in reusable single-word batches."""
 
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import json
 from types import SimpleNamespace
@@ -19,6 +21,31 @@ STAGES = {
     "edit": ("gpt-6.2-sol", "high"),
     "recheck": ("gpt-6.3-astra", "high"),
 }
+
+
+def compile_pending(work, words, db, index, log, *, limits, parallel):
+    """Share the existing stage windows and CLI pool across disjoint finish groups."""
+    words = list(dict.fromkeys(words))
+    if not words:
+        return set()
+    if type(parallel) is not int or parallel < 1 or limits is None:
+        raise ValueError("补编需要正整数并发上限和共享限流器")
+    if any(not w or w != " ".join(w.split()) for w in words):
+        raise ValueError("补编词头不规范")
+    workers = min(parallel, limits.parallel, len(words))
+    # Striding balances the last few groups and bounds each CLI session to four words.
+    count = max(workers, (len(words) + 3) // 4)
+
+    def compile_group(i):
+        if limits.blocked:
+            raise RuntimeError(limits.blocked)
+        return compile_extras(work, words[i::count], db, index, i + 1, log, limits=limits)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        completed = set().union(*pool.map(compile_group, range(count)))
+    if limits.blocked:
+        raise RuntimeError(limits.blocked)
+    return completed
 
 
 def compile_extras(work, words, db, index, group, log, *, limits=None):
@@ -47,9 +74,12 @@ def compile_extras(work, words, db, index, group, log, *, limits=None):
     active = [w for w in words if w not in completed]
     for stage, model in [*STAGES.items(), ("finalize", (None, None))]:
         passed = set()
-        for attempt in range(1, 4):
+        queue = deque([(1, active)])
+        while queue:
+            attempt, pending = queue.popleft()
+            invalid = set()
             jobs = [batch.Job(stage, w, db, index, scopes[w] if stage == "audit" else None)
-                    for w in active if w not in passed]
+                    for w in pending]
             if not jobs:
                 break
             stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
@@ -63,6 +93,8 @@ def compile_extras(work, words, db, index, group, log, *, limits=None):
                 failure = folder / "failed" / stage / batch.filename(word)
                 if row["status"] in ("failed", "prepared"):
                     write(failure, row)
+                    if row.get("error_type") in ("ValueError", "ValidationError"):
+                        invalid.add(word)
                     log(f"补编 {word} {stage} 未完成，{row.get('error', row['status'])}")
                 else:
                     failure.unlink(missing_ok=True)
@@ -78,19 +110,25 @@ def compile_extras(work, words, db, index, group, log, *, limits=None):
                     lambda ws: log(f"补编第 {group:03} 组 {stage} 第 {attempt} 次处理 {len(ws)} 词"),
                 )
 
-            info, usage, reason = (limits.call(stage, dispatch, info=lambda result: result[0], retries=0)
+            info, usage, reason = (limits.call(stage, dispatch, retries=0,
+                                              info=lambda result: dict(result[0] or {}, reason=result[2]))
                                    if limits else dispatch())
             if info:
                 write(work / "rolling/extras" / f"{run}.json",
                       dict(call=info, reason=reason, usage=usage.report({})))
             if reason:
                 log(f"补编第 {group:03} 组 {stage} {reason}")
-                if limits:
-                    from phase_limits import throttled
-                    if throttled(info):
-                        continue
-                if reason not in (group_cli.NO_REPLY, group_cli.PARTIAL_REPLY):
+                from phase_limits import throttled
+                if reason not in (group_cli.NO_REPLY, group_cli.PARTIAL_REPLY) and not (limits and throttled(info)):
                     return completed
+            if attempt < 3:
+                remaining = [w for w in pending if w not in passed]
+                # Use the existing final attempt for isolated validation repairs.
+                if attempt == 2 and invalid:
+                    queue.extend((3, [w]) for w in remaining if w in invalid)
+                    remaining = [w for w in remaining if w not in invalid]
+                if remaining:
+                    queue.append((attempt + 1, remaining))
         active = [w for w in active if w in passed]
         if not active:
             break

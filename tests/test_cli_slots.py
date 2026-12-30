@@ -74,6 +74,16 @@ class SlotTests(TestCase):
         with self.assertRaises(ValueError):
             cli_slots.configure(self.work, 3)
 
+    def test_mixed_finish_uses_one_budget_and_only_checks_take_final_slots(self):
+        cli_slots.configure(self.work, 3)
+        with cli_slots.slot():
+            with cli_slots.slot(final=True):
+                with cli_slots.slot():
+                    s = cli_slots.snapshot()
+                    self.assertEqual((s["active"], s["regular"], s["final"]), (3, 2, 1))
+            self.assertEqual(cli_slots.snapshot()["final"], 0)
+        self.assertEqual(cli_slots.snapshot()["available"], 3)
+
     def test_regular_precedes_waiting_final_and_crashed_holder_releases(self):
         cli_slots.configure(self.work, 1, final=True)
         with cli_slots.slot():
@@ -91,6 +101,13 @@ class SlotTests(TestCase):
         final.stdin.close()
         self.assertEqual(final.wait(timeout=3), 0)
         self.assertEqual(cli_slots.snapshot()["active"], 0)
+
+    def test_queued_regular_task_precedes_a_new_retry(self):
+        pool = cli_slots._Pool(self.work, 1, False)
+        with pool.guard(), pool.marker("regular") as ticket:
+            self.assertIsNone(pool.reserve())
+            with pool.reserve(ticket) as permit:
+                self.assertIsNotNone(permit)
 
     def test_dead_waiter_does_not_prevent_borrowing(self):
         cli_slots.configure(self.work, 1, final=True)

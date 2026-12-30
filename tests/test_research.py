@@ -1,0 +1,99 @@
+"""Bounded, evidence-backed rechecks without CLI or network calls."""
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+from unittest import TestCase
+from unittest.mock import Mock
+
+import batch
+import rolling
+from followup import save_notes, search_request
+from llm import Settings
+from word_v4 import read, write
+
+
+class ResearchTests(TestCase):
+    def setUp(self):
+        self.work = Path(self.enterContext(TemporaryDirectory()))
+        self.folder = self.work / "release/jobs/test"
+        self.origin = ["codex-cli", "model", "high"]
+        self.client = SimpleNamespace(backend="codex-cli", invoke=Mock(),
+                                      settings=Settings(model="model", reasoning_effort="high"))
+        lex = dict(pos="verb", senses=[dict(definition=dict(en="try")), dict(definition=dict(en="assess"))])
+        self.doc = dict(headword="test", lexemes=[lex])
+        self.first = dict(question="first issue")
+        self.second = dict(question="second issue")
+        self.tasks = dict(first=self.first, second=self.second)
+        self.old = dict(url="https://example.org/one", text="verified before")
+        self.new = dict(url="https://example.org/two", text="verified now")
+
+    def run_research(self, **kw):
+        jobs = {"test": (self.doc, self.tasks, self.folder)}
+        return rolling.research(self.work, 1, jobs, self.client, **kw)
+
+    def path(self, case):
+        return search_request("test", case, self.origin, self.folder)[1]
+
+    def archive(self, case):
+        query, path = search_request("test", case, self.origin, self.folder)
+        archived = self.folder / "stamp/0/attempt" / path.name
+        save_notes(archived, self.origin, query, [self.old])
+        write(archived.parent / "unresolved.json", {})
+        return archived
+
+    def test_partial_response_only_retries_missing_item_and_verifies_its_own_pages(self):
+        self.client.invoke.side_effect = [
+            (json.dumps({"1": [self.old], "2": [self.new]}), {self.old["url"]}),
+            (json.dumps({"1": [self.old, self.new]}), {self.new["url"]}),
+        ]
+        self.assertEqual(self.run_research(), (2, 2))
+        self.assertEqual(read(self.path(self.first))["notes"], [self.old])
+        self.assertEqual(read(self.path(self.second))["notes"], [self.new])
+        self.assertEqual(self.client.invoke.call_count, 2)
+        retry = self.client.invoke.call_args.args[0]
+        self.assertNotIn("first issue", retry)
+        self.assertIn("second issue", retry)
+
+    def test_invalid_group_reply_is_bounded_and_missing_item_remains_missing(self):
+        self.client.invoke.side_effect = [
+            ("not JSON", set()), ("{}", set()),
+            (json.dumps({"1": [self.new]}), {self.new["url"]}),
+        ]
+        self.assertEqual(self.run_research(), (1, 2))
+        self.assertFalse(self.path(self.first).exists())
+        self.assertEqual(read(self.path(self.second))["notes"], [self.new])
+        self.assertEqual(self.client.invoke.call_count, 3)
+
+    def test_targeted_search_preserves_other_archived_receipts_and_matches_local_ids(self):
+        self.first.update(coverage=True)
+        self.second.update(coverage=True, question="a different issue", targets=[2])
+        self.tasks["local"] = dict(local=True)
+        archived = self.archive(self.first)
+        self.archive(self.second)
+        self.client.invoke.return_value = json.dumps({"1": [self.new]}), {self.new["url"]}
+        result = self.run_research(feedback={"test": "Q002 证据不足"}, refresh=True)
+        self.assertEqual(result, (1, 1))
+        self.assertEqual(read(self.path(self.first)), read(archived))
+        self.assertEqual(read(self.path(self.second))["notes"], [self.old, self.new])
+        prompt = self.client.invoke.call_args.args[0]
+        self.assertNotIn("first issue", prompt)
+        self.assertIn("assess", prompt)
+        self.assertNotIn('"try"', prompt)
+        self.assertIn(self.old["url"], prompt)
+
+    def test_archived_gap_needs_new_visited_evidence(self):
+        self.archive(self.first)
+        self.archive(self.second)
+        self.client.invoke.return_value = json.dumps({"1": [self.new]}), set()
+        self.assertEqual(self.run_research(feedback={"test": "Q002 证据不足"}, refresh=True), (0, 1))
+        self.assertTrue(self.path(self.first).exists())
+        self.assertFalse(self.path(self.second).exists())
+
+    def test_corrupt_archive_is_never_restored_or_overwritten(self):
+        archive = self.archive(self.first)
+        write(archive, dict(read(archive), notes=[self.new]))
+        with self.assertRaisesRegex(ValueError, "来源校验失败"):
+            self.run_research(feedback={"test": "Q002 证据不足"}, refresh=True)
+        self.assertFalse(self.path(self.first).exists())
+        self.client.invoke.assert_not_called()

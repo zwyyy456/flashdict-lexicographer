@@ -144,7 +144,7 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
     usage = Usage(requests=1)
     errors, kinds, tools, raw = [], Counter(), Counter(), []
     try:
-        with cli_slots.slot():
+        with cli_slots.slot(final=stage == "验收"):
             start = datetime.now(timezone.utc)
             proc = subprocess.run(cmd, input=prompt, text=True, cwd=folder, env=environment(),
                                   capture_output=True, timeout=10800)

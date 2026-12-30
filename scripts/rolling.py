@@ -6,6 +6,7 @@ from datetime import datetime
 import fcntl
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import time
@@ -16,6 +17,7 @@ import batch
 from codex_client import CodexClient, evidence
 from followup import SEARCH, compact, search_request, save_notes, resolve
 from llm import Settings, Usage
+from mode_b import entries
 from production import locate, route_cases
 from quality_report import summarize
 from review_queue import collect, digest
@@ -52,33 +54,73 @@ def prepare_word(work, owner, word, cases):
     return doc, tasks, work / "release/jobs" / name[:-5]
 
 
+def _prior_notes(path, origin, query):
+    # An unknown decision archives *all* queries from that word together.
+    # Reuse only the matching stamped search receipt, never an editor's answer.
+    source = path
+    if not source.is_file():
+        receipts = (p for p in path.parent.parent.glob("*/*/*/" + path.name)
+                    if (p.parent / "unresolved.json").is_file())
+        source = max(receipts, key=lambda p: p.stat().st_mtime_ns, default=None)
+        if source is None:
+            return []
+    saved = read(source)
+    if (not isinstance(saved, dict) or saved.get("query") != query or not saved.get("notes")
+            or saved.get("stamp") != digest([origin, query, saved["notes"]])):
+        raise ValueError("已有来源校验失败")
+    return saved["notes"]
+
+
+def _question(doc, case):
+    # A risk ticket can refer to a sense only by number. Give the researcher
+    # enough context to distinguish it without sending the whole entry.
+    target = set(case.get("targets", []))
+    if not target:
+        target.update(int(n) for n in re.findall(r"义(\d+)", case.get("question", "")))
+    question = [doc["headword"], case]
+    if target:
+        for i, (lex, block, _, sense) in enumerate(entries(doc), 1):
+            if i in target:
+                question.append(dict(n=i, pos=lex["pos"], phrase=block.get("text"), meaning=sense.get("definition")))
+    return question
+
+
 def research(work, group, jobs, client, *, feedback=None, refresh=False):
     origin = [client.backend, client.settings.model, client.settings.reasoning_effort]
-    queries, hints, previous = {}, {}, {}
+    queries, questions, hints, previous = {}, {}, {}, {}
     for doc, tasks, folder in jobs.values():
-        for ordinal, case in enumerate(tasks.values(), 1):
+        word = doc["headword"]
+        note = (feedback or {}).get(word, "")
+        cited = set(re.findall(r"Q\d{3,}", note)) & {f"Q{i:03}" for i in range(1, len(tasks) + 1)}
+        # Match the local IDs used in followup.resolve, including extra coverage.
+        ordered = sorted(tasks.values(), key=lambda c: compact(c) if c.get("coverage") else "")
+        for ordinal, case in enumerate(ordered, 1):
             if case.get("local"):
                 continue
-            query, path = search_request(doc["headword"], case, origin, folder)
-            note = (feedback or {}).get(doc["headword"], "")
-            more = refresh or ("独立验收未通过" in note and f"Q{ordinal:03}" in note)
-            if not path.exists() or more:
-                queries[path] = query
-                hints[path] = note
-                if path.exists():
-                    saved = read(path)
-                    if saved["stamp"] != digest([origin, query, saved["notes"]]):
-                        raise ValueError("已有来源校验失败")
-                    previous[path] = saved["notes"]
-    outstanding = list(queries)
-    for first in range(0, len(outstanding), 6):
-        portion = outstanding[first:first+6]
-        prompts = {str(i): queries[path].split("\n")[-1] for i, path in enumerate(portion, 1)}
+            query, path = search_request(word, case, origin, folder)
+            focus = not cited or f"Q{ordinal:03}" in cited
+            more = focus and (refresh or "独立验收未通过" in note or "证据不足" in note)
+            if path.exists() and not more:
+                continue
+            saved = _prior_notes(path, origin, query)
+            if saved and cited and not focus:
+                save_notes(path, origin, query, saved)
+                continue
+            queries[path] = query
+            questions[path] = _question(doc, case)
+            hints[path] = note if focus else ""
+            previous[path] = saved
+
+    def search(portion, single_retry=False):
+        prompts = {str(i): questions[path] for i, path in enumerate(portion, 1)}
         instructions = [SEARCH, WEB, DIRECT]
         if feedback:
-            instructions.append("根据上次缺口换来源查证，必要时查当代语料、地域和频率。区分实际证据与推断。"
-                                "上次意见仅为线索，不能作为证据。分项给出直接依据，可用多个来源。")
-            instructions.append(compact({str(i): hints[p] for i, p in enumerate(portion, 1)}))
+            instructions.append("仅补查具体缺口。按义项、词性和搭配检索独立实例，涉及频率或地域须查分义语料或明确标签。"
+                                "勿用孤例推断频率或猜测原书编号。上次意见及已查网址仅作线索，优先换来源，可列多条。")
+            instructions.append(compact({str(i): [hints[p], [n["url"] for n in previous[p]]]
+                                         for i, p in enumerate(portion, 1)}))
+        if single_retry:
+            instructions.append("本项上次未取得可核对的网页。仅查这一项，打开原始网页并严格按编号 1 交稿。")
         prompt = "\n".join([*instructions, compact(prompts)])
         task = work / "rolling/web" / digest([origin, prompt])
         cost = Usage()
@@ -88,21 +130,36 @@ def research(work, group, jobs, client, *, feedback=None, refresh=False):
             return client.invoke(prompt, cost, search=True)
         text, pages = limits.call("research", lookup, retries=2) if limits else lookup()
         write(task / "raw.json", dict(answer=text, opened=sorted(pages), usage=vars(cost)))
-        answers = parse_json(text)
-        if not isinstance(answers, dict):
-            raise ValueError("分组检索回稿不是对象")
+        try:
+            answers = parse_json(text)
+        except ValueError:
+            answers = {}
+        missing = []
         for i, path in enumerate(portion, 1):
             notes = []
-            rows = answers.get(str(i))
+            rows = answers.get(str(i)) if isinstance(answers, dict) else None
             for row in rows if isinstance(rows, list) else ():
                 try:
                     notes.extend(evidence(compact([row]), pages))
                 except ValueError:
                     continue
             if notes:
-                saved = previous.get(path, [])
+                saved = previous[path]
                 save_notes(path, origin, queries[path], saved + [n for n in notes if n not in saved])
-        log(f"第 {group:03} 组已核对网页 {sum(p.exists() for p in portion)}/{len(portion)}")
+            else:
+                missing.append(path)
+        log(f"第 {group:03} 组本次已核对网页 {len(portion)-len(missing)}/{len(portion)}")
+        return missing
+
+    outstanding = list(queries)
+    missing = []
+    for first in range(0, len(outstanding), 6):
+        portion = outstanding[first:first+6]
+        gaps = search(portion)
+        if len(portion) > 1:
+            missing.extend(gaps)
+    for path in missing:
+        search([path], single_retry=True)
     return sum(p.exists() for p in outstanding), len(outstanding)
 
 
@@ -130,7 +187,7 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
             phase = "验收" if messages[0]["content"].startswith(CHECK) else "修订"
             prompt = "\n".join(m["content"] for m in messages)
             if references and self.word in references:
-                prompt += "\n本地核实的独立词条，仅作归属与实际覆盖的核对材料，不作外部引文。\n" + compact(references[self.word])
+                prompt += "\n本地对照材料，核对原稿、归属和覆盖范围，不作外部引文。\n" + compact(references[self.word])
             if feedback and phase == "修订":
                 prompt += "\n前次未通过的原因仅供排查，请根据原稿和已查证资料重新独立裁定。确属其他词头用 target，缺证据用 unknown。\n" + compact(feedback[self.word])
             response = Future()
@@ -307,8 +364,13 @@ def watch(work, groups, client, parallel, db, index, *, ready=None):
             if client.blocked or (limits and limits.blocked):
                 raise RuntimeError(client.blocked or limits.blocked)
             while len(active) < parallel:
-                extra = sorted(incoming.keys() - consumed)[:30]
-                if extra and len(consumed) + len(extra) <= 100 and not any(i > max(groups) for i in active.values()):
+                # Keep one supplement group moving beside normal work. After
+                # draining the main queue, lend idle workers to separate targets.
+                ready_words = sorted(incoming.keys() - consumed)[:max(0, 100 - len(consumed))]
+                spare = parallel - len(active)
+                if ready_words and (not pending or not any(i > max(groups) for i in active.values())):
+                    size = 4 if pending else min(4, (len(ready_words) + spare - 1) // spare)
+                    extra = ready_words[:size]
                     extra_id += 1
                     consumed.update(extra)
                     active[pool.submit(process_extras, work, extra_id, {w:list(incoming[w]) for w in extra},

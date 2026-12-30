@@ -91,23 +91,25 @@ with cli_slots.slot():
             for call in calls:
                 call.enter_context(main.acquire())
             self.assertEqual(regular.snapshot()["regular"], 20)
-            with regular.marker("regular"), review.marker("guest_final") as first, final.marker("final") as second:
+            with regular.marker("regular") as queued, review.marker("guest_final") as first, final.marker("final") as second:
                 os.utime(first.name, (1, 1))
                 calls[0].close()
                 with regular.guard():
-                    self.assertIsNone(regular.reserve())
+                    self.assertIsNone(regular.reserve(queued))
                     self.assertIsNone(final.reserve(second))
                     one = held.enter_context(review.reserve(first))
                 first.close()
                 calls[1].close()
                 with regular.guard():
-                    self.assertIsNone(regular.reserve())
+                    self.assertIsNone(regular.reserve(queued))
                     two = held.enter_context(final.reserve(second))
                 second.close()
                 calls[2].close()
                 with regular.guard(), review.marker("guest_final") as extra:
                     self.assertIsNone(review.reserve(extra))
-                    held.enter_context(regular.reserve())
+                    self.assertIsNone(regular.reserve())
+                    held.enter_context(regular.reserve(queued))
+                queued.close()
                 self.assertEqual(regular.snapshot()["final"], 2)
                 one.close()
                 with regular.guard():

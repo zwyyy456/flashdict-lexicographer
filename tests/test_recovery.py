@@ -1,5 +1,7 @@
 """End-to-end replay of a failed final review with independent Codex groups."""
 import json
+import sqlite3
+from contextlib import closing
 from unittest import TestCase
 from unittest.mock import Mock, patch
 
@@ -73,6 +75,40 @@ class RecoveryTests(TestCase):
     def test_recovery_groups_stay_within_word_and_case_limits(self):
         cases = dict(a=[0]*5, b=[0]*2, c=[0], d=[0], e=[0])
         self.assertEqual(list(recovery.groups(cases, cases)), [["a"], ["b", "c", "d"], ["e"]])
+
+    def test_numbered_reference_is_bound_to_page_number_and_parent(self):
+        con = self.enterContext(closing(sqlite3.connect(":memory:")))
+        con.executescript("""
+            CREATE TABLE nodes(id INTEGER PRIMARY KEY, last_id INTEGER, parent_id INTEGER, entry_id INTEGER,
+                               kind TEXT, value TEXT);
+            CREATE TABLE pages(first_id INTEGER, last_id INTEGER, lookup TEXT, type TEXT);
+            INSERT INTO pages VALUES(10,19,'test','entry'), (20,29,'other','entry');
+            INSERT INTO nodes VALUES(1,5,NULL,1,'entry',NULL),
+              (2,2,1,1,'reference_headword','test'), (3,3,1,1,'reference_homonym','2'),
+              (4,4,8,1,'reference_headword','other'), (5,5,9,1,'reference_homonym','2'),
+              (10,10,10,10,'homonym','1'), (11,11,10,10,'definition_en','first'),
+              (12,12,12,12,'homonym','2'), (13,13,12,12,'definition_en','second'),
+              (20,20,20,20,'homonym','2'), (21,21,20,20,'definition_en','unrelated');
+        """)
+        self.assertEqual(list(recovery.numbered_references(con, 1)),
+                         [dict(lookup="test", number="2", entry=12, firstDefinition="second")])
+
+    def test_final_specialist_check_is_bounded_and_passes_through_original_validators(self):
+        original = recovery.repair_group
+        calls = []
+
+        def fail_twice(*args):
+            calls.append(args[5]["test"])
+            if len(calls) < 3:
+                return dict(accepted=[], failed={"test": "Q001 证据不足"})
+            return original(*args)
+
+        self.send.side_effect = [({"test": json.dumps(answer)}, {}, Usage()) for answer in (FIX, PASS)]
+        with patch("recovery.repair_group", side_effect=fail_twice):
+            self.assertEqual(self.finish(0)["state"], "closed")
+        self.assertEqual(len(calls), 3)
+        self.assertIn("专项裁定", calls[2])
+        self.assertEqual(rows(self.work / "closure/pending.tsv"), [])
 
     def test_wrong_layer_and_empty_target_get_specific_repair_hints(self):
         from followup import apply_plan, verdicts

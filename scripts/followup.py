@@ -83,7 +83,25 @@ def append(doc, index, payload, source):
             groups.append(dict(senses=[]))
         groups[-1]["senses"].append(sense)
     else:
+        if (lex["source"]["book"] == "review"
+                and source != dict(lex["source"], node=source["node"])):
+            lex.setdefault("reviewSources", []).append(deepcopy(source))
         lex.setdefault("senses", []).append(sense)
+
+
+def combine_interjections(doc, retagged):
+    """Keep all senses when a sourced retag unifies two equivalent POS labels."""
+    for i in reversed(range(len(doc["lexemes"]) - 1)):
+        first, second = doc["lexemes"][i:i+2]
+        if id(first) not in retagged or first["pos"] != second["pos"] or second["source"]["book"] != "ldoce6":
+            continue
+        allowed = {"pos", "source", "longmanNodes", "senses", "pronunciations"}
+        if (set(first) - allowed or set(second) - allowed or not first.get("senses") or not second.get("senses")
+                or not first.get("pronunciations") or first["pronunciations"] != second.get("pronunciations")):
+            raise ValueError("统一感叹词须有相同且有据的发音，不能合并有独立限制的词元。可保留原词性标记并分词元修订")
+        first["senses"].extend(second["senses"])
+        first["longmanNodes"] = list(dict.fromkeys(first.get("longmanNodes", []) + second["longmanNodes"]))
+        del doc["lexemes"][i+1]
 
 
 def split_pos(doc, location, fields):
@@ -109,6 +127,8 @@ def apply_plan(doc, cases, evidence, answer, db):
     senses = [s for *_, s in locations]
     lexemes = list(candidate["lexemes"])
     changed = {}
+    retagged = set()
+    new_lexemes = []
     node = max((s["source"]["node"] for s in senses if s["source"]["book"] == "review"), default=0)
     for key, case in cases.items():
         row = answer[key]
@@ -147,8 +167,17 @@ def apply_plan(doc, cases, evidence, answer, db):
                     lexeme = dict(pos=fields.pop("pos"), source=source)
                     if "pronunciations" in fields:
                         lexeme["pronunciations"] = fields.pop("pronunciations")
-                    candidate["lexemes"].append(lexeme)
-                    index = len(candidate["lexemes"])
+                    # Independent cases may both request the same new POS.
+                    # Never infer a match to existing or differently pronounced lexemes.
+                    matching = [other for owner, other in new_lexemes if owner != key
+                                and other["pos"] == lexeme["pos"]
+                                and other.get("pronunciations") == lexeme.get("pronunciations")]
+                    if len(matching) == 1:
+                        index = candidate["lexemes"].index(matching[0]) + 1
+                    else:
+                        candidate["lexemes"].append(lexeme)
+                        new_lexemes.append((key, lexeme))
+                        index = len(candidate["lexemes"])
                 append(candidate, index, fields, source)
                 continue
             if layer in ("add", "split"):
@@ -159,6 +188,8 @@ def apply_plan(doc, cases, evidence, answer, db):
                 raise ValueError(f"{key} {layer} 不可修改 {sorted(invalid)}，只可用 {sorted(FIELDS[layer])}")
             if layer == "entry" and index != 0:
                 raise ValueError(f"{key} entry 编号必须用 0")
+            if layer == "group" and "label" in fields and isinstance(fields["label"], str):
+                raise ValueError("group.label 须为含 en、zh 的双语对象。要区分句型请用 group.pattern 英文字符串")
             if layer in ("phrase", "group", "sense"):
                 lex, block, group, sense = indexed(locations, index)
                 if (layer == "phrase" and lex is block) or (layer == "group" and group is block):
@@ -173,13 +204,19 @@ def apply_plan(doc, cases, evidence, answer, db):
                 if loc in changed or obj.get(field) == value:
                     raise ValueError(f"{layer} {index} {field} 修改冲突或未实改")
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
-                    raise ValueError("不得删减原有例句")
+                    raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
+                                     "相同义的不同句型须分别保留完整释义和例句，可用 group.pattern 区分句型，勿改成空互见")
+                if (field == "pos" and citation and obj["source"]["book"] == "oaldpe"
+                        and obj["pos"] == "exclamation" and value == "interjection"):
+                    retagged.add(id(obj))
                 changed[loc] = value
                 if value is None:
                     obj.pop(field)
                 else:
                     obj[field] = value
         validate_scope(case, changes, locations)
+    if retagged:
+        combine_interjections(candidate, retagged)
     EDITORIAL.validate(candidate)
     FINAL.validate(product(candidate))
     if candidate != doc:

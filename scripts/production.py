@@ -1,6 +1,6 @@
 """Assemble a versioned release from frozen batches, including cross-entry work."""
 from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import closing
 from copy import copy
 from dataclasses import replace
@@ -294,16 +294,18 @@ def _produce(args, settings, run):
                 normal = [w for w in missing if has_entry(db, w)]
                 if incremental:
                     if args.teaching:
-                        from oxford3000_batch.early_extras import compile_extras
+                        from oxford3000_batch.early_extras import compile_pending
                         unfinished = [w for w in normal if not (
                             release / "batches" / digest([w])[:16] / "final/reports" / filename(w)).is_file()]
                         if unfinished and not client:
                             client = make_client(args, settings)
-                        for start in range(0, len(unfinished), 30):
-                            group = unfinished[start:start+30]
-                            complete = compile_extras(root, group, db, args.index, 0, print, limits=client.limits)
-                            if set(group) != complete:
-                                raise ValueError(f"补编未通过，需续跑 {sorted(set(group) - complete)}")
+                        if unfinished:
+                            status("running", phase="extras", checked=len(versions), failures=failures,
+                                   total=len(owners) + len(missing), compiling=unfinished)
+                            complete = compile_pending(root, unfinished, db, args.index, print,
+                                                       limits=client.limits, parallel=settings.concurrency)
+                            if set(unfinished) != complete:
+                                raise ValueError(f"补编未通过，需续跑 {sorted(set(unfinished) - complete)}")
                     for word in normal:
                         work = release / "batches" / digest([word])[:16]
                         if not (work / "final/reports" / filename(word)).is_file():
@@ -321,10 +323,12 @@ def _produce(args, settings, run):
                 client = make_client(args, settings)
             pending = sorted(dirty)
             dirty.clear()
-            status("running", phase="followup", total=len(owners), checked=len(versions))
+            status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)
             with ThreadPoolExecutor(max_workers=settings.concurrency) as pool:
-                for word, outcome in zip(pending, pool.map(process, pending)):
-                    record(word, outcome)
+                # Persist completed words even when an earlier lookup is still waiting.
+                tasks = {pool.submit(process, word): word for word in pending}
+                for task in as_completed(tasks):
+                    record(tasks[task], task.result())
             if incremental and failures and client:
                 from recovery import recover
                 recover(root, pending, cases, owners, failures, client, db, settings.concurrency,

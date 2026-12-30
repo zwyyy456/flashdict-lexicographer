@@ -553,6 +553,13 @@
         "grammar": { "$ref": "entry.v4.schema.json#/$defs/grammar" },
         "labels": { "$ref": "entry.v4.schema.json#/$defs/labels" },
         "levels": { "$ref": "entry.v4.schema.json#/$defs/lexemeLevels" },
+        "reviewSources": {
+          "description": "仅查证新增的词元使用，按义序保存不同于首义裁定的独立来源。由程序生成，不导出。",
+          "type": "array",
+          "items": { "$ref": "#/$defs/editorialSource" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
         "notes": {
           "type": "array",
           "items": { "$ref": "entry.v4.schema.json#/$defs/note" },

@@ -2,6 +2,7 @@
 
 import json
 from tempfile import TemporaryDirectory
+from threading import Barrier
 from time import sleep
 from unittest import TestCase
 from unittest.mock import patch
@@ -9,6 +10,7 @@ from unittest.mock import patch
 import batch
 import test_batch as fixture
 from oxford3000_batch import early_extras, group_cli
+from phase_limits import PhaseLimits
 from review_queue import digest
 from word_v4 import read, write
 
@@ -19,6 +21,64 @@ class EarlyExtrasTests(TestCase):
     def compile(self, words):
         self.logs = []
         return early_extras.compile_extras(self.work, words, self.work, None, 7, self.logs.append)
+
+    def pending(self, words, limits, parallel):
+        self.logs = []
+        return early_extras.compile_pending(self.work, words, self.work, None, self.logs.append,
+                                            limits=limits, parallel=parallel)
+
+    def test_pending_balances_disjoint_groups_with_shared_limits(self):
+        for size, parallel, cap, count in [(10, 6, 3, 3), (17, 3, 4, 5), (3, 20, 20, 3)]:
+            words = [f"word{i}" for i in range(size)]
+            shared = PhaseLimits(cap)
+            barrier = Barrier(min(size, parallel, cap), timeout=5)
+
+            def compile_group(work, members, db, index, group, log, *, limits):
+                self.assertIs(limits, shared)
+                if group <= barrier.parties:
+                    barrier.wait()
+                return set(members)
+
+            with patch.object(early_extras, "compile_extras", side_effect=compile_group) as run:
+                self.assertEqual(self.pending(words + words[:2], shared, parallel), set(words))
+                groups = [c.args[1] for c in run.call_args_list]
+                self.assertEqual(len(groups), count)
+                self.assertCountEqual([w for members in groups for w in members], words)
+                sizes = list(map(len, groups))
+                self.assertLessEqual(max(sizes), 4)
+                self.assertLessEqual(max(sizes) - min(sizes), 1)
+
+    def test_pending_isolates_validation_on_last_retry_only(self):
+        calls = []
+
+        def dispatch(group, stage, model, jobs, args, on_row, on_start):
+            calls.append((stage, [j.word for j in jobs]))
+            for job in jobs:
+                bad = job.word == "bad" or (stage == "build" and job.word == "retry" and len(jobs) > 1)
+                row = dict(status="failed", error_type="ValueError", error="缺原文") if bad else dict(status="skipped")
+                on_row(dict(job.record(), **row), batch.Usage())
+            return {}, batch.Usage(), None
+
+        def finalize(job, options, client):
+            return dict(job.record(), status="finalized"), batch.Usage()
+
+        with patch.object(group_cli, "run_group", dispatch), patch.object(early_extras, "frozen"), \
+                patch.object(batch, "run_job", finalize):
+            words = ["ok", "retry", "bad"]
+            self.assertEqual(self.pending(words, PhaseLimits(1), 1), {"ok", "retry"})
+        self.assertEqual([ws for stage, ws in calls if stage == "build"],
+                         [words, ["retry", "bad"], ["retry"], ["bad"]])
+        self.assertTrue(all(ws == ["ok", "retry"] for stage, ws in calls if stage != "build"))
+
+    def test_pending_hard_stop_blocks_queued_groups_and_retries(self):
+        shared = PhaseLimits(1)
+        with patch.object(group_cli, "run_group", return_value=(
+            {"signals": ["quota"]}, batch.Usage(), "Codex CLI quota"
+        )) as run:
+            with self.assertRaisesRegex(RuntimeError, "额度"):
+                self.pending(["a", "b", "c", "d", "e"], shared, 4)
+            run.assert_called_once()
+            self.assertTrue(shared.blocked)
 
     def test_delegated_pipeline_and_reuse(self):
         answers = dict(build=fixture.REPLY, explain=[], quiz=[1, 1, 1], audit=fixture.AUDIT)

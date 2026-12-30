@@ -75,6 +75,23 @@ class RollingTests(TestCase):
             extra.assert_called_once()
             self.assertEqual(extra.call_args.args[2], {"new": [links[1]]})
 
+    def test_tail_supplements_borrow_idle_workers_without_duplicate_words(self):
+        from threading import Barrier
+        targets = [f"extra{i}" for i in range(12)]
+        links = [("test", f"Q{i}", word, "why", "proof") for i, word in enumerate(targets)]
+        barrier = Barrier(3)
+        def compile_group(work, group, incoming, *args):
+            barrier.wait(timeout=3)
+            return dict(accepted=list(incoming), failed={}, targets=[])
+        with patch.object(rolling, "inspect_group", return_value=({}, links + links[:1])), \
+                patch.object(rolling, "process_group", return_value=dict(targets=[], accepted=[], failed={})), \
+                patch.object(rolling, "process_extras", side_effect=compile_group) as dispatch:
+            rolling.watch(self.work, {1: ["test"]}, self.client, 3, self.db, None)
+        groups = [list(c.args[2]) for c in dispatch.call_args_list]
+        self.assertEqual([len(g) for g in groups], [4, 4, 4])
+        self.assertCountEqual(sum(groups, []), targets)
+        self.assertEqual(read(self.work / "rolling/progress.json")["accepted"], 12)
+
     def test_concurrent_retry_once_with_blind_check_and_final_reuse(self):
         import retry_rolling as retry
         groups = {1: ["test"]}
