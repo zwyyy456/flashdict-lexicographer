@@ -58,33 +58,58 @@ def dispatch(groups, actions, done, bad, parallel, caps, run, log, report, *, ca
     order = deque(actions)
     active, previous = {}, {}
     counts = Counter()
+    retry_at = {}
+    failures = Counter()
+    paused = set()
 
-    def enqueue(group, retry_stage=None, delay=0):
-        for stage in actions:
-            missing = [w for w in groups[group] if w not in done[stage]]
-            if missing:
-                eligible = [w for w in missing if bad[stage, w] < 3]
-                if eligible:
-                    due = time.monotonic() + (delay if retry_stage == stage else 0)
-                    heappush(queues[stage], (due, group, eligible))
-                break  # A failed word holds back this whole group, never another group.
+    def enqueue(group):
+        # Only the first unfinished stage of *each word* is eligible. Group
+        # successful peers separately from retries, even on a partial resume.
+        batches = {}
+        for word in groups[group]:
+            stage = next((s for s in actions if word not in done[s]), None)
+            key = stage, word
+            if stage is None or key in paused or bad[key] >= 3:
+                continue
+            batches.setdefault((retry_at.get(key, 0), stage), []).append(word)
+        if not batches:
+            return
+        now = time.monotonic()
+
+        def priority(item):
+            due, stage = item
+            return max(now, due, windows[stage].until), due, -actions.index(stage)
+
+        # Queue just one batch. Its completion re-evaluates all remaining words.
+        due, stage = min(batches, key=priority)
+        heappush(queues[stage], (max(now, due), group, batches[due, stage]))
 
     def receive(future):
         stage, group, words = active.pop(future)
         counts[stage] -= 1
         reason, retry_after = future.result()
         window = windows[stage]
+        missing = [(stage, word) for word in words if word not in done[stage]]
+        key = group, stage
+        now = time.monotonic()
         if not reason:
-            previous.pop(group, None)
-            if all(w in done[stage] for w in words):
+            previous.pop(key, None)
+            if not missing:
                 window.success()
             else:
                 window.failure()
+                for item in missing:
+                    failures[item] += 1
+                    if failures[item] >= 3:
+                        paused.add(item)
+                        log(f"第 {group:03} 组 {stage} · {item[1]} 连续三次失败，保留待处理")
+                    else:
+                        retry_at[item] = now + retry_delay("", failures[item], None)
             enqueue(group)
             return
-        prior, n = previous.get(group, (None, 0))
-        n = n + 1 if prior == (stage, reason) else 1
-        previous[group] = (stage, reason), n
+        prior, n = previous.get(key, (None, 0))
+        n = n + 1 if prior == reason else 1
+        previous[key] = reason, n
         delay = retry_delay(reason, n, retry_after)
         if any(k in reason for k in QUOTA):
             for name in actions:
@@ -95,10 +120,14 @@ def dispatch(groups, actions, done, bad, parallel, caps, run, log, report, *, ca
         else:
             window.failure()
         if reason == NO_REPLY and n >= 3:
-            log(f"第 {group:03} 组 {stage} 连续三次未交稿，暂停本组")
-            return
-        log(f"第 {group:03} 组 {stage} · {reason} · 并发上限 {window.limit}，等待 {delay} 秒")
-        enqueue(group, stage, delay)
+            paused.update(missing)
+            previous.pop(key)
+            log(f"第 {group:03} 组 {stage} 连续三次未交稿，保留 {len(missing)} 词待处理")
+        else:
+            for item in missing:
+                retry_at[item] = now + delay
+            log(f"第 {group:03} 组 {stage} · {reason} · 并发上限 {window.limit}，等待 {delay} 秒")
+        enqueue(group)
 
     for group in groups:
         enqueue(group)

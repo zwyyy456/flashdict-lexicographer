@@ -398,7 +398,12 @@ def added_blocks(blocks):
     for block in blocks:
         if block["source"]["book"] == "review":
             reviewed = True
-            if not block.get("senses") or any(s["source"] != block["source"] for s in block["senses"]):
+            # The first sense anchors the block. Further senses from the same
+            # decision keep their own node, but cannot change the evidence.
+            source = block["source"]
+            senses = block.get("senses")
+            if (not senses or senses[0]["source"] != source
+                    or any(s["source"] != dict(source, node=s["source"].get("node")) for s in senses[1:])):
                 raise ValueError("查证增补必须有同来源的独立义项")
         elif reviewed:
             raise ValueError("查证增补必须放在序列末尾")
@@ -470,7 +475,7 @@ def validate_additions(doc):
                     or source.get("title") != title or not item.get("examples")
                     or not item.get("definition") or review_key in reviewed):
                 raise ValueError("查证增补的来源、归属或正文不符")
-            if title and (block["source"] != source or block["type"] != "phrase"
+            if title and (block["source"]["book"] != "review" or block["type"] != "phrase"
                           or len(matching_expressions(lex, title)[0]) != 1):
                 raise ValueError("查证短语的归属不明或重复")
             reviewed.add(review_key)
@@ -650,14 +655,17 @@ def normalize_additions(doc, raw):
         # Never remove, reorder, or rewrite any of the original Oxford positions.
         count = len(list(leaves(lex)))
         rows = draft["senses"][:count]
+        # Match the same titles merge() will see, including earlier additions.
+        routing = dict(lex, expressions=list(lex.get("expressions", [])))
         for j, row in enumerate(draft["senses"][count:], count + 1):
             code = row.get("source") if isinstance(row, dict) else None
             if isinstance(code, str) and code in sources:
                 _, group, sense = sources[code]
                 title = phrase_title(doc, group, sense)
-                op, reason = addition_route(doc, sources[code], lex)
+                op, reason = addition_route(doc, sources[code], routing)
                 if title and op == "add_expression":
                     remove_echo(row, title)
+                    phrase_block(doc, routing, sources[code])
                 elif not op and fixed_phrases(group, sense) and matches_pos(lex, sources[code][0]):
                     require_fields(row, {"source", "definition", "examples"},
                                    {"source", "definition", "examples", "notes"}, f"词元{i} 第{j}义 {code}")

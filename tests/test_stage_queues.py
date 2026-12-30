@@ -68,9 +68,53 @@ class StageTests(TestCase):
                 self.done[stage].update(words)
             return None, None
 
-        self.start({1: ["a", "b"], 2: ["c"]}, run)
-        self.assertEqual(self.done["finalize"], {"c"})
-        self.assertEqual([row[2] for row in calls if row[0] == 1], [["a", "b"]] + [["b"]] * 3)
+        with patch("oxford3000_batch.stage_queues.retry_delay", return_value=0):
+            self.start({1: ["a", "b"], 2: ["c"]}, run)
+        self.assertEqual(self.done["finalize"], {"a", "c"})
+        self.assertEqual([(s, ws) for i, s, ws in calls if i == 1],
+                         [("build", ["a", "b"]), ("audit", ["a"]), ("finalize", ["a"])]
+                         + [("build", ["b"])] * 3)
+
+    def test_failed_audit_has_backoff_without_blocking_the_other_29_words(self):
+        peers = [f"word{i}" for i in range(29)]
+        group = ["cave", *peers]
+        self.done["build"].update(group)
+        calls = []
+
+        def run(i, stage, words):
+            calls.append((stage, words, time.monotonic()))
+            if stage == "audit" and len(calls) == 1:
+                self.bad[stage, "cave"] += 1
+                self.done[stage].update(peers)
+            else:
+                self.done[stage].update(words)
+            return None, None
+
+        with patch("oxford3000_batch.stage_queues.retry_delay", return_value=0.05):
+            self.start({1: group}, run)
+        self.assertEqual([(s, ws) for s, ws, _ in calls], [
+            ("audit", group), ("finalize", peers), ("audit", ["cave"]), ("finalize", ["cave"])])
+        self.assertGreaterEqual(calls[2][2] - calls[0][2], 0.05)
+        self.assertEqual(self.done["finalize"], set(group))
+        self.assertTrue(all(sum(s["active"] for s in row.values()) <= 1 for row in self.history))
+
+    def test_resume_partially_complete_group_with_persistent_missing_reply(self):
+        self.done["build"].update(["a", "b", "c"])
+        self.done["audit"].update(["a", "b"])
+        self.done["finalize"].add("a")
+        calls = []
+
+        def run(i, stage, words):
+            calls.append((stage, words))
+            if stage == "audit":
+                return NO_REPLY, None
+            self.done[stage].update(words)
+            return None, None
+
+        with patch("oxford3000_batch.stage_queues.retry_delay", return_value=0):
+            self.start({1: ["a", "b", "c"]}, run)
+        self.assertEqual(calls, [("finalize", ["b"])] + [("audit", ["c"])] * 3)
+        self.assertEqual(self.done["finalize"], {"a", "b"})
 
     def test_throttle_and_recovery_without_blocking_other_stage(self):
         self.done["build"].add("b")

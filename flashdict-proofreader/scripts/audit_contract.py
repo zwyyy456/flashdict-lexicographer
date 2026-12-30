@@ -22,7 +22,7 @@ TEACHING = """先确认 definition 可独立成立。教师讲解可省。把可
 
 FORMAT = """只返回 JSON 对象 {"findings":[],"decisions":{}}。无常规问题用空数组，无任务用空对象。
 findings 每项严格为 {"n":1,"level":"error","field":"definition","qualityPriority":"P0","target":"definition.en","evidence":["O1"],"original":"成品片段","reason":"证据和影响","suggestion":"建议"}。n 为成品义序 1 至 %d，全词或缺义用 0。level 为 error、improve、verify，qualityPriority 为 P0 至 P3。evidence 仅用本题 O、L、R 编号；无直接来源用 [] 并交代依据或待查证据。
-field 与 target 配对。definition 用 definition.en、definition.zh 或 definition。example 用 examples[i].en、examples[i].zh 或 examples[i]，i 从 0 开始。explanation 用 explanation.en，priority 用 explanation.priority。originality 指向具体释义、例句或讲解英文。usage、sense、phrase 各用同名目标。structure 用 sense、phrase。n=0 时只可用 usage、sense、phrase、structure，目标统一为 entry。original 必须逐字摘录指定成品字段的连续短片段，不能改写或用省略号拼接。只有确实缺少的用法、义项、短语或结构才写“未收”。
+field 与 target 配对。definition 用 definition.en、definition.zh 或 definition。example 用 examples[i].en、examples[i].zh 或 examples[i]，i 从 0 开始。explanation 用 explanation.en，priority 用 explanation.priority。originality 指向具体释义、例句或讲解英文。usage、sense、phrase 各用同名目标。structure 用 sense 或 phrase。仅带 phrase 的成品义可指向 phrase。主词义应改归短语用 structure 指向 sense，引用本义原文。链接本身用 usage。n=0 时只可用 usage、sense、phrase、structure，目标统一为 entry。original 必须逐字摘录指定成品字段的连续短片段，不能改写或用省略号拼接。只有确实缺少的用法、义项、短语或结构才写“未收”。
 decisions 恰好回答下列每个任务一次，不重复写入 findings。需修改或核实的任务用五项 [动作,等级,质量优先级,依据,建议]，仅 merge 末尾再加第六项成品义序。verify 只能配 verify，说明需补查什么。rewrite、add、merge 配 error 或 improve。
 %s"""
 
@@ -89,14 +89,17 @@ def check_target(row, final, locations):
                        ("notes", "grammar", "labels", "patterns", "collocations", "relations", "pronunciations", "inflections")]
         elif target == "sense" and field in ("sense", "structure"):
             content = [lex["pos"], group.get("label"), group.get("pattern"), sense]
-        elif target == "phrase" and field in ("phrase", "structure") and block is not lex:
+        elif target == "phrase" and field in ("phrase", "structure"):
+            if block is lex:
+                raise ValueError(f"第 {n} 义是主词义，不能指向 phrase。归属问题用 field=structure、target=sense，"
+                                 "original 摘录本义释义或例句。若仅涉及 relations 链接，field 和 target 均用 usage")
             content = [block["text"], sense]
         else:
             raise ValueError(f"第 {n} 义字段与目标不符或例句越界")
     if quote == "未收" and field in ("usage", "sense", "phrase", "structure"):
         return
     if not any(quote in text for text in strings(content)):
-        raise ValueError(f"第 {n} 义 original 不是目标 {target} 的原文片段")
+        raise ValueError(f"第 {n} 义 original 不是目标 {target} 的原文片段，请从单一字段连续摘录，勿拼接词性、标题或释义")
 
 
 def longman_decision(key, result, count, refs):

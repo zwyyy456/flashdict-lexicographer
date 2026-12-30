@@ -16,6 +16,8 @@ from word_v4 import EDITORIAL, FINAL, build, cross_hints, parse_json, prepare, p
 
 def explain(exc):
     if isinstance(exc, ValidationError):
+        if exc.validator == "additionalProperties" and exc.schema.get("properties"):
+            return f"{exc.json_path} 可用字段 {sorted(exc.schema['properties'])}，{exc.message}"[:500]
         return f"{exc.json_path}: {exc.message}"[:500]
     return str(exc)[:500]
 

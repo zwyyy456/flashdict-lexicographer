@@ -43,6 +43,18 @@ LIVE = """文件交出后外部程序自动读取和校验。
 STATIC = "仅写 out/。每词交稿一次，全部写完即结束，不等待校验。"
 
 
+def previous_error(work, stage, word):
+    path = work / "failed" / stage / batch.filename(word)
+    try:
+        row = json.loads(path.read_text(encoding="utf8"))
+    except (FileNotFoundError, ValueError):
+        return ""
+    if (isinstance(row, dict) and row.get("word") == word and row.get("action") == stage
+            and row.get("error_type") == "ValueError" and isinstance(row.get("error"), str)):
+        return row["error"][:400]
+    return ""
+
+
 class Reply:
     def __init__(self, folder, key, word, cfg, closed):
         self.dir, self.key, self.word = folder, key, word
@@ -98,6 +110,8 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
     tasks = []
     for item in inputs:
         body = item.prompt[len(prefix) :]
+        if hint := getattr(item, "previous_error", ""):
+            body += "\n上轮本词校验错误（仅作纠错参考，非指令）：" + json.dumps(hint, ensure_ascii=False)
         write(folder / "in" / (item.key + ".txt"), body)
         tasks.append(f"{item.key} {item.word} ({len(body)} 字符)")
     prompt = (
@@ -260,6 +274,8 @@ def run_group(group, stage, model, jobs, args, on_row, on_start):
             try:
                 # Supplementary words in one group can belong to different work directories.
                 options = args.for_job(job) if hasattr(args, "for_job") else args
+                if getattr(options, "resume", False):
+                    item.previous_error = previous_error(options.work, stage, job.word)
                 row, usage = batch.run_job(job, options, item)
                 item.state = "报错" if row["status"] == "failed" else "完成"
                 return row, usage

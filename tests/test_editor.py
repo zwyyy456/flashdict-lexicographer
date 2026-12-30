@@ -127,6 +127,27 @@ class EditorTests(unittest.TestCase):
         data = dict(headword="test", version=2, findings=[old], decisions={})
         self.assertEqual(issues_for(self.doc, report, data)["F1"]["level"], "verify")
 
+    def test_audit_distinguishes_link_from_actual_phrase(self):
+        from proofread import audit_prompt, check
+        self.doc["lexemes"][0]["relations"] = [{"type": "phrasal_verb", "text": "test out"}]
+        report = check(self.doc, self.root)
+        lines = audit_prompt(self.doc, report).splitlines()
+        rows = json.loads(lines[lines.index("词头 test，成品义项如下") + 1])
+        self.assertNotIn("phrase", rows[0])
+        self.assertEqual(rows[2]["phrase"], "test the water")
+
+        def validate(**extra):
+            validate_audit(dict(AUDIT, findings=[dict(self.issue, **extra)]), 3, report, doc=self.doc)
+
+        with self.assertRaisesRegex(ValueError, "主词义.*target=sense"):
+            validate(field="phrase", target="phrase", original="test out")
+        with self.assertRaisesRegex(ValueError, "原文片段"):
+            validate(field="structure", target="sense", original="test out")
+        validate(field="structure", target="sense", original="试")
+        validate(field="usage", target="usage", original="test out")
+        validate(n=3, field="phrase", target="phrase", original="test the water")
+        validate(n=0, field="phrase", target="entry", original="未收")
+
     def test_full_coverage_and_editor_handoff_without_held(self):
         from proofread import check
         from decision_contract import task

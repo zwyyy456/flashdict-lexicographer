@@ -52,7 +52,7 @@ def prepare_word(work, owner, word, cases):
     return doc, tasks, work / "release/jobs" / name[:-5]
 
 
-def research(work, group, jobs, client, *, feedback=None):
+def research(work, group, jobs, client, *, feedback=None, refresh=False):
     origin = [client.backend, client.settings.model, client.settings.reasoning_effort]
     queries, hints, previous = {}, {}, {}
     for doc, tasks, folder in jobs.values():
@@ -61,7 +61,7 @@ def research(work, group, jobs, client, *, feedback=None):
                 continue
             query, path = search_request(doc["headword"], case, origin, folder)
             note = (feedback or {}).get(doc["headword"], "")
-            more = "独立验收未通过" in note and f"Q{ordinal:03}" in note
+            more = refresh or ("独立验收未通过" in note and f"Q{ordinal:03}" in note)
             if not path.exists() or more:
                 queries[path] = query
                 hints[path] = note

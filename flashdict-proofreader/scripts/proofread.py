@@ -145,6 +145,8 @@ def audit_prompt(doc, report):
                       "node": s["source"]["node"], "reference": s["source"].get("definitions", {}),
                       "publishedUsage": published_usage(lex, block, group, s),
                       "definition": s["definition"], "examples": s["examples"], "notes": s.get("notes", [])})
+        if block is not lex:
+            audit[-1]["phrase"] = block["text"]
         if "explanation" in s:
             audit[-1]["explanation"] = s["explanation"]
     prompt = instructions(any("explanation" in row for row in audit))

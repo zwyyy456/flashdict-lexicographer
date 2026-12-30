@@ -529,6 +529,21 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "固定表达"):
             product(doc)
 
+    def test_partial_overlap_between_new_phrases_is_held_for_audit(self):
+        titles = ["high watermark", "high/low watermark"]
+        ox = """<div class="entry"><div class="webtop"><h1 class="headword">watermark</h1>
+        <span class="pos">noun</span></div><div class="sense"><span class="def">mark</span></div></div>"""
+        lm = '<div class="entry"><div class="entryhead"><span class="hwd">watermark</span><span class="pos">noun</span></div>'
+        lm += "".join(f'<div class="sense"><span class="lexunit">{title}</span>'
+                      '<span class="def">level</span></div>' for title in titles) + '</div>'
+        self.books({"watermark": ox}, {"watermark": lm})
+        prepare(self.root, "watermark", self.root)
+        rows = [body("水印"), body("高潮线", source="L1"), body("潮线", source="L2")]
+        doc, used = build(self.root, "watermark", reply=dict(lexemes=[dict(senses=rows)]))
+        self.assertEqual(used, {"L1"})
+        self.assertEqual(doc["lexemes"][0]["expressions"][0]["text"], titles[0])
+        self.assertEqual(audit(self.root, doc, self.root, scope={"watermark"})["held"], ["L2"])
+
     def test_source_routing_keeps_frames_and_holds_compounds_for_other_entries(self):
         from audit_contract import longman_decision
         compound = OX.replace("test", "pre-test").replace("verb", "noun")

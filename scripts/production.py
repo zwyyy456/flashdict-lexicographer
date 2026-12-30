@@ -260,8 +260,25 @@ def _produce(args, settings, run):
         refresh(work, work / "closure", dest / "dictionary")
         route_cases(items, cases, link)
 
-    def process(word):
-        return check_word(root, dest, owners[word], word, cases.get(word, {}), db, client)
+    def process(word, reviewer=None):
+        return check_word(root, dest, owners[word], word, cases.get(word, {}), db, reviewer or client)
+
+    def record(word, outcome):
+        result, version, proof, cost, error = outcome
+        for k, v in vars(cost).items():
+            setattr(usage, k, getattr(usage, k) + v)
+        if error is not None:
+            failures[word] = error
+            versions.pop(word, None)
+            results.pop(word, None)
+            proofs.pop(filename(word), None)
+        else:
+            failures.pop(word, None)
+            results[word], versions[word] = result, version
+            proofs[filename(word)] = proof
+        if cases.get(word) or error or len(versions) % 50 == 0:
+            status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)
+            print(f"[{len(versions)}/{len(owners)}] 验收 {word} {error or '通过'}", flush=True)
 
     status("running")
     try:
@@ -280,9 +297,11 @@ def _produce(args, settings, run):
                         from oxford3000_batch.early_extras import compile_extras
                         unfinished = [w for w in normal if not (
                             release / "batches" / digest([w])[:16] / "final/reports" / filename(w)).is_file()]
+                        if unfinished and not client:
+                            client = make_client(args, settings)
                         for start in range(0, len(unfinished), 30):
                             group = unfinished[start:start+30]
-                            complete = compile_extras(root, group, db, args.index, 0, print)
+                            complete = compile_extras(root, group, db, args.index, 0, print, limits=client.limits)
                             if set(group) != complete:
                                 raise ValueError(f"补编未通过，需续跑 {sorted(set(group) - complete)}")
                     for word in normal:
@@ -304,19 +323,14 @@ def _produce(args, settings, run):
             dirty.clear()
             status("running", phase="followup", total=len(owners), checked=len(versions))
             with ThreadPoolExecutor(max_workers=settings.concurrency) as pool:
-                for word, (result, version, proof, cost, error) in zip(pending, pool.map(process, pending)):
-                    for k, v in vars(cost).items():
-                        setattr(usage, k, getattr(usage, k) + v)
-                    if error is not None:
-                        failures[word] = error
-                        versions.pop(word, None)
-                    else:
-                        failures.pop(word, None)
-                        results[word], versions[word] = result, version
-                        proofs[filename(word)] = proof
-                    if cases.get(word) or error or len(versions) % 50 == 0:
-                        status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)
-                        print(f"[{len(versions)}/{len(owners)}] 验收 {word} {error or '通过'}", flush=True)
+                for word, outcome in zip(pending, pool.map(process, pending)):
+                    record(word, outcome)
+            if incremental and failures and client:
+                from recovery import recover
+                recover(root, pending, cases, owners, failures, client, db, settings.concurrency,
+                        lambda w, reviewer: record(w, process(w, reviewer)),
+                        lambda attempt, remaining: status("running", phase="recovery", attempt=attempt,
+                            remaining=remaining, total=len(owners), checked=len(versions), failures=failures))
             for word in pending:
                 if word in failures:
                     continue

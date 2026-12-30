@@ -61,8 +61,9 @@ def indexed(rows, index):
 def append(doc, index, payload, source):
     fields = deepcopy(payload)
     title = fields.pop("title", None)
-    if fields.keys() - FIELDS["sense"]:
-        raise ValueError("新增义含未授权字段")
+    if invalid := fields.keys() - FIELDS["sense"]:
+        raise ValueError(f"新增义含未授权字段 {sorted(invalid)}，只可用 {sorted(FIELDS['sense'])} 和短语 title。"
+                         "新增词性首义用 add 0 并加 pos，可另给 pronunciations")
     if index == 0:
         raise ValueError("新词性缺 pos")
     lex = indexed(doc["lexemes"], index)
@@ -70,7 +71,12 @@ def append(doc, index, payload, source):
     sense = dict(fields, source=source)
     if title:
         source.update(title=title)
-        lex.setdefault("expressions", []).append(dict(type="phrase", text=title, source=source, senses=[sense]))
+        phrases = lex.setdefault("expressions", [])
+        for phrase in phrases:
+            if phrase["text"] == title and phrase["source"]["book"] == "review":
+                phrase["senses"].append(sense)
+                return
+        phrases.append(dict(type="phrase", text=title, source=source, senses=[sense]))
     elif "senseGroups" in lex:
         groups = lex["senseGroups"]
         if groups[-1]["senses"][0]["source"]["book"] != "review":
@@ -145,8 +151,14 @@ def apply_plan(doc, cases, evidence, answer, db):
                     index = len(candidate["lexemes"])
                 append(candidate, index, fields, source)
                 continue
-            if layer not in FIELDS or fields.keys() - FIELDS[layer] or (layer == "entry" and index != 0):
-                raise ValueError(f"{key} 不可修改该字段或缺网页来源")
+            if layer in ("add", "split"):
+                raise ValueError(f"{key} {layer} 缺网页来源，必须引用直接证据")
+            if layer not in FIELDS:
+                raise ValueError(f"{key} 未知层 {layer}，可用 {sorted(FIELDS)} 或有来源的 add、split")
+            if invalid := fields.keys() - FIELDS[layer]:
+                raise ValueError(f"{key} {layer} 不可修改 {sorted(invalid)}，只可用 {sorted(FIELDS[layer])}")
+            if layer == "entry" and index != 0:
+                raise ValueError(f"{key} entry 编号必须用 0")
             if layer in ("phrase", "group", "sense"):
                 lex, block, group, sense = indexed(locations, index)
                 if (layer == "phrase" and lex is block) or (layer == "group" and group is block):
@@ -207,7 +219,10 @@ def verdicts(reply, cases, candidate):
         if (not isinstance(row, list) or len(row) != 3 or row[0] not in ("pass", "fail")
                 or not nonempty(row[1]) or type(row[2]) is not int or not 0 <= row[2] <= count
                 or (row[0] == "pass" and cases[key].get("coverage") and not row[2])):
-            raise ValueError(f"{key} 验收须有依据及准确义序")
+            scope = f"义序 0 至 {count}，词头层用 0"
+            if cases[key].get("coverage"):
+                scope = f"通过时须指向实际覆盖的义序 1 至 {count}" if count else "无候选义，补编须用 fail 和 0"
+            raise ValueError(f"{key} 验收须有依据及准确义序，格式 [pass 或 fail,具体依据,整数]，{scope}")
     return reply
 
 
@@ -271,8 +286,11 @@ def resolve_local(doc, cases, db, client, usage, folder):
         targets = {k: r[3][0] if len(r[3]) == 1 else r[3] for k, r in plan.items() if r[0] == "target"}
         citations = {k: row[2] for k, row in plan.items()}
         scope = []
+        if targets:
+            scope.append("targets 中的事项本步只验收归属、目标拼写及应补范围是否准确，原词层用0。"
+                         "不得把链接当作已补；另一步逐目标验收 coverage 的实际义项，全部通过才结案。")
         if any(case.get("coverage") for case in cases.values()):
-            scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，其他目标逐词另验。")
+            scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，必须给出本词非零义序，其他目标逐词另验。")
         return "\n".join([CHECK, *scope, context,
                           compact(dict(candidate=numbered(candidate), targets=targets, citations=citations))])
 

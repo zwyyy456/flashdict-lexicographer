@@ -87,3 +87,12 @@ class EarlyExtrasTests(TestCase):
         self.assertIn("quota", self.logs[-1])
         folder = self.work / "release/batches" / digest(["test"])[:16]
         self.assertFalse((folder / "final").exists())
+
+    def test_retry_hint_is_scoped_to_the_word_stage_and_validation_error(self):
+        path = self.work / "failed/audit/test.json"
+        row = dict(word="test", action="audit", error_type="ValueError", error="原文片段不符")
+        write(path, row)
+        self.assertEqual(group_cli.previous_error(self.work, "audit", "test"), row["error"])
+        for field, value in (("word", "next"), ("action", "build"), ("error_type", "RuntimeError")):
+            write(path, {**row, field: value})
+            self.assertEqual(group_cli.previous_error(self.work, "audit", "test"), "")
