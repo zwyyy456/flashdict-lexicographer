@@ -90,6 +90,20 @@ class ResearchTests(TestCase):
         self.assertTrue(self.path(self.first).exists())
         self.assertFalse(self.path(self.second).exists())
 
+    def test_prior_notes_preserve_active_order_and_recover_distinct_archived_sources(self):
+        archive = self.archive(self.first)
+        query, path = search_request("test", self.first, self.origin, self.folder)
+        another = self.folder / "other/0/attempt" / path.name
+        third = dict(url="https://example.org/three", text="another page")
+        save_notes(another, self.origin, query, [self.new, third])
+        write(another.parent / "unresolved.json", {})
+        save_notes(path, self.origin, query, [self.new])
+        notes = rolling._prior_notes(path, self.origin, query)
+        self.assertEqual(notes[0], self.new)
+        self.assertCountEqual(notes, [self.old, self.new, third])
+        self.assertEqual(read(path)["notes"], [self.new])
+        self.assertEqual(read(archive)["notes"], [self.old])
+
     def test_corrupt_archive_is_never_restored_or_overwritten(self):
         archive = self.archive(self.first)
         write(archive, dict(read(archive), notes=[self.new]))

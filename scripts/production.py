@@ -113,6 +113,14 @@ def route_cases(items, cases, link):
                                     detail=record["raw"], local=item["category"] == "原创性复核")
 
 
+def ready_words(dirty, cases):
+    """Let a pending source settle before its targets. Cycles still need a first pass."""
+    ready = {word for word in dirty if not any(
+        case.get("coverage") and case.get("origin") in dirty
+        for case in cases.get(word, {}).values())}
+    return sorted(ready or dirty)
+
+
 def _reuse_preview(staged, dest, name, doc, entry):
     """The staged HTML is only an optimization. Its inputs and content must still match."""
     try:
@@ -321,8 +329,8 @@ def _produce(args, settings, run):
                 dirty.update(w for w in cases if w in owners and w in results and cases[w].keys() != results[w][0].keys())
             if not client and any(cases.get(w) for w in dirty):
                 client = make_client(args, settings)
-            pending = sorted(dirty)
-            dirty.clear()
+            pending = ready_words(dirty, cases)
+            dirty.difference_update(pending)
             status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)
             with ThreadPoolExecutor(max_workers=settings.concurrency) as pool:
                 # Persist completed words even when an earlier lookup is still waiting.
@@ -342,9 +350,15 @@ def _produce(args, settings, run):
                 for key, (action, why, cite, changes) in plan.items():
                     prior = links.get((word, key))
                     if prior:
-                        if action != "target" or changes != prior[0]:
+                        if action != "target" or not set(prior[0]).issubset(changes):
                             raise ValueError(f"{word} 补编归属不一致")
-                    elif action == "target":
+                        if set(prior[0]) == set(changes):
+                            continue
+                        # A newly received obligation can expand an approved route.
+                        # Replace the scope under the same task ID and revalidate
+                        # every target, including those checked against the old plan.
+                        del links[word, key]
+                    if action == "target":
                         for target in changes:
                             link(word, key, target, why, notes[key][cite-1]["url"])
                             dirty.add(target)

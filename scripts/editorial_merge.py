@@ -1,0 +1,107 @@
+"""Merge a cited duplicate by frozen ordinal. The original and plan retain both sources."""
+from mode_b import entries, phrase_forms
+
+
+def _covers(retained, other):
+    if isinstance(retained, dict) and isinstance(other, dict):
+        return all(k in retained and _covers(retained[k], v) for k, v in other.items())
+    if isinstance(retained, list) and isinstance(other, list):
+        return all(v in retained for v in other)
+    return retained == other
+
+
+def _check_metadata(other, scopes, ignored):
+    for key, value in other.items():
+        if key not in ignored and not any(_covers(s.get(key), value) for s in scopes):
+            raise ValueError(f"合并前须将 {key} 的用法或限制完整保留在目标义或其所属层级")
+
+
+def _location(locations, current, index):
+    if type(index) is not int or not 1 <= index <= len(locations):
+        raise ValueError("合并义序越界")
+    row = locations[index - 1]
+    if not any(all(a is b for a, b in zip(pos, row)) for pos in current):
+        raise ValueError("合并目标已被移除或移动")
+    return row
+
+
+def _patterns(value):
+    if not isinstance(value, str):
+        raise ValueError("合并句型须为文本")
+    return {p.strip() for p in value.split("|")}
+
+
+def merge_senses(candidate, locations, index, fields):
+    """Validate the shape before touching the candidate. Semantic approval is a separate check."""
+    if not isinstance(fields, dict) or fields.keys() != {"from"}:
+        raise ValueError("merge 只接受 from 原义序")
+    current = list(entries(candidate))
+    retained = _location(locations, current, index)
+    lex, block, group, keep = retained
+    other, phrase, section, drop = _location(locations, current, fields["from"])
+    if index >= fields["from"] or keep is drop:
+        raise ValueError("合并须保留原序在前的义项")
+    source = drop["source"]
+    if (keep["source"]["book"] != "oaldpe" or source["book"] not in ("oaldpe", "ldoce6")
+            or (source["book"], source["node"]) == ("oaldpe", keep["source"]["node"])):
+        raise ValueError("合并须保留牛津原义，且两个来源独立")
+    for sense in (keep, drop):
+        definition = sense.get("definition")
+        if not isinstance(definition, dict) or not all(
+                isinstance(definition.get(k), str) and definition[k].strip() for k in ("en", "zh")):
+            raise ValueError("合并须保留完整双语释义")
+    if source["book"] == "oaldpe" and keep["definition"] != drop["definition"]:
+        raise ValueError("两条牛津义项须有相同的双语释义，不能按部分相似的释文合并")
+    if not any(keep["definition"][k] == drop["definition"][k]
+               for k in ("en", "zh")):
+        raise ValueError("合并须有相同中释或英释，先核实并完整保留共同义及适用范围")
+    _check_metadata(drop, retained, {"source", "definition", "examples", "longmanNodes"})
+    if other is not lex:
+        # A supplementary numeral may duplicate the noun's quantifying use.
+        if not (lex["pos"] == "noun" and other["pos"] == "numeral"
+                and other["source"]["book"] == source["book"] == "ldoce6"
+                and block is lex and phrase is section is other and len(section["senses"]) == 1
+                and not other.get("expressions") and other.get("longmanNodes")):
+            raise ValueError("不可合并独立词元")
+        _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes"})
+    elif block is not phrase:
+        if phrase is other:
+            raise ValueError("不能将主词义并入短语")
+        if block is lex:
+            # An attested nominal construction can become an explicit usage pattern.
+            patterns = keep.get("patterns", [])
+            if not (lex.get("pos") == "noun" and source["book"] == "ldoce6"
+                    and phrase.get("type") == "phrase" and isinstance(patterns, list)
+                    and any(isinstance(p, dict) and p.get("text") == phrase["text"] for p in patterns)):
+                raise ValueError("合并名词短语须在目标义 patterns 中保留原句型")
+        elif block["type"] != phrase["type"] or phrase_forms(block["text"]) != phrase_forms(phrase["text"]):
+            raise ValueError("合并的短语须有相同类型和相同完整变体")
+        _check_metadata(phrase, retained, {"source", "text", "type", "senses", "senseGroups"})
+    if section is not group and section is not phrase:
+        if "pattern" in section and not _patterns(section["pattern"]) <= _patterns(group.get("pattern", "")):
+            raise ValueError("目标组缺少原句型")
+        _check_metadata(section, retained, {"source", "senses", "pattern"})
+
+    # Never erase a parent that still carries other senses or independent expressions.
+    remove_block = len(section["senses"]) == 1 and len(phrase.get("senseGroups", [section])) == 1
+    if remove_block and phrase is lex:
+        raise ValueError("不可移除词元全部主词义")
+    for example in drop["examples"]:
+        if example not in keep["examples"]:
+            keep["examples"].append(example)
+    nodes = [*keep.get("longmanNodes", []), *drop.get("longmanNodes", [])]
+    if source["book"] == "ldoce6":
+        nodes.append(source["node"])
+    if nodes:
+        keep["longmanNodes"] = list(dict.fromkeys(nodes))
+    if other is not lex:
+        lex["longmanNodes"] = list(dict.fromkeys([*lex.get("longmanNodes", []), *other["longmanNodes"]]))
+        candidate["lexemes"] = [item for item in candidate["lexemes"] if item is not other]
+    elif remove_block:
+        lex["expressions"] = [p for p in lex["expressions"] if p is not phrase]
+        if not lex["expressions"]:
+            del lex["expressions"]
+    elif len(section["senses"]) == 1:
+        phrase["senseGroups"] = [g for g in phrase["senseGroups"] if g is not section]
+    else:
+        section["senses"] = [s for s in section["senses"] if s is not drop]

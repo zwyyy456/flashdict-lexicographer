@@ -429,6 +429,37 @@ def distinct_readings(left, right):
     return True
 
 
+def separated_longman(doc, lex, entry):
+    """Allow a mapped supplement to leave a mixed POS or unrelated inflection table."""
+    if (doc["type"] != "word" or entry.get("pos") != [lex["pos"]] or not lex.get("senses")
+            or "inflections" in lex or "expressions" in lex):
+        return False
+    sources = {s["source"]["node"]: s["source"] for s in leaves(entry)}
+    if any(sources.get(s["source"]["node"]) != s["source"] for s in lex["senses"]):
+        return False
+    node = entry["source"]["node"]
+    parents = [l for l in doc["lexemes"] if l["source"]["book"] == "oaldpe"
+               and matches_pos(l, entry)]
+    if parents and all(distinct_readings(lex, other) and node not in other.get("longmanNodes", [])
+                       for other in parents):
+        return True
+    if len(parents) != 1 or node not in parents[0].get("longmanNodes", []):
+        return False
+    parent = parents[0]
+    if parent["pos"] not in values(parent, "pos") or any(
+            s["source"].get("entry") == node and s["source"]["book"] == "ldoce6"
+            for s in leaves(parent)):
+        return False
+    if "," in parent["pos"]:
+        return any(s["source"]["book"] == "oaldpe" for s in leaves(parent))
+    # A source-attested inflected form of a different verb must not inherit
+    # the regular paradigm of the headword's own expressions.
+    return (lex["pos"] == "verb" and bool(parent.get("inflections")) and bool(parent.get("expressions"))
+            and bool(values(parent, "verb_form")) and not list(leaves(parent))
+            and all(any(ref and ref != doc["headword"] for ref in values(s, "reference"))
+                    for s in lex["senses"]))
+
+
 def validate_containers(doc):
     sources = {e["source"]["node"]: e for e in doc.get("longman", [])}
     added = set()
@@ -437,7 +468,7 @@ def validate_containers(doc):
         entry = sources.get(node)
         if not entry or origin(lex) != origin(entry) or lex.get("longmanNodes") != [node]:
             raise ValueError("增补词元的朗文来源不符")
-        if lex["pos"] != missing_pos(doc, entry) or lex["pos"] in added:
+        if lex["pos"] in added or (lex["pos"] != missing_pos(doc, entry) and not separated_longman(doc, lex, entry)):
             raise ValueError("增补词元的词性重复、不明确或与朗文不符")
         if not any(s["source"].get("definitions") for s in leaves(lex)):
             raise ValueError("增补词元需要独立的主词义项")

@@ -12,6 +12,10 @@ import cli_slots
 from word_v4 import parse_json
 
 
+class UnexpectedTool(RuntimeError):
+    """The entire turn, including every opened page, must be discarded."""
+
+
 class CodexRateLimit(RuntimeError):
     def __init__(self, retry_after=None):
         super().__init__("Codex 临时限流")
@@ -93,15 +97,19 @@ class CodexClient:
         cmd = [self.binary, "exec", "--sandbox", "read-only", "--ephemeral", "--skip-git-repo-check",
                "--disable", "memories", "--disable", "multi_agent",
                "-c", 'web_search="live"' if search else 'web_search="disabled"', "--json"]
+        if search:
+            for feature in ("shell_tool", "apps", "plugins", "computer_use", "image_generation"):
+                cmd += ["--disable", feature]
         if cfg.model:
             cmd += ["--model", cfg.model]
         if cfg.reasoning_effort:
             cmd += ["-c", "model_reasoning_effort=" + json.dumps(cfg.reasoning_effort)]
-        with TemporaryDirectory(prefix="flashdict-cli-") as tmp:
-            for attempt in range(cfg.network_retries + 1):
-                if self.blocked:
-                    raise RuntimeError(self.blocked)
-                usage.requests += 1
+        tool_retry = False
+        for attempt in range(cfg.network_retries + 1):
+            if self.blocked:
+                raise RuntimeError(self.blocked)
+            usage.requests += 1
+            with TemporaryDirectory(prefix="flashdict-cli-") as tmp:
                 try:
                     with cli_slots.slot(final=final):
                         response = subprocess.run([*cmd, "-"], cwd=tmp, env=self.env, input=question,
@@ -121,16 +129,26 @@ class CodexClient:
                         usage.missing_usage += 1
                         raise CodexRateLimit(retry_seconds(errors))
                     if not response.returncode:
-                        return parse_turn(response.stdout, usage)
-                    usage.missing_usage += 1
-                if attempt < cfg.network_retries:
-                    time.sleep(2 ** attempt)
+                        try:
+                            return parse_turn(response.stdout, usage, search=search)
+                        except UnexpectedTool:
+                            if not search or tool_retry or attempt == cfg.network_retries:
+                                raise
+                            # Never carry over a response, tool output, or page from a rejected turn.
+                            tool_retry = True
+                            question = ("重新独立查证。只用 web_search 和它的打开网页操作；无法查证的项目返回空数组。"
+                                        "勿调用命令、文件、应用或其他工具。\n" + question)
+                    else:
+                        usage.missing_usage += 1
+            if attempt < cfg.network_retries:
+                time.sleep(2 ** attempt)
         raise RuntimeError("Codex CLI 执行失败或超时，未切换到 API")
 
 
-def parse_turn(stream, usage):
+def parse_turn(stream, usage, *, search=True):
     """Only completed web actions can supply citations. Ignore URLs in the answer itself."""
     answer, pages, counts = "", set(), None
+    unexpected = None
     for line in stream.splitlines():
         try:
             event = json.loads(line)
@@ -140,10 +158,15 @@ def parse_turn(stream, usage):
             raise RuntimeError("Codex 未成功完成任务")
         if event.get("type") == "turn.completed":
             counts = event.get("usage") or {}
-        if event.get("type") != "item.completed":
+        if event.get("type") not in ("item.started", "item.updated", "item.completed"):
             continue
         item = event["item"]
         kind = item.get("type")
+        if (kind in ("command_execution", "file_change", "mcp_tool_call", "collab_tool_call",
+                     "image_generation", "dynamic_tool_call") or (kind == "web_search" and not search)):
+            unexpected = unexpected or kind
+        if event["type"] != "item.completed":
+            continue
         if kind == "agent_message":
             answer = item["text"]
         elif kind == "web_search":
@@ -157,13 +180,15 @@ def parse_turn(stream, usage):
                 continue
             if isinstance(url, str) and url.startswith("https://") and not any(c.isspace() for c in url):
                 pages.add(url)
-        elif kind in ("command_execution", "file_change", "mcp_tool_call", "collab_tool_call"):
-            raise RuntimeError("独立任务调用了非预期工具")
-    if counts is None or not answer.strip():
+    if counts is None:
         usage.missing_usage += 1
+    else:
+        usage.record(dict(prompt_tokens=counts.get("input_tokens"), completion_tokens=counts.get("output_tokens"),
+                          prompt_tokens_details=dict(cached_tokens=counts.get("cached_input_tokens", 0))))
+    if unexpected:
+        raise UnexpectedTool(f"独立任务调用了非预期工具 {unexpected}")
+    if counts is None or not answer.strip():
         raise RuntimeError("Codex 未完整交稿")
-    usage.record(dict(prompt_tokens=counts.get("input_tokens"), completion_tokens=counts.get("output_tokens"),
-                      prompt_tokens_details=dict(cached_tokens=counts.get("cached_input_tokens", 0))))
     return answer.strip(), pages
 
 

@@ -57,18 +57,22 @@ def prepare_word(work, owner, word, cases):
 def _prior_notes(path, origin, query):
     # An unknown decision archives *all* queries from that word together.
     # Reuse only the matching stamped search receipt, never an editor's answer.
-    source = path
-    if not source.is_file():
-        receipts = (p for p in path.parent.parent.glob("*/*/*/" + path.name)
-                    if (p.parent / "unresolved.json").is_file())
-        source = max(receipts, key=lambda p: p.stat().st_mtime_ns, default=None)
-        if source is None:
-            return []
-    saved = read(source)
-    if (not isinstance(saved, dict) or saved.get("query") != query or not saved.get("notes")
-            or saved.get("stamp") != digest([origin, query, saved["notes"]])):
-        raise ValueError("已有来源校验失败")
-    return saved["notes"]
+    receipts = (p for p in path.parent.parent.glob("*/*/*/" + path.name)
+                if (p.parent / "unresolved.json").is_file())
+    # Keep active citations in their original order. A different attempt may
+    # have found other pages before the editor flagged a gap in another case.
+    sources = [path] if path.is_file() else []
+    sources.extend(sorted(receipts, key=lambda p: (p.stat().st_mtime_ns, p), reverse=True))
+    notes = []
+    for source in sources:
+        saved = read(source)
+        if (not isinstance(saved, dict) or saved.get("query") != query or not saved.get("notes")
+                or saved.get("stamp") != digest([origin, query, saved["notes"]])):
+            raise ValueError("已有来源校验失败")
+        for note in saved["notes"]:
+            if note not in notes:
+                notes.append(note)
+    return notes
 
 
 def _question(doc, case):

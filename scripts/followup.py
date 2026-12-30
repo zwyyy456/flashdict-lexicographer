@@ -37,6 +37,10 @@ class MissingEvidence(RuntimeError):
     """Do not prompt the editor to turn an unknown into a positive verdict."""
 
 
+STRUCTURE = """有直接网页证据时可用 ["merge",保留的原义序,{"from":重复的原义序}] 合并重复义，程序保留原例句。调整字段先用原义序。
+移动主词义用 ["move",原义序,{"lex":已有词元号}] 或 ["move",原义序,{"pos":"新词性"}]，可同时给新词元 pronunciations。先修字段再调整结构，不得丢义。labels 用对象。"""
+
+
 def compact(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
@@ -129,6 +133,7 @@ def apply_plan(doc, cases, evidence, answer, db):
     changed = {}
     retagged = set()
     new_lexemes = []
+    structural = []
     node = max((s["source"]["node"] for s in senses if s["source"]["book"] == "review"), default=0)
     for key, case in cases.items():
         row = answer[key]
@@ -156,6 +161,13 @@ def apply_plan(doc, cases, evidence, answer, db):
             layer, index, fields = op
             if type(index) is not int or not isinstance(layer, str):
                 raise ValueError("层和编号格式不符")
+            if layer in ("move", "merge"):
+                if not citation:
+                    raise ValueError(f"{key} {layer} 需要独立网页依据")
+                indexed(locations, index)
+                if op not in structural:
+                    structural.append(op)
+                continue
             if layer == "split" and citation:
                 split_pos(candidate, indexed(locations, index), fields)
                 continue
@@ -215,6 +227,13 @@ def apply_plan(doc, cases, evidence, answer, db):
                 else:
                     obj[field] = value
         validate_scope(case, changes, locations)
+    for action, index, fields in structural:
+        if action == "merge":
+            from editorial_merge import merge_senses
+            merge_senses(candidate, locations, index, fields)
+        else:
+            from editorial_move import move_sense
+            move_sense(candidate, locations, index, fields)
     if retagged:
         combine_interjections(candidate, retagged)
     EDITORIAL.validate(candidate)
@@ -328,7 +347,7 @@ def resolve_local(doc, cases, db, client, usage, folder):
                          "不得把链接当作已补；另一步逐目标验收 coverage 的实际义项，全部通过才结案。")
         if any(case.get("coverage") for case in cases.values()):
             scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，必须给出本词非零义序，其他目标逐词另验。")
-        return "\n".join([CHECK, *scope, context,
+        return "\n".join([CHECK, "每项只填一个主要义序整数，其他义序写入依据。词元按词性和读音组织，同词性同音可分义，核对共享字段的适用范围。", *scope, context,
                           compact(dict(candidate=numbered(candidate), targets=targets, citations=citations))])
 
     if saved.exists():
@@ -345,7 +364,7 @@ def resolve_local(doc, cases, db, client, usage, folder):
         trial = job / str(attempt)
         edit = trial / digest(feedback)
         try:
-            candidate, plan = generate(client, usage, EDIT + "\n" + context + feedback, edit, apply)
+            candidate, plan = generate(client, usage, EDIT + "\n" + STRUCTURE + "\n" + context + feedback, edit, apply)
         except MissingEvidence as exc:
             (edit / "pending.json").replace(edit / "unresolved.json")
             for path in paths.values():
