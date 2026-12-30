@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "moratorium",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌmɒrəˈtɔːriəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌmɔːrəˈtɔːriəm"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "moratoriums"
+          },
+          {
+            "text": "moratoria",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌmɒrəˈtɔːriə"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌmɔːrəˈtɔːriə"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "moratorium (on something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "six-month",
+                "national"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + moratorium",
+              "items": [
+                "have",
+                "impose",
+                "place"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "moratorium on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "暂停；中止，尤指经官方同意",
+            "en": "a temporary stop to an activity, especially by official agreement"
+          },
+          "examples": [
+            {
+              "en": "The council announced a moratorium on new building permits.",
+              "zh": "市议会宣布暂停发放新的建筑许可证。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "restrictions": [
+              "countable usually singular"
+            ]
+          },
+          "definition": {
+            "zh": "延期偿债的法律或协议",
+            "en": "a law or agreement that allows people more time to pay their debts"
+          },
+          "examples": [
+            {
+              "en": "The moratorium gave borrowers another year to repay their loans.",
+              "zh": "这项延期偿债协议给了借款人多一年时间还款。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

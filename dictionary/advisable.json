@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "advisable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ədˈvaɪzəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ədˈvaɪzəbl"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "advisable to do something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "inadvisable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "consider something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "always"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "明智的；可取的",
+            "en": "sensible and worth doing, especially to avoid problems or risks"
+          },
+          "examples": [
+            {
+              "en": "It is advisable to keep a copy of the receipt.",
+              "zh": "保留一份收据副本是明智的。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

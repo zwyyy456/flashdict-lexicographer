@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "approximation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˌprɒksɪˈmeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˌprɑːksɪˈmeɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "close",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + approximation",
+              "items": [
+                "make",
+                "give (somebody)",
+                "provide (somebody with)"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "a nearly correct estimate of a number or amount, or the process of making such an estimate",
+            "zh": "近似值；粗略估算（的过程）"
+          },
+          "examples": [
+            {
+              "en": "The cost is an approximation based on last year's prices.",
+              "zh": "这个费用是根据去年的价格粗略估算的。"
+            },
+            {
+              "en": "Approximation is useful when exact calculation takes too long.",
+              "zh": "精确计算耗时太长时，近似估算就很有用。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示估算所得的数值时可数；表示估算活动时可用不可数形式。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "approximation (of/to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "close",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + approximation",
+              "items": [
+                "make",
+                "give (somebody)",
+                "provide (somebody with)"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "类似的事物；近似物",
+            "en": "a thing that closely resembles or represents something else without matching it perfectly"
+          },
+          "examples": [
+            {
+              "en": "The model is only an approximation of the real building.",
+              "zh": "这个模型只是对真实建筑的近似呈现。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      }
+    }
+  ]
+}

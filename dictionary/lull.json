@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lull",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "lʌl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "lʌl"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "lull (in something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "temporary",
+                "long"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + lull",
+              "items": [
+                "hit"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during a/​the lull",
+                "lull in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（活动或喧闹中的）间歇，暂时平静",
+            "en": "a short period when activity or noise stops or is less than usual"
+          },
+          "examples": [
+            {
+              "en": "During a lull in the discussion, she fetched some water.",
+              "zh": "讨论暂时停下来时，她去取了些水。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the lull before the storm",
+          "senses": [
+            {
+              "definition": {
+                "zh": "暴风雨前的宁静",
+                "en": "a brief calm interval before a great deal of activity or noise, or before serious trouble begins"
+              },
+              "examples": [
+                {
+                  "en": "The few quiet minutes after the doors opened were the lull before the storm of holiday shoppers.",
+                  "zh": "开门后那短暂的几分钟很安静，节日购物人潮马上就要涌来了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "lʌl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "lʌl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lulls",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lʌlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lʌlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lulled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lʌld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lʌld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lulled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lʌld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lʌld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "lulling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈlʌlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈlʌlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "lull into"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "lull somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "soothe"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使平静；使放松",
+            "en": "to make someone feel calm or relaxed"
+          },
+          "examples": [
+            {
+              "en": "The sound of rain lulled the baby to sleep.",
+              "zh": "雨声哄得宝宝睡着了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "lull (something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）减弱；（使）缓和",
+            "en": "to become less strong or make something less strong"
+          },
+          "examples": [
+            {
+              "en": "The wind lulled as evening approached.",
+              "zh": "傍晚临近，风渐渐减弱了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

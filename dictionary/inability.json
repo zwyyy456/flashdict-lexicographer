@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inability",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnəˈbɪləti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnəˈbɪləti"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable",
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inability (to do something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "ability"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "apparent",
+                "seeming",
+                "complete"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inability",
+              "items": [
+                "have",
+                "be frustrated by",
+                "demonstrate"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "不能；无力；无能力",
+            "en": "the state of being unable to do something"
+          },
+          "examples": [
+            {
+              "en": "Her inability to sleep made it hard to concentrate.",
+              "zh": "她睡不着觉，很难集中注意力。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

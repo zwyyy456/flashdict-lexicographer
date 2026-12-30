@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bob",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bɒb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bɑːb"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "bobs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bɒbz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bɑːbz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "bobbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bɒbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bɑːbd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "bobbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bɒbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bɑːbd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "bobbing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbɒbɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbɑːbɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "bob up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "bob up and down"
+            },
+            {
+              "text": "bob something (up and down)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently",
+                "slightly",
+                "about"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "bob up and down"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）上下快速移动；（使）在水中浮动",
+            "en": "to rise and fall in short, quick movements, as something floating on water does, or to cause something to move this way"
+          },
+          "examples": [
+            {
+              "en": "A red ball bobbed on the waves.",
+              "zh": "一个红球在波浪中上下浮动。"
+            },
+            {
+              "en": "She bobbed her head in agreement.",
+              "zh": "她点头表示同意。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "bob something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "把头发剪成齐短发",
+            "en": "to cut hair short or medium-length and the same length all around"
+          },
+          "examples": [
+            {
+              "en": "She had her hair bobbed before the trip.",
+              "zh": "旅行前她把头发剪成了齐短发。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "restrictions": [
+              "intransitive always + adverb/preposition"
+            ]
+          },
+          "definition": {
+            "zh": "快速地朝某个方向移动",
+            "en": "to move quickly in a particular direction"
+          },
+          "examples": [
+            {
+              "en": "The waiter bobbed between the tables collecting plates.",
+              "zh": "服务员在桌子之间快速穿梭，收拾盘子。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bɒb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bɑːb"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "快速点头或鞠躬",
+            "en": "a quick movement down and up of the head or body"
+          },
+          "examples": [
+            {
+              "en": "With a bob of her head, she greeted the visitors.",
+              "zh": "她点头向来访者致意。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "齐短发型",
+            "en": "a short or medium-length hairstyle with the ends cut in an even line around the head, often at chin level"
+          },
+          "examples": [
+            {
+              "en": "Her hair was cut in a neat bob.",
+              "zh": "她的头发剪成了整齐的齐短发。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "先令（英国旧币）",
+            "en": "an old British coin worth twelve old pence"
+          },
+          "examples": [
+            {
+              "en": "He paid a bob for the book before Britain changed its currency.",
+              "zh": "英国币制改革前，他花一先令买了这本书。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示若干先令时复数仍为 bob。非正式表达 a few bob 也可泛指一笔钱。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "有舵雪橇",
+            "en": "a racing sled for two or more people"
+          },
+          "examples": [
+            {
+              "en": "The team pushed the bob down the icy track.",
+              "zh": "队员们推动有舵雪橇沿冰道滑行。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "bits and pieces/bobs",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "零七碎八的东西",
+                "en": "small objects or items of various kinds"
+              },
+              "examples": [
+                {
+                  "en": "I keep bits and bobs in this drawer.",
+                  "zh": "我把零碎东西放在这个抽屉里。"
+                }
+              ],
+              "explanation": {
+                "en": "'Bits and bobs' means different small things, not parts of one particular object.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

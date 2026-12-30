@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "addicted",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈdɪktɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈdɪktɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "addicted (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "totally",
+                "hopelessly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "成瘾的；沉迷的",
+            "en": "unable to stop taking or doing something, especially something harmful; or liking it so much that one does not want to stop"
+          },
+          "examples": [
+            {
+              "en": "He became addicted to painkillers after the injury.",
+              "zh": "受伤后，他对止痛药上了瘾。"
+            },
+            {
+              "en": "I'm addicted to that puzzle game.",
+              "zh": "我迷上了那个益智游戏。"
+            }
+          ],
+          "explanation": {
+            "en": "Addicted can describe a serious dependency or be used more lightly for something a person enjoys very much.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

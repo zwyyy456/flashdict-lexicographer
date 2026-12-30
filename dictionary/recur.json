@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "recur",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈkɜː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈkɜːr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "recurs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɜːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɜːrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "recurred",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɜːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɜːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "recurred",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɜːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɜːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "recurring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɜːrɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɜːrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "constantly",
+                "frequently",
+                "repeatedly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + recur",
+              "items": [
+                "be likely to",
+                "tend to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "throughout"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "keep recurring"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "再次发生；反复出现",
+            "en": "to happen again, sometimes many times"
+          },
+          "examples": [
+            {
+              "en": "The pain recurred a week later.",
+              "zh": "一周后疼痛再次出现。"
+            },
+            {
+              "en": "Images of water recur throughout the poem.",
+              "zh": "水的意象在整首诗中反复出现。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（小数）循环",
+            "en": "to repeat forever in the same order after a decimal point"
+          },
+          "examples": [
+            {
+              "en": "In 0.333..., the digit 3 recurs.",
+              "zh": "在 0.333……中，数字 3 循环出现。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

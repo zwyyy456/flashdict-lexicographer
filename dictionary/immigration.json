@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "immigration",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪmɪˈɡreɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪmɪˈɡreɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "immigration into…"
+            },
+            {
+              "text": "immigration from…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "illegal",
+                "undocumented",
+                "legal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + immigration",
+              "items": [
+                "control",
+                "curb",
+                "curtail"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "immigration + noun",
+              "items": [
+                "bill",
+                "control",
+                "crisis"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "immigration from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "people moving into a country to settle there permanently, or the number of people who move there for this purpose",
+            "zh": "移民入境；移民人数"
+          },
+          "examples": [
+            {
+              "en": "The law changed the rules for immigration into the country.",
+              "zh": "这部法律改变了移民入境的规定。"
+            },
+            {
+              "en": "Immigration from the region increased last year.",
+              "zh": "去年来自该地区的移民人数增加了。"
+            }
+          ],
+          "explanation": {
+            "en": "Immigration is movement into a country to live there, seen from that country.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + immigration",
+              "items": [
+                "go through",
+                "pass through"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "immigration + noun",
+              "items": [
+                "checks",
+                "procedures"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "入境检查处",
+            "en": "the area at an airport, port, etc. where arriving travelers have their passports and other entry documents checked"
+          },
+          "examples": [
+            {
+              "en": "We waited at immigration before collecting our bags.",
+              "zh": "我们在入境检查处等候后才去取行李。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "入境检查处也可称 immigration control。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

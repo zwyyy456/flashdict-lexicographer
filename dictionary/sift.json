@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sift",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪft"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪft"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sifts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɪfts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɪfts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sifted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪftɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪftɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sifted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪftɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪftɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "sifting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪftɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪftɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "sift out"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sift something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "筛（面粉等细物）",
+            "en": "to pass flour or another fine substance through a sieve"
+          },
+          "examples": [
+            {
+              "en": "Sift the sugar over the cake.",
+              "zh": "把糖筛在蛋糕上。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "sift something"
+            },
+            {
+              "text": "sift through something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "out"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "through"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "spend hours sifting through something",
+                "spend time sifting through something"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "仔细审查；详查",
+            "en": "to examine things carefully to find what is useful or important"
+          },
+          "examples": [
+            {
+              "en": "She sifted through hundreds of applications.",
+              "zh": "她仔细审查了数百份申请。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "sift something (out) from something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "从……中挑选出；区分出",
+            "en": "to separate something from a group of things"
+          },
+          "examples": [
+            {
+              "en": "We sifted the useful suggestions from the rest.",
+              "zh": "我们从中挑出了有用的建议。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

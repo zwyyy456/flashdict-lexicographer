@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "flea",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fliː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fliː"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + flea",
+              "items": [
+                "get",
+                "have",
+                "be infested with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "flea + verb",
+              "items": [
+                "bite",
+                "carry disease",
+                "spread disease"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "flea + noun",
+              "items": [
+                "bite",
+                "collar",
+                "powder"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "跳蚤",
+            "en": "a tiny insect that has no wings, moves by jumping and lives on blood from people and animals"
+          },
+          "examples": [
+            {
+              "en": "The cat has fleas and needs treatment.",
+              "zh": "这只猫身上有跳蚤，需要治疗。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "with a flea in your ear",
+          "senses": [
+            {
+              "definition": {
+                "zh": "挨了一顿怒斥后被轰走",
+                "en": "having been angrily told off and sent away"
+              },
+              "examples": [
+                {
+                  "en": "He asked for another loan and was sent away with a flea in his ear.",
+                  "zh": "他又来借钱，结果挨了一顿骂被轰走了。"
+                }
+              ],
+              "explanation": {
+                "en": "The person sent away hears the angry words; they do not say them.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，常用于 send somebody away/off with a flea in their ear（怒斥某人并把对方打发走）。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

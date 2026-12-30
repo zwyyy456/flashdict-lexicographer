@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "modification",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌmɒdɪfɪˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌmɑːdɪfɪˈkeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "modification (of/to/in something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "adaptation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "extensive",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + modification",
+              "items": [
+                "involve",
+                "need",
+                "require"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with modification",
+                "without modification",
+                "modification in"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "修改；改进；所作的改变",
+            "en": "a change intended to make something better or more suitable, or the process of making such changes"
+          },
+          "examples": [
+            {
+              "en": "The design needs some modification before production.",
+              "zh": "这个设计在投产前需要作一些修改。"
+            },
+            {
+              "en": "They made a minor modification to the plan.",
+              "zh": "他们对计划作了一处小修改。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

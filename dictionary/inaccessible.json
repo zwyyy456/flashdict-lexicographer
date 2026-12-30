@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inaccessible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnækˈsesəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnækˈsesəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inaccessible to somebody/something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "accessible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "totally",
+                "almost"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "难以或无法到达、取得、负担或使用的",
+            "en": "hard or impossible to reach, obtain, afford or use"
+          },
+          "examples": [
+            {
+              "en": "Snow made the village inaccessible by road.",
+              "zh": "大雪使人们无法通过公路到达村庄。"
+            },
+            {
+              "en": "The records are inaccessible to the public.",
+              "zh": "公众无法查阅这些记录。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "inaccessible (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "accessible"
+            }
+          ],
+          "definition": {
+            "zh": "难以理解或欣赏的",
+            "en": "difficult to understand or appreciate"
+          },
+          "examples": [
+            {
+              "en": "The technical language made the article inaccessible to many readers.",
+              "zh": "专业术语使许多读者难以理解这篇文章。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

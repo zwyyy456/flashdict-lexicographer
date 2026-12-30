@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "membership",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmembəʃɪp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmembərʃɪp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "membership of something"
+            },
+            {
+              "text": "membership in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "associate",
+                "corporate",
+                "full"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + membership",
+              "items": [
+                "apply for",
+                "seek",
+                "claim",
+                "renew"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "membership + noun",
+              "items": [
+                "dues",
+                "fee",
+                "card"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "会员资格；成员身份",
+            "en": "the state of being a member of a group or organization"
+          },
+          "examples": [
+            {
+              "en": "Her membership of the library expires in June.",
+              "zh": "她的图书馆会员资格六月到期。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "membership in something 尤常见于美式英语，英式英语常用 membership of something。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + membership",
+              "items": [
+                "increase"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "membership + verb",
+              "items": [
+                "vote",
+                "grow"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "全体会员；会员人数",
+            "en": "all the members of a group or organization, or their number"
+          },
+          "examples": [
+            {
+              "en": "The membership elected a new chairperson at the annual meeting.",
+              "zh": "全体会员在年会上选出了新主席。"
+            },
+            {
+              "en": "The union's membership has grown this year.",
+              "zh": "工会的会员人数今年增加了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示全体会员时，谓语通常用单数，英式英语也可用复数。表示会员人数时，谓语用单数。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

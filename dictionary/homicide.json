@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "homicide",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhɒmɪsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhɑːmɪsaɪd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "criminal",
+                "culpable",
+                "negligent"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "homicide + noun",
+              "items": [
+                "detective",
+                "unit",
+                "investigation"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "杀人；杀人罪",
+            "en": "the act of killing another person, especially as a crime"
+          },
+          "examples": [
+            {
+              "en": "Police are investigating the death as a possible homicide.",
+              "zh": "警方正将这起死亡事件作为可能的杀人案调查。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "explanation": {
+            "en": "Homicide means one person killing another, which is not always a crime.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "（美国警方的）凶杀科",
+            "en": "the police department that investigates murders"
+          },
+          "examples": [
+            {
+              "en": "She works in homicide and investigates suspicious deaths.",
+              "zh": "她在凶杀科工作，调查可疑死亡案件。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

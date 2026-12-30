@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gender",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdʒendə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdʒendər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "female",
+                "male",
+                "same"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "gender + noun",
+              "items": [
+                "relations",
+                "differences",
+                "divisions"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "en": "a category of people, such as male or female, especially in terms of social and cultural differences, or the people who belong to that category",
+            "zh": "性别（尤指社会文化层面）；某一性别的人"
+          },
+          "examples": [
+            {
+              "en": "The study examines gender roles in families.",
+              "zh": "这项研究考察家庭中的性别角色。"
+            },
+            {
+              "en": "The survey included people of different genders.",
+              "zh": "这项调查涵盖了不同性别的人。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（语法中的）性；语法性范畴",
+            "en": "a class such as masculine, feminine or neuter into which words are divided in some languages, or the system of such classes"
+          },
+          "examples": [
+            {
+              "en": "In this language, adjectives change according to the gender of the noun.",
+              "zh": "在这种语言中，形容词随名词的性而变化。"
+            },
+            {
+              "en": "The language has three genders.",
+              "zh": "这种语言有三种语法性。"
+            }
+          ],
+          "explanation": {
+            "en": "A word's grammatical gender does not always match the sex of a person or thing.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

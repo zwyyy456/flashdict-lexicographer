@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "nonce",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "nɒns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "nɑːns"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "（词语）为特定场合临时造出的",
+            "en": "(of a word or expression) created for a single occasion"
+          },
+          "examples": [
+            {
+              "en": "The poet coined a nonce word to describe the strange light.",
+              "zh": "诗人临时造了一个词来描述那奇异的光。"
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "语言学术语，通常用于 nonce word 或 nonce phrase 等表达。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "en": "a data value used in a security procedure, normally intended to be used only once within a particular context",
+            "zh": "（计算机安全）安全操作中使用的数据值，通常设计为在特定范围内只使用一次"
+          },
+          "examples": [
+            {
+              "en": "The server issues a fresh nonce for each login attempt to help prevent replay attacks.",
+              "zh": "服务器为每次登录尝试发放一个新的一次性值，以帮助防止重放攻击。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "可数名词，复数为 nonces。可以是随机值、时间戳或序列号；具体的防重复要求取决于协议，例如同一密钥下不得重复使用。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a very offensive word for a sex offender, especially someone believed to sexually abuse children or to be sexually attracted to them",
+            "zh": "对性犯罪者的辱称，尤其指被认为性侵儿童或对儿童有性兴趣的人，冒犯性很强"
+          },
+          "examples": [
+            {
+              "en": "He denied the accusation after someone called him a nonce online.",
+              "zh": "有人在网上骂他是性犯罪者后，他否认了这一指控。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国俚语，也见于监狱俚语；可数名词。这个词高度冒犯，可能构成严重指控，被称呼的人不一定已经定罪。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

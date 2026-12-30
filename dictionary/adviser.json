@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "adviser",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ədˈvaɪzə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ədˈvaɪzər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "adviser (to somebody) (on something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "chief",
+                "principal",
+                "senior"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + adviser",
+              "items": [
+                "act as",
+                "appoint",
+                "appoint somebody (as)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "adviser on",
+                "adviser to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "顾问；提供建议的人",
+            "en": "a person who gives advice, especially one with knowledge of a particular subject"
+          },
+          "examples": [
+            {
+              "en": "An adviser helped her choose a pension plan.",
+              "zh": "一位顾问帮她选择了养老金计划。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "countable"
+      }
+    }
+  ],
+  "variants": [
+    "advisor"
+  ]
+}

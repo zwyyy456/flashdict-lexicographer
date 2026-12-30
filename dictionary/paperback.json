@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "paperback",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpeɪpəbæk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpeɪpərbæk"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in paperback"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mass-market",
+                "trade"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + paperback",
+              "items": [
+                "read",
+                "come out in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "paperback + verb",
+              "items": [
+                "come out"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "paperback + noun",
+              "items": [
+                "book",
+                "copy",
+                "edition"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in paperback"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "平装书；平装本",
+            "en": "a book with a thick paper cover"
+          },
+          "examples": [
+            {
+              "en": "I bought a paperback to read on the train.",
+              "zh": "我买了一本平装书在火车上看。"
+            },
+            {
+              "en": "The novel will be published in paperback next year.",
+              "zh": "这部小说明年将出版平装本。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

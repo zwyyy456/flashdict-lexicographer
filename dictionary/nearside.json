@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "nearside",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈnɪəsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈnɪrsaɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "offside"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Nearside is used with these nouns:",
+              "items": [
+                "tyre",
+                "wheel",
+                "wing"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "（车辆）靠路缘一侧的",
+            "en": "on the side of a vehicle closest to the edge of the road"
+          },
+          "examples": [
+            {
+              "en": "The nearside mirror hit a branch.",
+              "zh": "车辆靠路缘一侧的后视镜撞到了一根树枝。"
+            }
+          ],
+          "explanation": {
+            "en": "The nearside is the side next to the edge of the road, so it depends on which side of the road people drive on.",
+            "priority": "high"
+          }
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      }
+    }
+  ]
+}

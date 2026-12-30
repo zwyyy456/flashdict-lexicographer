@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "resistant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈzɪstənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈzɪstənt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "resistant (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "有抵抗力的；不易受影响的",
+            "en": "not easily harmed or affected by something"
+          },
+          "examples": [
+            {
+              "en": "These plants are resistant to frost.",
+              "zh": "这些植物耐霜冻。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "resistant (to something)"
+            }
+          ],
+          "definition": {
+            "zh": "抵制的；抗拒的",
+            "en": "opposed to something and unwilling to accept it or wanting to stop it from happening"
+          },
+          "examples": [
+            {
+              "en": "The staff were resistant to the proposed changes.",
+              "zh": "员工们抵触提出的变动。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pos": "combining_form",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "-resistant"
+            }
+          ],
+          "definition": {
+            "zh": "抗……的；耐……的",
+            "en": "not easily damaged by the thing mentioned"
+          },
+          "examples": [
+            {
+              "en": "Wear a water-resistant jacket on the walk.",
+              "zh": "徒步时穿一件防水夹克。"
+            }
+          ],
+          "explanation": {
+            "en": "Something that is resistant to water can still let some water through.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

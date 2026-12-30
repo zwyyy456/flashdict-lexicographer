@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "eclipse",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈklɪps"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈklɪps"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lunar",
+                "solar",
+                "partial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an eclipse of the moon",
+                "an eclipse of the sun"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "日食；月食",
+            "en": "an event when the moon blocks all or part of the sun from view, or when the earth prevents sunlight from reaching all or part of the moon"
+          },
+          "examples": [
+            {
+              "en": "We watched a partial eclipse of the sun.",
+              "zh": "我们观看了一次日偏食。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "in eclipse"
+            }
+          ],
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "definition": {
+            "en": "a decline in someone's or something's standing, fame, or influence, often as another rises to prominence",
+            "zh": "（地位、名望或权势等的）衰落；黯然失色"
+          },
+          "examples": [
+            {
+              "en": "The new technology led to the eclipse of older systems.",
+              "zh": "新技术使旧系统逐渐失去了重要地位。"
+            },
+            {
+              "en": "Her paintings remained in eclipse for decades.",
+              "zh": "她的画作几十年来一直默默无闻。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, eclipse means a loss of importance, not an event in the sky.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "in eclipse 属正式用语，指失去原有或应有的声望、地位或权势。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈklɪps"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈklɪps"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "eclipses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈklɪpsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈklɪpsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "eclipsed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈklɪpst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈklɪpst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "eclipsed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈklɪpst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈklɪpst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "eclipsing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈklɪpsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈklɪpsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "eclipse something"
+            }
+          ],
+          "grammar": {
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "遮掩（日、月）的光；使发生食",
+            "en": "to block the light of the sun or moon, causing an eclipse"
+          },
+          "examples": [
+            {
+              "en": "The sun was eclipsed by the moon.",
+              "zh": "月球遮住了太阳，形成日食。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "eclipse somebody/something"
+            }
+          ],
+          "definition": {
+            "zh": "使失色；盖过",
+            "en": "to make someone or something seem less important or impressive by comparison"
+          },
+          "examples": [
+            {
+              "en": "The discovery eclipsed all the other news that day.",
+              "zh": "这一发现让当天所有其他新闻都黯然失色。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, eclipse means to make someone or something seem less impressive by comparison.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

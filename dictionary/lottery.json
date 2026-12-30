@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lottery",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɒtəri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlɑːtəri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "lotteries"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "national",
+                "state"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + lottery",
+              "items": [
+                "have",
+                "hold",
+                "run"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "lottery + verb",
+              "items": [
+                "fund something",
+                "raise something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "lottery + noun",
+              "items": [
+                "ticket",
+                "winner",
+                "jackpot"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the lottery",
+                "on the lottery"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "彩票抽奖；抽彩集资",
+            "en": "a game that raises money by selling numbered tickets, some of which are chosen by chance to win prizes"
+          },
+          "examples": [
+            {
+              "en": "She bought a ticket for the state lottery.",
+              "zh": "她买了一张州彩票。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "gamble"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "碰运气的事",
+            "en": "a situation in which the result depends on luck rather than effort or careful planning"
+          },
+          "examples": [
+            {
+              "en": "Finding a parking space there is a lottery.",
+              "zh": "在那里找车位全靠运气。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常含贬义，暗示结果过于依赖运气。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "抽签决定；随机选取",
+            "en": "a system of choosing who gets something by picking names at random"
+          },
+          "examples": [
+            {
+              "en": "Places on the course are assigned by lottery.",
+              "zh": "课程名额通过抽签分配。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

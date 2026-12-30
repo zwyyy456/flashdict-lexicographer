@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "legislature",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈledʒɪslətʃə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈledʒɪsleɪtʃər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bicameral",
+                "unicameral",
+                "109-member"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + legislature",
+              "items": [
+                "be elected to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "legislature + verb",
+              "items": [
+                "approve something",
+                "enact something",
+                "pass something"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "立法机关",
+            "en": "a group or institution with the power to make and change laws"
+          },
+          "examples": [
+            {
+              "en": "The state legislature passed a new housing law.",
+              "zh": "州立法机构通过了一项新的住房法。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

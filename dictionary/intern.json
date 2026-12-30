@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "intern",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈtɜːn",
+            "condition": "拘禁义"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈtɜːrn",
+            "condition": "拘禁义"
+          },
+          {
+            "ipa": "ˈɪntɜːrn",
+            "condition": "实习义"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "interns",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːnz",
+                  "condition": "拘禁义"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrnz",
+                  "condition": "拘禁义"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "interned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːnd",
+                  "condition": "拘禁义"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrnd",
+                  "condition": "拘禁义"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "interned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːnd",
+                  "condition": "拘禁义"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrnd",
+                  "condition": "拘禁义"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "interning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːnɪŋ",
+                  "condition": "拘禁义"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrnɪŋ",
+                  "condition": "拘禁义"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "be interned (in something)"
+            }
+          ],
+          "definition": {
+            "en": "to hold someone in custody, either for political reasons or in wartime, without bringing criminal charges against that person",
+            "zh": "（战时或因政治原因未经刑事指控而）拘禁，扣押"
+          },
+          "examples": [
+            {
+              "en": "The authorities interned civilians in a camp during the conflict.",
+              "zh": "冲突期间，当局将平民拘禁在营地里。"
+            }
+          ],
+          "grammar": {
+            "voice": "often_passive"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "en": "to spend a short period working somewhere to gain practical experience",
+            "zh": "当实习生；参加实习"
+          },
+          "patterns": [
+            {
+              "text": "intern at/for/in something"
+            }
+          ],
+          "examples": [
+            {
+              "en": "She interned at a local radio station last summer.",
+              "zh": "去年夏天她在当地一家广播电台实习。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪntɜːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪntɜːrn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "unpaid",
+                "summer",
+                "psychology"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + intern",
+              "items": [
+                "hire"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "实习生",
+            "en": "someone who takes a short-term job to gain practical experience, often a student or recent graduate, and sometimes without pay"
+          },
+          "examples": [
+            {
+              "en": "An intern helped the editor prepare the magazine.",
+              "zh": "一名实习生协助编辑筹备杂志。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "unpaid",
+                "summer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + intern",
+              "items": [
+                "hire"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "en": "a person at an advanced stage of medical training, working under supervision in a hospital, especially a medical graduate in the first year of residency",
+            "zh": "在医院接受指导并进行实践培训的实习医生，尤指医学院毕业后第一年接受住院医师培训的医生"
+          },
+          "examples": [
+            {
+              "en": "The intern examined patients under a senior doctor's supervision.",
+              "zh": "这名实习医生在资深医生的指导下为病人做检查。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

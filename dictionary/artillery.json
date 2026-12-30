@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "artillery",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɑːˈtɪləri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɑːrˈtɪləri"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "field",
+                "heavy",
+                "anti-aircraft"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "artillery + noun",
+              "items": [
+                "attack",
+                "barrage",
+                "bombardment"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "火炮；大炮",
+            "en": "large, heavy guns, either fixed in place or moved on wheels"
+          },
+          "examples": [
+            {
+              "en": "The artillery fired across the valley.",
+              "zh": "火炮向山谷对面开火。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "field",
+                "anti-aircraft"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "炮兵部队",
+            "en": "the part of an army trained to use large guns"
+          },
+          "examples": [
+            {
+              "en": "Her grandfather served in the artillery during the war.",
+              "zh": "她的祖父在战争期间曾在炮兵部队服役。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "指炮兵部队时通常用 the artillery，如 serve in the artillery（在炮兵部队服役）。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

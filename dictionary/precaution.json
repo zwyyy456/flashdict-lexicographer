@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "precaution",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈkɔːʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈkɔːʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "precaution (against something)"
+            },
+            {
+              "text": "take the precaution of doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "sensible",
+                "wise",
+                "adequate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + precaution",
+              "items": [
+                "follow",
+                "observe",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as a precaution",
+                "precaution against",
+                "precaution for"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "预防措施；防备",
+            "en": "something done in advance to prevent danger or problems"
+          },
+          "examples": [
+            {
+              "en": "As a precaution, we took extra water on the hike.",
+              "zh": "以防万一，我们徒步时多带了水。"
+            },
+            {
+              "en": "They took precautions against fire.",
+              "zh": "他们采取了防火措施。"
+            }
+          ],
+          "grammar": {
+            "number": "usually_plural"
+          }
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "避孕措施",
+            "en": "a way of preventing pregnancy"
+          },
+          "examples": [
+            {
+              "en": "They decided to take precautions because they didn't want a baby yet.",
+              "zh": "他们还不想要孩子，所以决定采取避孕措施。"
+            }
+          ],
+          "explanation": {
+            "en": "Use the plural form precautions when talking about preventing pregnancy.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

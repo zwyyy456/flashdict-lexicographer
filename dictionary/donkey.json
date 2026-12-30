@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "donkey",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdɒŋki"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdɑːŋki"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + donkey",
+              "items": [
+                "ride"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "donkey + verb",
+              "items": [
+                "bray",
+                "graze"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "donkey + noun",
+              "items": [
+                "cart",
+                "ride",
+                "work"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "驴",
+            "en": "an animal like a small horse, with long ears, often used to carry loads or people"
+          },
+          "examples": [
+            {
+              "en": "A donkey carried the supplies up the hill.",
+              "zh": "一头驴把物资驮上了山。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "donkey’s (years)",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "很久；许多年",
+                "en": "a very long time"
+              },
+              "examples": [
+                {
+                  "en": "I haven't seen that film for donkey's years.",
+                  "zh": "我已经很久没看过那部电影了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "talk the hind legs off a donkey",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "喋喋不休；唠叨个没完",
+                "en": "to talk far too much, especially about boring or unimportant things"
+              },
+              "examples": [
+                {
+                  "en": "Give him an audience and he'll talk the hind legs off a donkey.",
+                  "zh": "只要有人听，他就会唠叨个没完。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression means talking too much; it is not about a real donkey.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

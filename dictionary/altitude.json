@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "altitude",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæltɪtjuːd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæltɪtuːd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at an altitude of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "extreme",
+                "great",
+                "high"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + altitude",
+              "items": [
+                "cruise at",
+                "fly at",
+                "maintain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "altitude + noun",
+              "items": [
+                "sickness",
+                "training"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at (an/​the) altitude",
+                "altitude of"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "海拔高度",
+            "en": "the height of a place or object above sea level"
+          },
+          "examples": [
+            {
+              "en": "The village lies at an altitude of 2,000 metres.",
+              "zh": "这个村庄位于海拔两千米处。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "at altitude"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "both",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "高海拔地区；高处",
+            "en": "a place or area high above sea level"
+          },
+          "examples": [
+            {
+              "en": "These birds breed at high altitudes.",
+              "zh": "这些鸟在高海拔地区繁殖。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

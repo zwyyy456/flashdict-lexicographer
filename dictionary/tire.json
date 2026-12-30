@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "tire",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtaɪə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtaɪər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tires",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtaɪəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtaɪərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "tired",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtaɪəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtaɪərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "tired",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtaɪəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtaɪərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "tiring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtaɪərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtaɪərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "tire of"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "tire out"
+        }
+      ],
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "tire (somebody)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "easily",
+                "quickly",
+                "eventually"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + tire",
+              "items": [
+                "begin to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（使）疲劳；（使）困倦",
+            "en": "to become tired or make someone tired"
+          },
+          "examples": [
+            {
+              "en": "The long walk tired the children.",
+              "zh": "长途步行让孩子们累了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "日常英语中，表示开始感到疲倦通常用 get tired。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "never tire of doing something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不厌其烦地做某事",
+                "en": "to do something often without getting bored, sometimes in an annoying way"
+              },
+              "examples": [
+                {
+                  "en": "She never tires of telling that story.",
+                  "zh": "她总是不厌其烦地讲那个故事。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtaɪə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtaɪər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "轮胎",
+            "en": "a thick rubber ring around the edge of a wheel"
+          },
+          "examples": [
+            {
+              "en": "There is a nail in my bicycle tire.",
+              "zh": "我的自行车轮胎上扎了一颗钉子。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "kick the tires",
+          "senses": [
+            {
+              "definition": {
+                "zh": "购买前检查或测试商品的质量",
+                "en": "to examine or test something before deciding whether to buy it"
+              },
+              "examples": [
+                {
+                  "en": "You can kick the tires on the software before paying for it.",
+                  "zh": "你可以先试用这款软件，再决定是否付费。"
+                }
+              ],
+              "explanation": {
+                "en": "You can kick the tires on something even when it has no wheels.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "美式英语拼作 kick the tires，英式英语拼作 kick the tyres。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "North American English"
+        ]
+      },
+      "relations": [
+        {
+          "type": "variant",
+          "text": "tyre"
+        }
+      ]
+    }
+  ]
+}

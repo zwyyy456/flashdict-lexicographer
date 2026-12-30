@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "precision",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈsɪʒn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈsɪʒn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "accuracy"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "with precision"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "absolute",
+                "deadly",
+                "perfect"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of precision",
+              "items": [
+                "degree"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + precision",
+              "items": [
+                "call for",
+                "demand",
+                "require"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "precision + noun",
+              "items": [
+                "engineering",
+                "instrument",
+                "tool"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with precision",
+                "precision in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a lack of precision"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "精确；准确；细致",
+            "en": "the quality of being exact, accurate and careful"
+          },
+          "examples": [
+            {
+              "en": "The parts must be cut with precision.",
+              "zh": "这些零件必须精确切割。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "精密的；精确的",
+            "en": "made or done very exactly"
+          },
+          "examples": [
+            {
+              "en": "The workshop uses precision instruments to measure the parts.",
+              "zh": "车间使用精密仪器测量零件。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

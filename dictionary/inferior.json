@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inferior",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈfɪəriə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈfɪriər"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inferior to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "decidedly",
+                "greatly",
+                "markedly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "差的；不如……的",
+            "en": "not good, or not as good as someone or something else"
+          },
+          "examples": [
+            {
+              "en": "This material is inferior to the one we used before.",
+              "zh": "这种材料不如我们以前用的那种。"
+            }
+          ],
+          "explanation": {
+            "en": "Use inferior to, not inferior than, when comparing two things or people.",
+            "priority": "medium"
+          }
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "superior"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "usually before noun"
+            ]
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "级别较低的；下级的",
+            "en": "lower in rank or position"
+          },
+          "examples": [
+            {
+              "en": "The decision was reviewed by an inferior court.",
+              "zh": "这一裁决由下级法院复核。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "in anatomy, below another part of the body or closer to the feet in the standard anatomical position",
+            "zh": "（解剖学）位于下方的；靠近足端的"
+          },
+          "patterns": [
+            {
+              "text": "inferior to something"
+            }
+          ],
+          "examples": [
+            {
+              "en": "The stomach is inferior to the heart.",
+              "zh": "胃位于心脏下方。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈfɪəriə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈfɪriər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "intellectual",
+                "social"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inferior",
+              "items": [
+                "consider somebody"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不如别人的人；级别或地位较低的人",
+            "en": "a person considered less good than another, or lower in rank or status"
+          },
+          "examples": [
+            {
+              "en": "He treated his inferiors with respect.",
+              "zh": "他尊重自己的下属。"
+            },
+            {
+              "en": "She never regarded her classmates as her inferiors.",
+              "zh": "她从不认为同学们不如自己。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

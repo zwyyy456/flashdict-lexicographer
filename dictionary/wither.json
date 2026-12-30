@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "wither",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈwɪðə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈwɪðər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "withers",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɪðəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɪðərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "withered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɪðəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɪðərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "withered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɪðəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɪðərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "withering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɪðərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɪðərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "wither (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "simply",
+                "slowly",
+                "away"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into",
+                "under"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "wither and die",
+                "wither on the vine"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使植物）枯萎",
+            "en": "to dry up and begin to die, as a plant does, or cause a plant to do this"
+          },
+          "examples": [
+            {
+              "en": "Without water, the flowers soon withered.",
+              "zh": "没有水，花很快就枯萎了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "wither (away)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "simply",
+                "slowly",
+                "away"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into",
+                "under"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "wither and die",
+                "wither on the vine"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "逐渐衰弱；消失",
+            "en": "to gradually become weaker or less successful, often until disappearing"
+          },
+          "examples": [
+            {
+              "en": "Interest in the project withered away over time.",
+              "zh": "人们对这个项目的兴趣逐渐消失了。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "wither on the vine",
+          "senses": [
+            {
+              "definition": {
+                "zh": "因缺乏支持而逐渐夭折",
+                "en": "to gradually fail because of a lack of support"
+              },
+              "examples": [
+                {
+                  "en": "The proposal withered on the vine when its sponsors withdrew their support.",
+                  "zh": "发起人撤回支持后，这项提议逐渐夭折了。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase is about an idea or plan failing, not a plant dying.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

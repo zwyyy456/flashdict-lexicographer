@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "storey",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈstɔːri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈstɔːri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "storeys"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lower",
+                "top",
+                "upper"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + storey/​story",
+              "items": [
+                "have",
+                "occupy",
+                "add"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a/​the storey"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "five, ten, etc. storeys/​stories high",
+                "five, ten, etc. storeys/​stories tall"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "楼层",
+            "en": "a level of a building"
+          },
+          "examples": [
+            {
+              "en": "The library occupies the top storey of the building.",
+              "zh": "图书馆占据了这栋楼的顶层。"
+            }
+          ],
+          "explanation": {
+            "en": "In British English, storey has the plural storeys. In American English, the spelling is story and the plural is stories.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      },
+      "relations": [
+        {
+          "type": "variant",
+          "text": "story"
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "有……层的",
+            "en": "having the stated number of levels"
+          },
+          "examples": [
+            {
+              "en": "They live in a three-storeyed house.",
+              "zh": "他们住在一栋三层楼的房子里。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "number + -storeyed (British English)"
+            },
+            {
+              "text": "number + -storied (American English)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

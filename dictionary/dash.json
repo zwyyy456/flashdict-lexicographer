@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dash",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dæʃ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "something done quickly",
+            "zh": "匆忙做完的事"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "a dash (for something)"
+                },
+                {
+                  "text": "make a dash for it"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "quick",
+                    "sudden",
+                    "frantic"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + dash",
+                  "items": [
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "dash across",
+                    "dash for",
+                    "dash from"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "猛冲；急奔",
+                "en": "a sudden or quick movement to a place"
+              },
+              "examples": [
+                {
+                  "en": "She made a dash for the bus as it pulled away.",
+                  "zh": "公交车开动时，她朝它飞奔过去。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "make a dash for it 常指突然跑开或趁机逃离。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "quick",
+                    "sudden",
+                    "frantic",
+                    "last-minute"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + dash",
+                  "items": [
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a last-minute dash to do something"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "匆忙；仓促行事",
+                "en": "an act of doing something quickly because there is little time"
+              },
+              "examples": [
+                {
+                  "en": "A dash to finish the report left him exhausted.",
+                  "zh": "他赶着写完报告，累坏了。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "a dash to do something"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "small amount",
+            "zh": "少量"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "dash (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + dash",
+                  "items": [
+                    "add"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "dash of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "少量，少许（添加物或特性）",
+                "en": "a small amount of something added to something else"
+              },
+              "examples": [
+                {
+                  "en": "Stir in a dash of milk.",
+                  "zh": "搅入少许牛奶。"
+                },
+                {
+                  "en": "Her speech added a dash of humour to the evening.",
+                  "zh": "她的讲话为那个夜晚增添了一点幽默。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "symbol",
+            "zh": "符号"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "破折号",
+                "en": "a long horizontal line (— or –) used to separate parts of a sentence"
+              },
+              "examples": [
+                {
+                  "en": "Put a dash before the final phrase.",
+                  "zh": "在最后一个短语前加一个破折号。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（摩斯密码的）划",
+                "en": "the longer of the two signals used in Morse code"
+              },
+              "examples": [
+                {
+                  "en": "The letter T is represented by one dash in Morse code.",
+                  "zh": "字母 T 在摩斯密码中用一个划表示。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "race",
+            "zh": "赛跑"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "短跑",
+                "en": "a race run very fast over a short distance"
+              },
+              "examples": [
+                {
+                  "en": "She won the 200-meter dash.",
+                  "zh": "她赢得了 200 米短跑比赛。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "way of behaving",
+            "zh": "行为举止"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "attitude": [
+                  "approving"
+                ]
+              },
+              "definition": {
+                "zh": "气魄；锐气；活力",
+                "en": "a confident, energetic and stylish way of behaving"
+              },
+              "examples": [
+                {
+                  "en": "He led the group with dash and confidence.",
+                  "zh": "他带领团队时充满锐气和自信。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "part of car",
+            "zh": "汽车部件"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（汽车）仪表板",
+                "en": "the part in front of a car's driver that contains instruments and controls"
+              },
+              "examples": [
+                {
+                  "en": "A warning light appeared on the dash.",
+                  "zh": "仪表板上亮起了一盏警示灯。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "cut a dash",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "en": "to look stylish and attractive in a particular outfit, often in a way that draws attention",
+                "zh": "（穿着某套衣服时）显得风度翩翩，常引人注目"
+              },
+              "examples": [
+                {
+                  "en": "She cut a dash in her red coat.",
+                  "zh": "她穿着红色外套，风采动人。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dæʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "dashes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdæʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdæʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "dashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "dashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "dashing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdæʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdæʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "dash off"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "go quickly",
+            "zh": "急冲"
+          },
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "rush"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "+ adv./prep."
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "frantically",
+                    "about",
+                    "around"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + dash",
+                  "items": [
+                    "have to",
+                    "must"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "across",
+                    "along",
+                    "down"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "急奔；猛冲；赶紧离开",
+                "en": "to go somewhere or leave very quickly"
+              },
+              "examples": [
+                {
+                  "en": "He dashed upstairs to answer the phone.",
+                  "zh": "他冲上楼去接电话。"
+                },
+                {
+                  "en": "I must dash or I'll miss my train.",
+                  "zh": "我得赶紧走了，否则就赶不上火车了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语口语中，(I) must dash 或 (I) have to dash 常用于告辞，意为“我得赶紧走了”。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "throw/beat",
+            "zh": "投掷；击打"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "something/somebody + adv./prep."
+                },
+                {
+                  "text": "+ adv./prep."
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "猛掷；猛推；猛撞；拍打",
+                "en": "to throw or push someone or something with great force so that they hit a surface, or to hit against a surface with great force"
+              },
+              "examples": [
+                {
+                  "en": "The storm dashed the boat against the pier.",
+                  "zh": "暴风雨使船猛烈撞上码头。"
+                },
+                {
+                  "en": "Rain dashed against the windows.",
+                  "zh": "雨水猛烈地拍打着窗户。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "dash (it)! | dash it all!",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "真糟糕！真见鬼！",
+                "en": "used to express annoyance"
+              },
+              "examples": [
+                {
+                  "en": "Dash it! I've left my keys inside.",
+                  "zh": "真糟糕！我把钥匙落在里面了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "dash somebody’s hopes",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使某人的希望破灭",
+                "en": "to make something a person hoped for impossible or make it clear that it cannot happen"
+              },
+              "examples": [
+                {
+                  "en": "The injury dashed her hopes of competing this season.",
+                  "zh": "伤病使她本赛季参赛的希望破灭了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "dash something off",
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "patterns": [
+                {
+                  "text": "dash something off"
+                }
+              ],
+              "definition": {
+                "en": "to produce a piece of writing or a drawing in a hurry",
+                "zh": "匆匆写成；草草画成"
+              },
+              "examples": [
+                {
+                  "en": "She dashed off a quick thank-you note before leaving.",
+                  "zh": "她离开前匆匆写了一张致谢便条。"
+                },
+                {
+                  "en": "He needed a rough sketch, so I dashed it off in a minute.",
+                  "zh": "他需要一张草图，我便用一分钟草草画了出来。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

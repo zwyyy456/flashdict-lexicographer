@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "acquittal",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈkwɪtl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈkwɪtl"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "conviction"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + acquittal",
+              "items": [
+                "return",
+                "vote for",
+                "direct"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "无罪判决；宣告无罪",
+            "en": "a court decision that a person is not guilty of a crime"
+          },
+          "examples": [
+            {
+              "en": "The jury's decision led to her acquittal.",
+              "zh": "陪审团的裁决使她被宣告无罪。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

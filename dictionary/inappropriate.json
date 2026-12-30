@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inappropriate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnəˈprəʊpriət"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnəˈprəʊpriət"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "it is inappropriate (for somebody/something) (to do something)"
+            },
+            {
+              "text": "inappropriate to/for something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "appropriate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不适当的；不合适的",
+            "en": "not suitable for a particular situation or purpose"
+          },
+          "examples": [
+            {
+              "en": "Those shoes are inappropriate for a mountain walk.",
+              "zh": "那双鞋不适合爬山时穿。"
+            },
+            {
+              "en": "It would be inappropriate to joke during the ceremony.",
+              "zh": "在仪式上开玩笑不合适。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

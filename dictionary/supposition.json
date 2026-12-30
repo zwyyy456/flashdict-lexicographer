@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "supposition",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌsʌpəˈzɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌsʌpəˈzɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "supposition (that…)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "reasonable",
+                "mere",
+                "pure"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + supposition",
+              "items": [
+                "make",
+                "be based on",
+                "confirm"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "supposition + verb",
+              "items": [
+                "be correct",
+                "be wrong",
+                "be based on something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on (a/​the) supposition",
+                "supposition about",
+                "supposition of"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "推测；假定的想法",
+            "en": "an idea believed to be true without proof"
+          },
+          "examples": [
+            {
+              "en": "Her supposition that the shop was closed proved wrong.",
+              "zh": "她以为商店关门了，结果证明她猜错了。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mere",
+                "pure"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + supposition",
+              "items": [
+                "be based on",
+                "rely on"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "推测；推断",
+            "en": "the act of believing or saying something is true without proof"
+          },
+          "examples": [
+            {
+              "en": "Without records, we must rely on supposition.",
+              "zh": "没有记录，我们只能依靠推测。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

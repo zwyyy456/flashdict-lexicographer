@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inherit",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈherɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈherɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "inherits",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈherɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈherɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "inherited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈherɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈherɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "inherited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈherɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈherɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "inheriting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈherɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈherɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inherit something from somebody"
+            },
+            {
+              "text": "inherit (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + inherit",
+              "items": [
+                "stand to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "继承（死者的财产、头衔等）",
+            "en": "to receive money, property, or a title from someone who has died"
+          },
+          "examples": [
+            {
+              "en": "She inherited the house from her aunt.",
+              "zh": "她从姑妈那里继承了这栋房子。"
+            },
+            {
+              "en": "His eldest son will inherit the title.",
+              "zh": "他的长子将继承这个头衔。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "inherit something"
+            },
+            {
+              "text": "inherit something from somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + inherit",
+              "items": [
+                "stand to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be genetically inherited"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "经遗传或家庭传承获得（特征、品质等）",
+            "en": "to receive a quality or feature passed down from your parents or earlier generations of your family"
+          },
+          "examples": [
+            {
+              "en": "Leo inherited his father's curly hair.",
+              "zh": "利奥遗传了父亲的卷发。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "inherit something (from somebody)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "接手（前人留下的局面或责任）",
+            "en": "to become responsible for a situation left by someone else"
+          },
+          "examples": [
+            {
+              "en": "The new director inherited a budget crisis.",
+              "zh": "新任主管接手时面临着前任留下的预算危机。"
+            }
+          ],
+          "explanation": {
+            "en": "The person who left the situation does not need to have died.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "接收（别人不再需要的东西）",
+            "en": "to receive something that someone else no longer wants"
+          },
+          "examples": [
+            {
+              "en": "I inherited a desk from a colleague who moved offices.",
+              "zh": "我接收了一张搬办公室的同事不再需要的书桌。"
+            }
+          ],
+          "explanation": {
+            "en": "The person who gives up the thing does not need to have died.",
+            "priority": "high"
+          }
+        },
+        {
+          "definition": {
+            "en": "in computing, to gain properties or methods from another class or object through inheritance",
+            "zh": "（计算机）继承（其他类或对象的属性或方法）"
+          },
+          "examples": [
+            {
+              "en": "The subclass inherits the methods of its parent class.",
+              "zh": "子类继承父类的方法。"
+            },
+            {
+              "en": "The object inherits a method from its prototype.",
+              "zh": "该对象从其原型继承了一个方法。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

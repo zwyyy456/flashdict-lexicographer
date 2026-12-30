@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "traitor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtreɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtreɪtər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "traitor (to somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + traitor",
+              "items": [
+                "turn",
+                "brand somebody as",
+                "call somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "traitor to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "叛徒；背叛者；卖国贼",
+            "en": "someone who betrays their country, friends, or beliefs"
+          },
+          "examples": [
+            {
+              "en": "They called him a traitor for giving secrets to the enemy.",
+              "zh": "他向敌人泄密，他们因此称他为叛徒。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "tolerant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtɒlərənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtɑːlərənt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "tolerant (of/towards somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of",
+                "towards/​toward"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "宽容的；容忍的",
+            "en": "willing to accept what others say or do, even if you disagree"
+          },
+          "examples": [
+            {
+              "en": "She's tolerant of opinions different from her own.",
+              "zh": "她能包容与自己不同的意见。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "tolerant (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "intolerant"
+            }
+          ],
+          "definition": {
+            "zh": "能耐受恶劣条件的",
+            "en": "able to live or work in difficult conditions"
+          },
+          "examples": [
+            {
+              "en": "This grass is tolerant of dry soil.",
+              "zh": "这种草能在干燥的土壤中生存。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

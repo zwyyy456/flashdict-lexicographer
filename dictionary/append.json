@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "append",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈpend"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈpend"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "appends",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈpendz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈpendz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "appended",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈpendɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈpendɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "appended",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈpendɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈpendɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "appending",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈpendɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈpendɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "append something (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Append is used with these nouns as the object:",
+              "items": [
+                "signature"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（在文章或文件末尾）附加，增补",
+            "en": "to add something to the end of a piece of writing"
+          },
+          "examples": [
+            {
+              "en": "Please append the chart to the report.",
+              "zh": "请把图表附在报告后面。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "in computing, to add an item or data to the end of a list, file or string",
+            "zh": "（计算机）在列表、文件或字符串末尾追加（元素或数据）"
+          },
+          "examples": [
+            {
+              "en": "Append the new value to the list.",
+              "zh": "将新值追加到列表末尾。"
+            },
+            {
+              "en": "Each run appends a new line to the log file.",
+              "zh": "每次运行都会在日志文件末尾追加一行。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

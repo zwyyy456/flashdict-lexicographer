@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "realm",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "relm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "relm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the realm of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "whole",
+                "new",
+                "international"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + realm",
+              "items": [
+                "be in",
+                "belong in",
+                "belong to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "beyond the realm of",
+                "out of the realm of",
+                "outside the realm of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the realm of art, politics, science, etc.",
+                "the realms of fantasy",
+                "the realms of possibility"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "领域；范围",
+            "en": "an area of activity, interest or knowledge"
+          },
+          "examples": [
+            {
+              "en": "Her research takes her into the realm of ancient medicine.",
+              "zh": "她的研究使她进入了古代医学领域。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "kingdom"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + realm",
+              "items": [
+                "defend"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "beyond the realm",
+                "outside the realm",
+                "in the realm"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a part of the realm",
+                "the defence/​defense of the realm"
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "王国",
+            "en": "a country ruled by a king or queen"
+          },
+          "examples": [
+            {
+              "en": "The queen travelled throughout her realm.",
+              "zh": "女王巡游了她的王国。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "within/beyond the bounds/realms of possibility",
+          "senses": [
+            {
+              "definition": {
+                "zh": "可能的／不可能的",
+                "en": "possible or impossible"
+              },
+              "examples": [
+                {
+                  "en": "Finishing by Friday is within the realms of possibility.",
+                  "zh": "周五之前完成是有可能的。"
+                },
+                {
+                  "en": "A win is not beyond the realms of possibility, though it seems unlikely.",
+                  "zh": "虽然获胜似乎希望不大，但也并非没有可能。"
+                }
+              ],
+              "explanation": {
+                "en": "Within means possible, while beyond means impossible; not beyond means possible.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

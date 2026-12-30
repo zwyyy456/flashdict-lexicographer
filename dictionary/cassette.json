@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cassette",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈset"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈset"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on cassette"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "audio",
+                "video",
+                "tape"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cassette",
+              "items": [
+                "insert",
+                "play",
+                "put on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cassette + noun",
+              "items": [
+                "deck",
+                "player",
+                "recorder"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on cassette"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "盒式磁带；磁带盒",
+            "en": "a small plastic case containing tape for recording or playing sound or video"
+          },
+          "examples": [
+            {
+              "en": "I found an old cassette of my father's songs.",
+              "zh": "我找到了一盒父亲歌曲的旧磁带。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "noun + cassette",
+              "items": [
+                "film"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cassette",
+              "items": [
+                "insert",
+                "load"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "胶片盒；暗盒",
+            "en": "a case containing film that fits into a camera"
+          },
+          "examples": [
+            {
+              "en": "She loaded a fresh film cassette into the camera.",
+              "zh": "她将一个新的胶片盒装入相机。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

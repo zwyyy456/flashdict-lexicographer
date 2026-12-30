@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "spectre",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈspektə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈspektər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "spectre (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "grim",
+                "ominous",
+                "old"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + spectre/​specter",
+              "items": [
+                "evoke",
+                "invoke",
+                "raise"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "spectre/​specter + verb",
+              "items": [
+                "hang over somebody/​something",
+                "haunt somebody/​something",
+                "hover over somebody/​something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "spectre of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "令人担忧的事；可能出现的可怕局面",
+            "en": "something unpleasant that people fear may happen"
+          },
+          "examples": [
+            {
+              "en": "The dry summer raised the spectre of water shortages.",
+              "zh": "干旱的夏季让人担心水资源短缺。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a spectre is a feared possibility, not a ghost.",
+            "priority": "high"
+          }
+        },
+        {
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "鬼；幽灵",
+            "en": "a ghost"
+          },
+          "examples": [
+            {
+              "en": "In the story, a spectre appears at the window.",
+              "zh": "故事里，一个幽灵出现在窗边。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    "specter (American English)"
+  ]
+}

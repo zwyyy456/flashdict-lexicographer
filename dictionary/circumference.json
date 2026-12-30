@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "circumference",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səˈkʌmfərəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sərˈkʌmfərəns"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in circumference"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + circumference",
+              "items": [
+                "have",
+                "calculate",
+                "measure"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in circumference",
+                "circumference of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "圆周；周长",
+            "en": "the line around a circle or other curved shape, or its length"
+          },
+          "examples": [
+            {
+              "en": "Draw a point on the circumference of the circle.",
+              "zh": "在圆周上画一个点。"
+            },
+            {
+              "en": "The tree trunk is three metres in circumference.",
+              "zh": "树干的周长是三米。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

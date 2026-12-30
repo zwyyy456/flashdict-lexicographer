@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sedation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪˈdeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪˈdeɪʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "under sedation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "deep",
+                "heavy",
+                "mild"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "under sedation"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "药物镇静；镇静状态",
+            "en": "giving someone drugs so that they become calm or sleepy or fall asleep, or the state this produces"
+          },
+          "examples": [
+            {
+              "en": "The patient remained under sedation during the procedure.",
+              "zh": "患者在治疗过程中一直处于药物镇静状态。"
+            }
+          ],
+          "explanation": {
+            "en": "Sedation can make someone calm or sleepy without making them fully unconscious.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "obituary",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈbɪtʃuəri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əʊˈbɪtʃueri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "obituaries"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + obituary",
+              "items": [
+                "write",
+                "print",
+                "publish"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "obituary + noun",
+              "items": [
+                "column",
+                "notice",
+                "page"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "讣闻；讣文",
+            "en": "an article about a person's life and achievements published soon after their death"
+          },
+          "examples": [
+            {
+              "en": "The newspaper published an obituary of the local artist.",
+              "zh": "报纸刊登了这位当地艺术家的讣文。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

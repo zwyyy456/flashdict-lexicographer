@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "quota",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkwəʊtə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkwəʊtə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "quota (on something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full",
+                "strict",
+                "annual"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + quota",
+              "items": [
+                "allocate",
+                "establish",
+                "impose"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "quota + noun",
+              "items": [
+                "system"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "quota for",
+                "quota on"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "限额；配额",
+            "en": " an official limit on the number or amount allowed"
+          },
+          "examples": [
+            {
+              "en": "The country set a quota on sugar imports.",
+              "zh": "该国对食糖进口设定了配额。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "定额；指标；应有的份额",
+            "en": "an amount that someone is expected to do or have, or that is considered normal or fair"
+          },
+          "examples": [
+            {
+              "en": "The team met its monthly sales quota.",
+              "zh": "团队完成了每月销售指标。"
+            },
+            {
+              "en": "After three weddings this month, I've had my quota of parties.",
+              "zh": "这个月参加了三场婚礼，我觉得聚会已经参加得够多了。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "当选所需的规定票数",
+            "en": "the fixed number of votes a candidate needs to be elected"
+          },
+          "examples": [
+            {
+              "en": "She reached the quota on the second count.",
+              "zh": "她在第二轮计票时达到了当选所需票数。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

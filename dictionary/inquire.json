@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inquire",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈkwaɪə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈkwaɪər"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "inquire after"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "inquire into"
+        }
+      ],
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inquire about somebody/something"
+            },
+            {
+              "text": "inquire as to somebody/something"
+            },
+            {
+              "text": "inquire why, where, etc…"
+            },
+            {
+              "text": "inquire something"
+            },
+            {
+              "text": "+ speech"
+            }
+          ],
+          "definition": {
+            "zh": "询问；打听",
+            "en": "to ask for information"
+          },
+          "examples": [
+            {
+              "en": "She wrote to inquire about the cost of lessons.",
+              "zh": "她写信询问课程费用。"
+            },
+            {
+              "en": "He inquired whether the museum was open.",
+              "zh": "他询问博物馆是否开放。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "较正式，也拼作 enquire；可用 inquire something of somebody 表示向某人询问某事。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "inquire into",
+          "senses": [
+            {
+              "definition": {
+                "en": "to investigate something in order to learn more about it",
+                "zh": "调查；查究"
+              },
+              "examples": [
+                {
+                  "en": "The committee will inquire into the cause of the accident.",
+                  "zh": "委员会将调查事故的原因。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "inquire after",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "to ask how someone is or what they have been doing, sometimes as a way of showing concern for them",
+                "zh": "询问某人的健康或生活近况（有时借此表示关切或问候）"
+              },
+              "examples": [
+                {
+                  "en": "She often inquires after my father when we speak.",
+                  "zh": "我们聊天时，她常常问候我父亲，打听他的近况。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

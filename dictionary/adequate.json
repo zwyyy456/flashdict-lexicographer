@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "adequate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈædɪkwət"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈædɪkwət"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "adequate for something"
+            },
+            {
+              "text": "adequate to do something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "inadequate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "really",
+                "very",
+                "perfectly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "足够的；合乎需要的；尚可的",
+            "en": "sufficient to meet a need in either quantity or quality, sometimes only of an acceptable standard"
+          },
+          "examples": [
+            {
+              "en": "We have adequate food for the journey.",
+              "zh": "我们有足够旅途中吃的食物。"
+            },
+            {
+              "en": "The hotel room was adequate, but I wouldn't book it again.",
+              "zh": "酒店房间还过得去，但我不会再订这间房。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "applicant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæplɪkənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæplɪkənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "applicant (for something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "potential",
+                "prospective",
+                "eligible"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + applicant",
+              "items": [
+                "seek",
+                "attract",
+                "shortlist"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "applicant + verb",
+              "items": [
+                "apply"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "applicant for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "申请人，尤指求职或求学者",
+            "en": "a person who formally asks for something, especially a job or a place at a college"
+          },
+          "examples": [
+            {
+              "en": "Each applicant for the course must submit a sample of writing.",
+              "zh": "这门课程的每位申请人都必须提交一篇写作样本。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

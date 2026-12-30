@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reinforcement",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌriːɪnˈfɔːsmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌriːɪnˈfɔːrsmənt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "police",
+                "troop"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + reinforcements",
+              "items": [
+                "call for",
+                "call in",
+                "request"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "reinforcements + verb",
+              "items": [
+                "arrive"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "援军；增援警力",
+            "en": "extra soldiers or police sent to help a group"
+          },
+          "examples": [
+            {
+              "en": "The officers requested reinforcements when the crowd grew.",
+              "zh": "人群越聚越多，警员请求增援。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "powerful",
+                "negative",
+                "positive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + reinforcement",
+              "items": [
+                "provide",
+                "receive",
+                "have"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "加强；巩固；加固",
+            "en": "the act of making something stronger, especially a feeling or idea"
+          },
+          "examples": [
+            {
+              "en": "The repeated message led to the reinforcement of those beliefs.",
+              "zh": "反复传递的信息使那些信念得到强化。"
+            },
+            {
+              "en": "The old wall needs reinforcement.",
+              "zh": "这堵旧墙需要加固。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "positive/negative reinforcement",
+          "senses": [
+            {
+              "definition": {
+                "zh": "正强化／负强化（通过增加奖励或消除不愉快刺激来增强行为）",
+                "en": "a way of encouraging a behaviour by adding a reward or removing something unpleasant"
+              },
+              "examples": [
+                {
+                  "en": "The teacher used positive reinforcement by praising students who helped others.",
+                  "zh": "老师表扬帮助他人的学生，以此进行正强化。"
+                },
+                {
+                  "en": "The alarm stops when you fasten your seat belt, providing negative reinforcement for buckling up.",
+                  "zh": "系上安全带后警报声停止，这对系安全带的行为起到了负强化作用。"
+                }
+              ],
+              "explanation": {
+                "en": "Negative reinforcement makes a behaviour more likely by removing something unpleasant; it is not punishment.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

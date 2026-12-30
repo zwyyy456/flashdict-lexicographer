@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dictation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪkˈteɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪkˈteɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "from dictation"
+            },
+            {
+              "text": "at somebody's dictation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + dictation",
+              "items": [
+                "give somebody",
+                "take"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "口述；口授",
+            "en": "the act of saying words for someone else to write down or record"
+          },
+          "examples": [
+            {
+              "en": "I took dictation while the lawyer spoke.",
+              "zh": "律师说话时，我记录了他的口述内容。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + dictation",
+              "items": [
+                "do",
+                "give somebody",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the dictation"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "听写；听写测验",
+            "en": "an exercise or test in which students write down words read aloud"
+          },
+          "examples": [
+            {
+              "en": "We had a short dictation in our Spanish class.",
+              "zh": "西班牙语课上我们做了一次简短的听写。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

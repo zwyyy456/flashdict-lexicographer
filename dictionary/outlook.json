@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "outlook",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈaʊtlʊk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈaʊtlʊk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "outlook on something"
+            },
+            {
+              "text": "in outlook"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "optimistic",
+                "positive",
+                "rosy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + outlook",
+              "items": [
+                "have",
+                "give somebody",
+                "change"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in outlook",
+                "of (a)… outlook",
+                "outlook on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "观点；人生观；世界观",
+            "en": "a person's or group's general attitude to life and the world"
+          },
+          "examples": [
+            {
+              "en": "Her outlook on life changed after she became a parent.",
+              "zh": "当了母亲后，她的人生观发生了变化。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "prospect"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "outlook for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bright",
+                "good",
+                "bleak"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + outlook",
+              "items": [
+                "improve",
+                "worsen"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "outlook for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "前景；展望",
+            "en": "what is likely to happen in the future"
+          },
+          "examples": [
+            {
+              "en": "The outlook for local businesses has improved.",
+              "zh": "当地企业的前景改善了。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "景色；景观",
+            "en": "the view from a particular place"
+          },
+          "examples": [
+            {
+              "en": "The balcony has an outlook across the harbour.",
+              "zh": "从阳台可以看到港口的景色。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

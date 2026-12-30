@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unreasonable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈriːznəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈriːznəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "it is unreasonable to do something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "reasonable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "very",
+                "completely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不合理的；不讲道理的；过分的",
+            "en": "not fair or sensible, or expecting too much"
+          },
+          "examples": [
+            {
+              "en": "It is unreasonable to demand an immediate answer.",
+              "zh": "要求立即得到答复是不合理的。"
+            },
+            {
+              "en": "The hotel charged an unreasonable price for a small room.",
+              "zh": "酒店的小房间收费过高。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

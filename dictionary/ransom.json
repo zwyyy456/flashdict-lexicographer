@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ransom",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrænsəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrænsəm"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + ransom",
+              "items": [
+                "hold somebody for",
+                "hold somebody to",
+                "kidnap somebody for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ransom + noun",
+              "items": [
+                "demand",
+                "note",
+                "money"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for ransom"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "赎金",
+            "en": "money paid to free someone who is being held prisoner"
+          },
+          "examples": [
+            {
+              "en": "Her family received a note demanding a ransom.",
+              "zh": "她的家人收到一封勒索赎金的信。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "hold somebody to ransom",
+          "senses": [
+            {
+              "definition": {
+                "zh": "绑架或囚禁某人以勒索赎金",
+                "en": "to keep someone prisoner until money is paid for their release"
+              },
+              "examples": [
+                {
+                  "en": "The gang held the driver to ransom for three days.",
+                  "zh": "那伙人绑架了司机三天以勒索赎金。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义也常说 hold somebody for ransom。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "胁迫；要挟",
+                "en": "to put someone in a difficult position to force them to meet your demands"
+              },
+              "examples": [
+                {
+                  "en": "The supplier was accused of holding customers to ransom by threatening to stop deliveries.",
+                  "zh": "这家供应商被指责以停止送货相威胁，要挟客户。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英式英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a king’s ransom",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "一笔巨款",
+                "en": "a very large amount of money"
+              },
+              "examples": [
+                {
+                  "en": "The rare painting would cost a king's ransom.",
+                  "zh": "这幅珍贵的画要花一大笔钱。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrænsəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrænsəm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "ransoms",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrænsəmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrænsəmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "ransomed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrænsəmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrænsəmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "ransomed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrænsəmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrænsəmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "ransoming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrænsəmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrænsəmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "ransom somebody"
+            }
+          ],
+          "definition": {
+            "zh": "为……付赎金使其获释",
+            "en": "to pay money to free someone who is being held prisoner"
+          },
+          "examples": [
+            {
+              "en": "Their relatives ransomed the prisoners after months of talks.",
+              "zh": "经过数月谈判，他们的亲属支付赎金救出了被囚者。"
+            }
+          ],
+          "explanation": {
+            "en": "The person who ransoms someone pays for their release; they do not hold that person prisoner.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

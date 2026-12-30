@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dedicated",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdedɪkeɪtɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdedɪkeɪtɪd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "committed"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "dedicated to something"
+            },
+            {
+              "text": "dedicated to doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "专心致志的；有奉献精神的",
+            "en": "working hard at something because you care greatly about it"
+          },
+          "examples": [
+            {
+              "en": "She is dedicated to helping older people stay active.",
+              "zh": "她致力于帮助老年人保持活跃。"
+            }
+          ],
+          "explanation": {
+            "en": "After 'dedicated to', use a noun or the -ing form of a verb.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "专用的；专门用途的",
+            "en": "made or used for one particular purpose only"
+          },
+          "examples": [
+            {
+              "en": "The building has a dedicated space for bicycles.",
+              "zh": "这栋楼有一个专供自行车使用的空间。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

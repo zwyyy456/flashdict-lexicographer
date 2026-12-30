@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "rustle",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrʌsl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrʌsl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "rustles",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrʌslz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrʌslz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "rustled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrʌsld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrʌsld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "rustled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrʌsld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrʌsld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "rustling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈrʌslɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈrʌslɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "rustle up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "rustle something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently",
+                "slightly",
+                "softly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "through"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）发出沙沙声",
+            "en": "to make a soft dry sound as light things move or rub together, or make something do this"
+          },
+          "examples": [
+            {
+              "en": "The papers rustled as she searched through them.",
+              "zh": "她翻找文件时，纸张沙沙作响。"
+            },
+            {
+              "en": "The breeze rustled the dry grass.",
+              "zh": "微风吹得枯草沙沙作响。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "rustle something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "偷窃（牲畜）",
+            "en": "to steal farm animals"
+          },
+          "examples": [
+            {
+              "en": "The thieves rustled cattle from a nearby ranch.",
+              "zh": "盗贼从附近的牧场偷走了牛。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "rustle up",
+          "senses": [
+            {
+              "definition": {
+                "en": "to make, prepare or get something quickly without much planning",
+                "zh": "临时迅速做好、准备好或弄到某物"
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "patterns": [
+                {
+                  "text": "rustle something up (for somebody)"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "examples": [
+                {
+                  "en": "I'll rustle up some lunch for you while you unpack.",
+                  "zh": "你收拾行李的时候，我赶紧给你做点午饭。"
+                },
+                {
+                  "en": "We managed to rustle up enough money to pay for the repairs.",
+                  "zh": "我们设法赶紧筹到了足够的钱来支付维修费。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrʌsl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrʌsl"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "faint",
+                "gentle",
+                "slight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + rustle",
+              "items": [
+                "hear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with a rustle",
+                "rustle of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "沙沙声；窸窣声",
+            "en": "a soft dry sound made by light things moving or rubbing together"
+          },
+          "examples": [
+            {
+              "en": "A rustle of leaves came from the hedge.",
+              "zh": "树篱里传来一阵树叶的沙沙声。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

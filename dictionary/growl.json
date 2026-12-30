@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "growl",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡraʊl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡraʊl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "growls",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡraʊlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡraʊlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "growled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡraʊld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡraʊld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "growled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡraʊld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡraʊld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "growling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡraʊlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡraʊlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "growl (at somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "angrily",
+                "ferociously",
+                "fiercely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "in",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "低声吼叫",
+            "en": "to make a low sound in the throat, usually in anger"
+          },
+          "examples": [
+            {
+              "en": "The dog began to growl at the visitor.",
+              "zh": "狗开始对着来访者低吼。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ speech (at somebody)"
+            },
+            {
+              "text": "growl something (at somebody)"
+            },
+            {
+              "text": "growl at somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "angrily",
+                "ferociously",
+                "fiercely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "growl something under your breath"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "in",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "怒气冲冲地低声说",
+            "en": "to say something in a low, angry voice"
+          },
+          "examples": [
+            {
+              "en": "'Leave me alone,' he growled.",
+              "zh": "“别烦我。”他怒气冲冲地低声说。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡraʊl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡraʊl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "deep",
+                "low",
+                "guttural"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + growl",
+              "items": [
+                "give",
+                "let out",
+                "hear"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with a growl",
+                "growl of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "低吼声；咆哮声",
+            "en": "a low, angry sound made by a person or animal"
+          },
+          "examples": [
+            {
+              "en": "A growl came from behind the fence.",
+              "zh": "篱笆后面传来一声低吼。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

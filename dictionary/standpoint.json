@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "standpoint",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈstændpɔɪnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈstændpɔɪnt"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "perspective"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "from a… standpoint"
+            },
+            {
+              "text": "from the standpoint of somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "different",
+                "objective",
+                "personal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + standpoint",
+              "items": [
+                "adopt",
+                "approach something from",
+                "view something from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from the standpoint of",
+                "from this, that, etc. standpoint"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "立场；观点；看问题的角度",
+            "en": "an opinion or a particular way of thinking about a situation or idea"
+          },
+          "examples": [
+            {
+              "en": "From a financial standpoint, renting makes sense for us.",
+              "zh": "从财务角度看，租房对我们来说是合理的。"
+            },
+            {
+              "en": "The book examines the war from the standpoint of its survivors.",
+              "zh": "这本书从幸存者的角度审视战争。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "anaesthetic",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌænəsˈθetɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌænəsˈθetɪk"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "under anaesthetic"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "general",
+                "local"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + anaesthetic/​anesthetic",
+              "items": [
+                "administer",
+                "give somebody",
+                "inject"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "anaesthetic/​anesthetic + verb",
+              "items": [
+                "take effect",
+                "work",
+                "wear off"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "under (an/​the) anaesthetic",
+                "without (an/​the) anaesthetic"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "麻醉药；麻醉剂",
+            "en": "a drug that prevents a person or animal from feeling pain or other sensations in all or part of the body"
+          },
+          "examples": [
+            {
+              "en": "The dentist gave her a local anaesthetic.",
+              "zh": "牙医给她用了局部麻醉剂。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌænəsˈθetɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌænəsˈθetɪk"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "麻醉的；含麻醉剂的",
+            "en": "containing a substance that prevents pain in all or part of the body"
+          },
+          "examples": [
+            {
+              "en": "The nurse applied an anaesthetic cream to his skin.",
+              "zh": "护士在他的皮肤上涂了麻醉乳膏。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    "anesthetic"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "convoy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkɒnvɔɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkɑːnvɔɪ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "armed",
+                "army",
+                "military"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + convoy",
+              "items": [
+                "lead",
+                "escort",
+                "protect"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "convoy + verb",
+              "items": [
+                "carry something",
+                "arrive",
+                "move"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in convoy",
+                "convoy of",
+                "convoy to"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "车队；船队；护送队",
+            "en": "a group of vehicles or ships traveling together, especially with protection"
+          },
+          "examples": [
+            {
+              "en": "A convoy of trucks brought supplies to the village.",
+              "zh": "一队卡车给村子运来了物资。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in convoy",
+          "senses": [
+            {
+              "definition": {
+                "zh": "结队；组队",
+                "en": "traveling together as a group"
+              },
+              "examples": [
+                {
+                  "en": "The buses traveled in convoy through the mountains.",
+                  "zh": "公共汽车结队穿过山区。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "护送；护航",
+            "en": "to travel with something to protect it"
+          },
+          "examples": [
+            {
+              "en": "Two ships convoyed the supplies across the sea.",
+              "zh": "两艘船护送物资渡海。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

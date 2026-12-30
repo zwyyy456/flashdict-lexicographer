@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "buzzer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbʌzə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbʌzər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + buzzer",
+              "items": [
+                "press",
+                "punch",
+                "ring"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "buzzer + verb",
+              "items": [
+                "go",
+                "go off",
+                "sound"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "蜂鸣器",
+            "en": "an electrical device that makes a buzzing sound as a signal"
+          },
+          "examples": [
+            {
+              "en": "A buzzer sounds when the oven reaches the right temperature.",
+              "zh": "烤箱达到所需温度时，蜂鸣器就会响起。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at the buzzer",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "比赛或一节比赛结束时",
+                "en": "at the end of a game or period of play"
+              },
+              "examples": [
+                {
+                  "en": "She scored the winning basket at the buzzer.",
+                  "zh": "她在终场哨响时投进了制胜一球。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

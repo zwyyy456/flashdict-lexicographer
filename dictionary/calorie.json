@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "calorie",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkæləri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkæləri"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "excess",
+                "extra",
+                "empty"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + calorie",
+              "items": [
+                "contain",
+                "have",
+                "consume",
+                "count",
+                "burn (off)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "calorie + noun",
+              "items": [
+                "consumption",
+                "content",
+                "intake"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "high in calories",
+                "low in calories",
+                "low-calorie",
+                "high-calorie"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "definition": {
+            "zh": "千卡，大卡（食物能量单位）",
+            "en": "a unit for measuring the energy supplied by food"
+          },
+          "examples": [
+            {
+              "en": "The snack contains fewer than 200 calories.",
+              "zh": "这份零食含有不到200千卡的热量。"
+            }
+          ],
+          "explanation": {
+            "en": "In food, a calorie usually means 1,000 of the smaller calories used in science.",
+            "priority": "high"
+          }
+        },
+        {
+          "definition": {
+            "zh": "卡，卡路里（热量单位）",
+            "en": "a unit of heat equal to the amount needed to raise one gram of water by one degree Celsius"
+          },
+          "examples": [
+            {
+              "en": "The experiment measured the heat in calories.",
+              "zh": "实验以卡为单位测量热量。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

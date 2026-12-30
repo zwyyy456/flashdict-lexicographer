@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hiss",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "hɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "hɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "hisses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈhɪsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈhɪsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "hissed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "hɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "hɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "hissed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "hɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "hɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "hissing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈhɪsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈhɪsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "hiss (at somebody/something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "发出嘶嘶声",
+            "en": "to make a long sound like the letter s"
+          },
+          "examples": [
+            {
+              "en": "The snake hissed when I approached.",
+              "zh": "我靠近时，那条蛇发出了嘶嘶声。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "hiss (somebody/something)"
+            },
+            {
+              "text": "hiss (somebody/something + adv./prep.)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（向……）发嘘声表示不满",
+            "en": "to make a long s sound to show disapproval of someone or something"
+          },
+          "examples": [
+            {
+              "en": "Some people in the audience hissed the speaker.",
+              "zh": "观众中有些人向演讲者发出了嘘声。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "hiss at somebody"
+            },
+            {
+              "text": "+ speech"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "angrily",
+                "furiously",
+                "quietly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "hiss (something) through your teeth"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "带怒气地低声说",
+            "en": "to say something in a quiet, angry voice"
+          },
+          "examples": [
+            {
+              "en": "‘Don't touch it,’ he hissed at me.",
+              "zh": "“别碰它。”他生气地对我低声说。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "hɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "hɪs"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "loud",
+                "sharp",
+                "faint"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hiss",
+              "items": [
+                "give",
+                "let out",
+                "hear"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with a hiss",
+                "hiss of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "boos and hisses",
+                "a hiss of air",
+                "a hiss of pain"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "嘶嘶声；嘘声",
+            "en": "a long s sound, sometimes made to show disapproval"
+          },
+          "examples": [
+            {
+              "en": "A hiss came from the leaking pipe.",
+              "zh": "漏气的管道发出嘶嘶声。"
+            },
+            {
+              "en": "The actor heard a hiss from the audience.",
+              "zh": "演员听到观众中有人发出嘘声。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

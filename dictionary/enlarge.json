@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "enlarge",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈlɑːdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈlɑːrdʒ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "enlarges",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈlɑːdʒɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈlɑːrdʒɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "enlarged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈlɑːdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈlɑːrdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "enlarged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈlɑːdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈlɑːrdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "enlarging",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈlɑːdʒɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈlɑːrdʒɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "enlarge on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "enlarge upon"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "enlarge (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "greatly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + enlarge",
+              "items": [
+                "seek to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "enlarge somebody's understanding",
+                "enlarge somebody's knowledge"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）扩大；（使）增大",
+            "en": "to make something bigger, or to become bigger"
+          },
+          "examples": [
+            {
+              "en": "They plan to enlarge the kitchen.",
+              "zh": "他们计划扩建厨房。"
+            },
+            {
+              "en": "The swelling began to enlarge overnight.",
+              "zh": "肿块一夜之间开始变大。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "have something enlarged"
+            },
+            {
+              "text": "be enlarged"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "greatly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + enlarge",
+              "items": [
+                "seek to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "放大（照片或文件）",
+            "en": "to make a larger copy of a photograph or document"
+          },
+          "examples": [
+            {
+              "en": "I had the photograph enlarged for the wall.",
+              "zh": "我请人把照片放大，好挂在墙上。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

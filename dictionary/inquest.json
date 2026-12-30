@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inquest",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪŋkwest"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪŋkwest"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inquest (on/into something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full",
+                "fresh",
+                "coroner’s"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inquest",
+              "items": [
+                "conduct",
+                "hold",
+                "order"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "inquest + verb",
+              "items": [
+                "open",
+                "hear something",
+                "decide something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "inquest + noun",
+              "items": [
+                "jury",
+                "verdict"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the inquest",
+                "inquest into",
+                "inquest on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "死因审理；死因调查",
+            "en": "a formal legal inquiry into how a person died, especially if the death was from unnatural causes"
+          },
+          "examples": [
+            {
+              "en": "The coroner opened an inquest into the worker's death.",
+              "zh": "验尸官就这名工人的死因展开了调查。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "inquest (on/into something)"
+            }
+          ],
+          "definition": {
+            "zh": "对失败原因的讨论",
+            "en": "a discussion of the reasons why something failed"
+          },
+          "examples": [
+            {
+              "en": "The board held an inquest into the failed launch.",
+              "zh": "董事会讨论了发布失败的原因。"
+            }
+          ],
+          "explanation": {
+            "en": "Here an inquest is a discussion about a failure, not an official investigation of a death.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

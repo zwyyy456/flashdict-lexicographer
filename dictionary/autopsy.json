@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "autopsy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɔːtɒpsi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɔːtɑːpsi"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "autopsies"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "post-mortem"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + autopsy",
+              "items": [
+                "carry out",
+                "conduct",
+                "do"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "autopsy + verb",
+              "items": [
+                "find something",
+                "reveal something",
+                "show something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "autopsy + noun",
+              "items": [
+                "findings",
+                "report",
+                "results"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "autopsy on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "尸检；验尸",
+            "en": "an official examination of a dead body to find the cause of death"
+          },
+          "examples": [
+            {
+              "en": "The doctor performed an autopsy to determine why he died.",
+              "zh": "医生进行了尸检，以确定他的死因。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "尤常用于美式英语。英国公共医疗机构也常用 post-mortem 表示尸检。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

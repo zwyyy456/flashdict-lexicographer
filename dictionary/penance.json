@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "penance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpenəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpenəns"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "penance for something"
+            },
+            {
+              "text": "in penance"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "public"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + penance",
+              "items": [
+                "do",
+                "pay"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as a penance",
+                "in penance",
+                "penance for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an act of penance"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "补赎；表示悔罪的行为",
+            "en": "something you do or are told by a priest to do to show you are sorry for a wrong"
+          },
+          "examples": [
+            {
+              "en": "She did penance for the harm she had caused.",
+              "zh": "她为自己造成的伤害做了补赎。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as a penance"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "苦差事；被迫做的不喜欢的事",
+            "en": "something you have to do although you do not enjoy it"
+          },
+          "examples": [
+            {
+              "en": "For him, attending the dinner was a penance.",
+              "zh": "对他来说，参加那场晚宴是件苦差事。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

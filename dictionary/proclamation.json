@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "proclamation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌprɒkləˈmeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌprɑːkləˈmeɪʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "official",
+                "presidential",
+                "public"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + proclamation",
+              "items": [
+                "issue",
+                "make",
+                "sign"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "proclamation + verb",
+              "items": [
+                "announce something",
+                "declare something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by proclamation"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "公告；宣言；正式宣布",
+            "en": "an official public statement about something important, or the act of making one"
+          },
+          "examples": [
+            {
+              "en": "The governor issued a proclamation declaring a day of mourning.",
+              "zh": "州长发布公告，宣布设立哀悼日。"
+            },
+            {
+              "en": "Crowds celebrated the proclamation of independence.",
+              "zh": "人群庆祝独立的正式宣布。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

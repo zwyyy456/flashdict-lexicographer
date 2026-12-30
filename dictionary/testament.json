@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "testament",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtestəmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtestəmənt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "testament (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "fitting",
+                "good",
+                "great"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + testament",
+              "items": [
+                "be",
+                "bear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "testament to"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "证明；证据",
+            "en": "something that shows that something else exists or is true"
+          },
+          "examples": [
+            {
+              "en": "The thriving garden is a testament to her hard work.",
+              "zh": "这座生机勃勃的花园证明了她的辛勤付出。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "遗嘱",
+            "en": "a legal document stating what should happen to someone's property after their death"
+          },
+          "examples": [
+            {
+              "en": "His testament left the house to his daughter.",
+              "zh": "他的遗嘱将房子留给了女儿。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常见法律固定表达last will and testament，意为遗嘱。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "either of the two main parts of the Christian Bible, the Old Testament and the New Testament (written with a capital T)",
+            "zh": "（首字母大写）基督教《圣经》的两大部分之一，即《旧约》或《新约》"
+          },
+          "examples": [
+            {
+              "en": "The story of Moses is found in the Old Testament.",
+              "zh": "摩西的故事见于《旧约》。"
+            },
+            {
+              "en": "The four Gospels are part of the New Testament.",
+              "zh": "四部福音书是《新约》的一部分。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

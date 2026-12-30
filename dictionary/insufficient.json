@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "insufficient",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnsəˈfɪʃnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnsəˈfɪʃnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "insufficient to do something"
+            },
+            {
+              "text": "insufficient for something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "sufficient"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quite",
+                "wholly",
+                "simply"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不足的；不够的；不充分的",
+            "en": "not enough in amount, strength or importance for a particular purpose"
+          },
+          "examples": [
+            {
+              "en": "The evidence was insufficient to prove the claim.",
+              "zh": "证据不足以证明这一说法。"
+            },
+            {
+              "en": "There was insufficient space for all the boxes.",
+              "zh": "没有足够的空间容纳所有箱子。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

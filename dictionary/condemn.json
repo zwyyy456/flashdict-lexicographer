@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "condemn",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈdem"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈdem"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "condemns",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kənˈdemz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kənˈdemz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "condemned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kənˈdemd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kənˈdemd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "condemned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kənˈdemd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kənˈdemd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "condemning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kənˈdemɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kənˈdemɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "say something is bad",
+            "zh": "批评"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "condemn somebody/something"
+                },
+                {
+                  "text": "condemn somebody/something for/as something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "roundly",
+                    "strongly",
+                    "vehemently"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be widely condemned"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "谴责；强烈指责",
+                "en": "to express strong disapproval of someone or something, especially on moral grounds"
+              },
+              "examples": [
+                {
+                  "en": "Local leaders condemned the attack.",
+                  "zh": "当地领导人谴责了这次袭击。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "somebody to punishment",
+            "zh": "处以刑罚"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be condemned (to something)"
+                },
+                {
+                  "text": "be condemned to do something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "判处（刑罚，尤指重刑）",
+                "en": "to officially sentence someone for a crime, usually to a severe punishment such as death"
+              },
+              "examples": [
+                {
+                  "en": "The prisoner was condemned to death.",
+                  "zh": "那名囚犯被判处死刑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "somebody to difficult situation",
+            "zh": "把某人置于困境"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be condemned to something"
+                },
+                {
+                  "text": "be condemned to do something"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "迫使陷入困境；迫使做不愉快的事",
+                "en": "to force someone into a difficult or unpleasant situation"
+              },
+              "examples": [
+                {
+                  "en": "The injury condemned him to months in bed.",
+                  "zh": "这次受伤迫使他卧床数月。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, what follows 'to' is the unpleasant situation someone must face.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "something dangerous",
+            "zh": "危险的事物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be condemned (as something)"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "宣布不安全；宣布不宜使用",
+                "en": "to state officially that something is not safe to use"
+              },
+              "examples": [
+                {
+                  "en": "Inspectors condemned the damaged bridge.",
+                  "zh": "检查人员宣布这座受损的桥不安全，不能使用。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "show guilt",
+            "zh": "表明有罪"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "condemn somebody"
+                }
+              ],
+              "definition": {
+                "zh": "证明（或表明）有罪",
+                "en": "to show or suggest that someone is guilty"
+              },
+              "examples": [
+                {
+                  "en": "His own words condemned him.",
+                  "zh": "他自己的话表明他有罪。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

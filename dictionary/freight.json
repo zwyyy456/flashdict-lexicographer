@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "freight",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "freɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "freɪt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "heavy",
+                "air",
+                "ocean"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + freight",
+              "items": [
+                "carry",
+                "handle",
+                "haul"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "freight + noun",
+              "items": [
+                "car",
+                "train",
+                "transport"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "货物；货运",
+            "en": "goods carried by ship, plane, train or truck, or the system of carrying them"
+          },
+          "examples": [
+            {
+              "en": "The freight arrived at the port this morning.",
+              "zh": "货物今天早上抵达了港口。"
+            },
+            {
+              "en": "The company sends fresh fish by air freight.",
+              "zh": "这家公司空运鲜鱼。"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "货运列车",
+            "en": "a train that carries goods"
+          },
+          "examples": [
+            {
+              "en": "A freight passed through the station at night.",
+              "zh": "一列货运列车夜间驶过车站。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "freɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "freɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "freights",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "freɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "freɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "freighted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "freighted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "freighting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfreɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfreɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "freight something"
+            }
+          ],
+          "definition": {
+            "zh": "运送；托运（货物）",
+            "en": "to send or carry goods by air, sea or train"
+          },
+          "examples": [
+            {
+              "en": "The equipment was freighted to the island by sea.",
+              "zh": "设备经海路运往岛上。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "be freighted with something"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "使充满（某种情绪或意味）",
+            "en": "to fill something with a particular feeling or tone"
+          },
+          "examples": [
+            {
+              "en": "Her reply was freighted with sadness.",
+              "zh": "她的回答充满了悲伤。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pond",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pɒnd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pɑːnd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "little"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + pond",
+              "items": [
+                "build",
+                "construct",
+                "dig"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "pond + noun",
+              "items": [
+                "life",
+                "water"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across a/​the pond",
+                "in a/​the pond",
+                "into a/​the pond"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the bottom, edge, middle, surface, etc. of a pond"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "池塘；水池",
+            "en": "a small area of still fresh water, natural or made by people"
+          },
+          "examples": [
+            {
+              "en": "Frogs live in the pond behind our house.",
+              "zh": "我们房子后面的池塘里有青蛙。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "across the pond"
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ],
+            "attitude": [
+              "humorous"
+            ]
+          },
+          "definition": {
+            "zh": "大西洋",
+            "en": "the Atlantic Ocean"
+          },
+          "examples": [
+            {
+              "en": "Her books are popular on both sides of the pond.",
+              "zh": "她的书在大西洋两岸都很受欢迎。"
+            }
+          ],
+          "explanation": {
+            "en": "The pond is a humorous name for the Atlantic Ocean, not a small body of water.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a big fish (in a small pond)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（小圈子里的）大人物",
+                "en": "an important person in a small group or community"
+              },
+              "examples": [
+                {
+                  "en": "He was a big fish in a small pond at his old school.",
+                  "zh": "他在原来的学校里是个小圈子里的大人物。"
+                }
+              ],
+              "explanation": {
+                "en": "The idiom describes someone whose importance or influence stands out within a small group or place.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

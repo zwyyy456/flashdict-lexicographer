@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "soluble",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɒljəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɑːljəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "soluble in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "very",
+                "easily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "可溶的",
+            "en": "able to dissolve in a liquid"
+          },
+          "examples": [
+            {
+              "en": "This powder is soluble in cold water.",
+              "zh": "这种粉末能溶于冷水。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "insoluble"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "可解决的；可解的",
+            "en": "able to be solved"
+          },
+          "examples": [
+            {
+              "en": "The problem is soluble if we work together.",
+              "zh": "只要我们合作，这个问题是可以解决的。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

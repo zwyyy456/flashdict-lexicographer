@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "commute",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmjuːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmjuːt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "commutes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "commuted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "commuted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "commuting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "commute (from A) (to B)"
+            },
+            {
+              "text": "commute between A and B"
+            },
+            {
+              "text": "commute something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "daily",
+                "every day",
+                "regularly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "between",
+                "from",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "通勤；经常往返于两地",
+            "en": "to travel regularly between home and work or between two places"
+          },
+          "examples": [
+            {
+              "en": "He commutes to work by bicycle.",
+              "zh": "他骑自行车上下班。"
+            },
+            {
+              "en": "She commutes between the two offices each week.",
+              "zh": "她每周往返于两个办公室之间。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "commute something (to something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "减轻（刑罚）",
+            "en": "to replace a punishment with a less severe one"
+          },
+          "examples": [
+            {
+              "en": "The governor commuted her sentence to ten years in prison.",
+              "zh": "州长将她的刑罚减为十年监禁。"
+            }
+          ],
+          "explanation": {
+            "en": "The new punishment is less severe than the original one.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "commute something (for/into/to something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "将（一种支付方式等）改换为另一种",
+            "en": "to exchange one form of payment or other thing for another"
+          },
+          "examples": [
+            {
+              "en": "The tenant agreed to commute the annual rent into a lump sum.",
+              "zh": "租户同意把每年支付的租金改为一次性付款。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "专业用语，尤其用于财务领域。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmjuːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmjuːt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "上下班路程",
+            "en": "the journey between home and work"
+          },
+          "examples": [
+            {
+              "en": "His commute takes half an hour by train.",
+              "zh": "他乘火车上下班，单程需要半小时。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

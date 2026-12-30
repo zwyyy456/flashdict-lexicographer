@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "defendant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈfendənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈfendənt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "criminal",
+                "convicted",
+                "guilty"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + defendant",
+              "items": [
+                "accuse",
+                "charge",
+                "prosecute"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "defendant + verb",
+              "items": [
+                "plead guilty",
+                "plead not guilty"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against the defendant",
+                "for the defendant",
+                "defendant in"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "被告；被告人",
+            "en": "the person accused of a crime or sued by someone in a court case"
+          },
+          "examples": [
+            {
+              "en": "The defendant denied taking the money.",
+              "zh": "被告否认拿了那笔钱。"
+            }
+          ],
+          "explanation": {
+            "en": "Being a defendant does not mean that the person is guilty.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

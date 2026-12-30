@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "longitude",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɒŋɡɪtjuːd"
+          },
+          {
+            "ipa": "ˈlɒndʒɪtjuːd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlɑːndʒɪtuːd"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + longitude",
+              "items": [
+                "calculate",
+                "determine"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at (a) longitude"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a line of longitude"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "经度",
+            "en": "the angle, in degrees, of a place's position east or west of the zero-degree line that runs through Greenwich"
+          },
+          "examples": [
+            {
+              "en": "The ship's longitude was 30 degrees west.",
+              "zh": "这艘船的位置是西经30度。"
+            }
+          ],
+          "explanation": {
+            "en": "Longitude measures east or west; latitude measures north or south.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "也有可数用法，如 at a longitude of 30° west。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

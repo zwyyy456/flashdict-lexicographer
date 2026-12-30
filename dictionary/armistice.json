@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "armistice",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɑːmɪstɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːrmɪstɪs"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "countable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "ceasefire"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + armistice",
+              "items": [
+                "ask for",
+                "call for",
+                "seek"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "armistice with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "休战协定；停战",
+            "en": "a formal agreement to stop fighting during a war, usually to discuss peace"
+          },
+          "examples": [
+            {
+              "en": "Both sides signed an armistice after months of fighting.",
+              "zh": "双方在数月交战后签署了停战协定。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

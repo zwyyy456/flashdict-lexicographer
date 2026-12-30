@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "indispensable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪndɪˈspensəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪndɪˈspensəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "indispensable to somebody/something"
+            },
+            {
+              "text": "indispensable for something/for doing something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "dispensable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "absolutely"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "in",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "必不可少的；不可或缺的",
+            "en": "so important or useful that you cannot manage without it or them"
+          },
+          "examples": [
+            {
+              "en": "A reliable map is indispensable for finding your way in these hills.",
+              "zh": "在这些山里找路，一张可靠的地图必不可少。"
+            },
+            {
+              "en": "Her experience is indispensable to the team.",
+              "zh": "她的经验对团队不可或缺。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

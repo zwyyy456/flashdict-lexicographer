@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "synchronize",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪŋkrənaɪz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪŋkrənaɪz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "synchronizes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "synchronized",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "synchronized",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "synchronizing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪŋkrənaɪzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "synchronize (with something)"
+            },
+            {
+              "text": "synchronize something (with something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "perfectly",
+                "carefully",
+                "automatically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）同步；（使）同时或同速进行",
+            "en": "to operate or take place in step with something else, with matching timing or speed, or to make things work in this way"
+          },
+          "examples": [
+            {
+              "en": "The dancers synchronized their steps with the music.",
+              "zh": "舞者们使步伐与音乐同步。"
+            },
+            {
+              "en": "Let's synchronize our watches before we leave.",
+              "zh": "出发前我们对一下表吧。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "synchronize something (between A and B)"
+            },
+            {
+              "text": "synchronize something (with something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使（不同设备上的数据）同步",
+            "en": "to link data on different devices so that the information matches"
+          },
+          "examples": [
+            {
+              "en": "The app synchronizes my notes across my devices.",
+              "zh": "这个应用会在我的设备之间同步笔记。"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "synonym",
+          "text": "sync"
+        },
+        {
+          "type": "synonym",
+          "text": "synch"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    "synchronise"
+  ]
+}

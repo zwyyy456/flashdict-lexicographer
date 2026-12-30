@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "modem",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈməʊdem"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈməʊdəm"
+          },
+          {
+            "ipa": "ˈməʊdem"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "broadband",
+                "cable",
+                "dial-up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + modem",
+              "items": [
+                "connect",
+                "plug in",
+                "unplug"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "modem + noun",
+              "items": [
+                "connection",
+                "link"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "via (a/​the) modem"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "调制解调器",
+            "en": "a device that allows computers to send data over a connection such as a phone line"
+          },
+          "examples": [
+            {
+              "en": "Restart the modem if the connection fails.",
+              "zh": "如果连接断了，就重启调制解调器。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

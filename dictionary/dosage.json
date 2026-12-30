@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dosage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdəʊsɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdəʊsɪdʒ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both",
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "low",
+                "correct"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dosage",
+              "items": [
+                "give (somebody)",
+                "take",
+                "increase"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "how much medication is to be taken, sometimes also how often it should be taken",
+            "zh": "（药物的）剂量（有时也包括服用频率）"
+          },
+          "examples": [
+            {
+              "en": "The doctor adjusted the dosage to two tablets a day.",
+              "zh": "医生把剂量调整为每天两片。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "murmur",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɜːmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɜːrmər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "murmurs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɜːməz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɜːrmərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "murmured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɜːməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɜːrmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "murmured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɜːməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɜːrmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "murmuring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɜːmərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɜːrmərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "murmur (something) (to somebody)"
+            },
+            {
+              "text": "+ speech"
+            },
+            {
+              "text": "murmur that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently",
+                "quietly",
+                "silently"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + murmur",
+              "items": [
+                "hear somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "低声说；喃喃地说",
+            "en": "to say something so quietly that it is difficult to hear clearly"
+          },
+          "examples": [
+            {
+              "en": "He murmured a few words of thanks.",
+              "zh": "他低声说了几句感谢的话。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "发出持续而低沉的声音",
+            "en": "to make a quiet continuous sound"
+          },
+          "examples": [
+            {
+              "en": "A stream murmured beyond the garden.",
+              "zh": "花园那边的小溪潺潺作响。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "murmur (against somebody/something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "私下抱怨；发牢骚",
+            "en": "to complain privately rather than openly"
+          },
+          "examples": [
+            {
+              "en": "Workers murmured against the new rules.",
+              "zh": "工人们私下抱怨新规定。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "尤用于英式英语。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɜːmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɜːrmər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dull",
+                "faint",
+                "low"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + murmur",
+              "items": [
+                "give",
+                "let out",
+                "hear"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "murmur + verb",
+              "items": [
+                "ripple through something",
+                "run"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a murmur",
+                "with a murmur"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the murmur of voices"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "低语；低声说的话",
+            "en": "a word or words spoken in a quiet voice"
+          },
+          "examples": [
+            {
+              "en": "I could barely hear her murmur from across the room.",
+              "zh": "我在房间另一头几乎听不见她的低语。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "低声表达的感情；私下的抱怨",
+            "en": "a quiet expression of a feeling or complaint"
+          },
+          "examples": [
+            {
+              "en": "A murmur of surprise went around the room.",
+              "zh": "房间里响起了一片低声的惊叹。"
+            },
+            {
+              "en": "There were murmurs of discontent about the delay.",
+              "zh": "有人私下抱怨延误。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "也可用复数名词 murmurings 表达私下的议论或抱怨。without a murmur 表示毫无怨言，如 He accepted the extra work without a murmur.（他毫无怨言地接受了额外的工作。）"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "without a murmur"
+              ]
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "soft",
+                "low",
+                "distant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + murmur",
+              "items": [
+                "hear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "murmur of"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "持续低沉的背景声音",
+            "en": "a low continuous sound in the background"
+          },
+          "examples": [
+            {
+              "en": "The murmur of voices drifted through the wall.",
+              "zh": "隔着墙传来隐约的谈话声。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "这个义项也可用名词 murmuring 表达。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（心脏）杂音",
+            "en": "an unusual quiet sound in the heart that may be a sign of a problem"
+          },
+          "examples": [
+            {
+              "en": "The doctor heard a heart murmur during the exam.",
+              "zh": "医生在检查时听到了心脏杂音。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

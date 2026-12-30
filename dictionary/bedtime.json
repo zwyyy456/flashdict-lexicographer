@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bedtime",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbedtaɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbedtaɪm"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "normal",
+                "regular",
+                "usual"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "bedtime + noun",
+              "items": [
+                "ritual",
+                "routine",
+                "reading"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at bedtime",
+                "before somebody’s bedtime",
+                "past somebody’s bedtime"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "就寝时间",
+            "en": "the time when someone usually goes to bed"
+          },
+          "examples": [
+            {
+              "en": "We read together before the children's bedtime.",
+              "zh": "孩子们睡觉前，我们一起读书。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

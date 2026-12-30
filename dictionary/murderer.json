@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "murderer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɜːdərə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɜːrdərər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "killer"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accused",
+                "alleged",
+                "suspected"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + murderer",
+              "items": [
+                "hunt",
+                "hunt down",
+                "hunt for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "murderer + verb",
+              "items": [
+                "strike",
+                "kill somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "bring a murderer to justice",
+                "the identity of the murderer"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "谋杀犯；杀人凶手",
+            "en": "a person who has deliberately and unlawfully killed someone"
+          },
+          "examples": [
+            {
+              "en": "The murderer was sentenced to life in prison.",
+              "zh": "谋杀犯被判处终身监禁。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

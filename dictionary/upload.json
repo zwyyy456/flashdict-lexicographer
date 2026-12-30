@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "upload",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌʌpˈləʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌʌpˈləʊd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "uploads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌʌpˈləʊdz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌʌpˈləʊdz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "uploaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "uploaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "uploading",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌʌpˈləʊdɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "upload something"
+            },
+            {
+              "text": "upload something to something"
+            },
+            {
+              "text": "something uploads"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "download"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Upload is used with these nouns as the object:",
+              "items": [
+                "file",
+                "image",
+                "information"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "（使）上传",
+            "en": "to transfer data from a local device to a remote computer system or network, or to be transferred in this way"
+          },
+          "examples": [
+            {
+              "en": "I uploaded the photos to our shared folder.",
+              "zh": "我把照片上传到了我们的共享文件夹。"
+            },
+            {
+              "en": "The video is still uploading.",
+              "zh": "视频还在上传中。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "可作及物动词，也可用文件或数据作主语而不接宾语。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈʌpləʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈʌpləʊd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "download"
+            }
+          ],
+          "definition": {
+            "zh": "上传的数据",
+            "en": "data sent from a local device to a remote computer system or a network"
+          },
+          "examples": [
+            {
+              "en": "Your upload is now available to the team.",
+              "zh": "你上传的内容现在可供团队查看。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "上传；上传过程",
+            "en": "the act of transferring data from a local device to a remote computer system or a network"
+          },
+          "examples": [
+            {
+              "en": "The upload took several minutes.",
+              "zh": "上传花了几分钟。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

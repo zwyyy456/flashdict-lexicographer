@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "insurrection",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnsəˈrekʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnsəˈrekʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "insurrection (against somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "armed",
+                "popular",
+                "slave"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + insurrection",
+              "items": [
+                "plan",
+                "lead",
+                "launch"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "insurrection against"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "起义；叛乱",
+            "en": "an attempt by a large group of people to take political control of their country by force"
+          },
+          "examples": [
+            {
+              "en": "The government sent troops to stop the insurrection.",
+              "zh": "政府派军队镇压这场叛乱。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

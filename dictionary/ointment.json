@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ointment",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɔɪntmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɔɪntmənt"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "cream"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "… of ointment",
+              "items": [
+                "tube"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ointment",
+              "items": [
+                "apply",
+                "put on",
+                "rub on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "药膏；软膏",
+            "en": "a soft substance rubbed onto the skin, especially to treat a wound or painful area"
+          },
+          "examples": [
+            {
+              "en": "Apply the ointment to the cut twice a day.",
+              "zh": "每天两次把药膏涂在伤口上。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a/the fly in the ointment",
+          "senses": [
+            {
+              "definition": {
+                "zh": "美中不足之处；令人扫兴的人或事",
+                "en": "something or someone that spoils the enjoyment or success of an otherwise good situation"
+              },
+              "examples": [
+                {
+                  "en": "The only fly in the ointment was the noise from the road.",
+                  "zh": "唯一美中不足的是马路上传来的噪声。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase does not mean that there is a real fly.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

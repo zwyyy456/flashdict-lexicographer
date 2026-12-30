@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "atomic",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈtɒmɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈtɑːmɪk"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "原子的；与原子有关的",
+            "en": "relating to atoms"
+          },
+          "examples": [
+            {
+              "en": "The students studied the atomic structure of carbon.",
+              "zh": "学生们研究了碳的原子结构。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "原子能的；原子武器的",
+            "en": "connected with the release of energy when atoms split, including its use in weapons"
+          },
+          "examples": [
+            {
+              "en": "The country built a plant to generate atomic power.",
+              "zh": "该国建了一座核电站。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "in computing, forming a single operation that cannot be divided into steps visible to other threads",
+            "zh": "（计算机操作）原子性的；不可分割的"
+          },
+          "examples": [
+            {
+              "en": "The counter is updated in a single atomic operation.",
+              "zh": "计数器通过一次原子操作完成更新。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

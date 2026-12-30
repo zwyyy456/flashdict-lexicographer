@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "misconception",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌmɪskənˈsepʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌmɪskənˈsepʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "misconception (about something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "common",
+                "popular",
+                "widespread"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + misconception",
+              "items": [
+                "have",
+                "hold",
+                "give rise to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "misconception + verb",
+              "items": [
+                "be based on something",
+                "arise"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "misconception about"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "错误认识；误解",
+            "en": "a wrong idea based on a lack of correct understanding"
+          },
+          "examples": [
+            {
+              "en": "There is a common misconception that bats cannot see.",
+              "zh": "人们常误以为蝙蝠看不见东西。"
+            },
+            {
+              "en": "The lesson cleared up several misconceptions about earthquakes.",
+              "zh": "这堂课澄清了关于地震的几个误解。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

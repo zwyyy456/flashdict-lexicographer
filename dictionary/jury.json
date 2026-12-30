@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "jury",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdʒʊəri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdʒʊri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "juries"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "countable + singular or plural verb"
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a jury"
+            },
+            {
+              "text": "by jury"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "inquest",
+                "trial",
+                "grand"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + jury",
+              "items": [
+                "serve on",
+                "sit on",
+                "tell"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "jury + verb",
+              "items": [
+                "hear something",
+                "investigate something",
+                "retire"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "jury + noun",
+              "items": [
+                "duty",
+                "service",
+                "trial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "before a jury",
+                "on a/​the jury",
+                "jury of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the foreman of the jury",
+                "members of the jury",
+                "trial by jury"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "a group of citizens selected to consider the evidence in court and reach a verdict on a criminal charge or civil claim",
+            "zh": "陪审团"
+          },
+          "examples": [
+            {
+              "en": "She served on the jury during the trial.",
+              "zh": "她在审判期间担任陪审员。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "on a jury"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + jury",
+              "items": [
+                "choose",
+                "select"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "jury + verb",
+              "items": [
+                "judge something",
+                "consist of somebody",
+                "award (somebody) something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a/​the jury",
+                "jury for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "（比赛的）评审团，裁判委员会",
+            "en": "a group of people chosen to decide who wins a competition"
+          },
+          "examples": [
+            {
+              "en": "The jury chose a young photographer as the winner.",
+              "zh": "评审团选出一位年轻摄影师为获胜者。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the jury is (still) out on something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（某事）仍未定论",
+                "en": "used to say that something is not yet certain or finally decided"
+              },
+              "examples": [
+                {
+                  "en": "The jury is still out on whether the new method saves money.",
+                  "zh": "新方法是否省钱仍无定论。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase can be used even when there is no real jury.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

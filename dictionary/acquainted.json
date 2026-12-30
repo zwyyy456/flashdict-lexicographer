@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "acquainted",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈkweɪntɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈkweɪntɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "acquainted with something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "fully",
+                "intimately",
+                "well"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "熟悉；了解",
+            "en": "familiar with something through reading, seeing, or experiencing it"
+          },
+          "examples": [
+            {
+              "en": "She is acquainted with the local history.",
+              "zh": "她了解当地的历史。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "acquainted with somebody"
+            }
+          ],
+          "definition": {
+            "zh": "认识的；相识但通常并不很熟的",
+            "en": "having met and knowing someone, typically without knowing them very well or being close friends"
+          },
+          "examples": [
+            {
+              "en": "I am acquainted with her brother through work.",
+              "zh": "我因工作认识她的兄弟。"
+            },
+            {
+              "en": "The neighbours got acquainted over coffee.",
+              "zh": "邻居们一边喝咖啡一边相互认识了。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "stressed",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "strest"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "strest"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "over"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "焦虑不安的；心力交瘁的",
+            "en": "too worried and tired to relax"
+          },
+          "examples": [
+            {
+              "en": "I'm feeling stressed about the move.",
+              "zh": "搬家的事让我感到焦虑。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "口语中也常用 stressed out 表示非常紧张或焦虑。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "unstressed"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "definition": {
+            "zh": "重读的",
+            "en": "pronounced with greater emphasis than other sounds"
+          },
+          "examples": [
+            {
+              "en": "The first syllable is stressed in this word.",
+              "zh": "这个词的第一个音节重读。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "en": "subjected to strong physical forces or heavy pressure",
+            "zh": "受压的；受应力的"
+          },
+          "examples": [
+            {
+              "en": "The engineer examined the stressed steel for cracks.",
+              "zh": "工程师检查了受力钢材是否有裂缝。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于工程等专业技术语境。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

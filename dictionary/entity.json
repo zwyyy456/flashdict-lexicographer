@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "entity",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈentəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈentəti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "entities"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "discrete",
+                "distinct",
+                "independent"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + entity",
+              "items": [
+                "create",
+                "form",
+                "become"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "实体；独立存在物",
+            "en": "something that exists as a separate, complete unit with its own identity"
+          },
+          "examples": [
+            {
+              "en": "The museum is a separate legal entity from the university.",
+              "zh": "这家博物馆是独立于大学的法人实体。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

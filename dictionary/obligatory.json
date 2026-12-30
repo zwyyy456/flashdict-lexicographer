@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "obligatory",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈblɪɡətri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈblɪɡətɔːri"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "obligatory for somebody"
+            },
+            {
+              "text": "obligatory to do something"
+            },
+            {
+              "text": "obligatory for somebody to do something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "optional"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "almost",
+                "practically",
+                "morally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（法律、规定等）强制的，必须履行的",
+            "en": "required by a law, rule or similar authority"
+          },
+          "examples": [
+            {
+              "en": "Safety training is obligatory for all new staff.",
+              "zh": "所有新员工都必须接受安全培训。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "惯常的；照例要做的（常含幽默意）",
+            "en": "expected as part of the usual routine or custom on a particular occasion, often used jokingly"
+          },
+          "examples": [
+            {
+              "en": "The tour ended with the obligatory visit to the gift shop.",
+              "zh": "这次旅行以照例要去的礼品店之行收尾。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, obligatory means something is usual, not that a rule requires it.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示这种照例而行的事时，通常放在名词前，如 the obligatory cup of tea（照例要喝的那杯茶）。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

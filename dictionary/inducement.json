@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inducement",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈdjuːsmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈduːsmənt"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "incentive"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "inducement to somebody (to do something)"
+            },
+            {
+              "text": "inducement (for somebody) (to do something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "powerful",
+                "positive",
+                "cash"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inducement",
+              "items": [
+                "give",
+                "offer (somebody/​something as)",
+                "provide (somebody/​something as)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "inducement for",
+                "inducement to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "诱因；引诱物",
+            "en": "something offered, or a reason, to persuade someone to do something"
+          },
+          "examples": [
+            {
+              "en": "The company offered a bonus as an inducement to stay.",
+              "zh": "公司提供奖金，鼓励员工留下来。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bail",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "beɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "beɪl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on bail"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "conditional",
+                "unconditional",
+                "police"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + bail",
+              "items": [
+                "apply for",
+                "allow somebody",
+                "give somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "bail + noun",
+              "items": [
+                "application",
+                "hearing",
+                "bond"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on bail",
+                "without bail"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an application for bail"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "保释；保释金",
+            "en": "permission for an accused person to remain free while waiting for trial on condition that they return to court, or money paid or promised as a guarantee that they will return"
+          },
+          "examples": [
+            {
+              "en": "The judge granted her bail pending trial.",
+              "zh": "法官准许她在候审期间获得保释。"
+            },
+            {
+              "en": "His family put up the bail.",
+              "zh": "他的家人交了保释金。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "（板球）三柱门横木",
+            "en": "in cricket, one of two small wooden bars resting across the tops of a set of three upright wooden posts"
+          },
+          "examples": [
+            {
+              "en": "The ball knocked a bail off the stumps.",
+              "zh": "球把一根横木从三柱门上击落了。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "jump/skip bail",
+          "senses": [
+            {
+              "definition": {
+                "zh": "弃保潜逃",
+                "en": "to fail to appear for trial after being released on bail"
+              },
+              "examples": [
+                {
+                  "en": "He jumped bail and left the country.",
+                  "zh": "他弃保潜逃，离开了这个国家。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "beɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "beɪl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "bails",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "beɪlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "beɪlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "bailed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "beɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "beɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "bailed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "beɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "beɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "bailing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbeɪlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbeɪlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "bail out"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "be bailed to do something"
+            },
+            {
+              "text": "be bailed"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "准许保释（某人）",
+            "en": "to release someone on bail until they must appear in court"
+          },
+          "examples": [
+            {
+              "en": "Both suspects were bailed while the police continued their investigation.",
+              "zh": "警方继续调查期间，两名嫌疑人都获准保释。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "（尤指迅速地）离开",
+            "en": "to leave a place, especially quickly"
+          },
+          "examples": [
+            {
+              "en": "It's late, so I have to bail.",
+              "zh": "很晚了，我得走了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "bail somebody (up)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "Australian English",
+              "New Zealand English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "与（某人）搭讪，缠着说话",
+            "en": "to approach someone and talk to them, often when they do not want to talk"
+          },
+          "examples": [
+            {
+              "en": "A stranger bailed me up outside the shop.",
+              "zh": "一个陌生人在商店外缠着我说话。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

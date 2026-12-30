@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "wane",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "weɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "weɪn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "wanes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "waned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "waned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "waning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈweɪnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈweɪnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "decrease"
+            },
+            {
+              "type": "synonym",
+              "text": "fade"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "a little",
+                "somewhat",
+                "considerably"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + wane",
+              "items": [
+                "begin to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "wax and wane"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "逐渐减弱；衰落",
+            "en": "to become gradually weaker or less important"
+          },
+          "examples": [
+            {
+              "en": "Interest in the proposal began to wane after the meeting.",
+              "zh": "会后，人们对这项提议的兴趣开始减退。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "wax"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（月亮）亏缺",
+            "en": "for the visible part of the moon to become smaller each day after a full moon"
+          },
+          "examples": [
+            {
+              "en": "The moon will wane over the next two weeks.",
+              "zh": "在接下来的两周里，月亮会逐渐亏缺。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "wax and wane",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "时而增强时而减弱；兴衰交替",
+                "en": "to increase and then decrease in strength or importance over time"
+              },
+              "examples": [
+                {
+                  "en": "Her confidence waxed and waned as she prepared for her first solo concert.",
+                  "zh": "在筹备首场个人音乐会的过程中，她的信心时强时弱。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "weɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "weɪn"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "on the wane",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "decline"
+                }
+              ],
+              "definition": {
+                "zh": "在衰退；在减弱；日渐减少",
+                "en": "becoming smaller, weaker, less important, or less common"
+              },
+              "examples": [
+                {
+                  "en": "The custom was already on the wane when she was a child.",
+                  "zh": "她小时候，这种习俗就已经逐渐式微了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

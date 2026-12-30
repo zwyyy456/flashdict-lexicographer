@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unthinkable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈθɪŋkəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈθɪŋkəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "it is unthinkable that…"
+            },
+            {
+              "text": "it is unthinkable (for somebody/something) (to do something)"
+            },
+            {
+              "text": "unthinkable to somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "thinkable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "absolutely",
+                "completely",
+                "literally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "难以想象的；不能接受的",
+            "en": "impossible to imagine or accept"
+          },
+          "examples": [
+            {
+              "en": "It was unthinkable that the bridge could collapse.",
+              "zh": "当时很难想象这座桥有可能倒塌。"
+            }
+          ],
+          "explanation": {
+            "en": "Unthinkable does not mean that something cannot actually happen.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the unthinkable",
+          "senses": [
+            {
+              "definition": {
+                "en": "something that seems too terrible or too unlikely to imagine or accept",
+                "zh": "难以想象或接受的事"
+              },
+              "examples": [
+                {
+                  "en": "The unthinkable happened when both backup systems failed at once.",
+                  "zh": "两个备用系统同时失灵，难以想象的事发生了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "metaphor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmetəfə(r)"
+          },
+          {
+            "ipa": "ˈmetəfɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmetəfər"
+          },
+          {
+            "ipa": "ˈmetəfɔːr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "appropriate",
+                "apt",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + metaphor",
+              "items": [
+                "employ",
+                "invoke",
+                "use"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "metaphor + verb",
+              "items": [
+                "describe something",
+                "represent something",
+                "imply something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "metaphor for",
+                "metaphor of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "隐喻，暗喻；隐喻手法",
+            "en": "a word or phrase that describes something as something else to suggest a shared quality, or the use of such language"
+          },
+          "examples": [
+            {
+              "en": "The writer uses a metaphor when she calls the city a jungle.",
+              "zh": "作者把城市称为丛林，这里使用了隐喻。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "象征某种观念或特质的事物",
+            "en": "something that represents a general idea or quality"
+          },
+          "examples": [
+            {
+              "en": "The broken bridge became a metaphor for their divided community.",
+              "zh": "那座断桥成了他们社区分裂的象征。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "mixed metaphor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "混杂隐喻（同时使用两个不同的隐喻，尤指因此显得可笑）",
+                "en": "the use of two different metaphors together, especially in a way that sounds silly"
+              },
+              "examples": [
+                {
+                  "en": "His mixed metaphor made the audience laugh.",
+                  "zh": "他混用的隐喻让听众笑了起来。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

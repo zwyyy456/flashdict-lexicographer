@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "orchestra",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɔːkɪstrə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɔːrkɪstrə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "small",
+                "full"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + orchestra",
+              "items": [
+                "conduct",
+                "lead",
+                "join"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "orchestra + verb",
+              "items": [
+                "perform (something)",
+                "play (something)",
+                "strike up (something)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "orchestra + noun",
+              "items": [
+                "pit"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the orchestra",
+                "orchestra under"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the leader of the orchestra"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "countable + singular or plural verb"
+            ]
+          },
+          "definition": {
+            "zh": "管弦乐队",
+            "en": "a large group of musicians playing different instruments together under a conductor"
+          },
+          "examples": [
+            {
+              "en": "The orchestra played a new piece at the concert.",
+              "zh": "管弦乐队在音乐会上演奏了一首新曲子。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "（剧院的）正厅前排座位",
+            "en": "the seats nearest the stage in a theater"
+          },
+          "examples": [
+            {
+              "en": "We sat in the orchestra for the play.",
+              "zh": "我们坐在正厅前排观看演出。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, orchestra means a seating area, not a group of musicians.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

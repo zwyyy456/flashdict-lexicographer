@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "committed",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmɪtɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmɪtɪd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "committed to (doing) something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "uncommitted"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "尽心尽力的；坚定支持的",
+            "en": "willing to give time and energy to something or believing strongly in it"
+          },
+          "examples": [
+            {
+              "en": "She is committed to improving the library.",
+              "zh": "她致力于改善图书馆。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "attitude": [
+          "approving"
+        ]
+      }
+    }
+  ]
+}

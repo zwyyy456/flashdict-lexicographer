@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "militia",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "məˈlɪʃə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "məˈlɪʃə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "singular + singular or plural verb"
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "armed",
+                "volunteer",
+                "local"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + militia",
+              "items": [
+                "join",
+                "serve in",
+                "organize"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "militia + noun",
+              "items": [
+                "company",
+                "forces",
+                "group"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "民兵组织；国民自卫队",
+            "en": "an organized group able to fight like an army, whose members have military training but do not belong to a regular army"
+          },
+          "examples": [
+            {
+              "en": "The local militia was called out to defend the town.",
+              "zh": "当地民兵被召集起来保卫城镇。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

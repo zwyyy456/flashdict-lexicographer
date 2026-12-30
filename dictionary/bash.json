@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bash",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bæʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "bashes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbæʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbæʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "bashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "bashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "bashing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbæʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbæʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "bash away"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "bash down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "bash in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "bash on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "bash out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "bash up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "bash somebody/something + adv./prep."
+            },
+            {
+              "text": "bash into somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on",
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "bash somebody about",
+                "bash somebody up"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "猛击；猛撞",
+            "en": "to hit someone or something very hard"
+          },
+          "examples": [
+            {
+              "en": "I bashed my elbow on the handrail while carrying a box upstairs.",
+              "zh": "我搬箱子上楼时，胳膊肘重重地撞到了扶手上。"
+            },
+            {
+              "en": "The cyclist bashed into a fence.",
+              "zh": "骑车人猛地撞上了围栏。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "不及物用法后要接副词或介词短语，如 bash into the wall；及物用法常用 bash something on/against something。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "bash somebody/something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "严厉批评；抨击",
+            "en": "to criticize someone or something strongly"
+          },
+          "examples": [
+            {
+              "en": "The article bashed the mayor's housing policy.",
+              "zh": "这篇文章猛烈抨击了市长的住房政策。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bæʃ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + bash",
+              "items": [
+                "give somebody/​something",
+                "get"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "bash on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "猛击；重击",
+            "en": "a hard hit"
+          },
+          "examples": [
+            {
+              "en": "He got a bash on the head when the shelf fell.",
+              "zh": "架子倒下来时，他的头被重重砸了一下。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "birthday",
+                "charity"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + bash",
+              "items": [
+                "give",
+                "host",
+                "throw"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "热闹的聚会；庆祝活动（通常较盛大）",
+            "en": "a lively party or event held to celebrate something, often a large one"
+          },
+          "examples": [
+            {
+              "en": "They're throwing a big bash for her retirement.",
+              "zh": "他们正为她的退休举办一场盛大的聚会。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "have a bash (at something)",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "尝试做（没有把握的事）",
+                "en": "to make an attempt at something, particularly if you have doubts about how well you will do"
+              },
+              "examples": [
+                {
+                  "en": "I've never made bread, but I'll have a bash at it.",
+                  "zh": "我从没做过面包，不过我会试一试。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, have a bash means try, not hit something.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

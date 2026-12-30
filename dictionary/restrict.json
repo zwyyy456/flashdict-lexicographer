@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "restrict",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈstrɪkt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈstrɪkt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "restricts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈstrɪkts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈstrɪkts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "restricted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈstrɪktɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈstrɪktɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "restricted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈstrɪktɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈstrɪktɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "restricting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈstrɪktɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈstrɪktɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "restrict something to something"
+            },
+            {
+              "text": "restrict something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "greatly",
+                "seriously",
+                "severely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + restrict",
+              "items": [
+                "attempt to",
+                "seek to",
+                "try to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an attempt to restrict something",
+                "measures to restrict something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "限制；限定（数量、范围等）",
+            "en": "to limit the size, amount or range of something"
+          },
+          "examples": [
+            {
+              "en": "The small budget restricts our choices.",
+              "zh": "预算有限，限制了我们的选择。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "restrict something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "impede"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "束缚；妨碍（行动或活动）",
+            "en": "to prevent someone or something from moving or acting freely"
+          },
+          "examples": [
+            {
+              "en": "The heavy coat restricted his movement.",
+              "zh": "厚重的外套妨碍了他的行动。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "restrict something (to somebody)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "以规定或法律限制",
+            "en": "to control something by rules or laws"
+          },
+          "examples": [
+            {
+              "en": "Access to the archive is restricted to staff members.",
+              "zh": "档案室只允许员工进入。"
+            }
+          ],
+          "explanation": {
+            "en": "If access is restricted to a group, only that group is allowed access.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "restrict yourself/somebody (to something/to doing something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "greatly",
+                "seriously",
+                "severely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + restrict",
+              "items": [
+                "attempt to",
+                "seek to",
+                "try to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an attempt to restrict something",
+                "measures to restrict something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "限制自己或某人只拥有或做（某事）",
+            "en": "to allow yourself or someone only a limited amount or a particular activity"
+          },
+          "examples": [
+            {
+              "en": "I restrict myself to checking email twice a day.",
+              "zh": "我限制自己每天只查两次邮件。"
+            }
+          ],
+          "explanation": {
+            "en": "Restrict yourself to something means allowing yourself only that amount or activity.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

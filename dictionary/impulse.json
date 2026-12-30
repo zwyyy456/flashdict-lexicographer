@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "impulse",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪmpʌls"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪmpʌls"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "impulse (to do something)"
+            },
+            {
+              "text": "on (an) impulse"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "strong",
+                "irresistible",
+                "first"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + impulse",
+              "items": [
+                "feel",
+                "have",
+                "be subject to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "impulse + noun",
+              "items": [
+                "buy",
+                "purchase",
+                "item"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on (an) impulse",
+                "impulse towards/​toward"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "冲动；一时的念头",
+            "en": "a sudden strong desire to do something without thinking about the result"
+          },
+          "examples": [
+            {
+              "en": "On impulse, she bought a ticket to Rome.",
+              "zh": "她一时冲动买了张去罗马的票。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "electrical",
+                "nerve",
+                "neural"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + impulse",
+              "items": [
+                "generate",
+                "send",
+                "transmit"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "a force or flow of energy that makes something respond, or a brief electrical signal carried by a nerve or wire",
+            "zh": "冲力；（神经）冲动；（电）脉冲"
+          },
+          "examples": [
+            {
+              "en": "Nerve impulses carry signals to the brain.",
+              "zh": "神经冲动将信号传到大脑。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义为专业或技术用语。物理学中的 impulse 还专指冲量，即力在作用时间上的积分，有别于此处的冲力或脉冲。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "democratic",
+                "political",
+                "religious"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "impulse + verb",
+              "items": [
+                "lead (somebody/​something) to something",
+                "prompt somebody/​something (to do something)"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "impulse behind",
+                "impulse for",
+                "impulse towards/​toward"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "推动力；刺激",
+            "en": "something that causes an activity or helps something develop"
+          },
+          "examples": [
+            {
+              "en": "The grant gave a new impulse to local research.",
+              "zh": "这笔资助为当地研究注入了新的动力。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "in physics, the integral of a force over the time it acts; the impulse of the net force equals the change in momentum",
+            "zh": "（物理）冲量（力在作用时间上的积分；合力的冲量等于动量的变化量）"
+          },
+          "examples": [
+            {
+              "en": "If the force stays constant, doubling the contact time doubles the impulse.",
+              "zh": "如果力保持恒定，作用时间增加一倍，冲量也增加一倍。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

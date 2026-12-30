@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "missile",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɪsaɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɪsl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "long-range",
+                "medium-range",
+                "short-range"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + missile",
+              "items": [
+                "be armed with",
+                "carry",
+                "aim"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "missile + verb",
+              "items": [
+                "fly",
+                "destroy something",
+                "hit something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "missile + noun",
+              "items": [
+                "base",
+                "site",
+                "attack"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "导弹",
+            "en": "a weapon sent through the air that explodes when it reaches its target"
+          },
+          "examples": [
+            {
+              "en": "The missile struck an empty building.",
+              "zh": "导弹击中了一栋空建筑。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "projectile"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + missile",
+              "items": [
+                "hurl",
+                "pelt somebody with",
+                "throw"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "missile + verb",
+              "items": [
+                "hit somebody/​something",
+                "strike somebody/​something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（用来伤人的）投掷物",
+            "en": "an object thrown at someone to hurt them"
+          },
+          "examples": [
+            {
+              "en": "A spectator was struck by a missile hurled from the balcony.",
+              "zh": "一名观众被从楼座掷下的物体击中。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lame",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "leɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "leɪm"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "go"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "瘸的；跛的",
+            "en": "unable to walk well because a leg or foot is injured or weak"
+          },
+          "examples": [
+            {
+              "en": "The lame dog moved slowly across the yard.",
+              "zh": "那只跛腿的狗慢慢穿过院子。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "feeble"
+            },
+            {
+              "type": "synonym",
+              "text": "unconvincing"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "sound"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "站不住脚的；无说服力的",
+            "en": "weak and hard to believe or accept"
+          },
+          "examples": [
+            {
+              "en": "He offered a lame excuse for leaving early.",
+              "zh": "他为早退找了个站不住脚的借口。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "乏味的；蹩脚的",
+            "en": "boring or not very good"
+          },
+          "examples": [
+            {
+              "en": "The jokes in the show were pretty lame.",
+              "zh": "这场演出里的笑话相当无聊。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义常用于非正式场合。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the lame",
+          "senses": [
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "跛腿的人",
+                "en": "people who cannot walk well because of an injured or weak leg or foot"
+              },
+              "examples": [
+                {
+                  "en": "The old building had no easy access for the lame.",
+                  "zh": "那座旧楼没有方便跛腿人士进出的通道。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "the lame 指一类人，可能被视为不够尊重；通常可改用 people with mobility impairments 等说法。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使跛；使瘸",
+            "en": "to make a person or animal unable to walk properly"
+          },
+          "examples": [
+            {
+              "en": "The injury lamed the horse.",
+              "zh": "这次受伤使那匹马瘸了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

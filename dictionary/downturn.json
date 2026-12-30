@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "downturn",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdaʊntɜːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdaʊntɜːrn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "downturn (in something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "upturn"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "serious",
+                "severe",
+                "sharp"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + downturn",
+              "items": [
+                "experience",
+                "suffer",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "downturn in",
+                "downturn of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（商业、经济等的）下降，衰退；衰退期",
+            "en": "a fall in business activity or production, or a period when the economy becomes weaker"
+          },
+          "examples": [
+            {
+              "en": "The downturn in sales forced the shop to reduce its hours.",
+              "zh": "销售额下降迫使商店缩短营业时间。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

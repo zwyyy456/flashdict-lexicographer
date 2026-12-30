@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pesticide",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpestɪsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpestɪsaɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "chemical",
+                "synthetic",
+                "organic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of pesticide",
+              "items": [
+                "level",
+                "trace"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "pesticide + noun",
+              "items": [
+                "use",
+                "levels",
+                "residues"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "resistance to pesticides",
+                "the use of pesticides"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "杀虫剂；除害药剂",
+            "en": "a chemical used to kill pests, especially insects"
+          },
+          "examples": [
+            {
+              "en": "The farmer used a pesticide to protect the crop from insects.",
+              "zh": "农民使用杀虫剂保护庄稼免受虫害。"
+            }
+          ],
+          "explanation": {
+            "en": "Pesticides can kill other pests, such as weeds, as well as insects.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "allergy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈælədʒi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈælərdʒi"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "allergies"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "allergy to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "food",
+                "milk",
+                "nut"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + allergy",
+              "items": [
+                "have",
+                "suffer from",
+                "develop"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "allergy + noun",
+              "items": [
+                "sufferer",
+                "specialist",
+                "symptom"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "allergy to",
+                "allergy in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "过敏症；过敏反应",
+            "en": "a condition in which contact with a particular substance causes illness or another unwanted physical reaction"
+          },
+          "examples": [
+            {
+              "en": "Maya has an allergy to cats and starts sneezing near them.",
+              "zh": "玛雅对猫过敏，一靠近猫就打喷嚏。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

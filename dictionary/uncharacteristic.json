@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "uncharacteristic",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌʌnˌkærəktəˈrɪstɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌʌnˌkærəktəˈrɪstɪk"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "uncharacteristic (of somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "characteristic"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "very",
+                "completely",
+                "quite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不符合（某人或某事物）一贯特点的；反常的",
+            "en": "not typical of someone or something, and therefore surprising"
+          },
+          "examples": [
+            {
+              "en": "His silence was uncharacteristic of him.",
+              "zh": "他的沉默不像他平时的样子。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

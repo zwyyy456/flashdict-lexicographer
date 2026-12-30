@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mutter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmʌtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmʌtər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "mutters",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmʌtəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmʌtərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "muttered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmʌtəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmʌtərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "muttered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmʌtəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmʌtərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "muttering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmʌtərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmʌtərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "+ speech"
+            },
+            {
+              "text": "mutter (something) (to somebody/yourself) (about something)"
+            },
+            {
+              "text": "mutter that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gruffly",
+                "harshly",
+                "hoarsely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mutter",
+              "items": [
+                "be heard to",
+                "hear somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "嘀咕；小声说",
+            "en": "to speak so quietly that the words are difficult to hear, especially because you are annoyed"
+          },
+          "examples": [
+            {
+              "en": "She muttered an apology and left the room.",
+              "zh": "她低声道了歉，便离开了房间。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "grumble"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "mutter (about something)"
+            },
+            {
+              "text": "mutter that…"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "私下抱怨；小声表示怀疑",
+            "en": "to complain or express doubts without saying openly what you think"
+          },
+          "examples": [
+            {
+              "en": "Staff muttered about the new schedule among themselves.",
+              "zh": "员工私下议论并抱怨新时间表。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmʌtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmʌtər"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "嘀咕声；低语声",
+            "en": "a quiet sound or words that are difficult to hear"
+          },
+          "examples": [
+            {
+              "en": "A low mutter came from the back of the room.",
+              "zh": "房间后面传来了低低的嘀咕声。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

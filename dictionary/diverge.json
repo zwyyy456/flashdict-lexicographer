@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "diverge",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "daɪˈvɜːdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "daɪˈvɜːrdʒ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "diverges",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪˈvɜːdʒɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪˈvɜːrdʒɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "diverged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪˈvɜːdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪˈvɜːrdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "diverged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪˈvɜːdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪˈvɜːrdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "diverging",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪˈvɜːdʒɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪˈvɜːrdʒɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "diverge from something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "分叉；向不同方向延伸",
+            "en": "to separate and go in different directions"
+          },
+          "examples": [
+            {
+              "en": "The two paths diverge beyond the bridge.",
+              "zh": "两条小路在桥的另一侧分开。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "diverge (from something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "sharply"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "相异；产生分歧；分化",
+            "en": "to be or develop differently from each other"
+          },
+          "examples": [
+            {
+              "en": "Their opinions diverge on how to pay for the project.",
+              "zh": "他们对如何支付项目费用意见不一。"
+            },
+            {
+              "en": "The populations diverged over many generations.",
+              "zh": "这些种群经过许多代逐渐分化。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "diverge from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "sharply"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "偏离；背离（预期、计划等）",
+            "en": "to differ from expectations, plans, or a usual pattern"
+          },
+          "examples": [
+            {
+              "en": "The results diverged from our predictions.",
+              "zh": "结果与我们的预测不符。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "(in mathematics) to fail to approach a finite limit, said of a sequence or the successive partial sums of a series",
+            "zh": "（数学，指数列或级数）发散；不收敛于有限极限"
+          },
+          "examples": [
+            {
+              "en": "The sequence alternates between 1 and −1, so it diverges.",
+              "zh": "这个数列在 1 和 −1 之间交替取值，因此发散。"
+            },
+            {
+              "en": "The series 1 + 1/2 + 1/3 + 1/4 + … diverges.",
+              "zh": "级数 1 + 1/2 + 1/3 + 1/4 + … 发散。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

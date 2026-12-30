@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "weigh",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "weɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "weɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "weighs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "weighed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "weighed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "weɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "weɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "weighing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈweɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈweɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "weigh down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "weigh in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "weigh on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "weigh out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "weigh up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "weigh somebody/something/yourself"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "称……的重量；量……的体重",
+            "en": "to measure how heavy someone or something is"
+          },
+          "examples": [
+            {
+              "en": "The nurse weighed the baby before the checkup.",
+              "zh": "护士在检查前给宝宝称了体重。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "weigh something (up)"
+            },
+            {
+              "text": "weigh (up) something against something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "up"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "认真考虑；权衡",
+            "en": "to think carefully about something before making a decision"
+          },
+          "examples": [
+            {
+              "en": "We weighed up the options before choosing a school.",
+              "zh": "我们仔细权衡了各种选择后才选定学校。"
+            },
+            {
+              "en": "She weighed the cost against the possible benefits.",
+              "zh": "她权衡了成本和可能获得的好处。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "weigh (with somebody) (against somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "heavily",
+                "strongly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "in favour/​favor of",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（对观点或决定）有影响；有分量",
+            "en": "to influence someone's opinion or a decision"
+          },
+          "examples": [
+            {
+              "en": "Her experience weighed in her favour when the team chose a leader.",
+              "zh": "团队选负责人时，她的经验对她有利。"
+            },
+            {
+              "en": "The high cost weighed heavily against the proposal.",
+              "zh": "高昂的成本大大降低了这个提案获得通过的可能性。"
+            }
+          ],
+          "explanation": {
+            "en": "When a fact weighs against something, it makes people less likely to choose or accept it.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语。此义通常与副词或介词搭配，如 weigh heavily against、weigh in someone's favour。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "weigh anchor"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "起（锚）",
+            "en": "to raise a boat's anchor before setting sail"
+          },
+          "examples": [
+            {
+              "en": "The crew weighed anchor at dawn.",
+              "zh": "船员们在黎明时起锚。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "weigh your words",
+          "senses": [
+            {
+              "definition": {
+                "zh": "斟酌字句；推敲措辞",
+                "en": "to choose what to say carefully"
+              },
+              "examples": [
+                {
+                  "en": "Maya weighed her words before answering the difficult question.",
+                  "zh": "玛雅斟酌了一下措辞，才回答那个棘手的问题。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "linking_verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "+ noun"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "重；有……重",
+            "en": "to be a particular weight"
+          },
+          "examples": [
+            {
+              "en": "This empty suitcase weighs three kilos.",
+              "zh": "这个空行李箱重三公斤。"
+            },
+            {
+              "en": "How much does your dog weigh now?",
+              "zh": "你的狗现在有多重？"
+            }
+          ],
+          "explanation": {
+            "en": "Here, weigh tells you how heavy something is; it does not mean measuring it.",
+            "priority": "high"
+          }
+        }
+      ],
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "weɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "weɪ"
+          }
+        ]
+      }
+    }
+  ]
+}

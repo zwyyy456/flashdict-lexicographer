@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hallucinate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "həˈluːsɪneɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "həˈluːsɪneɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "hallucinates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "həˈluːsɪneɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "həˈluːsɪneɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "hallucinated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "hallucinated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "hallucinating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "həˈluːsɪneɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "hallucinate something"
+            },
+            {
+              "text": "hallucinate that…"
+            }
+          ],
+          "definition": {
+            "zh": "产生幻觉；幻视；幻听",
+            "en": "to experience sights or sounds that have no real source, sometimes as a result of illness or drug use"
+          },
+          "examples": [
+            {
+              "en": "With a high fever, he began to hallucinate voices.",
+              "zh": "他发高烧时开始幻听。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "hallucinate (something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（人工智能）生成错误信息",
+            "en": "for an AI system to produce false information"
+          },
+          "examples": [
+            {
+              "en": "The chatbot hallucinated a title for a book that does not exist.",
+              "zh": "聊天机器人编造了一本不存在的书的书名。"
+            }
+          ],
+          "explanation": {
+            "en": "When an AI hallucinates, it gives false information; this does not mean it sees or hears things.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

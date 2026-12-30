@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "choke",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tʃəʊk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tʃəʊk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "chokes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tʃəʊks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tʃəʊks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "choked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tʃəʊkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tʃəʊkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "choked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tʃəʊkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tʃəʊkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "choking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtʃəʊkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtʃəʊkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "choke back"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "choke down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "choke off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "choke out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "choke up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "choke on something"
+            },
+            {
+              "text": "choke somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "almost",
+                "nearly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + choke",
+              "items": [
+                "make somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "choke (somebody) to death"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）呼吸困难；（使）窒息；（使）哽噎",
+            "en": "to be unable to breathe properly, or make someone unable to breathe, because the throat is blocked or there is too little air"
+          },
+          "examples": [
+            {
+              "en": "He began to choke on a grape.",
+              "zh": "他被一颗葡萄噎住了。"
+            },
+            {
+              "en": "The smoke was choking the people inside.",
+              "zh": "烟使里面的人透不过气来。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "choke somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "almost",
+                "nearly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + choke",
+              "items": [
+                "make somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "choke (somebody) to death"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "掐住喉咙使窒息",
+            "en": "to stop someone breathing by pressing their throat"
+          },
+          "examples": [
+            {
+              "en": "The attacker tried to choke him with both hands.",
+              "zh": "袭击者试图用双手掐住他的脖子让他窒息。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "choke (with something)"
+            },
+            {
+              "text": "choke something"
+            },
+            {
+              "text": "choke somebody"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（因强烈情绪而）说不出话；使哽咽；哽咽着说出",
+            "en": "to have difficulty talking because of a strong emotion, to cause this difficulty in someone, or to struggle to say something because of such an emotion"
+          },
+          "examples": [
+            {
+              "en": "She choked with grief as she spoke.",
+              "zh": "她说话时悲伤得哽咽了。"
+            },
+            {
+              "en": "“Please come home,” he choked between sobs.",
+              "zh": "“请回家吧，”他抽泣着哽咽道。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示哽咽着说出某些话时，也可用 choke out。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "be choked with something"
+            },
+            {
+              "text": "be choked up with something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "堵塞；塞满",
+            "en": "to block or fill a place so that movement is difficult"
+          },
+          "examples": [
+            {
+              "en": "Fallen branches choked the narrow stream.",
+              "zh": "落下的树枝堵塞了狭窄的溪流。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "（因紧张等）发挥失常，失败",
+            "en": "to fail at something because of pressure or nerves"
+          },
+          "examples": [
+            {
+              "en": "The player choked during the final shot.",
+              "zh": "那名选手在最后一投时因紧张而失手。"
+            }
+          ],
+          "explanation": {
+            "en": "Here choke means to fail under pressure, not to have trouble breathing.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "of a plant, to crowd another plant so that it has too little light or space to grow, possibly killing it",
+            "zh": "（植物）挤占另一植物的光照或生长空间，使其生长受阻，甚至死亡"
+          },
+          "examples": [
+            {
+              "en": "The vines choked the young trees.",
+              "zh": "藤蔓妨碍了幼树的生长。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "choke a horse",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "American English"
+                ],
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "大得惊人（用于强调）",
+                "en": "used to emphasize that something is very big"
+              },
+              "examples": [
+                {
+                  "en": "He carried a bag big enough to choke a horse.",
+                  "zh": "他拎着一个大得惊人的包。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase is an exaggeration; no horse is actually involved.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tʃəʊk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tʃəʊk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（发动机的）阻气门",
+            "en": "a device that controls the air entering a vehicle engine, helping it start"
+          },
+          "examples": [
+            {
+              "en": "Pull the choke out before starting the cold engine.",
+              "zh": "冷车启动前先拉出阻气门拉钮。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "窒息；哽噎；呛住声",
+            "en": "an act or sound of choking"
+          },
+          "examples": [
+            {
+              "en": "He gave a choke as the water went down the wrong way.",
+              "zh": "水呛进气管时，他发出一声呛咳。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

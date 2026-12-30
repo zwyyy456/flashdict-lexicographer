@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "basics",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbeɪsɪks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbeɪsɪks"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "basics (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + basics",
+              "items": [
+                "grasp",
+                "know",
+                "learn"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "get the basics right"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "基础知识；基本原理；基本技能",
+            "en": "the most important facts, ideas or skills on which a subject is based"
+          },
+          "examples": [
+            {
+              "en": "She taught me the basics of photography.",
+              "zh": "她教了我摄影的基础知识。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + basics",
+              "items": [
+                "provide"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "get the basics right"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "基本必需品；基本需要",
+            "en": "the simplest things needed in a situation or for living"
+          },
+          "examples": [
+            {
+              "en": "The shelter provides basics such as blankets and food.",
+              "zh": "收容所提供毯子和食物等基本物资。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "go/get back to basics",
+          "senses": [
+            {
+              "definition": {
+                "zh": "回归基本原则；返璞归真",
+                "en": "to return to the simplest and most important ideas or ways of doing something"
+              },
+              "examples": [
+                {
+                  "en": "The team went back to basics and practised passing.",
+                  "zh": "球队回归基本功，练习传球。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

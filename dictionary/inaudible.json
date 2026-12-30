@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inaudible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈɔːdəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈɔːdəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inaudible (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "audible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "totally",
+                "almost",
+                "nearly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "听不见的",
+            "en": "impossible to hear"
+          },
+          "examples": [
+            {
+              "en": "His reply was inaudible above the traffic.",
+              "zh": "车流声太大，他的回答听不见。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

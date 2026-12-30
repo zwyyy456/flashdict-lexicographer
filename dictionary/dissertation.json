@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dissertation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdɪsəˈteɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdɪsərˈteɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "dissertation (on something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "research",
+                "doctoral",
+                "Master’s"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dissertation",
+              "items": [
+                "do",
+                "prepare",
+                "write"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "dissertation on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "专题论文；学位论文",
+            "en": "an extended written study of a topic, often prepared as part of the work for a university degree"
+          },
+          "examples": [
+            {
+              "en": "She is writing her dissertation on coastal farming.",
+              "zh": "她正在写一篇关于沿海农业的学位论文。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

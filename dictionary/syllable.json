@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "syllable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪləbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪləbl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "first",
+                "second",
+                "third"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + syllable",
+              "items": [
+                "consist of",
+                "contain",
+                "have"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "syllable in",
+                "syllable of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "stress falls on a syllable",
+                "stress is on a syllable",
+                "a word of one, two, etc. syllables"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "音节",
+            "en": "a word or part of a word with one vowel sound"
+          },
+          "examples": [
+            {
+              "en": "The word ‘table’ has two syllables.",
+              "zh": "table 这个词有两个音节。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in words of one syllable",
+          "senses": [
+            {
+              "definition": {
+                "zh": "用极简单的话",
+                "en": "using very simple language"
+              },
+              "examples": [
+                {
+                  "en": "Please explain the rules in words of one syllable.",
+                  "zh": "请用最简单的话解释这些规则。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "bounce back",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "bounce back",
+          "senses": [
+            {
+              "definition": {
+                "zh": "恢复健康、信心或成功",
+                "en": "to become healthy, confident or successful again after trouble"
+              },
+              "examples": [
+                {
+                  "en": "She bounced back quickly after her illness.",
+                  "zh": "她病后很快恢复了健康。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "bounce back (from something)",
+          "senses": [
+            {
+              "definition": {
+                "en": "to rise again after a fall in amount, level or value",
+                "zh": "回升；反弹"
+              },
+              "examples": [
+                {
+                  "en": "Sales bounced back after a weak spring.",
+                  "zh": "销售额在春季疲软之后回升了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "definition": {
+                "zh": "（电子邮件因技术问题）被退回",
+                "en": "for an email to be returned to its sender because of a technical problem"
+              },
+              "examples": [
+                {
+                  "en": "My message bounced back because the address was wrong.",
+                  "zh": "我的邮件因地址错误被退回了。"
+                }
+              ],
+              "explanation": {
+                "en": "The message comes back because it could not reach the person you sent it to.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

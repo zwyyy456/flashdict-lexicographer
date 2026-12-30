@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "encrypt",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈkrɪpt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈkrɪpt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "encrypts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈkrɪpts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈkrɪpts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "encrypted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈkrɪptɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈkrɪptɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "encrypted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈkrɪptɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈkrɪptɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "encrypting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈkrɪptɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈkrɪptɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "encrypt something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "decrypt"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Encrypt is used with these nouns as the object:",
+              "items": [
+                "file",
+                "message",
+                "traffic"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "把……加密；将……编成密码",
+            "en": "to change information into a special code to prevent unauthorized people from reading it"
+          },
+          "examples": [
+            {
+              "en": "The app encrypts messages before sending them.",
+              "zh": "这个应用在发送消息前会对其加密。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

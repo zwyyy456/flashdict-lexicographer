@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "respite",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrespaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrespɪt"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only",
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "respite (from something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "little",
+                "momentary"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + respite",
+              "items": [
+                "enjoy",
+                "have",
+                "bring (somebody)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "respite + noun",
+              "items": [
+                "care"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "without respite",
+                "respite from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a period of respite"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（困难或不快的）暂时缓解；喘息",
+            "en": "a brief period of relief from trouble, pain or other difficult conditions"
+          },
+          "examples": [
+            {
+              "en": "The shade offered some respite from the heat.",
+              "zh": "阴凉处让人暂时躲避酷热。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "reprieve"
+            }
+          ],
+          "definition": {
+            "zh": "（困难或不快之事的）短暂延缓",
+            "en": "a little extra time given to someone before they have to do something hard or unpleasant"
+          },
+          "examples": [
+            {
+              "en": "The landlord gave them a week's respite before the rent was due.",
+              "zh": "房东让他们延期一周交租。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

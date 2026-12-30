@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "aeroplane",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈeərəpleɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈerəpleɪn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in an aeroplane"
+            },
+            {
+              "text": "on an aeroplane"
+            },
+            {
+              "text": "get on/off an aeroplane"
+            },
+            {
+              "text": "by aeroplane"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "model",
+                "paper",
+                "toy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "aeroplane/​airplane + noun",
+              "items": [
+                "engine"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "飞机",
+            "en": "a flying vehicle with wings and at least one engine"
+          },
+          "examples": [
+            {
+              "en": "We got on the aeroplane just before noon.",
+              "zh": "我们在中午前登上了飞机。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "plane"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      }
+    }
+  ],
+  "variants": [
+    "airplane"
+  ]
+}

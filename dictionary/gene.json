@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gene",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒiːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒiːn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dominant",
+                "recessive",
+                "abnormal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + gene",
+              "items": [
+                "carry",
+                "have",
+                "pass on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "gene + verb",
+              "items": [
+                "affect something",
+                "be responsible for something",
+                "cause something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "gene + noun",
+              "items": [
+                "pool",
+                "defect",
+                "mutation"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "gene for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "基因",
+            "en": "a unit in a cell that helps determine a living thing's qualities and is passed on from a parent"
+          },
+          "examples": [
+            {
+              "en": "The gene affects the colour of the flower.",
+              "zh": "这个基因影响花的颜色。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be in the genes",
+          "senses": [
+            {
+              "definition": {
+                "zh": "是遗传的；基因使然",
+                "en": "to be a quality passed on to you by your parents"
+              },
+              "examples": [
+                {
+                  "en": "Her talent for drawing seems to be in the genes.",
+                  "zh": "她的绘画天赋似乎是遗传的。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

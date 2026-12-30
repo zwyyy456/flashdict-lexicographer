@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inscribe",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈskraɪb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈskraɪb"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "inscribes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈskraɪbz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈskraɪbz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "inscribed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈskraɪbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈskraɪbd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "inscribed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈskraɪbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈskraɪbd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "inscribing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈskraɪbɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈskraɪbɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "inscribe A (on/in B)"
+            },
+            {
+              "text": "inscribe B (with A)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "personally",
+                "deeply"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on",
+                "with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "在……上写（或刻、印）",
+            "en": "to write, print, or cut words or a name on something"
+          },
+          "examples": [
+            {
+              "en": "They inscribed her name on the stone.",
+              "zh": "他们把她的名字刻在石头上。"
+            },
+            {
+              "en": "The artist inscribed the book with a message.",
+              "zh": "艺术家在书上题写了赠言。"
+            }
+          ],
+          "explanation": {
+            "en": "You can inscribe words on an object, or inscribe an object with words.",
+            "priority": "medium"
+          }
+        },
+        {
+          "definition": {
+            "en": "to draw a circle or polygon inside another shape so that their boundaries touch without crossing",
+            "zh": "在另一图形内作内切圆或内接多边形等，使两者的边界相接而不相交"
+          },
+          "examples": [
+            {
+              "en": "Inscribe an equilateral triangle in the circle, with all three vertices on its edge.",
+              "zh": "在圆内作一个内接等边三角形，使三个顶点都在圆周上。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "几何学术语。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

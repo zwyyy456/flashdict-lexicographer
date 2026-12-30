@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "visa",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈviːzə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈviːzə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "entry",
+                "exit",
+                "transit"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + visa",
+              "items": [
+                "get",
+                "obtain",
+                "extend"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "visa + verb",
+              "items": [
+                "expire"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "visa + noun",
+              "items": [
+                "regulations",
+                "requirements",
+                "restrictions"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a visa",
+                "visa for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "签证",
+            "en": "official permission, often marked in a passport, to enter, pass through or leave a country"
+          },
+          "examples": [
+            {
+              "en": "She applied for a student visa before moving abroad.",
+              "zh": "她出国前申请了学生签证。"
+            }
+          ],
+          "explanation": {
+            "en": "A visa does not always guarantee that you can enter a country.",
+            "priority": "high"
+          },
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ]
+    }
+  ]
+}

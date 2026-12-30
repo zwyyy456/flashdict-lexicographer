@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "odds",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɒdz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɑːdz"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "what are the odds",
+                "the odds are in somebody's favour",
+                "the odds are against somebody"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "可能性；概率；机会",
+            "en": "how likely something is to happen"
+          },
+          "examples": [
+            {
+              "en": "The odds of rain are low today.",
+              "zh": "今天下雨的可能性很小。"
+            },
+            {
+              "en": "The odds are that she'll arrive before noon.",
+              "zh": "她很可能在中午之前到达。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "odds of (doing) something"
+            },
+            {
+              "text": "odds against (doing) something"
+            },
+            {
+              "text": "the odds are that ..."
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "against the odds"
+            },
+            {
+              "text": "against all odds"
+            },
+            {
+              "text": "against all the odds"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "great",
+                "impossible"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + odds",
+              "items": [
+                "beat",
+                "overcome",
+                "defy"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "against all odds",
+                "against all the odds",
+                "face impossible odds"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "不利条件；逆境",
+            "en": "difficulties that make success seem unlikely"
+          },
+          "examples": [
+            {
+              "en": "Against the odds, the small team won the final.",
+              "zh": "尽管困难重重，这支小队还是赢得了决赛。"
+            }
+          ],
+          "explanation": {
+            "en": "Against the odds means that something happens even though it seemed unlikely.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "odds on somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "long",
+                "short"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + odds",
+              "items": [
+                "offer",
+                "quote",
+                "lay"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "odds + verb",
+              "items": [
+                "fall",
+                "go down",
+                "lengthen"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "odds on",
+                "odds of",
+                "at long/short odds"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "投注赔率",
+            "en": "numbers showing how much a winning bet will pay"
+          },
+          "examples": [
+            {
+              "en": "The horse won at odds of five to one.",
+              "zh": "这匹马以五比一的赔率获胜。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be at odds (with somebody) (over/on something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（与某人）意见不合，有分歧",
+                "en": "to disagree with someone"
+              },
+              "examples": [
+                {
+                  "en": "Maya is at odds with her brother over the plans.",
+                  "zh": "玛雅和哥哥对这些计划有分歧。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be at odds (with something)",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "conflict"
+                }
+              ],
+              "definition": {
+                "zh": "（与某事物）不一致，相矛盾",
+                "en": "to be different from something when the two should agree"
+              },
+              "examples": [
+                {
+                  "en": "His account is at odds with the video evidence.",
+                  "zh": "他的说法与视频证据不一致。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the cards/odds are stacked against you",
+          "senses": [
+            {
+              "definition": {
+                "zh": "形势对某人不利",
+                "en": "conditions make it unlikely that someone will succeed"
+              },
+              "examples": [
+                {
+                  "en": "The odds were stacked against us from the start.",
+                  "zh": "从一开始形势就对我们不利。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the cards/odds are stacked in your favour",
+          "senses": [
+            {
+              "definition": {
+                "zh": "形势对某人有利",
+                "en": "conditions give someone an advantage and make success likely"
+              },
+              "examples": [
+                {
+                  "en": "With home support, the odds are stacked in their favour.",
+                  "zh": "有主场支持，形势对他们有利。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "it makes no odds",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ],
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "无关紧要；没有区别",
+                "en": "used to say that something does not matter"
+              },
+              "examples": [
+                {
+                  "en": "We can walk or take the bus; it makes no odds to me.",
+                  "zh": "我们可以步行或坐公交车；对我来说都一样。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "over the odds",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（价钱）高于通常或合理的水平",
+                "en": "at a higher price than is usual or reasonable"
+              },
+              "examples": [
+                {
+                  "en": "We paid over the odds for a room near the station.",
+                  "zh": "我们花高价订了一间车站附近的房间。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

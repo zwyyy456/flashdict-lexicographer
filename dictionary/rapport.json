@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "rapport",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ræˈpɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ræˈpɔːr"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only",
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "rapport with somebody"
+            },
+            {
+              "text": "rapport between A and B"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "close",
+                "easy",
+                "friendly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + rapport",
+              "items": [
+                "build",
+                "create",
+                "develop"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "rapport between",
+                "rapport with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "融洽的关系；亲善",
+            "en": "a good relationship based on friendliness and mutual understanding"
+          },
+          "examples": [
+            {
+              "en": "The teacher quickly built a rapport with the new class.",
+              "zh": "老师很快与新班级建立了融洽的关系。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "可作不可数名词，也可用单数 a rapport，如 build (a) rapport with somebody。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

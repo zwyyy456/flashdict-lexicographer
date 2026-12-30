@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "throne",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θrəʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θrəʊn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "empty",
+                "vacant",
+                "imperial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on the throne"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（君主在典礼上坐的）宝座",
+            "en": "a special chair for a king or queen at ceremonies"
+          },
+          "examples": [
+            {
+              "en": "The queen rose from her throne to greet the guests.",
+              "zh": "女王从宝座上起身迎接宾客。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "on the throne"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "empty",
+                "vacant",
+                "imperial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + throne",
+              "items": [
+                "ascend",
+                "assume",
+                "come to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on the throne"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "somebody’s accession to the throne",
+                "a claimant to the throne",
+                "a pretender to the throne"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "en": "the official role of a king or queen and the authority that comes with it",
+            "zh": "王位；王权"
+          },
+          "examples": [
+            {
+              "en": "Her son is next in line to the throne.",
+              "zh": "她的儿子是王位的下一顺位继承人。"
+            },
+            {
+              "en": "The king had been on the throne for twenty years.",
+              "zh": "国王在位已有二十年。"
+            }
+          ],
+          "explanation": {
+            "en": "Being on the throne means being king or queen, not always sitting in a chair.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the (real) power behind the throne",
+          "senses": [
+            {
+              "definition": {
+                "zh": "幕后真正掌权的人",
+                "en": "the person who really controls a country or organization while someone else is officially in charge"
+              },
+              "examples": [
+                {
+                  "en": "Although Maya was the director, her adviser was the real power behind the throne.",
+                  "zh": "虽然玛雅是主管，但她的顾问才是真正的幕后掌权者。"
+                }
+              ],
+              "explanation": {
+                "en": "This person has real control even though someone else is the official leader.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

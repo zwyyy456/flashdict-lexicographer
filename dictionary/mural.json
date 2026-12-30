@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mural",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmjʊərəl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmjʊrəl"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "墙壁上的（绘画）",
+            "en": "painted on a wall, often on a large area"
+          },
+          "examples": [
+            {
+              "en": "The hall contains several mural paintings.",
+              "zh": "大厅里有几幅壁画。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmjʊərəl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmjʊrəl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "giant",
+                "huge",
+                "large-scale"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mural",
+              "items": [
+                "create",
+                "produce",
+                "paint"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "mural + verb",
+              "items": [
+                "depict something",
+                "show something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "壁画",
+            "en": "a painting, usually a large one, on a wall"
+          },
+          "examples": [
+            {
+              "en": "Local artists painted a mural on the school wall.",
+              "zh": "当地艺术家在学校的墙上画了一幅壁画。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

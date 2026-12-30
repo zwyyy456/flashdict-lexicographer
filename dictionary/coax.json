@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "coax",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəʊks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəʊks"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "coaxes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkəʊksɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkəʊksɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "coaxed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəʊkst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəʊkst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "coaxed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəʊkst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəʊkst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "coaxing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkəʊksɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkəʊksɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "coax from"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "coax out of"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "cajole"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "coax somebody/something (into doing something)"
+            },
+            {
+              "text": "coax somebody/something (into/out of something)"
+            },
+            {
+              "text": "coax somebody/something (+ adv./prep.)"
+            },
+            {
+              "text": "coax (somebody/something) + speech"
+            },
+            {
+              "text": "coax somebody/something (to do something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + coax",
+              "items": [
+                "try to",
+                "manage to",
+                "fail to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "out of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "耐心哄劝；劝诱（尤指对方起初不愿做某事）",
+            "en": "To persuade someone through gentle, patient talk, especially if they are unwilling to do something at first"
+          },
+          "examples": [
+            {
+              "en": "She coaxed the frightened child into leaving the room.",
+              "zh": "她轻声哄着受惊的孩子离开房间。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "耐心摆弄使运转或产生效果",
+            "en": "to make something work or produce a result by handling it patiently and carefully"
+          },
+          "examples": [
+            {
+              "en": "He coaxed the old engine into starting.",
+              "zh": "他耐心摆弄，终于让旧发动机启动了。"
+            },
+            {
+              "en": "She coaxed a steady flow of water out of the old pump.",
+              "zh": "她耐心地操作旧水泵，终于让水持续稳定地流了出来。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "coax something into doing something"
+            },
+            {
+              "text": "coax something out of/from something"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "to get something, such as information, from someone by gently and patiently persuading them",
+            "zh": "通过耐心哄劝从某人那里获得信息等事物"
+          },
+          "patterns": [
+            {
+              "text": "coax something out of somebody"
+            },
+            {
+              "text": "coax something from somebody"
+            }
+          ],
+          "examples": [
+            {
+              "en": "She coaxed a few details out of her brother.",
+              "zh": "她耐心地哄弟弟说出了一些细节。"
+            },
+            {
+              "en": "The interviewer coaxed an answer from the reluctant guest.",
+              "zh": "采访者耐心劝说那位不愿开口的嘉宾，终于得到了回答。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkəʊæks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkəʊæks"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "（电缆）同轴的",
+            "en": "describing a cable with two conductors, one surrounding the other, used to carry signals"
+          },
+          "examples": [
+            {
+              "en": "Connect the television using a coax cable.",
+              "zh": "用同轴电缆连接电视。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

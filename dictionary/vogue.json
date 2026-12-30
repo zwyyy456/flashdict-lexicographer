@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "vogue",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "vəʊɡ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "vəʊɡ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both",
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "vogue for something"
+            },
+            {
+              "text": "in vogue"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "current"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + vogue",
+              "items": [
+                "enjoy",
+                "come (back) into"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in vogue",
+                "out of vogue",
+                "vogue for"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "流行；时尚；风尚",
+            "en": "a popular fashion or style, or the state of being fashionable"
+          },
+          "examples": [
+            {
+              "en": "There was a vogue for bright kitchen tiles at the time.",
+              "zh": "当时流行色彩鲜艳的厨房瓷砖。"
+            },
+            {
+              "en": "Long coats are in vogue again.",
+              "zh": "长外套又流行起来了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

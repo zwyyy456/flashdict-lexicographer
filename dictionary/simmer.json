@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "simmer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪmər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "simmers",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪməz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪmərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "simmered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "simmered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "simmering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪmərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪmərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "simmer down"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "simmer (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently",
+                "slowly",
+                "quietly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + simmer",
+              "items": [
+                "allow something to",
+                "leave something to",
+                "let something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "en": "to cook food or liquid over gentle heat so that the liquid barely bubbles, or to cook or bubble gently in this way",
+            "zh": "（液体）微沸；用文火煮、炖；（食物）用文火慢煮"
+          },
+          "examples": [
+            {
+              "en": "Simmer the beans until they are soft.",
+              "zh": "用小火煮豆子，直到煮软。"
+            },
+            {
+              "en": "The soup simmered on the stove.",
+              "zh": "汤在炉子上慢慢煨着。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "simmer (with something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "seethe"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "心中充满难以控制而未外露的强烈情绪（尤指怒火）；（强烈情绪）在心中积聚",
+            "en": "to feel a powerful emotion, especially anger, that is hard to control but is kept inside, or for such an emotion to build up without being openly expressed"
+          },
+          "examples": [
+            {
+              "en": "He simmered with anger after the meeting.",
+              "zh": "会后他心中怒火难平。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（矛盾、争执或紧张关系）持续酝酿；有爆发趋势",
+            "en": "of a conflict or disagreement, to continue or grow stronger over time without breaking out openly"
+          },
+          "examples": [
+            {
+              "en": "Tensions between the neighbours had simmered for years.",
+              "zh": "邻居之间的紧张关系已酝酿多年。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪmər"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "小沸状态；文火慢煮",
+            "en": "a state in which liquid is boiling gently"
+          },
+          "examples": [
+            {
+              "en": "Reduce the heat and keep the stew at a simmer.",
+              "zh": "调小火，让炖菜保持微沸。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

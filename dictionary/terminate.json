@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "terminate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtɜːmɪneɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtɜːrmɪneɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "terminates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtɜːmɪneɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtɜːrmɪneɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "terminated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtɜːmɪneɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtɜːrmɪneɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "terminated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtɜːmɪneɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtɜːrmɪneɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "terminating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtɜːmɪneɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtɜːrmɪneɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "terminate something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "abruptly",
+                "prematurely",
+                "immediately"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + terminate",
+              "items": [
+                "be entitled to",
+                "decide to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the decision to terminate something",
+                "the right to terminate something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）结束；（使）终止",
+            "en": "to end or make something end"
+          },
+          "examples": [
+            {
+              "en": "The agreement terminates next June.",
+              "zh": "协议将于明年六月终止。"
+            },
+            {
+              "en": "The company terminated the contract early.",
+              "zh": "公司提前终止了合同。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "originate"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（列车、公共汽车、船等）到达终点站",
+            "en": "when a train, bus, ship, etc. reaches the place where its service or journey ends"
+          },
+          "examples": [
+            {
+              "en": "This bus terminates at the airport.",
+              "zh": "这趟公共汽车的终点站是机场。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to officially end someone's employment",
+            "zh": "解雇；解除某人的雇佣关系"
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "mainly American English"
+            ]
+          },
+          "examples": [
+            {
+              "en": "His employer terminated him without notice.",
+              "zh": "雇主没有事先通知就解雇了他。"
+            },
+            {
+              "en": "Two employees were terminated for misconduct.",
+              "zh": "两名员工因行为不当被解雇。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "awaken",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈweɪkən"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈweɪkən"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "awakens",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈweɪkənz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈweɪkənz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "awakened",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈweɪkənd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈweɪkənd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "awakened",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈweɪkənd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈweɪkənd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "awakening",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈweɪkənɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈweɪkənɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "awaken to"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "awaken (somebody) (from/to something)"
+            },
+            {
+              "text": "awaken to do something"
+            },
+            {
+              "text": "be awakened"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "early",
+                "late",
+                "abruptly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be rudely awakened"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both",
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "（使）醒来",
+            "en": "to wake up or make someone wake up"
+          },
+          "examples": [
+            {
+              "en": "She awakened at dawn.",
+              "zh": "她黎明时醒来。"
+            },
+            {
+              "en": "The thunder awakened the children.",
+              "zh": "雷声把孩子们吵醒了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "awaken (something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "唤起；被唤起（情感、兴趣或记忆）",
+            "en": "to make someone start to feel an emotion or interest or recall a memory, or (of a feeling or interest) to begin to arise"
+          },
+          "examples": [
+            {
+              "en": "The old song awakened memories of her childhood.",
+              "zh": "这首老歌唤起了她的童年回忆。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "awaken (somebody) to something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to become aware of something or make someone aware of it",
+                "zh": "（使某人）意识到某事"
+              },
+              "examples": [
+                {
+                  "en": "The survey awakened the council to the scale of the housing shortage.",
+                  "zh": "调查使市议会意识到住房短缺的严重程度。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

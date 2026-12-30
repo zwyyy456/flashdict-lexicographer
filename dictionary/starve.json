@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "starve",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "stɑːv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "stɑːrv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "starves",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stɑːvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stɑːrvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "starved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stɑːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stɑːrvd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "starved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stɑːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stɑːrvd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "starving",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈstɑːvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈstɑːrvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "starve into"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "starve into doing"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "starve of"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "starve out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "starve somebody/yourself"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "slowly",
+                "literally"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + starve",
+              "items": [
+                "leave somebody to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be half starved",
+                "keep somebody from starving",
+                "starve in the streets"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）挨饿；（使）饿死",
+            "en": "to suffer or die from lack of food, or make someone do this"
+          },
+          "examples": [
+            {
+              "en": "The trapped birds could starve without food.",
+              "zh": "被困的鸟儿没有食物可能会饿死。"
+            },
+            {
+              "en": "The owner had starved the dog for days.",
+              "zh": "主人让那只狗饿了好几天。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be starving (for something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "饿极了",
+                "en": "to feel very hungry"
+              },
+              "examples": [
+                {
+                  "en": "I'm starving after that long walk.",
+                  "zh": "走了那么长的路，我饿极了。"
+                }
+              ],
+              "explanation": {
+                "en": "People often say they are starving when they are very hungry, without meaning they have no food.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "be starving 表示饿极了时，也可用 be starved。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "starve of",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "starve somebody/something of something"
+                },
+                {
+                  "text": "be starved of something"
+                }
+              ],
+              "definition": {
+                "en": "to cause someone or something to suffer by making them go without something they need",
+                "zh": "使某人或某事物因缺乏所需的东西而受损"
+              },
+              "examples": [
+                {
+                  "en": "Years of budget cuts have starved the library of funds.",
+                  "zh": "多年来的预算削减使图书馆资金匮乏。"
+                },
+                {
+                  "en": "The hospital has been starved of essential supplies.",
+                  "zh": "这家医院一直缺乏必需的物资。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "combining_form",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "-starved"
+            }
+          ],
+          "definition": {
+            "zh": "缺乏……的；急需……的",
+            "en": "not having something that is needed"
+          },
+          "examples": [
+            {
+              "en": "The cash-starved school could not repair its roof.",
+              "zh": "资金匮乏的学校无力修理屋顶。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

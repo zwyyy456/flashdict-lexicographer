@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "irrelevant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈreləvənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈreləvənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "irrelevant to something/somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "relevant"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "entirely",
+                "quite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不相关的；无关紧要的",
+            "en": "not connected with or important to a particular situation"
+          },
+          "examples": [
+            {
+              "en": "His age is irrelevant to the decision.",
+              "zh": "他的年龄与这项决定无关。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

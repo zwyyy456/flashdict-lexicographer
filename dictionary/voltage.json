@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "voltage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvəʊltɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvəʊltɪdʒ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "low",
+                "constant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + voltage",
+              "items": [
+                "increase",
+                "decrease",
+                "lower"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a voltage",
+                "voltage across",
+                "voltage of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "the difference in electric potential between two points, measured in volts",
+            "zh": "电压；电势差（以伏特为单位）"
+          },
+          "examples": [
+            {
+              "en": "Check the voltage before connecting the device.",
+              "zh": "连接设备前先检查电压。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

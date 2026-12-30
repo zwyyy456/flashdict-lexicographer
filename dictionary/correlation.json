@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "correlation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌkɒrəˈleɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌkɔːrəˈleɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "correlation between A and B"
+            },
+            {
+              "text": "correlation of A with B"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "close",
+                "good",
+                "high"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + correlation",
+              "items": [
+                "have",
+                "discover",
+                "establish"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "correlation + verb",
+              "items": [
+                "exist"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "correlation between",
+                "correlation with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "lack of correlation"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "相关；相互关系",
+            "en": "a connection between two things in which they change in relation to each other"
+          },
+          "examples": [
+            {
+              "en": "The study found a correlation between sleep and test scores.",
+              "zh": "研究发现睡眠与考试成绩之间存在关联。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "相关不一定表示一方导致另一方。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

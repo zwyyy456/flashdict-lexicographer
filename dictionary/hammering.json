@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hammering",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhæmərɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhæmərɪŋ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "loud",
+                "constant",
+                "incessant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hammering",
+              "items": [
+                "hear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "hammering at",
+                "hammering on"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "锤打声；捶打声",
+            "en": "a repeated banging sound made by blows from a hammer or someone's hands"
+          },
+          "examples": [
+            {
+              "en": "Hammering came from the workshop next door.",
+              "zh": "隔壁工坊传来了锤打声。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "real"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hammering",
+              "items": [
+                "give somebody",
+                "take"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "惨败；严厉批评",
+            "en": "a severe defeat or strong criticism"
+          },
+          "examples": [
+            {
+              "en": "The visiting side suffered a hammering.",
+              "zh": "客队遭遇了一场惨败。"
+            }
+          ],
+          "explanation": {
+            "en": "Here a hammering can mean a very bad defeat or strong criticism, not a hit with a hammer.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "take a hammering/be given a hammering",
+          "senses": [
+            {
+              "definition": {
+                "zh": "受到猛烈攻击；遭遇惨败",
+                "en": "to be attacked or defeated very severely"
+              },
+              "examples": [
+                {
+                  "en": "The port took a hammering during the fighting.",
+                  "zh": "战斗期间港口遭到猛烈攻击。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase can describe a very strong attack or defeat without a real hammer.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

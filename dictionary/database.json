@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "database",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdeɪtəbeɪs"
+          },
+          {
+            "ipa": "ˈdɑːtəbeɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdeɪtəbeɪs"
+          },
+          {
+            "ipa": "ˈdætəbeɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "comprehensive",
+                "central"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + database",
+              "items": [
+                "build",
+                "build up",
+                "create"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "database + verb",
+              "items": [
+                "contain something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "database + noun",
+              "items": [
+                "application",
+                "engine",
+                "server"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the database",
+                "on a/​the database",
+                "database of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "数据库",
+            "en": "an organized collection of data stored on a computer so it can be found and used"
+          },
+          "examples": [
+            {
+              "en": "The library keeps a database of its books.",
+              "zh": "图书馆保存着一个馆藏图书数据库。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

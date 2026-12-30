@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "noon",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "nuːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "nuːn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "midday"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "12",
+                "high"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "around noon",
+                "at noon",
+                "by noon"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "morning, noon and night"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "正午；中午十二点",
+            "en": "twelve o'clock in the middle of the day"
+          },
+          "examples": [
+            {
+              "en": "The train leaves at noon.",
+              "zh": "火车正午出发。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "morning, noon and night",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从早到晚；一天到晚",
+                "en": "very often or continuously throughout the day and night"
+              },
+              "examples": [
+                {
+                  "en": "The neighbours played music morning, noon and night.",
+                  "zh": "邻居一天到晚都在放音乐。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase can mean very often, not only at these three times.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

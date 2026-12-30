@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "weighted",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈweɪtɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈweɪtɪd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "biased"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "weighted towards somebody/something"
+            },
+            {
+              "text": "weighted against somebody/something"
+            },
+            {
+              "text": "weighted in favour of somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "equally",
+                "heavily"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "in favour/​favor of",
+                "towards/​toward"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "有利于（或不利于）的；偏重于的",
+            "en": "arranged to give an advantage or disadvantage to a particular person, group, or thing"
+          },
+          "examples": [
+            {
+              "en": "The rules are weighted in favour of existing members.",
+              "zh": "这些规则有利于现有成员。"
+            },
+            {
+              "en": "The assessment is weighted towards practical skills.",
+              "zh": "这项考核偏重实践技能。"
+            }
+          ],
+          "explanation": {
+            "en": "Weighted in favour of someone gives them an advantage; weighted against them gives them a disadvantage.",
+            "priority": "high"
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "given numerical weights, or calculated using values that have been given such weights",
+            "zh": "加权的；按权重计算的"
+          },
+          "examples": [
+            {
+              "en": "The final mark is a weighted average of the exam and coursework marks.",
+              "zh": "最终成绩是考试和课程作业成绩的加权平均值。"
+            },
+            {
+              "en": "Each project receives a weighted score based on cost, quality and risk.",
+              "zh": "每个项目都根据成本、质量和风险获得一个加权评分。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

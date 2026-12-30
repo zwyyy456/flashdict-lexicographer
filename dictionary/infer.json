@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "infer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈfɜː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈfɜːr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "infers",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈfɜːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈfɜːrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "inferred",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈfɜːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈfɜːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "inferred",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈfɜːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈfɜːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "inferring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈfɜːrɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈfɜːrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "infer something (from something)"
+            },
+            {
+              "text": "infer that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "reasonably",
+                "correctly",
+                "incorrectly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + infer",
+              "items": [
+                "can",
+                "be possible to",
+                "be difficult to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "推断；推论",
+            "en": "to reach a conclusion from the information available"
+          },
+          "examples": [
+            {
+              "en": "From the empty shelves, we inferred that the shop was closing.",
+              "zh": "从空荡荡的货架上，我们推断这家店要关门了。"
+            }
+          ],
+          "explanation": {
+            "en": "You infer an idea from clues; a speaker implies an idea without saying it directly.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "infer (that)…"
+            },
+            {
+              "text": "infer something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "暗示（非标准用法）",
+            "en": "to suggest something indirectly"
+          },
+          "examples": [
+            {
+              "en": "Are you inferring that I made the mistake deliberately?",
+              "zh": "你是在暗示我故意犯错吗？"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示“暗示”时 infer 属于非标准用法；标准用法通常用 imply。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

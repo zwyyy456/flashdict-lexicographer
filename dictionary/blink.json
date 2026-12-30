@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "blink",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "blɪŋk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "blɪŋk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "blinks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɪŋks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɪŋks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "blinked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɪŋkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɪŋkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "blinked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɪŋkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɪŋkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "blinking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈblɪŋkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈblɪŋkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "blink away"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "blink back"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "blink (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "hard",
+                "furiously",
+                "quickly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "in",
+                "with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "blink away a tear",
+                "blink back tears",
+                "blink your eyes"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "眨眼",
+            "en": "to close and open your eyes quickly"
+          },
+          "examples": [
+            {
+              "en": "She blinked as the flash went off.",
+              "zh": "闪光灯亮起时她眨了眨眼。"
+            },
+            {
+              "en": "He didn't even blink when he heard the price.",
+              "zh": "听到价格时他甚至眼都没眨一下。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "not (even) blink（even 可省略）可表示丝毫没有显出惊讶。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "闪烁；明灭",
+            "en": "to shine unsteadily or flash on and off"
+          },
+          "examples": [
+            {
+              "en": "A red light blinked on the device.",
+              "zh": "设备上的红灯一闪一闪的。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "before you could blink",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "转眼间；极快地",
+                "en": "extremely quickly"
+              },
+              "examples": [
+                {
+                  "en": "Before you could blink, the bird had flown away.",
+                  "zh": "转眼间，那只鸟就飞走了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可用 before you can blink，根据语境选择 can 或 could。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "blink back/away tears",
+          "senses": [
+            {
+              "definition": {
+                "zh": "眨眼以忍住或挤掉泪水",
+                "en": "to blink in order to hold back or clear away tears"
+              },
+              "examples": [
+                {
+                  "en": "He blinked back tears as he said goodbye.",
+                  "zh": "他告别时眨了眨眼，忍住泪水。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "blɪŋk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "blɪŋk"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "眨眼",
+            "en": "an act of closing and opening your eyes quickly"
+          },
+          "examples": [
+            {
+              "en": "With a blink, she cleared the dust from her eyes.",
+              "zh": "她眨了眨眼，清除了眼里的灰尘。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in the blink of an eye",
+          "senses": [
+            {
+              "definition": {
+                "zh": "眨眼之间；很快",
+                "en": "very quickly or in a very short time"
+              },
+              "examples": [
+                {
+                  "en": "The summer passed in the blink of an eye.",
+                  "zh": "夏天转眼就过去了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "on the blink",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "出毛病；失灵",
+                "en": "not working properly"
+              },
+              "examples": [
+                {
+                  "en": "The kitchen clock is on the blink again.",
+                  "zh": "厨房的钟又出毛病了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, on the blink means something is broken or not working properly, not that it is flashing.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "theft",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θeft"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θeft"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "theft (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "petty",
+                "grand",
+                "attempted"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of thefts",
+              "items": [
+                "series",
+                "spate",
+                "string"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "theft from",
+                "theft of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "偷窃；盗窃行为；盗窃罪",
+            "en": "the crime or act of stealing something"
+          },
+          "examples": [
+            {
+              "en": "The shop installed cameras to prevent theft.",
+              "zh": "商店安装了摄像头以防盗窃。"
+            },
+            {
+              "en": "After the theft of her passport from her hotel room, she had to contact the embassy.",
+              "zh": "她的护照在酒店房间被盗后，不得不联系大使馆。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

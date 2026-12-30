@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "crux",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "krʌks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "krʌks"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "the crux (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "nub"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "real"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + crux",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "crux + verb",
+              "items": [
+                "lie"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the crux of the matter",
+                "the crux of the problem"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（问题等的）关键，症结；最难的部分",
+            "en": "the most important or difficult part of a problem or issue"
+          },
+          "examples": [
+            {
+              "en": "The crux of the dispute is who should pay for repairs.",
+              "zh": "争论的关键是谁该支付维修费用。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

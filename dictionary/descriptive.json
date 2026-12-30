@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "descriptive",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈskrɪptɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈskrɪptɪv"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "very",
+                "purely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "描写的；描述的",
+            "en": "describing what someone or something is like"
+          },
+          "examples": [
+            {
+              "en": "The report includes a descriptive account of the village.",
+              "zh": "报告中有一段对村庄的描述。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "prescriptive"
+            }
+          ],
+          "definition": {
+            "zh": "描写性的（描述语言实际用法的）",
+            "en": "describing how language is actually used rather than making rules for its use"
+          },
+          "examples": [
+            {
+              "en": "The dictionary takes a descriptive approach to grammar.",
+              "zh": "这本词典采用描写性的方法来处理语法。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

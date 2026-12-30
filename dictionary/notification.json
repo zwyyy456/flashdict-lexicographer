@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "notification",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌnəʊtɪfɪˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌnəʊtɪfɪˈkeɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "formal",
+                "official",
+                "email"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + notification",
+              "items": [
+                "have",
+                "receive",
+                "give (somebody)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "without notification",
+                "notification of"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "正式通知；通报",
+            "en": "official information about something, or the act of giving or receiving it"
+          },
+          "examples": [
+            {
+              "en": "Residents received notification of the road closure.",
+              "zh": "居民收到了道路封闭的通知。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（应用程序发送的）通知",
+            "en": "a message sent automatically by an app about something new"
+          },
+          "examples": [
+            {
+              "en": "A notification on my phone said the package had arrived.",
+              "zh": "手机上的一条通知说包裹已经到了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

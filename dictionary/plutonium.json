@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "plutonium",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pluːˈtəʊniəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pluːˈtəʊniəm"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "radioactive",
+                "weapons-grade"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + plutonium",
+              "items": [
+                "extract",
+                "produce",
+                "recover"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "plutonium + noun",
+              "items": [
+                "fuel",
+                "production",
+                "bomb"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "钚（放射性化学元素）",
+            "en": "a radioactive metal used in nuclear energy and nuclear weapons; a chemical element with the symbol Pu"
+          },
+          "examples": [
+            {
+              "en": "The report measured the amount of plutonium in the sample.",
+              "zh": "报告测定了样本中的钚含量。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

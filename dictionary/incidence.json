@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "incidence",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪnsɪdəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪnsɪdəns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "incidence of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "great",
+                "high",
+                "peak"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + incidence",
+              "items": [
+                "have",
+                "show",
+                "increase"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "incidence + verb",
+              "items": [
+                "increase",
+                "decrease",
+                "fall"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "incidence + noun",
+              "items": [
+                "rate"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "incidence among",
+                "incidence in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a decrease in the incidence of something",
+                "an increase in the incidence of something",
+                "a variation in the incidence of something"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "en": "how often or how widely something occurs, or how great or widespread its effects are",
+            "zh": "发生率；发生范围；影响程度或范围"
+          },
+          "examples": [
+            {
+              "en": "The incidence of diabetes has risen in the region.",
+              "zh": "该地区的糖尿病发病率上升了。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "（光的）入射",
+            "en": "the way light strikes a surface"
+          },
+          "examples": [
+            {
+              "en": "The angle of incidence determines how the light is reflected.",
+              "zh": "入射角决定了光的反射方式。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

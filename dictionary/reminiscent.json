@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reminiscent",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌremɪˈnɪsnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌremɪˈnɪsnt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "reminiscent of somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "strongly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "使人想起……的",
+            "en": "making you remember someone or something"
+          },
+          "examples": [
+            {
+              "en": "The scent was reminiscent of her grandmother's garden.",
+              "zh": "这香味使她想起祖母的花园。"
+            }
+          ],
+          "explanation": {
+            "en": "The thing described brings a memory to someone's mind; it does not remember anything itself.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "en": "expressing thoughts about earlier times, often happy ones",
+            "zh": "回忆往事的；怀旧的"
+          },
+          "examples": [
+            {
+              "en": "He gave a reminiscent laugh as he told us about his childhood.",
+              "zh": "他给我们讲童年往事时，怀旧地笑了起来。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

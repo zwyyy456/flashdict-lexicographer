@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "seaside",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsiːsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsiːsaɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at the seaside"
+            },
+            {
+              "text": "by the seaside"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + seaside",
+              "items": [
+                "go to",
+                "visit"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "seaside + noun",
+              "items": [
+                "resort",
+                "town",
+                "village"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at the seaside",
+                "by the seaside"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a trip to the seaside"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "海边；海滨（尤指度假游玩处）",
+            "en": "an area by the sea, especially one people visit for a holiday"
+          },
+          "examples": [
+            {
+              "en": "We spent a weekend at the seaside.",
+              "zh": "我们在海边度过了一个周末。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "作名词时用 the seaside；这是常见的英式说法，美式英语常用 the beach、the ocean 或 the shore 表达类似意思。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "especially British English"
+        ]
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsiːsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsiːsaɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "海边的；海滨的",
+            "en": "relating to an area by the sea, especially a holiday area"
+          },
+          "examples": [
+            {
+              "en": "They opened a café in a seaside town.",
+              "zh": "他们在一座海滨小镇开了一家咖啡馆。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "especially British English"
+        ]
+      }
+    }
+  ]
+}

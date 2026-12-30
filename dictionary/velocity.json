@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "velocity",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "vəˈlɒsəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "vəˈlɑːsəti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "velocities"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "low",
+                "constant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + velocity",
+              "items": [
+                "achieve",
+                "attain",
+                "reach"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "velocity + verb",
+              "items": [
+                "decrease",
+                "increase"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the velocity"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（沿某一方向的）速度",
+            "en": "the speed of something moving in a particular direction"
+          },
+          "examples": [
+            {
+              "en": "The probe's velocity changed as it passed the planet.",
+              "zh": "探测器经过行星时速度发生了变化。"
+            }
+          ],
+          "explanation": {
+            "en": "Velocity can change when the direction changes, even if the speed stays the same.",
+            "priority": "high"
+          },
+          "labels": {
+            "register": [
+              "technical"
+            ]
+          }
+        },
+        {
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "高速；快速",
+            "en": "high speed"
+          },
+          "examples": [
+            {
+              "en": "The ball left the bat with great velocity.",
+              "zh": "球以极快的速度离开球棒。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

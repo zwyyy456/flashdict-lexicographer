@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "summon",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsʌmən"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsʌmən"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "summons",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsʌmənz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsʌmənz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "summoned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsʌmənd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsʌmənd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "summoned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsʌmənd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsʌmənd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "summoning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsʌmənɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsʌmənɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "summon up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "summon somebody (to do something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "hastily",
+                "urgently",
+                "duly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "传唤（某人）出庭",
+            "en": "to officially order someone to appear in court"
+          },
+          "examples": [
+            {
+              "en": "The witness was summoned to testify in court.",
+              "zh": "证人被传唤出庭作证。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "summon somebody (to something)"
+            },
+            {
+              "text": "summon somebody to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "hastily",
+                "urgently",
+                "duly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "召唤；召来",
+            "en": "to order someone to come to a place"
+          },
+          "examples": [
+            {
+              "en": "The director summoned her assistant to the office.",
+              "zh": "主管把助手叫到办公室。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "summon something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "请求；召请",
+            "en": "to call for or try to obtain something"
+          },
+          "examples": [
+            {
+              "en": "A passerby summoned help after the accident.",
+              "zh": "事故发生后，一位路人呼叫了救援。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "summon something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "召集；召开（会议）",
+            "en": "to arrange an official meeting and call people to attend"
+          },
+          "examples": [
+            {
+              "en": "The mayor summoned an emergency meeting of the council.",
+              "zh": "市长召集市议会召开紧急会议。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "summon something (up)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "barely",
+                "forth",
+                "up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + summon",
+              "items": [
+                "be able to",
+                "can",
+                "try to"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "to try to bring out a quality in yourself, such as courage or strength, when you need it",
+            "zh": "鼓起；振作；使出"
+          },
+          "examples": [
+            {
+              "en": "She summoned the strength to climb the final steps.",
+              "zh": "她鼓起力气爬完了最后几级台阶。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "yield",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "jiːld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "jiːld"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "high",
+                "low"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + yield",
+              "items": [
+                "produce"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "yield + verb",
+              "items": [
+                "jump",
+                "rise",
+                "decline"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "产量；收益",
+            "en": "the total amount of crops, profit or another product that is produced"
+          },
+          "examples": [
+            {
+              "en": "The dry summer reduced the wheat yield.",
+              "zh": "干燥的夏季降低了小麦产量。"
+            },
+            {
+              "en": "The investment offers a steady yield.",
+              "zh": "这项投资能带来稳定的收益。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "jiːld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "jiːld"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "yields",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "jiːldz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "jiːldz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "yielded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈjiːldɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈjiːldɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "yielded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈjiːldɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈjiːldɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "yielding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈjiːldɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈjiːldɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "yield to"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "yield something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "出产；产生；提供",
+            "en": "to produce or provide something, such as a crop, a natural resource, a result or a profit"
+          },
+          "examples": [
+            {
+              "en": "The experiment yielded useful data.",
+              "zh": "实验产生了有用的数据。"
+            },
+            {
+              "en": "These trees yield plenty of fruit.",
+              "zh": "这些树结出很多果实。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "give way",
+              "lookup": "way"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "yield to something/somebody"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "屈服；让步；投降",
+            "en": "to stop resisting or fighting, or agree unwillingly to do something"
+          },
+          "examples": [
+            {
+              "en": "She refused to yield to pressure from her colleagues.",
+              "zh": "她拒绝向同事施加的压力屈服。"
+            },
+            {
+              "en": "Surrounded by the enemy, the soldiers yielded.",
+              "zh": "士兵们被敌人包围后投降了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "yield something/somebody (up) (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "surrender"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "放弃；交出",
+            "en": "to give up possession or control of something so that another person can have it"
+          },
+          "examples": [
+            {
+              "en": "The leader eventually yielded power to her deputy.",
+              "zh": "这位领导人最终把权力交给了副手。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "受压而移动、弯曲或断裂",
+            "en": "to move, bend or break because of pressure or force"
+          },
+          "examples": [
+            {
+              "en": "The branch yielded under his weight.",
+              "zh": "树枝在他的重量下弯了下去。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "yield (to somebody/something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "North American English",
+              "Irish English"
+            ]
+          },
+          "definition": {
+            "zh": "给其他车辆让路",
+            "en": "to let traffic on a larger road go first"
+          },
+          "examples": [
+            {
+              "en": "Drivers must yield to traffic on the main road.",
+              "zh": "司机必须给主路上的车辆让行。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

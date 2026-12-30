@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "deadline",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdedlaɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdedlaɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "deadline for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "strict",
+                "tight"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + deadline",
+              "items": [
+                "face",
+                "have",
+                "work to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "deadline + verb",
+              "items": [
+                "approach",
+                "loom",
+                "near"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "before a/​the deadline",
+                "by a/​the deadline",
+                "deadline for"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "最后期限；截止时间",
+            "en": "the date or time by which something must be done"
+          },
+          "examples": [
+            {
+              "en": "The deadline for submitting the report is Friday.",
+              "zh": "提交报告的截止时间是星期五。"
+            },
+            {
+              "en": "We worked late to meet the deadline.",
+              "zh": "我们工作到很晚以赶上最后期限。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "meet a deadline 按期完成，miss a deadline 未能按期完成，set/extend a deadline 设定/延长截止期限；deadline of 后可接具体日期。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

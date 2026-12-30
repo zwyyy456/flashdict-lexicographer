@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "migrate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "maɪˈɡreɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmaɪɡreɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "migrates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "maɪˈɡreɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmaɪɡreɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "migrated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "maɪˈɡreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmaɪɡreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "migrated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "maɪˈɡreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmaɪɡreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "migrating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "maɪˈɡreɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmaɪɡreɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "north",
+                "northwards",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（随季节变化）迁徙",
+            "en": "to travel regularly from one region to another as the seasons change"
+          },
+          "examples": [
+            {
+              "en": "These whales migrate north each spring.",
+              "zh": "这些鲸每年春天向北迁徙。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "emigrate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "north",
+                "northwards",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "移居；迁移",
+            "en": "to move to another place to live or work"
+          },
+          "examples": [
+            {
+              "en": "Many families migrated to the city in search of jobs.",
+              "zh": "许多家庭为了寻找工作迁往城市。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "migrate 可指国内或跨国迁居。emigrate 特指迁出本国到外国定居，在强调跨国移居时才与 migrate 近义。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "north",
+                "northwards",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "移动；转移",
+            "en": "to move from one place to another"
+          },
+          "examples": [
+            {
+              "en": "The cells migrate through the tissue as the wound heals.",
+              "zh": "伤口愈合时，这些细胞会在组织中移动。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常用于生物学等专业语境，如细胞向其他部位迁移。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "migrate (somebody)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）改用另一计算机系统",
+            "en": "to start using a different computer system, or cause someone to do so"
+          },
+          "examples": [
+            {
+              "en": "The team migrated to a new system last year.",
+              "zh": "团队去年改用了新系统。"
+            },
+            {
+              "en": "The company migrated its staff to the new platform.",
+              "zh": "公司让员工转而使用新平台。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "migrate something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "迁移（程序、硬件或数据）",
+            "en": "to move software, hardware or data from one computer system to another"
+          },
+          "examples": [
+            {
+              "en": "We migrated the customer data to a new server.",
+              "zh": "我们把客户数据迁移到了新服务器。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

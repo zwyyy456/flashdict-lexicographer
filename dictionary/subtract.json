@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "subtract",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səbˈtrækt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səbˈtrækt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "subtracts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈtrækts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈtrækts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "subtracted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈtræktɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈtræktɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "subtracted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈtræktɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈtræktɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "subtracting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈtræktɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈtræktɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "subtract (something) (from something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "take"
+            },
+            {
+              "type": "antonym",
+              "text": "add"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Subtract is used with these nouns as the object:",
+              "items": [
+                "number"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "减；减去",
+            "en": "to take a number or amount away from another"
+          },
+          "examples": [
+            {
+              "en": "Subtract five from twelve and you get seven.",
+              "zh": "十二减去五等于七。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'subtract A from B', take A away from B.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

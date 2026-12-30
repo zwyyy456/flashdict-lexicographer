@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "susceptible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səˈseptəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səˈseptəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "susceptible (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "易受影响的；易受伤害的；易患病的",
+            "en": "easily harmed by something, open to its influence, or at particular risk of catching an illness"
+          },
+          "examples": [
+            {
+              "en": "Young plants are susceptible to frost.",
+              "zh": "幼苗容易受霜冻损害。"
+            },
+            {
+              "en": "He is susceptible to praise.",
+              "zh": "他容易受赞美影响。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "善感的；容易动感情的",
+            "en": "easily affected by feelings and emotions"
+          },
+          "examples": [
+            {
+              "en": "A susceptible child, she cried at sad stories.",
+              "zh": "她小时候很善感，听到悲伤的故事就哭。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "susceptible (of something)"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "容许……的；可以……的",
+            "en": "such that a particular action can be done to it"
+          },
+          "examples": [
+            {
+              "en": "The rules are susceptible of several interpretations.",
+              "zh": "这些规则可以有多种解释。"
+            }
+          ],
+          "explanation": {
+            "en": "Susceptible of is formal and introduces something that can be done to the subject, such as interpreting or improving it. Susceptible to usually introduces something to which the subject is sensitive or vulnerable.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

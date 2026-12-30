@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "memo",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmeməʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmeməʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "memos"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "memo to somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "internal",
+                "classified",
+                "confidential"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of memo",
+              "items": [
+                "copy"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + memo",
+              "items": [
+                "draft",
+                "prepare",
+                "type"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "memo + noun",
+              "items": [
+                "pad",
+                "line"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the memo",
+                "memo about",
+                "memo from"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "内部公务便条；备忘录",
+            "en": "a short official note sent between people in the same organization"
+          },
+          "examples": [
+            {
+              "en": "I sent a memo to the team about the new schedule.",
+              "zh": "我向团队发了一份有关新日程的备忘录。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

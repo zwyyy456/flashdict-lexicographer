@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gear",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡɪə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡɪr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "in vehicle",
+            "zh": "车辆"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + gear",
+                  "items": [
+                    "damage",
+                    "repair",
+                    "crunch",
+                    "grind"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "排挡；传动齿轮装置",
+                "en": "a system of parts in a vehicle that allows the wheels to turn at different rates in relation to the motion of the engine or bicycle pedals"
+              },
+              "examples": [
+                {
+                  "en": "The bicycle's gears need repairing.",
+                  "zh": "这辆自行车的变速装置需要修理。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "in gear"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bottom",
+                    "top",
+                    "high"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + gear",
+                  "items": [
+                    "engage",
+                    "select",
+                    "change"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "gear + noun",
+                  "items": [
+                    "change",
+                    "lever",
+                    "shift"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in (a/​the) gear",
+                    "out of gear"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "挡；挡位",
+                "en": "one of the settings for a vehicle's transmission, chosen to suit its speed and the power it needs"
+              },
+              "examples": [
+                {
+                  "en": "Put the car in first gear before moving off.",
+                  "zh": "起步前先把车挂到一挡。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "equipment/clothes",
+            "zh": "设备；衣服"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "camping",
+                    "climbing",
+                    "fishing"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + gear",
+                  "items": [
+                    "be dressed in",
+                    "have on",
+                    "wear"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in … gear"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（特定活动所需的）装备，用具，衣物",
+                "en": "the equipment or clothes needed for a particular activity"
+              },
+              "examples": [
+                {
+                  "en": "Pack your rain gear before the hike.",
+                  "zh": "徒步前把雨具收好。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "casual",
+                    "designer"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + gear",
+                  "items": [
+                    "be dressed in",
+                    "have on",
+                    "wear"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in … gear"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "衣服",
+                "en": "clothes"
+              },
+              "examples": [
+                {
+                  "en": "He bought some new gear for the party.",
+                  "zh": "他为聚会买了些新衣服。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "possessions",
+            "zh": "所有物"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "个人物品；财物",
+                "en": "the things that a person owns"
+              },
+              "examples": [
+                {
+                  "en": "I left my gear in the spare room.",
+                  "zh": "我把自己的东西留在了空房间里。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "machinery",
+            "zh": "机器"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（特定用途的）器械，装置",
+                "en": "machinery used for a particular purpose"
+              },
+              "examples": [
+                {
+                  "en": "The plane's landing gear was checked before takeoff.",
+                  "zh": "飞机起飞前检查了起落架。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "speed/effort",
+            "zh": "速度／努力"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "（做事的）速度；力度",
+                "en": "the level of speed or effort used to do something"
+              },
+              "examples": [
+                {
+                  "en": "The campaign moved into high gear in the final week.",
+                  "zh": "竞选活动在最后一周进入了全力冲刺阶段。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, gear describes how fast or hard an activity is going, not a part of a vehicle.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "step up a gear（英式）表示加大力度或加快节奏；be in/move into high gear 或 top gear 表示处于或进入高度活跃的状态。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "drugs",
+            "zh": "毒品"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "register": [
+                  "slang"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "毒品",
+                "en": "illegal drugs"
+              },
+              "examples": [
+                {
+                  "en": "The police found gear hidden in the car.",
+                  "zh": "警方在车里发现了藏匿的毒品。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要是吸毒者使用的俚语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "en": "a wheel with teeth around its edge that fit into another toothed part to transmit motion",
+                "zh": "齿轮"
+              },
+              "examples": [
+                {
+                  "en": "The small gear turns the larger one.",
+                  "zh": "小齿轮带动大齿轮转动。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "get your ass in gear | move your ass",
+          "senses": [
+            {
+              "labels": {
+                "sensitivity": [
+                  "offensive"
+                ],
+                "register": [
+                  "slang"
+                ]
+              },
+              "definition": {
+                "zh": "赶快；别磨蹭",
+                "en": "a rude way to tell someone to hurry"
+              },
+              "examples": [
+                {
+                  "en": "Get your ass in gear or we'll miss the bus!",
+                  "zh": "快点，不然我们就赶不上公交车了！"
+                }
+              ],
+              "explanation": {
+                "en": "This is a rude way to tell someone to hurry, so use it with care.",
+                "priority": "medium"
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "text": "get your arse in gear"
+            },
+            {
+              "text": "move your arse"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "get your ass in gear、move your ass 属北美英语；get your arse in gear、move your arse 属英式英语。"
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "get into gear | get something into gear",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（使）开始高效运转",
+                "en": "to start working efficiently, or make something start working efficiently"
+              },
+              "examples": [
+                {
+                  "en": "The team took a few days to get into gear.",
+                  "zh": "团队过了几天才开始高效运转起来。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, get into gear means to start working well, not to change a vehicle's gear.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(slip/be thrown) out of gear",
+          "senses": [
+            {
+              "definition": {
+                "zh": "失去控制",
+                "en": "to be or become out of control"
+              },
+              "examples": [
+                {
+                  "en": "The meeting was thrown out of gear when several people began shouting at once.",
+                  "zh": "几个人同时大喊起来，会议一下子失去了控制。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "change gear",
+          "senses": [
+            {
+              "definition": {
+                "zh": "改变做事方式或力度",
+                "en": "to adopt a new way of working or acting, often by increasing or reducing the effort you put in"
+              },
+              "examples": [
+                {
+                  "en": "After the launch, the team changed gear and focused on support.",
+                  "zh": "发布后，团队改变了工作方式，转而专注于支持工作。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, change gear means to change how you do something, not a vehicle's gear.",
+                "priority": "high"
+              }
+            }
+          ],
+          "patterns": [
+            {
+              "text": "change gears"
+            },
+            {
+              "text": "switch gears"
+            },
+            {
+              "text": "shift gears"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "change gear 为英式用法；复数形式有 change gears、switch gears 和 shift gears。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡɪə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡɪr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "gears",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡɪəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡɪrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "geared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡɪəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡɪrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "geared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡɪəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡɪrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "gearing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡɪərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡɪrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "gear down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "gear to"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "gear towards"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "gear up"
+        }
+      ],
+      "pos": "verb"
+    }
+  ]
+}

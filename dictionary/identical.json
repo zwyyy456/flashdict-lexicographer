@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "identical",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "aɪˈdentɪkl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "aɪˈdentɪkl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "identical to somebody/something"
+            },
+            {
+              "text": "identical with somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "absolutely",
+                "completely",
+                "exactly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "to",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "完全相同的；一模一样的",
+            "en": "exactly the same in every detail"
+          },
+          "examples": [
+            {
+              "en": "The two keys look identical to me.",
+              "zh": "在我看来，这两把钥匙一模一样。"
+            },
+            {
+              "en": "Their answers were almost identical.",
+              "zh": "他们的答案几乎完全一样。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "同一个的",
+            "en": "the very same one"
+          },
+          "examples": [
+            {
+              "en": "We sat at the identical table where we had first met.",
+              "zh": "我们坐在了初次相遇时的同一张桌子旁。"
+            }
+          ],
+          "explanation": {
+            "en": "This means the same one, not just another one that looks the same.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

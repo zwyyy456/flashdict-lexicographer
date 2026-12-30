@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cursor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkɜːsə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkɜːrsər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mouse"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cursor",
+              "items": [
+                "insert",
+                "move",
+                "place"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cursor + noun",
+              "items": [
+                "key"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（计算机屏幕上的）光标，游标",
+            "en": "a movable mark on a computer screen showing where you are working"
+          },
+          "examples": [
+            {
+              "en": "Place the cursor at the end of the sentence and type a period.",
+              "zh": "把光标放在句末，然后输入句号。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "perspiration",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌpɜːspəˈreɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌpɜːrspəˈreɪʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "sweat"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "… of perspiration",
+              "items": [
+                "bead",
+                "drop"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + perspiration",
+              "items": [
+                "wipe",
+                "absorb",
+                "wick away"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "perspiration + verb",
+              "items": [
+                "drip down something",
+                "run down something",
+                "trickle down something"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "汗；汗水",
+            "en": "the liquid produced by your skin when your body gets hot or you feel nervous"
+          },
+          "examples": [
+            {
+              "en": "She wiped the perspiration from her face.",
+              "zh": "她擦去脸上的汗水。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "zh": "排汗；出汗",
+            "en": "the process by which your body produces sweat"
+          },
+          "examples": [
+            {
+              "en": "Perspiration helps the body lose heat.",
+              "zh": "出汗有助于身体散热。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

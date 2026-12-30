@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "depreciate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈpriːʃieɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈpriːʃieɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "depreciates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpriːʃieɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpriːʃieɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "depreciated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "depreciated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "depreciating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpriːʃieɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "appreciate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quickly",
+                "rapidly",
+                "fully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + depreciate",
+              "items": [
+                "be likely to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "by"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "depreciate in value"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "贬值；跌价",
+            "en": "to become less valuable over time"
+          },
+          "examples": [
+            {
+              "en": "The equipment depreciates quickly after purchase.",
+              "zh": "设备购买后很快贬值。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "depreciate something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "将（资产）折旧",
+            "en": "to reduce the recorded value of an asset over a period of time in accounts"
+          },
+          "examples": [
+            {
+              "en": "The firm depreciates its machines over ten years.",
+              "zh": "公司按十年期限对机器计提折旧。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "depreciate something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "贬低；轻视",
+            "en": "to make something seem unimportant or without value"
+          },
+          "examples": [
+            {
+              "en": "I do not want to depreciate her achievements.",
+              "zh": "我不想贬低她的成就。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

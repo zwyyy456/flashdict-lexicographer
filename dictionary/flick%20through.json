@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "flick through",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "flick through something",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "flip through",
+                  "lookup": "flip-through"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "casually",
+                    "nervously",
+                    "quickly",
+                    "absent-mindedly",
+                    "idly"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "definition": {
+                "zh": "快速浏览（书、网站等）",
+                "en": "to look quickly through a book, website, or similar thing without reading it all"
+              },
+              "examples": [
+                {
+                  "en": "I flicked through the catalogue on the train.",
+                  "zh": "我在火车上快速翻看了目录。"
+                }
+              ]
+            },
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "flip through",
+                  "lookup": "flip-through"
+                }
+              ],
+              "definition": {
+                "zh": "不停地切换（电视频道）浏览节目",
+                "en": "to change TV channels quickly to see what is on"
+              },
+              "examples": [
+                {
+                  "en": "He flicked through the channels looking for the match.",
+                  "zh": "他不停地换台找那场比赛。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "especially British English"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

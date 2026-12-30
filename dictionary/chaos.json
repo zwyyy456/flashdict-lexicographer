@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "chaos",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkeɪɒs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkeɪɑːs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in chaos"
+            },
+            {
+              "text": "be thrown/plunged into chaos"
+            },
+            {
+              "text": "descend into chaos"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "absolute",
+                "complete",
+                "pure"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + chaos",
+              "items": [
+                "bring",
+                "cause",
+                "create"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "chaos + verb",
+              "items": [
+                "break out",
+                "ensue",
+                "erupt"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in chaos"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "on the brink of chaos",
+                "to the brink of chaos",
+                "order out of chaos"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "混乱；无秩序状态",
+            "en": "a state of complete confusion and lack of order"
+          },
+          "examples": [
+            {
+              "en": "The station was in chaos after the trains stopped.",
+              "zh": "列车停运后，车站一片混乱。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

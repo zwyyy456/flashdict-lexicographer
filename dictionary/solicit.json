@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "solicit",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səˈlɪsɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səˈlɪsɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "solicits",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈlɪsɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈlɪsɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "solicited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈlɪsɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈlɪsɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "solicited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈlɪsɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈlɪsɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "soliciting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈlɪsɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈlɪsɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "solicit something (from somebody)"
+            },
+            {
+              "text": "solicit somebody (for something)"
+            },
+            {
+              "text": "solicit (for something)"
+            },
+            {
+              "text": "solicit somebody to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "actively"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "请求；征求；筹集；劝请",
+            "en": "to ask for something such as money, help or information, or try to persuade someone to do something"
+          },
+          "examples": [
+            {
+              "en": "The charity solicited donations from local shops.",
+              "zh": "该慈善机构向当地商店募集捐款。"
+            },
+            {
+              "en": "The committee solicited residents for their views.",
+              "zh": "委员会征求了居民的意见。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "solicit (somebody)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "招徕嫖客；拉客",
+            "en": "to offer to have sex with someone for money"
+          },
+          "examples": [
+            {
+              "en": "Police warned the sex workers against soliciting near the station.",
+              "zh": "警方警告这些性工作者不得在车站附近拉客。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the person offers sex for money; this is different from asking for a donation or help.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "上门招揽生意；兜销",
+            "en": "to try to sell goods or services by visiting homes or businesses"
+          },
+          "examples": [
+            {
+              "en": "The sign says that salespeople may not solicit at the office.",
+              "zh": "告示写明推销员不得在办公室招揽生意。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cheque",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tʃek"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tʃek"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "cheque for…"
+            },
+            {
+              "text": "by cheque"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "fat",
+                "large"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cheque/​check",
+              "items": [
+                "issue",
+                "make out",
+                "sign"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cheque/​check + verb",
+              "items": [
+                "bounce",
+                "clear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "cheque/​check + noun",
+              "items": [
+                "account",
+                "card",
+                "guarantee card"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "cheque for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "支票",
+            "en": "a printed form on which you write an amount and sign your name to make a payment"
+          },
+          "examples": [
+            {
+              "en": "She wrote a cheque for fifty pounds.",
+              "zh": "她开了一张五十英镑的支票。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      },
+      "relations": [
+        {
+          "type": "variant",
+          "text": "check (American English)"
+        }
+      ]
+    }
+  ]
+}

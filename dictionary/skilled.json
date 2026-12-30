@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "skilled",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "skɪld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "skɪld"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "skilled in/at something/doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "in",
+                "with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "skilled in the art (of something)"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "有技能的；熟练的",
+            "en": "having the ability, training or experience to do something well"
+          },
+          "examples": [
+            {
+              "en": "She is skilled at repairing old clocks.",
+              "zh": "她擅长修理旧钟表。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "unskilled"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "需要专门技能的",
+            "en": "needing special abilities or training"
+          },
+          "examples": [
+            {
+              "en": "Restoring a painting is skilled work.",
+              "zh": "修复画作是一项需要专门技能的工作。"
+            }
+          ],
+          "explanation": {
+            "en": "Skilled work needs skill; a skilled worker has skill.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义通常放在名词前，如 skilled work，也可以作表语。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mastery",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɑːstəri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmæstəri"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "mastery (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "command"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "absolute",
+                "complete",
+                "total"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mastery",
+              "items": [
+                "have",
+                "demonstrate",
+                "display"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "mastery of",
+                "mastery over"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "精通；熟练掌握",
+            "en": "great knowledge of or skill in something"
+          },
+          "examples": [
+            {
+              "en": "His mastery of the piano impressed the audience.",
+              "zh": "他精湛的钢琴技艺给观众留下了深刻印象。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "mastery (of/over somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "absolute",
+                "complete",
+                "total"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mastery",
+              "items": [
+                "have",
+                "demonstrate",
+                "display"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "mastery of",
+                "mastery over"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "控制；驾驭",
+            "en": "control or power over someone or something"
+          },
+          "examples": [
+            {
+              "en": "She gradually gained mastery over her fear.",
+              "zh": "她逐渐克服了恐惧。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

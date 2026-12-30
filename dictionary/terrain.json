@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "terrain",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "təˈreɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "təˈreɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "flat",
+                "steep",
+                "hilly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + terrain",
+              "items": [
+                "cross",
+                "navigate",
+                "negotiate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across… terrain",
+                "over… terrain"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "地形；地势；地带",
+            "en": "land considered in terms of its natural features"
+          },
+          "examples": [
+            {
+              "en": "The team crossed steep, rocky terrain.",
+              "zh": "队伍穿过了陡峭多岩石的地带。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

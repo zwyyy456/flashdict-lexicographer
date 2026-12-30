@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "equality",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "iˈkwɒləti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "iˈkwɑːləti"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "inequality"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "full",
+                "perfect"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + equality",
+              "items": [
+                "have",
+                "achieve",
+                "demand"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "equality before the law",
+                "equality of opportunity"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "equality between",
+                "equality for",
+                "equality in"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "平等；均等；相等",
+            "en": "the state of having the same rights, status or advantages"
+          },
+          "examples": [
+            {
+              "en": "The campaign calls for equality of opportunity in education.",
+              "zh": "这场运动呼吁教育机会均等。"
+            },
+            {
+              "en": "The law seeks equality between all citizens.",
+              "zh": "这项法律旨在实现所有公民之间的平等。"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
+        },
+        {
+          "definition": {
+            "en": "a mathematical statement that two quantities or expressions have the same value",
+            "zh": "（数学）等式；表示两个量或表达式相等的陈述"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "en": "The equality 2x + x = 3x holds for every value of x.",
+              "zh": "等式 2x + x = 3x 对 x 的所有取值都成立。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

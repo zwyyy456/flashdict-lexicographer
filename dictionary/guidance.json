@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "guidance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɡaɪdns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɡaɪdns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "guidance (on something)"
+            },
+            {
+              "text": "under the guidance of somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "clear",
+                "detailed",
+                "proper"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + guidance",
+              "items": [
+                "give (somebody)",
+                "offer (somebody)",
+                "provide (somebody with)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "guidance + noun",
+              "items": [
+                "counselor"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "under… guidance",
+                "under the guidance of",
+                "guidance about"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "指导；引导；建议",
+            "en": "help or advice, especially from someone older or more experienced"
+          },
+          "examples": [
+            {
+              "en": "Students can seek guidance on choosing a career.",
+              "zh": "学生可以就择业寻求指导。"
+            },
+            {
+              "en": "We learned the craft under her guidance.",
+              "zh": "我们在她的指导下学习了这门手艺。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（火箭、导弹等的）制导，导航",
+            "en": "the use of electronic equipment to keep a rocket, missile, or similar object on its intended flight path"
+          },
+          "examples": [
+            {
+              "en": "The rocket's guidance system keeps it on course.",
+              "zh": "火箭的制导系统使其保持在预定航线上。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

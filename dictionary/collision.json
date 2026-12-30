@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "collision",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈlɪʒn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈlɪʒn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "collision between A and B"
+            },
+            {
+              "text": "collision with somebody/something"
+            },
+            {
+              "text": "in collision with somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "serious",
+                "multiple",
+                "head-on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + collision",
+              "items": [
+                "be involved in",
+                "have",
+                "avoid"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "collision + verb",
+              "items": [
+                "happen",
+                "occur"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the collision",
+                "in collision with",
+                "collision between"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be on a collision course with something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "an impact that occurs when a moving person, vehicle or other object hits someone or something",
+            "zh": "（人、车辆或其他物体的）碰撞；相撞事故"
+          },
+          "examples": [
+            {
+              "en": "Two cyclists were hurt in a collision at the corner.",
+              "zh": "两名骑车人在街角的一次碰撞中受伤。"
+            },
+            {
+              "en": "The satellite was damaged in a collision with a piece of space debris.",
+              "zh": "这颗卫星与一块太空碎片相撞后受损。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "collision between A and B"
+            },
+            {
+              "text": "collision of A and B"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（人、意见等的）冲突；（不同事物的）碰撞",
+            "en": "a strong disagreement between people or opposing ideas, or a meeting of very different things"
+          },
+          "examples": [
+            {
+              "en": "The collision between the two plans delayed the decision.",
+              "zh": "两个计划之间的冲突推迟了决定。"
+            },
+            {
+              "en": "Her paintings show a collision of urban and rural cultures.",
+              "zh": "她的画展现了城乡文化的碰撞。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a collision does not mean that people or things hit each other physically.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be on a collision course (with somebody/something)",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "很可能发生冲突或争端",
+                "en": "to be in a situation likely to cause a serious disagreement"
+              },
+              "examples": [
+                {
+                  "en": "The council is on a collision course with residents over the new road.",
+                  "zh": "市政会和居民很可能因新道路发生冲突。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a collision course means that a serious disagreement is likely, not that a crash has happened.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "朝着可能相撞的方向移动",
+                "en": "to be moving in a direction likely to cause a crash"
+              },
+              "examples": [
+                {
+                  "en": "The two boats were on a collision course in the fog.",
+                  "zh": "两艘船在雾中朝着可能相撞的方向行驶。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

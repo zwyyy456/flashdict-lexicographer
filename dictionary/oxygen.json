@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "oxygen",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɒksɪdʒən"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːksɪdʒən"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "pure",
+                "liquid",
+                "atmospheric"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + oxygen",
+              "items": [
+                "carry",
+                "contain",
+                "absorb"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "oxygen + noun",
+              "items": [
+                "atom",
+                "molecule",
+                "level"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a lack of oxygen",
+                "a supply of oxygen"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "氧；氧气",
+            "en": "a chemical element found in air and water, needed by most living things"
+          },
+          "examples": [
+            {
+              "en": "Fish take oxygen from the water through their gills.",
+              "zh": "鱼用鳃从水中获取氧气。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

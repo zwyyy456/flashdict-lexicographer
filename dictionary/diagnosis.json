@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "diagnosis",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdaɪəɡˈnəʊsɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdaɪəɡˈnəʊsɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "diagnoses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌdaɪəɡˈnəʊsiːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌdaɪəɡˈnəʊsiːz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "diagnosis (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "correct",
+                "right"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + diagnosis",
+              "items": [
+                "establish",
+                "give",
+                "make"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "after diagnosis",
+                "before diagnosis",
+                "diagnosis of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a method of diagnosis"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "诊断；判断；诊断结果",
+            "en": "the process of identifying an illness or the cause of a problem, or the conclusion reached"
+          },
+          "examples": [
+            {
+              "en": "Early diagnosis of the disease can improve treatment.",
+              "zh": "及早诊断这种疾病可以改善治疗效果。"
+            },
+            {
+              "en": "The mechanic's diagnosis was a faulty battery.",
+              "zh": "修车师傅判断是电池出了故障。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

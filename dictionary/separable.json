@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "separable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsepərəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsepərəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "separable (from something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "easily",
+                "readily",
+                "completely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "可分开的；可分别考虑的",
+            "en": "able to be separated from something or considered separately"
+          },
+          "examples": [
+            {
+              "en": "The cost of the repair is separable from the cost of maintenance.",
+              "zh": "维修费用可以与保养费用分开计算。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（短语动词）可分离的",
+            "en": "describing a phrasal verb whose object can go between the verb and its particle or after the particle"
+          },
+          "examples": [
+            {
+              "en": "The phrasal verb ‘pick up’ is separable: you can pick the book up or pick up the book.",
+              "zh": "短语动词 pick up 是可分离的：可以说 pick the book up 或 pick up the book。"
+            }
+          ],
+          "explanation": {
+            "en": "When the object is a pronoun, it normally goes between the verb and the particle: pick it up.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

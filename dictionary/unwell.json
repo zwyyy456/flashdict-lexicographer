@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unwell",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈwel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈwel"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "well"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "feel"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "really",
+                "seriously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不舒服；有病",
+            "en": "ill, especially for a short time"
+          },
+          "examples": [
+            {
+              "en": "I felt unwell after lunch and went to bed.",
+              "zh": "午饭后我感到不舒服，就上床休息了。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "register": [
+          "rather formal"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "laundry",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɔːndri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlɔːndri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "laundries"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "washing"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "clean",
+                "dirty"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "… of laundry",
+              "items": [
+                "pile"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + laundry",
+              "items": [
+                "do",
+                "wash",
+                "fold"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "laundry + noun",
+              "items": [
+                "bag",
+                "basket",
+                "hamper"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "待洗、正在洗或刚洗好的衣物",
+            "en": "clothes and sheets that need washing, are being washed, or have just been washed"
+          },
+          "examples": [
+            {
+              "en": "Put the dirty laundry in the basket.",
+              "zh": "把脏衣物放进篮子里。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + laundry",
+              "items": [
+                "do"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "洗衣物的活",
+            "en": "the job of washing clothes and sheets"
+          },
+          "examples": [
+            {
+              "en": "I'll do the laundry tomorrow morning.",
+              "zh": "我明天早上洗衣服。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "洗衣店；洗衣房",
+            "en": "a place or business where clothes and sheets are washed"
+          },
+          "examples": [
+            {
+              "en": "The hotel sends its sheets to a local laundry.",
+              "zh": "酒店把床单送到当地洗衣房清洗。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "air/wash your dirty laundry/linen in public",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "公开谈论私事或家丑",
+                "en": "to discuss private, especially embarrassing, matters in public"
+              },
+              "examples": [
+                {
+                  "en": "They refused to air their dirty laundry in public.",
+                  "zh": "他们拒绝公开谈论家丑。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression is about sharing private problems, not washing clothes.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      }
+    }
+  ]
+}

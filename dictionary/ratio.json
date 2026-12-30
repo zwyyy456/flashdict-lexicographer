@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ratio",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈreɪʃiəʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈreɪʃiəʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "ratios"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "ratio of A to B"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "low",
+                "gender"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ratio",
+              "items": [
+                "achieve",
+                "have",
+                "improve"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ratio + verb",
+              "items": [
+                "improve",
+                "worsen",
+                "differ"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the ratio",
+                "ratio between",
+                "ratio of something to something"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "比；比例；比率",
+            "en": "the relationship between two amounts, shown by numbers comparing their sizes"
+          },
+          "examples": [
+            {
+              "en": "The ratio of flour to sugar is three to one.",
+              "zh": "面粉与糖的比例是三比一。"
+            }
+          ],
+          "explanation": {
+            "en": "In a ratio of A to B, the first number is for A and the second number is for B.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

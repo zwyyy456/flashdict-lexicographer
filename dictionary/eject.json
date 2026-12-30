@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "eject",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈdʒekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈdʒekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "ejects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈdʒekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈdʒekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "ejected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈdʒektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈdʒektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "ejected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈdʒektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈdʒektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "ejecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈdʒektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈdʒektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "eject somebody (from something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "throw somebody out (of…)",
+              "lookup": "throw-out"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "forcibly",
+                "physically",
+                "summarily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "驱逐；使离开（职位）",
+            "en": "to force someone to leave a place or position"
+          },
+          "examples": [
+            {
+              "en": "Security staff ejected the disruptive spectator from the stadium.",
+              "zh": "安保人员把扰乱秩序的观众赶出了体育场。"
+            },
+            {
+              "en": "The new owners ejected him from his position as manager.",
+              "zh": "新东家解除了他的经理职务。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "eject something (from something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "forcibly",
+                "physically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "喷出；射出；排出",
+            "en": "to push or send something out suddenly and with force"
+          },
+          "examples": [
+            {
+              "en": "The volcano ejected ash high into the air.",
+              "zh": "火山把火山灰喷射到高空。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "safely"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（飞行员从飞机中）弹射逃生",
+            "en": "for a pilot to get clear of an aircraft before it crashes, sometimes by being launched out in a special seat"
+          },
+          "examples": [
+            {
+              "en": "Both pilots ejected before the aircraft hit the sea.",
+              "zh": "飞机坠海前，两名飞行员都弹射逃生了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "eject (something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "en": "to release a disk, tape, etc. from a machine, or to come out of the machine in this way; also, to prepare a computer storage device for safe removal",
+            "zh": "（使磁盘、磁带等）弹出；使（计算机存储设备）可安全移除"
+          },
+          "examples": [
+            {
+              "en": "Press the button to eject the disc.",
+              "zh": "按下按钮弹出光盘。"
+            },
+            {
+              "en": "The tape ejected automatically.",
+              "zh": "磁带自动弹了出来。"
+            },
+            {
+              "en": "Remember to eject your USB drive before unplugging it.",
+              "zh": "拔出U盘前，记得先执行安全弹出操作。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

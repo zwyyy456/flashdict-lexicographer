@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "barometer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bəˈrɒmɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bəˈrɑːmɪtər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "aneroid"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + barometer",
+              "items": [
+                "check",
+                "read",
+                "tap"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "barometer + verb",
+              "items": [
+                "rise",
+                "drop",
+                "fall"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "气压计；晴雨表",
+            "en": "an instrument that measures air pressure, used to help predict weather or determine height"
+          },
+          "examples": [
+            {
+              "en": "The barometer shows that air pressure is falling.",
+              "zh": "气压计显示气压正在下降。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "good",
+                "reliable"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "barometer of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "晴雨表；指标",
+            "en": "something that shows changes in a situation"
+          },
+          "examples": [
+            {
+              "en": "Ticket sales can be a barometer of public interest.",
+              "zh": "票房可以成为衡量公众兴趣的指标。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shareholder",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈʃeəhəʊldə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈʃerhəʊldər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + shareholder",
+              "items": [
+                "defraud",
+                "reward"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "shareholder + verb",
+              "items": [
+                "vote",
+                "approve"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "shareholder in"
+              ]
+            }
+          ],
+          "definition": {
+            "en": "a person or organization that owns one or more shares of a company or business",
+            "zh": "股东"
+          },
+          "examples": [
+            {
+              "en": "Each shareholder received a copy of the annual report.",
+              "zh": "每位股东都收到了一份年度报告。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

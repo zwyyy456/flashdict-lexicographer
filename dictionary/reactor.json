@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reactor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "riˈæktə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "riˈæktər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "nuclear",
+                "nuclear-power",
+                "breeder"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + reactor",
+              "items": [
+                "build",
+                "operate",
+                "run"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "reactor + verb",
+              "items": [
+                "operate",
+                "run"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "reactor + noun",
+              "items": [
+                "building",
+                "site",
+                "design"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "核反应堆",
+            "en": "a large structure in which nuclear energy is produced"
+          },
+          "examples": [
+            {
+              "en": "Engineers shut down the reactor for inspection.",
+              "zh": "工程师关闭了反应堆以进行检查。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

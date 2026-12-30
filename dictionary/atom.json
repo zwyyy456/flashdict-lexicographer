@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "atom",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈætəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈætəm"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "charged",
+                "unstable",
+                "carbon"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + atom",
+              "items": [
+                "split"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "atom + noun",
+              "items": [
+                "bomb"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "原子",
+            "en": "the smallest part of a chemical element that can exist alone or combine with other atoms"
+          },
+          "examples": [
+            {
+              "en": "A water molecule contains two hydrogen atoms and one oxygen atom.",
+              "zh": "一个水分子含有两个氢原子和一个氧原子。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "一点儿；极少量",
+            "en": "a very small amount of something, used for emphasis"
+          },
+          "examples": [
+            {
+              "en": "There was not an atom of doubt in her mind.",
+              "zh": "她心中没有一丝疑虑。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, an atom means a tiny amount, not a part of a chemical element.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unaware",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌʌnəˈweə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌʌnəˈwer"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unaware of something"
+            },
+            {
+              "text": "unaware that…"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "aware"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "entirely",
+                "quite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不知道的；未察觉的",
+            "en": "having no knowledge of something or failing to notice what is going on"
+          },
+          "examples": [
+            {
+              "en": "He was unaware of the change in schedule.",
+              "zh": "他不知道日程有了变化。"
+            },
+            {
+              "en": "I was unaware that anyone was listening.",
+              "zh": "我没意识到有人在听。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dissimilar",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈsɪmɪlə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈsɪmɪlər"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "dissimilar (from/to somebody/something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "similar"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "markedly",
+                "radically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不同的；不相似的",
+            "en": "not the same or similar"
+          },
+          "examples": [
+            {
+              "en": "The two approaches are dissimilar in several ways.",
+              "zh": "这两种方法在几个方面有所不同。"
+            },
+            {
+              "en": "Her proposal is not dissimilar to yours.",
+              "zh": "她的提议与你的颇为相似。"
+            }
+          ],
+          "explanation": {
+            "en": "Not dissimilar means somewhat similar, though not necessarily the same.",
+            "priority": "high"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

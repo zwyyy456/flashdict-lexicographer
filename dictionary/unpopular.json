@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unpopular",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈpɒpjələ(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈpɑːpjələr"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unpopular with/among somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "popular"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "among",
+                "with"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不受欢迎的；不得人心的",
+            "en": "not liked by a person or group of people"
+          },
+          "examples": [
+            {
+              "en": "The new parking rules are unpopular with local shopkeepers.",
+              "zh": "新的停车规定不受当地店主欢迎。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

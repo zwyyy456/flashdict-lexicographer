@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bushel",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbʊʃl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbʊʃl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "蒲式耳（谷物、水果的容量单位，等于八加仑）",
+            "en": "a unit for measuring grain or fruit, equal to eight gallons"
+          },
+          "examples": [
+            {
+              "en": "The farmer sold a bushel of apples.",
+              "zh": "农场主卖出了一蒲式耳苹果。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "bushels (of something)"
+            }
+          ],
+          "grammar": {
+            "number": "plural_only"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "大量；许多",
+            "en": "a large amount of something"
+          },
+          "examples": [
+            {
+              "en": "We had bushels of fun at the fair.",
+              "zh": "我们在集市上玩得非常开心。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "hide your light under a bushel",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不显露自己的才能",
+                "en": "to keep people from knowing how good you are at something"
+              },
+              "examples": [
+                {
+                  "en": "Don't hide your light under a bushel; show them your paintings.",
+                  "zh": "别把自己的才能藏起来，让他们看看你的画吧。"
+                }
+              ],
+              "explanation": {
+                "en": "This means hiding your abilities, not a light.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

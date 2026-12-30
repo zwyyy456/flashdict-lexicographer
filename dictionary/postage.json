@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "postage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpəʊstɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpəʊstɪdʒ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + postage",
+              "items": [
+                "pay",
+                "cover",
+                "include"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "postage + noun",
+              "items": [
+                "meter",
+                "stamp",
+                "costs"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for postage",
+                "in postage",
+                "postage on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "postage and handling",
+                "postage and packing",
+                "postage paid"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "邮资；邮费",
+            "en": "the money paid to send something by post"
+          },
+          "examples": [
+            {
+              "en": "The price includes postage and packing.",
+              "zh": "价格包含邮费和包装费。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

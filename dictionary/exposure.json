@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "exposure",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈspəʊʒə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈspəʊʒər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "to something harmful",
+            "zh": "有害事物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "exposure (to something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "high",
+                    "massive",
+                    "maximum"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + exposure",
+                  "items": [
+                    "receive",
+                    "suffer",
+                    "suffer from"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "exposure to"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "暴露于；遭受（危险或不快）",
+                "en": "the state of being without protection from something harmful or unpleasant"
+              },
+              "examples": [
+                {
+                  "en": "Workers must limit their exposure to dust.",
+                  "zh": "工人必须尽量减少接触粉尘。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "showing truth",
+            "zh": "揭露事实"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1",
+                  "wordLists": [
+                    "Oxford5000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "揭露；曝光",
+                "en": "the revealing of hidden facts, especially bad or dishonest ones"
+              },
+              "examples": [
+                {
+                  "en": "The exposure of the fraud led to an inquiry.",
+                  "zh": "这起欺诈被揭露后引发了调查。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "exposure of somebody/something"
+                },
+                {
+                  "text": "exposure as something"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "exposure of 后接被揭露的事实、行为或人物；exposure as 后接被揭露的真实身份，如 exposure as a spy（间谍身份被揭露）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on TV/in newspapers, etc.",
+            "zh": "电视、报章等"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "media",
+                    "press",
+                    "television"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + exposure",
+                  "items": [
+                    "give somebody/​something",
+                    "provide",
+                    "gain"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "媒体报道；曝光",
+                "en": "attention received through television, newspapers or other media"
+              },
+              "examples": [
+                {
+                  "en": "The band's first tour brought it national exposure.",
+                  "zh": "乐队的首次巡演使它获得了全国媒体的关注。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "to something new",
+            "zh": "新事物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "exposure to something"
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "接触；体验",
+                "en": "the experience of or chance to experience something new or different"
+              },
+              "examples": [
+                {
+                  "en": "The exchange gave students exposure to another language.",
+                  "zh": "交流活动让学生有机会接触另一种语言。"
+                }
+              ],
+              "explanation": {
+                "en": "Exposure to something new can be positive; it does not always mean danger.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "medical condition",
+            "zh": "身体状况"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "受寒；因长时间无防护地处于严寒中造成的身体损害",
+                "en": "a harmful condition caused by being outside in severe cold for too long without protection"
+              },
+              "examples": [
+                {
+                  "en": "The lost walker was treated for exposure.",
+                  "zh": "那名迷路的徒步者因受寒接受了治疗。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "photographs",
+            "zh": "照片"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "曝光时间",
+                "en": "the length of time light is allowed into a camera for a photograph"
+              },
+              "examples": [
+                {
+                  "en": "A longer exposure captured the stars.",
+                  "zh": "较长的曝光时间拍下了星星。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一张底片；一格胶片",
+                "en": "a length of camera film used to take one photograph"
+              },
+              "examples": [
+                {
+                  "en": "She used the first exposure on the new roll for a test shot.",
+                  "zh": "她用新胶卷的第一格试拍了一张。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "showing something hidden",
+            "zh": "使暴露"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "full",
+                    "public"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "暴露；显露",
+                "en": "the act of showing something usually hidden"
+              },
+              "examples": [
+                {
+                  "en": "The storm damaged the roof, causing exposure of the beams.",
+                  "zh": "暴风雨损坏了屋顶，使横梁露了出来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "金融风险敞口",
+                "en": "the amount of financial risk a person or company faces"
+              },
+              "examples": [
+                {
+                  "en": "The bank reduced its exposure to risky loans.",
+                  "zh": "银行降低了高风险贷款的风险敞口。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（建筑、山等的）朝向",
+                "en": "the direction a building, hill or other place faces"
+              },
+              "examples": [
+                {
+                  "en": "The room has a western exposure.",
+                  "zh": "这个房间朝西。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "definition": {
+                "en": "the total amount of light that reaches the film or image sensor when a photograph is taken",
+                "zh": "（摄影）曝光量"
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "examples": [
+                {
+                  "en": "Increase the exposure to capture more detail in the shadows.",
+                  "zh": "增加曝光量，以拍出阴影中的更多细节。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

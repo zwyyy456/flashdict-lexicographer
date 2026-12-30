@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "percussion",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pəˈkʌʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pərˈkʌʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on percussion"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "tuned",
+                "untuned",
+                "live"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "percussion + noun",
+              "items": [
+                "instrument",
+                "player",
+                "section"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "打击乐器",
+            "en": "musical instruments played by hitting them, such as drums"
+          },
+          "examples": [
+            {
+              "en": "Maya plays percussion in the band.",
+              "zh": "玛雅在乐队中演奏打击乐器。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "打击乐器组",
+            "en": "the people who play percussion instruments in an orchestra or band"
+          },
+          "examples": [
+            {
+              "en": "The percussion enters after the strings.",
+              "zh": "打击乐器组在弦乐组之后加入演奏。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "the percussion (section)"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "en": "the noise or shock produced when objects collide forcefully",
+            "zh": "猛烈撞击声；撞击造成的震动"
+          },
+          "examples": [
+            {
+              "en": "The percussion of the falling steel beam against the concrete floor could be heard throughout the building.",
+              "zh": "钢梁坠落并猛烈撞击混凝土地面的声音传遍了整栋楼。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

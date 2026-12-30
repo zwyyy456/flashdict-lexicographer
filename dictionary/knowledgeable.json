@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "knowledgeable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈnɒlɪdʒəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈnɑːlɪdʒəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "knowledgeable (about something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "well informed",
+              "lookup": "well-informed"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "sound"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "知识渊博的；有见识的",
+            "en": "knowing a lot, especially about a particular subject"
+          },
+          "examples": [
+            {
+              "en": "Our guide is knowledgeable about local history.",
+              "zh": "我们的导游对当地历史很有见识。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

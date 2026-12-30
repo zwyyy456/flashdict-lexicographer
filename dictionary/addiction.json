@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "addiction",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈdɪkʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈdɪkʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "addiction to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "alcohol",
+                "cocaine",
+                "drug"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + addiction",
+              "items": [
+                "become",
+                "turn into",
+                "have"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "addiction to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "成瘾；上瘾",
+            "en": "a condition in which someone cannot give up a particular activity or the use of a substance, especially one that harms them"
+          },
+          "examples": [
+            {
+              "en": "She sought treatment for her addiction to alcohol.",
+              "zh": "她为戒酒瘾寻求治疗。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "入迷；嗜好",
+            "en": "a strong desire to do or have something regularly"
+          },
+          "examples": [
+            {
+              "en": "His addiction to crossword puzzles began at school.",
+              "zh": "他从上学时就迷上了填字游戏。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, addiction can mean a strong liking, not a medical condition.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

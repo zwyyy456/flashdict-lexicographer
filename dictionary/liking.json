@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "liking",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlaɪkɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlaɪkɪŋ"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "liking (for somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "great",
+                "particular",
+                "special"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + liking",
+              "items": [
+                "have",
+                "develop",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for somebody’s liking",
+                "to somebody’s liking",
+                "liking for"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "喜欢；喜好",
+            "en": "a feeling of liking someone or something"
+          },
+          "examples": [
+            {
+              "en": "She has a liking for old films.",
+              "zh": "她喜欢老电影。"
+            },
+            {
+              "en": "The puppy took a liking to its new owner.",
+              "zh": "小狗喜欢上了它的新主人。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "for your liking",
+          "senses": [
+            {
+              "definition": {
+                "en": "used when the degree of a quality is higher or lower than someone would prefer",
+                "zh": "对某人来说（过于……或不够……）"
+              },
+              "examples": [
+                {
+                  "en": "The soup was too salty for my liking.",
+                  "zh": "这汤对我来说太咸了。"
+                },
+                {
+                  "en": "The screen isn't bright enough for my liking.",
+                  "zh": "这个屏幕对我来说还不够亮。"
+                }
+              ],
+              "explanation": {
+                "en": "Use it in patterns such as too … for my liking and not … enough for my liking.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "to your liking",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "合某人的意；适合某人的口味",
+                "en": "suitable or pleasing to someone"
+              },
+              "examples": [
+                {
+                  "en": "I hope the room is to your liking.",
+                  "zh": "希望这个房间合您的意。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

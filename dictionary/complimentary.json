@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "complimentary",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌkɒmplɪˈmentri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌkɑːmplɪˈmentri"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "免费的；赠送的",
+            "en": "given free of charge"
+          },
+          "examples": [
+            {
+              "en": "Guests receive complimentary breakfast.",
+              "zh": "客人可享用免费早餐。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "complimentary (about something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "uncomplimentary"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "赞美的；称赞的",
+            "en": "expressing praise or admiration"
+          },
+          "examples": [
+            {
+              "en": "The reviewer was complimentary about the acting.",
+              "zh": "评论者称赞了演员的表演。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

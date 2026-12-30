@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "aptitude",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæptɪtjuːd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæptɪtuːd"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "talent"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "aptitude for something"
+            },
+            {
+              "text": "aptitude for doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "great",
+                "intrinsic",
+                "natural"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + aptitude",
+              "items": [
+                "have",
+                "display",
+                "show"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "aptitude + noun",
+              "items": [
+                "test"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "aptitude for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "天资；天赋",
+            "en": "a natural ability to do or learn something"
+          },
+          "examples": [
+            {
+              "en": "Maya showed an aptitude for learning languages.",
+              "zh": "玛雅展现了学习语言的天赋。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "aptitude test",
+          "senses": [
+            {
+              "definition": {
+                "zh": "能力倾向测验",
+                "en": "a test that measures someone's natural abilities, often for a job or course"
+              },
+              "examples": [
+                {
+                  "en": "Applicants take an aptitude test before the interview.",
+                  "zh": "申请者在面试前要参加能力倾向测验。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

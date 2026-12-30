@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "manuscript",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmænjuskrɪpt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmænjuskrɪpt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in manuscript"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "original",
+                "autograph",
+                "handwritten"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of manuscript",
+              "items": [
+                "copy"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + manuscript",
+              "items": [
+                "write",
+                "prepare",
+                "type"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "manuscript + noun",
+              "items": [
+                "page",
+                "form",
+                "submission"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in manuscript"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "an unprinted version of a written or musical work",
+            "zh": "（书、乐曲等的）手稿；原稿"
+          },
+          "examples": [
+            {
+              "en": "The publisher returned her manuscript with suggestions.",
+              "zh": "出版商退回了她的书稿，并提出了建议。"
+            }
+          ],
+          "explanation": {
+            "en": "A manuscript can be typed; it does not have to be written by hand.",
+            "priority": "medium"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "ancient",
+                "early",
+                "medieval"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "manuscript + verb",
+              "items": [
+                "survive"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "manuscript + noun",
+              "items": [
+                "illumination",
+                "collection"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "（印刷术发明以前的）手写本，手抄本",
+            "en": "a handwritten book or document dating from the time when printing had not yet been invented"
+          },
+          "examples": [
+            {
+              "en": "The library keeps a medieval manuscript in a glass case.",
+              "zh": "图书馆把一部中世纪手抄本保存在玻璃柜中。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

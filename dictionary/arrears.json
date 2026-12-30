@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "arrears",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈrɪəz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈrɪrz"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "debt",
+                "mortgage",
+                "rent"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + arrears",
+              "items": [
+                "fall into",
+                "get into",
+                "owe"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "arrears + verb",
+              "items": [
+                "amount to something",
+                "total something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in arrears",
+                "arrears on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "逾期欠款",
+            "en": "money that is owed because it was not paid on time"
+          },
+          "examples": [
+            {
+              "en": "They have paid off their rent arrears.",
+              "zh": "他们已还清拖欠的租金。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be in arrears | get/fall into arrears",
+          "senses": [
+            {
+              "definition": {
+                "zh": "拖欠；到期未付",
+                "en": "to be late in paying money that is owed"
+              },
+              "examples": [
+                {
+                  "en": "She fell into arrears with her loan payments.",
+                  "zh": "她拖欠了贷款还款。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in arrears",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（工资等）在工作完成后支付",
+                "en": "paid after the work or period being paid for has ended"
+              },
+              "examples": [
+                {
+                  "en": "Staff are paid in arrears at the end of each month.",
+                  "zh": "员工的工资在每月月底结算支付。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, in arrears means payment comes after the period of work; it does not mean the payment is late.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义主要见于英式英语。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

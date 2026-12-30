@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "loaded",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈləʊdɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈləʊdɪd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "full",
+            "zh": "满"
+          },
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "laden"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "loaded (with something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "heavily",
+                    "fully",
+                    "lightly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                }
+              ],
+              "definition": {
+                "zh": "装有货物或其他物品的；满载的",
+                "en": "carrying goods or other items, or having them packed inside"
+              },
+              "examples": [
+                {
+                  "en": "The loaded truck moved slowly up the hill.",
+                  "zh": "满载的卡车缓缓爬上山坡。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "loaded with something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "heavily",
+                    "fully",
+                    "lightly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                }
+              ],
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "充满……的；富含……的",
+                "en": "containing a lot of something or full of a particular quality"
+              },
+              "examples": [
+                {
+                  "en": "The sauce is loaded with salt.",
+                  "zh": "这种酱含盐量很高。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "rich",
+            "zh": "富有"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "很有钱的",
+                "en": "very rich"
+              },
+              "examples": [
+                {
+                  "en": "They own several houses, so they must be loaded.",
+                  "zh": "他们有好几栋房子，肯定很有钱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "advantage/disadvantage",
+            "zh": "有利；不利"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "loaded in favour of somebody/something"
+                },
+                {
+                  "text": "loaded against somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "heavily",
+                    "very",
+                    "rather"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "against",
+                    "in favour/​favor of"
+                  ]
+                }
+              ],
+              "definition": {
+                "zh": "不公平地对……有利或不利的",
+                "en": "unfairly giving an advantage or disadvantage to someone or something"
+              },
+              "examples": [
+                {
+                  "en": "The rules are loaded against small businesses.",
+                  "zh": "这些规则对小企业不公平。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "the dice/odds are loaded against somebody/something 表示形势对某人或某事不利，成功或获胜的可能性很小。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "word/statement",
+            "zh": "言语；陈述"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "heavily",
+                    "very",
+                    "rather"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "loaded + noun",
+                  "items": [
+                    "question",
+                    "word",
+                    "statement"
+                  ]
+                }
+              ],
+              "definition": {
+                "zh": "含有言外之意的；有诱导性的",
+                "en": "having a hidden meaning intended to influence how people think"
+              },
+              "examples": [
+                {
+                  "en": "Calling it a failure is a loaded statement.",
+                  "zh": "称其为失败是带有倾向性的说法。"
+                },
+                {
+                  "en": "The interviewer asked a loaded question that assumed she was guilty.",
+                  "zh": "采访者提出了一个诱导性问题，预设她有罪。"
+                }
+              ],
+              "explanation": {
+                "en": "A loaded question can contain an idea that the listener may not accept.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "gun/camera",
+            "zh": "枪支；照相机"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "装有子弹、胶卷等的",
+                "en": "containing bullets, film or something similar"
+              },
+              "examples": [
+                {
+                  "en": "Never point a loaded gun at anyone.",
+                  "zh": "绝不要把装有子弹的枪指向任何人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "drunk",
+            "zh": "喝醉"
+          },
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "烂醉的",
+                "en": "very drunk"
+              },
+              "examples": [
+                {
+                  "en": "He was loaded when he left the bar.",
+                  "zh": "他离开酒吧时已经烂醉。"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "loaded dice",
+          "senses": [
+            {
+              "definition": {
+                "zh": "做了手脚的骰子；灌铅骰子",
+                "en": "dice weighted to make a particular side come up, used for cheating"
+              },
+              "examples": [
+                {
+                  "en": "The player was caught using loaded dice.",
+                  "zh": "那名玩家使用做了手脚的骰子时被抓住了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

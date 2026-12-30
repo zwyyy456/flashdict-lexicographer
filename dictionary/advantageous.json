@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "advantageous",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌædvənˈteɪdʒəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌædvənˈteɪdʒəs"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "advantageous (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "beneficial"
+            },
+            {
+              "type": "antonym",
+              "text": "disadvantageous"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "有利的；有益的",
+            "en": "helpful or likely to bring success in a particular situation"
+          },
+          "examples": [
+            {
+              "en": "The new location is advantageous to small businesses.",
+              "zh": "新地点对小企业有利。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "insoluble",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈsɒljəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈsɑːljəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "almost",
+                "apparently",
+                "seemingly"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "无法解决的；不能解释的",
+            "en": "impossible to solve or explain"
+          },
+          "examples": [
+            {
+              "en": "The two sides faced an apparently insoluble disagreement.",
+              "zh": "双方面临着一个似乎无法解决的分歧。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "insoluble (in something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "soluble"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "relatively",
+                "almost"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "不溶的；不能溶解的",
+            "en": "not able to dissolve in a liquid"
+          },
+          "examples": [
+            {
+              "en": "Sand is insoluble in water.",
+              "zh": "沙子不溶于水。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

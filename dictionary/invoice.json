@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "invoice",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪnvɔɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪnvɔɪs"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "bill"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "outstanding",
+                "unpaid",
+                "paid"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + invoice",
+              "items": [
+                "issue",
+                "raise",
+                "render"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "invoice + noun",
+              "items": [
+                "price",
+                "value"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "发票；费用清单",
+            "en": "a list of goods supplied or work done, showing how much must be paid"
+          },
+          "examples": [
+            {
+              "en": "Please pay the invoice within thirty days.",
+              "zh": "请在三十天内支付发票所列款项。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪnvɔɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪnvɔɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "invoices",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪnvɔɪsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪnvɔɪsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "invoiced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪnvɔɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪnvɔɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "invoiced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪnvɔɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪnvɔɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "invoicing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪnvɔɪsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪnvɔɪsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "invoice somebody (for something)"
+            },
+            {
+              "text": "invoice something (to somebody/something)"
+            }
+          ],
+          "definition": {
+            "zh": "向……开具或发送发票；将……开列在账单上",
+            "en": "to write or send a bill for goods or work"
+          },
+          "examples": [
+            {
+              "en": "We will invoice you for the repairs next week.",
+              "zh": "我们下周会向你开具维修费用发票。"
+            },
+            {
+              "en": "Please invoice the equipment to the department.",
+              "zh": "请把设备费用开到该部门的账上。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "多用于商务语境。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

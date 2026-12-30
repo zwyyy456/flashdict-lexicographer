@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "testify",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtestɪfaɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtestɪfaɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "testifies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪfaɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪfaɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "testified",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪfaɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪfaɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "testified",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪfaɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪfaɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "testifying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪfaɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪfaɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "testify to"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "testify against somebody/something"
+            },
+            {
+              "text": "testify for somebody/something"
+            },
+            {
+              "text": "testify about something"
+            },
+            {
+              "text": "testify to something/to doing something"
+            },
+            {
+              "text": "testify (that)…"
+            },
+            {
+              "text": "+ speech"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "falsely",
+                "truthfully",
+                "publicly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + testify",
+              "items": [
+                "ask somebody to",
+                "call somebody to",
+                "call upon somebody to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "before",
+                "for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "testify in court",
+                "testify under oath"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（尤指出庭）作证",
+            "en": "to make a statement about what happened or what is true, especially in court"
+          },
+          "examples": [
+            {
+              "en": "Two neighbors testified about the accident.",
+              "zh": "两位邻居就事故作了证。"
+            },
+            {
+              "en": "He agreed to testify against the driver.",
+              "zh": "他同意作证指控那名司机。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "testify (that)…"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（凭证据）证实，证明",
+            "en": "to confirm something on the basis of what you know or have witnessed"
+          },
+          "examples": [
+            {
+              "en": "Her teachers can testify that she works hard.",
+              "zh": "她的老师可以证明她学习努力。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "公开见证对上帝的信仰；诉说上帝给予自己的帮助",
+            "en": "to speak publicly about your belief in God or how God has helped you"
+          },
+          "examples": [
+            {
+              "en": "She testified about how her faith had helped her through illness.",
+              "zh": "她公开讲述了信仰如何帮助她度过病痛。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "written"
+            ]
+          },
+          "definition": {
+            "zh": "表明；证明",
+            "en": "to show clearly that something is true"
+          },
+          "examples": [
+            {
+              "en": "The worn steps testify to years of heavy use.",
+              "zh": "磨损的台阶表明这里多年来使用频繁。"
+            }
+          ],
+          "explanation": {
+            "en": "Things as well as people can testify to something by showing that it is true.",
+            "priority": "high"
+          },
+          "patterns": [
+            {
+              "text": "testify to something"
+            },
+            {
+              "text": "testify (that)…"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

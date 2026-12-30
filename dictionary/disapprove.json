@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "disapprove",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdɪsəˈpruːv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdɪsəˈpruːv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "disapproves",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "disapproved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "disapproved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "disapproving",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌdɪsəˈpruːvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "disapprove of somebody/something"
+            },
+            {
+              "text": "disapprove something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "approve"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "strongly",
+                "thoroughly",
+                "morally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "不赞成；认为不好或不合适",
+            "en": "to think that someone or something is bad or unsuitable"
+          },
+          "examples": [
+            {
+              "en": "His family disapproved of his decision to leave school.",
+              "zh": "他的家人不赞成他退学的决定。"
+            }
+          ],
+          "explanation": {
+            "en": "To express an opinion, disapprove of someone or something is usual. A direct object is also possible, but disapprove something can mean officially rejecting it.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "disapprove something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "approve"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "正式否决；不批准",
+            "en": "to officially refuse to agree to a plan or request"
+          },
+          "examples": [
+            {
+              "en": "The agency disapproved their request for extra funding.",
+              "zh": "该机构没有批准他们增加经费的请求。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "conscription",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈskrɪpʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈskrɪpʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "conscription (of somebody) (into something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "universal",
+                "military",
+                "compulsory"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + conscription",
+              "items": [
+                "introduce",
+                "abolish",
+                "end"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "征兵；义务兵役制",
+            "en": "a system in which the law forces people to serve in the military"
+          },
+          "examples": [
+            {
+              "en": "The government introduced conscription during the war.",
+              "zh": "政府在战争期间实行了征兵制。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "especially British English"
+        ]
+      }
+    }
+  ]
+}

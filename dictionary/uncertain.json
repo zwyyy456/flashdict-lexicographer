@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "uncertain",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈsɜːtn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈsɜːrtn"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "uncertain (about/of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "certain"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "deeply",
+                "very",
+                "rather"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "as to",
+                "of"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "拿不准的；无把握的",
+            "en": "not sure about something"
+          },
+          "examples": [
+            {
+              "en": "I'm uncertain whether the shop is open today.",
+              "zh": "我不确定这家店今天是否营业。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "多变的；难以预料的",
+            "en": "likely to change, especially in an unpleasant way"
+          },
+          "examples": [
+            {
+              "en": "The uncertain weather made planning difficult.",
+              "zh": "变幻莫测的天气让计划变得困难。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "unclear"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "不确定的；未决定的",
+            "en": "not definite or decided"
+          },
+          "examples": [
+            {
+              "en": "The date of the meeting is still uncertain.",
+              "zh": "会议日期仍未确定。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "hesitant"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "deeply",
+                "very",
+                "rather"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "as to",
+                "of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "缺乏信心的；不稳的",
+            "en": "not confident or steady"
+          },
+          "examples": [
+            {
+              "en": "After the operation, he took a few uncertain steps.",
+              "zh": "手术后，他不稳地走了几步。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in no uncertain terms",
+          "senses": [
+            {
+              "definition": {
+                "zh": "明确而坚决地；毫不含糊地",
+                "en": "very clearly and strongly"
+              },
+              "examples": [
+                {
+                  "en": "She told us in no uncertain terms to leave the garden alone.",
+                  "zh": "她明确而坚决地告诉我们不要碰花园里的东西。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase means very clearly, even though it contains the word ‘no’.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

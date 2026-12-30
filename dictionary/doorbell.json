@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "doorbell",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdɔːbel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdɔːrbel"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + doorbell",
+              "items": [
+                "press",
+                "ring",
+                "answer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "doorbell + verb",
+              "items": [
+                "chime",
+                "ring",
+                "sound"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a ring on the doorbell"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "门铃",
+            "en": "a bell operated by a button outside a building to let people inside know someone is there"
+          },
+          "examples": [
+            {
+              "en": "Ring the doorbell when you arrive.",
+              "zh": "你到的时候按门铃。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

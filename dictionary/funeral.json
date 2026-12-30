@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "funeral",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfjuːnərəl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfjuːnərəl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "family",
+                "private",
+                "public"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + funeral",
+              "items": [
+                "attend",
+                "come to",
+                "go to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "funeral + verb",
+              "items": [
+                "be held",
+                "take place"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "funeral + noun",
+              "items": [
+                "ceremony",
+                "mass",
+                "obsequies"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the funeral"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "葬礼；丧礼",
+            "en": "a ceremony for burying or cremating a dead person"
+          },
+          "examples": [
+            {
+              "en": "Her funeral will take place on Friday.",
+              "zh": "她的葬礼将在星期五举行。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "it’s your funeral",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "你这是自找麻烦（警告对方后果只能由自己承担）",
+                "en": "a warning that any trouble caused by the listener's own actions will be theirs alone to deal with"
+              },
+              "examples": [
+                {
+                  "en": "If you want to ignore the warning, it's your funeral.",
+                  "zh": "如果你要无视警告，后果就由你自己承担。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a warning about the results of a choice, not a statement about a real funeral.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

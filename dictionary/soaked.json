@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "soaked",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səʊkt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səʊkt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "soaked (with something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "absolutely",
+                "completely",
+                "thoroughly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "soaked to the bone",
+                "soaked to the skin"
+              ]
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "湿透的",
+            "en": "very wet, or wearing very wet clothes"
+          },
+          "examples": [
+            {
+              "en": "We got soaked walking back in the rain.",
+              "zh": "我们冒雨走回来，浑身都湿透了。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "浸透了……的；被……浸湿的",
+            "en": "completely wet with the substance named, used after a noun to form an adjective"
+          },
+          "examples": [
+            {
+              "en": "She picked up the rain-soaked blanket.",
+              "zh": "她捡起那条被雨水浸透的毯子。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "be soaked in/with something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "充满某种特质",
+                "en": "to be full of a particular quality"
+              },
+              "examples": [
+                {
+                  "en": "The old town is soaked in history.",
+                  "zh": "这座古镇充满历史韵味。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, soaked describes a strong quality, not actual wetness.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

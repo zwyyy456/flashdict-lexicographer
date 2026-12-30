@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "justification",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdʒʌstɪfɪˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdʒʌstɪfɪˈkeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "justification for doing something"
+            },
+            {
+              "text": "justification for something"
+            },
+            {
+              "text": "with (some) justification"
+            },
+            {
+              "text": "without justification"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "every",
+                "some"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + justification",
+              "items": [
+                "give (somebody)",
+                "offer (somebody)",
+                "provide (somebody with)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in justification",
+                "with justification",
+                "without justification"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "正当理由",
+            "en": "a good reason for something being done or existing"
+          },
+          "examples": [
+            {
+              "en": "There is no justification for the delay.",
+              "zh": "这种拖延没有正当理由。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in justification (of somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "作为对……的解释或辩护",
+                "en": "as an explanation or defense of someone or something"
+              },
+              "examples": [
+                {
+                  "en": "In justification of her decision, she cited the cost.",
+                  "zh": "为解释自己的决定，她提到了费用问题。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

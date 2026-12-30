@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "concerto",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈtʃeətəʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈtʃertəʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "concertos"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "concerto for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "piano",
+                "violin",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + concerto",
+              "items": [
+                "compose",
+                "write",
+                "perform"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "concerto for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "协奏曲",
+            "en": "a musical composition in which one or several instruments are featured as soloists, accompanied by an orchestra"
+          },
+          "examples": [
+            {
+              "en": "The orchestra will perform a concerto for violin and orchestra tonight.",
+              "zh": "今晚管弦乐团将演奏一首小提琴协奏曲。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

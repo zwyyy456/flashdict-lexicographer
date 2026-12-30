@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "biased",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbaɪəst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbaɪəst"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "biased against somebody/something"
+            },
+            {
+              "text": "biased towards/in favour of somebody/something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "unbiased"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "very",
+                "heavily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "in favour/​favor of",
+                "towards/​toward"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "definition": {
+            "zh": "有偏见的；偏袒的",
+            "en": "unfairly favoring or opposing a person, group, or opinion"
+          },
+          "examples": [
+            {
+              "en": "The report was biased against smaller companies.",
+              "zh": "这份报告对较小的公司有偏见。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "biased toward(s) something/somebody"
+            }
+          ],
+          "definition": {
+            "zh": "偏重的；偏向的",
+            "en": "more interested in or concerned with one thing than others"
+          },
+          "examples": [
+            {
+              "en": "The course is biased towards practical work.",
+              "zh": "这门课程偏重实践。"
+            }
+          ],
+          "explanation": {
+            "en": "Here biased describes a focus on one thing and does not necessarily mean unfairness.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ],
+  "variants": [
+    "biassed"
+  ]
+}

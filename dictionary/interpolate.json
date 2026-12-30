@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "interpolate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈtɜːpəleɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈtɜːrpəleɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "interpolates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːpəleɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrpəleɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "interpolated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːpəleɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrpəleɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "interpolated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːpəleɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrpəleɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "interpolating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈtɜːpəleɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈtɜːrpəleɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "+ speech"
+            },
+            {
+              "text": "interpolate something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "interject"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "插话；插嘴",
+            "en": "to interrupt a conversation with a remark"
+          },
+          "examples": [
+            {
+              "en": "‘Not quite,’ Maya interpolated during the discussion.",
+              "zh": "讨论时玛雅插话说：“不完全是这样。”"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "interpolate something (into something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "insert"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "在文字中插入内容",
+            "en": "to add words or other material to a piece of writing"
+          },
+          "examples": [
+            {
+              "en": "A later editor interpolated a paragraph into the letter.",
+              "zh": "后来的编辑在信中插入了一段文字。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "interpolate something"
+            }
+          ],
+          "definition": {
+            "zh": "插值；内插",
+            "en": "to calculate a value between known values in a series"
+          },
+          "examples": [
+            {
+              "en": "We interpolated the missing temperature from the readings on either side.",
+              "zh": "我们根据前后的读数插值得到了缺失的温度。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

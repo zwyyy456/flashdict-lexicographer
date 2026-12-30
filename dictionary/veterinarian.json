@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "veterinarian",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌvetərɪˈneəriən"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌvetərɪˈneriən"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "licensed",
+                "qualified",
+                "chief"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + veterinarian",
+              "items": [
+                "call",
+                "contact",
+                "consult"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "veterinarian + verb",
+              "items": [
+                "recommend something",
+                "examine something",
+                "treat something"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "兽医",
+            "en": "a person trained to give medical care to sick or injured animals"
+          },
+          "examples": [
+            {
+              "en": "The veterinarian examined the dog's injured paw.",
+              "zh": "兽医检查了那只狗受伤的爪子。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "日常常称 vet；英式英语也称 veterinary surgeon。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "region": [
+          "North American English"
+        ]
+      }
+    }
+  ]
+}

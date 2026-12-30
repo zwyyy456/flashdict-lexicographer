@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "concussion",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈkʌʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈkʌʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mild",
+                "minor",
+                "slight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + concussion",
+              "items": [
+                "get",
+                "have",
+                "suffer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with concussion"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "脑震荡",
+            "en": "a brain injury, usually from a blow to the head, that can temporarily affect thinking or cause loss of consciousness"
+          },
+          "examples": [
+            {
+              "en": "The player suffered a concussion and left the game.",
+              "zh": "这名运动员脑震荡，退出了比赛。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语常用作不可数名词（with concussion），美式英语常用作可数名词（a concussion）。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

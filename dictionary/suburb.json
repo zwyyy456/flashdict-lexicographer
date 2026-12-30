@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "suburb",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsʌbɜːb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsʌbɜːrb"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the suburbs"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "outer",
+                "outlying",
+                "inner"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + suburb",
+              "items": [
+                "move to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "suburb + verb",
+              "items": [
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from the suburbs",
+                "in a/​the suburb",
+                "in the suburbs"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "郊区；近郊住宅区",
+            "en": "an area where people live away from the centre of a city or town"
+          },
+          "examples": [
+            {
+              "en": "They moved to a suburb of Boston.",
+              "zh": "他们搬到了波士顿的一个郊区。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

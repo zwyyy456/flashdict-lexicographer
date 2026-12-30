@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "swell",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "swel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swel"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "swells",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "swelz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "swelz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "swelled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sweld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "swelled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sweld"
+                }
+              ]
+            }
+          },
+          {
+            "text": "swollen",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈswəʊlən"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswəʊlən"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "swelling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈswelɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswelɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "swell (up)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "badly",
+                "slightly",
+                "up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to",
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "swell shut"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "膨胀；肿胀",
+            "en": "to become larger or rounder than before"
+          },
+          "examples": [
+            {
+              "en": "His ankle swelled after he fell.",
+              "zh": "他摔倒后脚踝肿了起来。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "swell (out)"
+            },
+            {
+              "text": "swell something (out)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）鼓起；（使）凸出",
+            "en": "to curve outward or make something curve outward"
+          },
+          "examples": [
+            {
+              "en": "A breeze swelled the curtains into the room.",
+              "zh": "微风把窗帘吹得向屋内鼓起。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "swell something (to something)"
+            },
+            {
+              "text": "swell (to something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "shrink"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）增加；（使）扩大",
+            "en": "to increase in number or size, or make something do so"
+          },
+          "examples": [
+            {
+              "en": "More volunteers swelled the crowd outside the shelter.",
+              "zh": "更多志愿者加入，使收容所外的人群不断壮大。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "swell the ranks/numbers of something 表示使某群体的人数增加或使某事物数量增加。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（声音）增强，变响",
+            "en": "to become louder"
+          },
+          "examples": [
+            {
+              "en": "The music swelled as the dancers entered.",
+              "zh": "舞者入场时，音乐声逐渐增强。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义常见于文学描写。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "swell (with something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "充满（强烈感情）",
+            "en": "to be filled with a strong feeling"
+          },
+          "examples": [
+            {
+              "en": "Her heart swelled with pride at the news.",
+              "zh": "听到这个消息，她心中充满了自豪。"
+            }
+          ],
+          "explanation": {
+            "en": "The heart does not really get bigger here; this describes a strong feeling.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（海水）汹涌上涌",
+            "en": "to move suddenly and powerfully upward, as the sea does"
+          },
+          "examples": [
+            {
+              "en": "The sea swelled against the rocks below.",
+              "zh": "海浪汹涌而起，拍打着下方的岩石。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "swel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swel"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "heavy",
+                "gentle",
+                "slight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "swell + verb",
+              "items": [
+                "break",
+                "come in",
+                "roll in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the swell",
+                "on the swell",
+                "with the swell"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "涌浪；海面的起伏",
+            "en": "the rising and falling movement of the sea without waves breaking"
+          },
+          "examples": [
+            {
+              "en": "A long swell rocked the fishing boat.",
+              "zh": "连绵的涌浪使渔船摇晃。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gentle",
+                "soft"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "swell of"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "隆起处；凸起的形状",
+            "en": "a rounded outward shape, especially on the body"
+          },
+          "examples": [
+            {
+              "en": "The dress followed the swell of her belly.",
+              "zh": "连衣裙贴合着她隆起的腹部。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "增长；增强",
+            "en": "an increase in size, number or strength"
+          },
+          "examples": [
+            {
+              "en": "There was a swell of support for the proposal.",
+              "zh": "支持这项提议的人越来越多。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "en": "a slow, steady rise in volume",
+            "zh": "（音量的）逐渐增强"
+          },
+          "examples": [
+            {
+              "en": "A swell of music filled the theatre.",
+              "zh": "音乐声渐强，响彻剧院。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "要人；时髦人物",
+            "en": "an important or fashionable person"
+          },
+          "examples": [
+            {
+              "en": "The town's swells gathered for the ball.",
+              "zh": "镇上的头面人物聚在一起参加舞会。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "swel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swel"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "很棒的；极好的",
+            "en": "very good or enjoyable"
+          },
+          "examples": [
+            {
+              "en": "We had a swell evening at the fair.",
+              "zh": "我们在游乐场度过了一个愉快的夜晚。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "time": [
+          "old-fashioned"
+        ],
+        "region": [
+          "North American English"
+        ],
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

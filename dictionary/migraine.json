@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "migraine",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmaɪɡreɪn"
+          },
+          {
+            "ipa": "ˈmiːɡreɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmaɪɡreɪn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "severe",
+                "acute",
+                "chronic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + migraine",
+              "items": [
+                "experience",
+                "get",
+                "have"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "migraine + noun",
+              "items": [
+                "headache",
+                "attack",
+                "sufferer"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "偏头痛",
+            "en": "a very severe headache that often makes you feel sick or affects your sight"
+          },
+          "examples": [
+            {
+              "en": "A migraine forced her to leave work early.",
+              "zh": "偏头痛让她不得不提前下班。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

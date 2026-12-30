@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "candle",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkændl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkændl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lighted",
+                "lit",
+                "flickering"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + candle",
+              "items": [
+                "light",
+                "blow out",
+                "extinguish"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "candle + verb",
+              "items": [
+                "burn",
+                "illuminate something",
+                "light something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "candle + noun",
+              "items": [
+                "flame",
+                "wax",
+                "holder"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "蜡烛",
+            "en": "a length of wax containing a wick that can be lit to provide light"
+          },
+          "examples": [
+            {
+              "en": "She lit a candle when the lights went out.",
+              "zh": "停电时她点燃了一支蜡烛。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "burn the candle at both ends",
+          "senses": [
+            {
+              "definition": {
+                "zh": "起早贪黑而过度劳累",
+                "en": "to become very tired by doing too much and sleeping too little"
+              },
+              "examples": [
+                {
+                  "en": "Working all day and studying at night, he was burning the candle at both ends.",
+                  "zh": "他白天工作、晚上学习，起早贪黑，累得够呛。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "cannot hold a candle to somebody/something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "比不上；无法与……媲美",
+                "en": "to be much less good than someone or something else"
+              },
+              "examples": [
+                {
+                  "en": "This old camera can't hold a candle to your new one.",
+                  "zh": "这台旧相机远远比不上你的新相机。"
+                }
+              ],
+              "explanation": {
+                "en": "If A cannot hold a candle to B, A is much less good than B.",
+                "priority": "high"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(the game is) not worth the candle",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "得不偿失",
+                "en": "not worth the effort or cost involved"
+              },
+              "examples": [
+                {
+                  "en": "With such a small reward, the game is not worth the candle.",
+                  "zh": "回报这么少，不值得费这个劲。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

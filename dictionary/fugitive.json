@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fugitive",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfjuːdʒətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfjuːdʒətɪv"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "fugitive (from somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "wanted",
+                "dangerous"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fugitive",
+              "items": [
+                "be",
+                "become",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "fugitive from"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "逃亡者；逃犯",
+            "en": "someone who has escaped or is running away and trying not to be caught"
+          },
+          "examples": [
+            {
+              "en": "The fugitive hid in a barn outside town.",
+              "zh": "逃亡者藏在镇外的一座谷仓里。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfjuːdʒətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfjuːdʒətɪv"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "逃亡的；逃跑的",
+            "en": "trying to avoid being caught"
+          },
+          "examples": [
+            {
+              "en": "Police found the fugitive prisoner near the border.",
+              "zh": "警方在边境附近找到了逃犯。"
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          }
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "fleeting"
+            }
+          ],
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "短暂的；易逝的",
+            "en": "lasting for a very short time"
+          },
+          "examples": [
+            {
+              "en": "A fugitive thought crossed her mind and was gone.",
+              "zh": "一个短暂的念头在她脑海中一闪而过。"
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          }
+        },
+        {
+          "definition": {
+            "en": "in science, escaping or moving beyond the area where something is meant to stay",
+            "zh": "（科学领域）逸出的；逸散的；迁移至预定范围之外的"
+          },
+          "examples": [
+            {
+              "en": "The factory covered its stockpiles to reduce fugitive dust.",
+              "zh": "工厂给堆料加装了覆盖物，以减少逸散的粉尘。"
+            },
+            {
+              "en": "Fine particles can become fugitive when strong winds blow across dry ground.",
+              "zh": "强风吹过干燥地面时，细颗粒可能发生逸散。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

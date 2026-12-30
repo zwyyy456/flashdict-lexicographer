@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "plaintiff",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpleɪntɪf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpleɪntɪf"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + plaintiff",
+              "items": [
+                "represent",
+                "compensate"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "plaintiff + verb",
+              "items": [
+                "bring an action (against somebody)",
+                "sue somebody",
+                "allege something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against the plaintiff",
+                "on behalf of the plaintiff"
+              ]
+            }
+          ],
+          "definition": {
+            "en": "a person or organization that brings a case against another party in court, usually in a civil case",
+            "zh": "原告；起诉人（通常指民事诉讼中的个人或组织）"
+          },
+          "examples": [
+            {
+              "en": "The plaintiff asked the court to award damages.",
+              "zh": "原告请求法院判给损害赔偿。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

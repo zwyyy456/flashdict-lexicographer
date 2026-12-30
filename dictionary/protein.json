@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "protein",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprəʊtiːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprəʊtiːn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "essential",
+                "natural",
+                "animal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + protein",
+              "items": [
+                "contain",
+                "supply",
+                "be high in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "protein + verb",
+              "items": [
+                "be found in something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "protein + noun",
+              "items": [
+                "content",
+                "level",
+                "intake"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a source of protein"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "蛋白质",
+            "en": "one of many substances in living things that form parts of the body and are needed in food for growth and health"
+          },
+          "examples": [
+            {
+              "en": "Beans provide protein as well as fibre.",
+              "zh": "豆类既提供蛋白质，也提供纤维。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

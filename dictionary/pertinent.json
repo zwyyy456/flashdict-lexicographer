@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pertinent",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɜːtɪnənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɜːrtnənt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "relevant"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "pertinent to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "相关的；切题的",
+            "en": "directly related to the matter being considered"
+          },
+          "examples": [
+            {
+              "en": "Her experience is pertinent to the job we are discussing.",
+              "zh": "她的经验与我们正在讨论的工作相关。"
+            },
+            {
+              "en": "The lawyer raised a pertinent question about the contract.",
+              "zh": "律师提出了一个有关合同的切题问题。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

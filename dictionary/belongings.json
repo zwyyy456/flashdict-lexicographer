@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "belongings",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bɪˈlɒŋɪŋz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bɪˈlɔːŋɪŋz"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "possessions",
+              "lookup": "possession"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "personal",
+                "meagre/​meager"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + belongings",
+              "items": [
+                "collect",
+                "collect together",
+                "collect up"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "财物；个人物品",
+            "en": "the movable things you own, especially things you can carry"
+          },
+          "examples": [
+            {
+              "en": "Please take all your belongings when you leave the bus.",
+              "zh": "下车时请带走所有个人物品。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

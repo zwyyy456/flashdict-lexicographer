@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sip",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sips",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɪps"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɪps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sipped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɪpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɪpt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sipped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɪpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɪpt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "sipping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sip (at something)"
+            },
+            {
+              "text": "sip something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "slowly",
+                "quietly",
+                "silently"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sip",
+              "items": [
+                "pause to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "from",
+                "on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "小口喝；抿",
+            "en": "to drink something slowly in very small amounts"
+          },
+          "examples": [
+            {
+              "en": "He sipped at the hot soup while it cooled.",
+              "zh": "他一边等热汤变凉，一边小口喝着。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪp"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "little",
+                "small",
+                "tiny"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sip",
+              "items": [
+                "drink",
+                "have",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "sip from",
+                "sip of",
+                "in sips"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "一小口（饮料）",
+            "en": "a very small amount of a drink taken into the mouth"
+          },
+          "examples": [
+            {
+              "en": "She took a sip of juice before speaking.",
+              "zh": "她喝了一小口果汁才开口。"
+            }
+          ]
+        }
+      ],
+      "grammar": {
+        "countability": "countable"
+      }
+    }
+  ]
+}

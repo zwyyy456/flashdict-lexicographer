@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "tumour",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtjuːmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtuːmər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "cancerous",
+                "malignant",
+                "benign"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + tumour/​tumor",
+              "items": [
+                "diagnose",
+                "remove",
+                "shrink"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "tumour/​tumor + noun",
+              "items": [
+                "cell",
+                "tissue",
+                "formation"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "tumour in",
+                "tumour of",
+                "tumour on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "肿瘤；瘤",
+            "en": "a mass of cells growing abnormally in or on the body"
+          },
+          "examples": [
+            {
+              "en": "Tests showed that the tumour was benign.",
+              "zh": "检查表明这个肿瘤是良性的。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "肿瘤可为良性或恶性，不一定是癌症。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      }
+    }
+  ],
+  "variants": [
+    "tumor"
+  ]
+}

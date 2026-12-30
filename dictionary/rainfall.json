@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "rainfall",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈreɪnfɔːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈreɪnfɔːl"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "abundant",
+                "excessive",
+                "heavy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + rainfall",
+              "items": [
+                "have",
+                "receive",
+                "measure"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "降雨量；降雨",
+            "en": "the quantity of rain received by a place over a given length of time; also, a single spell of rain"
+          },
+          "examples": [
+            {
+              "en": "Annual rainfall is low in this region.",
+              "zh": "这个地区的年降雨量很低。"
+            },
+            {
+              "en": "A heavy rainfall flooded the fields overnight.",
+              "zh": "一场大雨在夜间淹没了田地。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

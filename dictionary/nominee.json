@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "nominee",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌnɒmɪˈniː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌnɑːmɪˈniː"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "presidential",
+                "Democratic",
+                "Republican"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + nominee",
+              "items": [
+                "choose",
+                "select",
+                "appoint"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "nominee for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "被提名人",
+            "en": "a person officially suggested for a job, prize or other position"
+          },
+          "examples": [
+            {
+              "en": "Each nominee for the award will give a short speech.",
+              "zh": "每位该奖项的被提名人都将作简短发言。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（投资等的）名义持有人",
+            "en": "a person in whose name an investment is held for someone else"
+          },
+          "examples": [
+            {
+              "en": "The shares are held by a nominee on the investor's behalf.",
+              "zh": "这些股份由一位名义持有人代投资者持有。"
+            }
+          ],
+          "explanation": {
+            "en": "A nominee holds the investment in their name for another person.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

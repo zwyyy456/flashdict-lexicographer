@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "semblance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsembləns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsembləns"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only",
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "semblance of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "vague"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + semblance",
+              "items": [
+                "have",
+                "lack",
+                "gain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the semblance of",
+                "into a/​the semblance of",
+                "semblance of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a/​some semblance of control",
+                "a/​some semblance of order"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "表象；貌似存在的状态；些许类似",
+            "en": "an appearance or small amount of something, even if it may not really exist"
+          },
+          "examples": [
+            {
+              "en": "The staff restored a semblance of calm after the alarm.",
+              "zh": "警报过后，工作人员让现场稍稍恢复了平静。"
+            }
+          ],
+          "explanation": {
+            "en": "A semblance of something may only look real, without being fully real.",
+            "priority": "high"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

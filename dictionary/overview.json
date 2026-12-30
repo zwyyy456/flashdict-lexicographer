@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "overview",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈəʊvəvjuː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈəʊvərvjuː"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "survey"
+            },
+            {
+              "type": "synonym",
+              "text": "10 000-foot view",
+              "lookup": "10-000-foot-view"
+            },
+            {
+              "type": "synonym",
+              "text": "helicopter view",
+              "lookup": "helicopter-view"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "concise",
+                "quick"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + overview",
+              "items": [
+                "give (somebody)",
+                "offer (somebody)",
+                "present"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "overview of",
+                "overview on"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "概述；概要",
+            "en": "a general description giving the main points without all the details"
+          },
+          "examples": [
+            {
+              "en": "The guide gives an overview of the city's history.",
+              "zh": "这本指南概述了这座城市的历史。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

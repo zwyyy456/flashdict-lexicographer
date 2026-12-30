@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "firearm",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfaɪərɑːm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfaɪərɑːrm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "imitation",
+                "replica",
+                "unlicensed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + firearm",
+              "items": [
+                "be in possession of",
+                "own",
+                "possess"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "firearms + noun",
+              "items": [
+                "training",
+                "enthusiast",
+                "expert"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "枪；便携式火器",
+            "en": "a gun that can be carried"
+          },
+          "examples": [
+            {
+              "en": "The officer secured the firearm in a locked cabinet.",
+              "zh": "警官将枪锁在柜子里妥善保管。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

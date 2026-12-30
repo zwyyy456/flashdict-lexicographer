@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "prevail",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈveɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈveɪl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "prevails",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈveɪlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈveɪlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "prevailed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈveɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈveɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "prevailed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈveɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈveɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "prevailing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈveɪlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈveɪlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "prevail on to do"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "prevail upon to do"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "prevail in something"
+            },
+            {
+              "text": "prevail among somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "always",
+                "usually",
+                "eventually"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + prevail",
+              "items": [
+                "be likely to",
+                "must",
+                "should"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "among"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "盛行；普遍存在",
+            "en": "to exist or be common in a place or among a group"
+          },
+          "examples": [
+            {
+              "en": "A sense of uncertainty prevailed throughout the town.",
+              "zh": "整个镇上普遍弥漫着不安的情绪。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "prevail (against/over something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "triumph"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "always",
+                "usually",
+                "eventually"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + prevail",
+              "items": [
+                "be likely to",
+                "must",
+                "should"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "over"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（观点、原则等）占上风，最终被接受",
+            "en": "to be accepted or become dominant, especially after a struggle"
+          },
+          "examples": [
+            {
+              "en": "In the end, cooperation prevailed over suspicion.",
+              "zh": "最终，合作战胜了猜疑。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "prevail (against/over somebody/something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（尤指经过长期努力）获胜；战胜对手或克服困难",
+            "en": "to succeed in a contest or in overcoming difficulties, often after much effort over a long period"
+          },
+          "examples": [
+            {
+              "en": "After five hard sets, Lee prevailed over her rival.",
+              "zh": "经过五盘苦战，李击败了对手。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "prevail over 的宾语也可以是困难或阻力，如 prevail over adversity（战胜逆境）。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

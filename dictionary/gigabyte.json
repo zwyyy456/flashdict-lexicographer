@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gigabyte",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɡɪɡəbaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɡɪɡəbaɪt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "吉字节，千兆字节（等于十亿字节）",
+            "en": "a unit of data equal to one billion bytes"
+          },
+          "examples": [
+            {
+              "en": "The file is one gigabyte in size.",
+              "zh": "这个文件的大小是一吉字节。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "吉字节，千兆字节（等于 1,073,741,824 字节）",
+            "en": "a unit of data equal to 1,073,741,824 bytes, also called a gibibyte"
+          },
+          "examples": [
+            {
+              "en": "The system reports the memory as eight gigabytes, counting each gigabyte as 1,073,741,824 bytes.",
+              "zh": "系统报告内存为八吉字节，其中每吉字节按 1,073,741,824 字节计算。"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "variant",
+          "text": "GB"
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "标准用法中，1 GB（gigabyte）等于 1,000,000,000 字节；部分计算机内存或存储语境中也用 GB 表示 1,073,741,824 字节，这个二进制单位的标准名称为 gibibyte，缩写为 GiB。"
+        }
+      ]
+    }
+  ]
+}

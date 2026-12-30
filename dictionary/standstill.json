@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "standstill",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈstændstɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈstændstɪl"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "halt"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "at a standstill"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "dead",
+                "total"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + standstill",
+              "items": [
+                "come to",
+                "grind to",
+                "bring something to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a standstill"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "停止；停顿；停滞",
+            "en": "a state in which all movement or activity has stopped"
+          },
+          "examples": [
+            {
+              "en": "Snow brought the traffic to a standstill.",
+              "zh": "大雪使交通陷入停顿。"
+            },
+            {
+              "en": "Work on the bridge is at a standstill.",
+              "zh": "桥梁施工处于停滞状态。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

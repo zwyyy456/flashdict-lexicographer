@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "daytime",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdeɪtaɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdeɪtaɪm"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in (the) daytime"
+            },
+            {
+              "text": "during (the) daytime"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "daytime + noun",
+              "items": [
+                "phone number",
+                "telephone number",
+                "drama"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during the daytime",
+                "in the daytime"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "白天；日间",
+            "en": "the part of the day between when it gets light and when it gets dark"
+          },
+          "examples": [
+            {
+              "en": "Bats usually rest during the daytime.",
+              "zh": "蝙蝠通常在白天休息。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

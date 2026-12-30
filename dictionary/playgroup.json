@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "playgroup",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpleɪɡruːp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpleɪɡruːp"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "nursery",
+                "preschool",
+                "local"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + playgroup",
+              "items": [
+                "attend",
+                "go to",
+                "run"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "playgroup + noun",
+              "items": [
+                "leader"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at playgroup"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "幼儿游戏班",
+            "en": "a place where children below school age meet regularly to play and learn"
+          },
+          "examples": [
+            {
+              "en": "Their daughter attends playgroup twice a week.",
+              "zh": "他们的女儿每周去两次幼儿游戏班。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "playschool"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "幼儿游戏组（家长定期带孩子一起玩耍的团体）",
+            "en": "a group of young children whose parents meet regularly so the children can play together"
+          },
+          "examples": [
+            {
+              "en": "Our playgroup meets at a different family's home each week.",
+              "zh": "我们的幼儿游戏组每周在不同家庭的家里聚会。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    "play group"
+  ]
+}

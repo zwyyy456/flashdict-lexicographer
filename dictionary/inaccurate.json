@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inaccurate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈækjərət"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈækjərət"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "accurate"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "不准确的；有错误的",
+            "en": "not completely correct or exact"
+          },
+          "examples": [
+            {
+              "en": "The map is inaccurate, so we took a wrong turn.",
+              "zh": "地图不准确，所以我们拐错了弯。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

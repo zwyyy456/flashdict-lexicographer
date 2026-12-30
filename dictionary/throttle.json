@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "throttle",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈθrɒtl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈθrɑːtl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "throttles",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθrɒtlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθrɑːtlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "throttled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθrɒtld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθrɑːtld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "throttled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθrɒtld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθrɑːtld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "throttling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθrɒtlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθrɑːtlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "throttle back"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "throttle down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "throttle up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "throttle somebody"
+            }
+          ],
+          "definition": {
+            "zh": "掐住（某人）的脖子使窒息；掐死",
+            "en": "to squeeze someone's throat so they cannot breathe, sometimes killing them"
+          },
+          "examples": [
+            {
+              "en": "The attacker tried to throttle him.",
+              "zh": "袭击者试图掐住他的脖子。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "压制；扼杀",
+            "en": "to make it hard or impossible for something to succeed"
+          },
+          "examples": [
+            {
+              "en": "High costs can throttle a small business.",
+              "zh": "高昂的成本可能扼杀一家小企业。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, throttle means to hold something back, not to squeeze someone's throat.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "限制（网络连接）的速度",
+            "en": "to limit the speed of an internet connection"
+          },
+          "examples": [
+            {
+              "en": "The provider may throttle your connection at busy times.",
+              "zh": "服务商可能在繁忙时段限制你的网速。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈθrɒtl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈθrɑːtl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "节流阀；油门控制装置",
+            "en": "a control that regulates how much fuel goes into an engine"
+          },
+          "examples": [
+            {
+              "en": "She opened the throttle and the boat sped up.",
+              "zh": "她加大油门，船便加快了速度。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at full throttle",
+          "senses": [
+            {
+              "definition": {
+                "zh": "全速地；全力以赴地",
+                "en": "as fast as possible or with as much energy as possible"
+              },
+              "examples": [
+                {
+                  "en": "The team worked at full throttle to finish on time.",
+                  "zh": "团队全力以赴，争取按时完成。"
+                }
+              ],
+              "explanation": {
+                "en": "This can describe great effort as well as a vehicle moving at top speed.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可用 on full throttle，或直接用 full throttle 作状语，如 The rescue team worked full throttle.（救援队全力投入工作。）"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

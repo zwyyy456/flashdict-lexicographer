@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "persist",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pəˈsɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pərˈsɪst"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "persists",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pəˈsɪsts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pərˈsɪsts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "persisted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pəˈsɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pərˈsɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "persisted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pəˈsɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pərˈsɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "persisting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pəˈsɪstɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pərˈsɪstɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "persist in doing something"
+            },
+            {
+              "text": "persist in something"
+            },
+            {
+              "text": "persist with something"
+            },
+            {
+              "text": "+ speech"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "doggedly",
+                "stubbornly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（不顾困难或反对）坚持，执意做",
+            "en": "to continue doing something despite difficulty or opposition"
+          },
+          "examples": [
+            {
+              "en": "He persisted in asking for an answer.",
+              "zh": "他坚持要求得到答复。"
+            },
+            {
+              "en": "She persisted with the project despite the delays.",
+              "zh": "尽管项目多次延误，她仍坚持做下去。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示坚持做某事时，用 persist in doing，而不用 persist to do。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "still",
+                "to this day",
+                "indefinitely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + persist",
+              "items": [
+                "be likely to",
+                "tend to",
+                "be allowed to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "beyond",
+                "despite",
+                "in spite of"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "持续存在；继续发生",
+            "en": "to continue to exist or happen"
+          },
+          "examples": [
+            {
+              "en": "The smell persisted for days even with the windows open.",
+              "zh": "即使开着窗，那股气味仍持续了好几天。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

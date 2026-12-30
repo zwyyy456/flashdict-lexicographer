@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "disposed",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈspəʊzd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈspəʊzd"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "disposed (to do something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "愿意的；有意的",
+            "en": "willing or ready to do something"
+          },
+          "examples": [
+            {
+              "en": "I'm not disposed to discuss it tonight.",
+              "zh": "我今晚不想讨论这件事。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "disposed to/towards somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "favourably/​favorably",
+                "kindly",
+                "well"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to",
+                "towards/​toward"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "对……持某种态度的",
+            "en": "having a particular opinion or feeling about someone or something"
+          },
+          "examples": [
+            {
+              "en": "The board is favourably disposed towards the proposal.",
+              "zh": "董事会对这项提议持赞成态度。"
+            }
+          ],
+          "explanation": {
+            "en": "A word like ‘favourably’ says what kind of attitude the person has.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "be disposed to something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "易于……的；有……倾向的",
+                "en": "having a tendency towards a particular condition or behaviour"
+              },
+              "examples": [
+                {
+                  "en": "He is disposed to anxiety under pressure.",
+                  "zh": "他在压力下容易焦虑。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

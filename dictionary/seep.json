@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "seep",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "siːp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "siːp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "seeps",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "siːps"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "siːps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "seeped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "siːpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "siːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "seeped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "siːpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "siːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "seeping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsiːpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsiːpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "trickle"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gradually",
+                "slowly",
+                "away"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + seep",
+              "items": [
+                "begin to",
+                "start to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "out of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "缓慢渗入；渗透；渗漏",
+            "en": "to flow slowly in small amounts through or into something"
+          },
+          "examples": [
+            {
+              "en": "Rain seeped through the cracks in the roof.",
+              "zh": "雨水从屋顶的裂缝中渗了进来。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          }
+        },
+        {
+          "grammar": {
+            "restrictions": [
+              "intransitive always + adverb/preposition"
+            ]
+          },
+          "definition": {
+            "zh": "逐渐移动；逐渐扩散（与 away 连用时表示渐渐消退）",
+            "en": "to move or spread little by little (with away, to gradually disappear)"
+          },
+          "examples": [
+            {
+              "en": "News of the decision gradually seeped into the local community.",
+              "zh": "关于这项决定的消息渐渐传到了当地社区。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

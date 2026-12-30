@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "headless",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhedləs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhedləs"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Headless is used with these nouns:",
+              "items": [
+                "corpse",
+                "torso"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "无头的",
+            "en": "without a head"
+          },
+          "examples": [
+            {
+              "en": "The museum displayed a headless statue.",
+              "zh": "博物馆展出了一座没有头的雕像。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "(of software or a computer system) operating without a visible user interface or local input and display devices",
+            "zh": "（软件或计算机系统）无头的；在没有可见用户界面或本地输入与显示设备的情况下运行的"
+          },
+          "examples": [
+            {
+              "en": "We use a headless browser to run automated tests in the background.",
+              "zh": "我们使用无界面浏览器在后台运行自动化测试。"
+            },
+            {
+              "en": "The headless server is managed remotely.",
+              "zh": "这台没有本地显示和输入设备的服务器通过远程方式管理。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "run around like a headless chicken",
+          "senses": [
+            {
+              "definition": {
+                "zh": "茫无头绪地瞎忙一通",
+                "en": "to rush around doing things without a plan and achieve little"
+              },
+              "examples": [
+                {
+                  "en": "I ran around like a headless chicken trying to prepare for the guests.",
+                  "zh": "为了招待客人，我忙得团团转，却毫无头绪。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes confused activity, not a person who has lost their head.",
+                "priority": "high"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

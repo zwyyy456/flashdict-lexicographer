@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "null",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "nʌl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "nʌl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "render something"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "零值的；等于零的",
+            "en": "having a value of zero"
+          },
+          "examples": [
+            {
+              "en": "The calculation gives a null value.",
+              "zh": "计算结果为零值。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "specialist"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "in computing, having no known or assigned value",
+            "zh": "（计算机中）空值的；值未知或缺失的"
+          },
+          "examples": [
+            {
+              "en": "The database stores a null value when the date is unknown.",
+              "zh": "日期未知时，数据库存储一个空值。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "null and void",
+          "senses": [
+            {
+              "definition": {
+                "zh": "无法律效力的；无效的",
+                "en": "having no legal force"
+              },
+              "examples": [
+                {
+                  "en": "The court ruled the agreement null and void.",
+                  "zh": "法院裁定该协议无效。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "nʌl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "nʌl"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "definition": {
+            "en": "in computing, a value or marker representing missing or unknown data",
+            "zh": "（计算机中）空值；表示数据缺失或未知的值或标记"
+          },
+          "examples": [
+            {
+              "en": "The query ignores nulls when calculating the average.",
+              "zh": "该查询在计算平均值时忽略空值。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

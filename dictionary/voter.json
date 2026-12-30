@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "voter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvəʊtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvəʊtər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "eligible",
+                "registered",
+                "absentee"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + voter",
+              "items": [
+                "appeal to",
+                "attract",
+                "woo"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "voter + verb",
+              "items": [
+                "choose somebody",
+                "elect somebody",
+                "go for somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "voter + noun",
+              "items": [
+                "turnout",
+                "participation",
+                "registration"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "投票人；选民；有投票权的人",
+            "en": "someone who casts a vote or is entitled to do so, particularly in an election for political office"
+          },
+          "examples": [
+            {
+              "en": "Each voter can choose one candidate.",
+              "zh": "每位选民可以选择一名候选人。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "voter apathy",
+          "senses": [
+            {
+              "definition": {
+                "en": "a widespread lack of interest in voting, with many eligible voters staying away from the polls",
+                "zh": "选民冷漠，许多有投票权的人不参加投票的现象"
+              },
+              "examples": [
+                {
+                  "en": "The low turnout raised concerns about voter apathy.",
+                  "zh": "低投票率引发了人们对选民冷漠的担忧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

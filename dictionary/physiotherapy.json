@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "physiotherapy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌfɪziəʊˈθerəpi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌfɪziəʊˈθerəpi"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "intensive",
+                "regular"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + physiotherapy/​physical therapy",
+              "items": [
+                "provide",
+                "have",
+                "receive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "physiotherapy/​physical-therapy + noun",
+              "items": [
+                "clinic",
+                "department",
+                "appointment"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "物理治疗；理疗",
+            "en": "treatment for injury, illness or weakness, especially in muscles and joints, using exercise, massage, heat and other physical methods"
+          },
+          "examples": [
+            {
+              "en": "After her knee injury, she had physiotherapy twice a week.",
+              "zh": "膝盖受伤后，她每周接受两次理疗。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语中常简称 physio；北美英语通常称 physical therapy。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "roadside",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrəʊdsaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrəʊdsaɪd"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by the roadside"
+            },
+            {
+              "text": "along the roadside"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Roadside is used before these nouns:",
+              "items": [
+                "bomb",
+                "bombing",
+                "ditch"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "路边；路旁",
+            "en": "the edge of a road"
+          },
+          "examples": [
+            {
+              "en": "We stopped by the roadside to check the map.",
+              "zh": "我们在路边停下来查看地图。"
+            },
+            {
+              "en": "They bought fruit from a roadside stall.",
+              "zh": "他们在路边摊买了水果。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "wheelchair",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈwiːltʃeə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈwiːltʃer"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by wheelchair"
+            },
+            {
+              "text": "in a wheelchair"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "electric",
+                "motorized",
+                "powered"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + wheelchair",
+              "items": [
+                "use",
+                "manoeuvre/​maneuver",
+                "push"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "wheelchair + noun",
+              "items": [
+                "access",
+                "accessibility",
+                "ramp"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by wheelchair",
+                "in a/​the wheelchair"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "轮椅",
+            "en": "a chair with wheels used by someone who cannot walk or has difficulty walking"
+          },
+          "examples": [
+            {
+              "en": "The museum has an entrance for wheelchair users.",
+              "zh": "博物馆有供轮椅使用者出入的入口。"
+            },
+            {
+              "en": "After the operation, Ben used a wheelchair for several weeks.",
+              "zh": "手术后，本使用了几个星期的轮椅。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

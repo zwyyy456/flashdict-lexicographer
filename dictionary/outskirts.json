@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "outskirts",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈaʊtskɜːts"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈaʊtskɜːrts"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on the outskirts (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "city",
+                "northern",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + outskirts",
+              "items": [
+                "reach"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in the outskirts",
+                "on the outskirts",
+                "through the outskirts"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "市郊；市镇外围",
+            "en": "the outer areas of a city or town, well away from its centre"
+          },
+          "examples": [
+            {
+              "en": "A new hospital is being built on the outskirts of town.",
+              "zh": "一所新医院正在市郊兴建。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "attorney",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈtɜːni"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈtɜːrni"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "defense",
+                "prosecuting",
+                "district"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + attorney",
+              "items": [
+                "hire",
+                "retain",
+                "appoint"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "attorney + verb",
+              "items": [
+                "represent somebody",
+                "practice something",
+                "specialize in something"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "labels": {
+            "region": [
+              "especially US English"
+            ]
+          },
+          "definition": {
+            "zh": "律师（尤指代表当事人出庭者）",
+            "en": "a lawyer, especially one who can represent someone in court"
+          },
+          "examples": [
+            {
+              "en": "Her attorney presented the evidence to the court.",
+              "zh": "她的律师向法庭提交了证据。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "（业务或法律事务上的）代理人",
+            "en": "someone authorized to handle business or legal affairs on another person's behalf"
+          },
+          "examples": [
+            {
+              "en": "He appointed his daughter as his attorney to manage his affairs.",
+              "zh": "他指定女儿为代理人，管理自己的事务。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "South African English"
+            ]
+          },
+          "definition": {
+            "zh": "（南非）事务律师",
+            "en": "in South Africa, a lawyer who prepares legal documents and gives legal advice"
+          },
+          "examples": [
+            {
+              "en": "The attorney prepared the documents for the property sale.",
+              "zh": "这位事务律师准备了房产出售文件。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

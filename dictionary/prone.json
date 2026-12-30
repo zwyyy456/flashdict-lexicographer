@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "prone",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəʊn"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "prone to something"
+            },
+            {
+              "text": "prone to do something"
+            },
+            {
+              "text": "prone to doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "易于遭受……的；有做（坏事）倾向的",
+            "en": "likely to suffer from something or do something, especially something bad"
+          },
+          "examples": [
+            {
+              "en": "The road is prone to flooding after heavy rain.",
+              "zh": "大雨过后这条路容易被淹。"
+            },
+            {
+              "en": "He is prone to forget names.",
+              "zh": "他容易忘记名字。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "俯卧的",
+            "en": "lying flat with the front of the body facing down"
+          },
+          "examples": [
+            {
+              "en": "She lay prone on the mat and stretched her arms forward.",
+              "zh": "她俯卧在垫子上，双臂向前伸展。"
+            }
+          ],
+          "explanation": {
+            "en": "Prone means lying face down, not face up.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pos": "combining_form",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "-prone"
+            }
+          ],
+          "definition": {
+            "zh": "易于遭受……的；有……倾向的",
+            "en": "likely to suffer from or do the thing mentioned"
+          },
+          "examples": [
+            {
+              "en": "The accident-prone driver took another safety course.",
+              "zh": "这位容易出事故的司机又参加了一次安全课程。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

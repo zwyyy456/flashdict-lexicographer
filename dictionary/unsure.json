@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unsure",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌʌnˈʃʊə(r)"
+          },
+          {
+            "ipa": "ˌʌnˈʃɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌʌnˈʃʊr"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unsure about/of something"
+            },
+            {
+              "text": "unsure how, what, etc…"
+            },
+            {
+              "text": "unsure of how, what, etc…"
+            },
+            {
+              "text": "unsure as to how, what, etc…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "as to",
+                "of"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "definition": {
+            "zh": "不确定的；无把握的",
+            "en": "not certain about something or what to do"
+          },
+          "examples": [
+            {
+              "en": "I'm unsure whether the shop is open today.",
+              "zh": "我不确定那家店今天是否营业。"
+            },
+            {
+              "en": "She was unsure about her answer.",
+              "zh": "她对自己的答案没有把握。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "unsure (of yourself)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "sure"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "as to",
+                "of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "缺乏自信的",
+            "en": "not confident in yourself"
+          },
+          "examples": [
+            {
+              "en": "He felt unsure of himself in his new job.",
+              "zh": "他在新工作中感到缺乏自信。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

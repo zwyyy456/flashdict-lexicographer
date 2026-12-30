@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "graph",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡrɑːf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡræf"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bar",
+                "line"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + graph",
+              "items": [
+                "construct",
+                "create",
+                "draw"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "graph + verb",
+              "items": [
+                "indicate something",
+                "represent something",
+                "show something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "graph + noun",
+              "items": [
+                "paper"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the graph",
+                "on a/​the graph"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "图表；曲线图",
+            "en": "a picture that shows the relationship between numerical values, for example with lines, bars, or dots"
+          },
+          "examples": [
+            {
+              "en": "The graph shows how temperatures changed during the week.",
+              "zh": "这张曲线图显示了本周气温的变化。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "in mathematics and computing, a structure made up of vertices (points) and edges (connections between them)",
+            "zh": "（数学、计算机科学中的）图（由顶点及连接顶点的边组成的结构）"
+          },
+          "examples": [
+            {
+              "en": "Each city is a vertex in the graph, and each road is an edge.",
+              "zh": "图中的每座城市都是一个顶点，每条道路都是一条边。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      }
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "to represent data or a mathematical function on a graph",
+            "zh": "把（数据或函数）画成图；用图表示"
+          },
+          "examples": [
+            {
+              "en": "We graphed the results to see how quickly the plants were growing.",
+              "zh": "我们将结果绘制成图，看看植物长得有多快。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

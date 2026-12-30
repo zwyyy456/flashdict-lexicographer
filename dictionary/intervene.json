@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "intervene",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪntəˈviːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪntərˈviːn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "intervenes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌɪntəˈviːnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌɪntərˈviːnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "intervened",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌɪntəˈviːnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌɪntərˈviːnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "intervened",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌɪntəˈviːnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌɪntərˈviːnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "intervening",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˌɪntəˈviːnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˌɪntərˈviːnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "intervene in something"
+            },
+            {
+              "text": "intervene between A and B"
+            },
+            {
+              "text": "intervene against somebody"
+            },
+            {
+              "text": "intervene (with somebody) (on behalf of somebody)"
+            },
+            {
+              "text": "intervene to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "actively",
+                "directly",
+                "personally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + intervene",
+              "items": [
+                "be forced to",
+                "have to",
+                "be powerless to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "between",
+                "in"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "介入；出面干预",
+            "en": "to become involved in a situation to help or change what happens"
+          },
+          "examples": [
+            {
+              "en": "A teacher intervened before the fight got worse.",
+              "zh": "打斗进一步升级前，一位老师出面干预了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "(+ speech)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "插嘴；打断",
+            "en": "to break in while someone else is talking so you can say something yourself"
+          },
+          "examples": [
+            {
+              "en": "‘We should wait,’ Maya intervened.",
+              "zh": "“我们应该等等。”玛雅插话道。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "阻碍；干扰",
+            "en": "to happen and delay or prevent something"
+          },
+          "examples": [
+            {
+              "en": "We meant to visit, but a family emergency intervened.",
+              "zh": "我们本打算去拜访，却因家中突发急事而作罢。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "介于……之间",
+            "en": "to exist or happen between two events or places"
+          },
+          "examples": [
+            {
+              "en": "Several years intervened before they met again.",
+              "zh": "过了好几年，他们才再次见面。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

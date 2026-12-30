@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "debit",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdebɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdebɪt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "en": "an entry on the debit side of a financial account",
+            "zh": "借记；财务账户中的借方记项"
+          },
+          "examples": [
+            {
+              "en": "The accountant entered the payment as a debit.",
+              "zh": "会计将这笔付款记作借项。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "从银行账户中扣除的金额；借项",
+            "en": "an amount of money taken from a bank account"
+          },
+          "examples": [
+            {
+              "en": "Check the debits on your statement for any unfamiliar payments.",
+              "zh": "查看账单上的借项，看看有没有不认识的付款。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "on the debit side",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从不利方面来看；缺点是",
+                "en": "used to introduce a disadvantage, especially after mentioning advantages"
+              },
+              "examples": [
+                {
+                  "en": "The apartment is spacious; on the debit side, it is far from the station.",
+                  "zh": "这套公寓很宽敞；缺点是离车站很远。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "in debit",
+          "senses": [
+            {
+              "definition": {
+                "en": "if a bank account is in debit, the account holder owes the bank money",
+                "zh": "（银行账户）出现亏空；处于透支状态"
+              },
+              "relations": [
+                {
+                  "type": "antonym",
+                  "text": "in credit"
+                }
+              ],
+              "examples": [
+                {
+                  "en": "After the rent was paid, the account was briefly in debit.",
+                  "zh": "房租付完后，账户短暂出现了透支。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdebɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdebɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "debits",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdebɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdebɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "debited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdebɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdebɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "debited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdebɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdebɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "debiting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdebɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdebɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "debit something (from something)"
+            },
+            {
+              "text": "debit something (with something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "credit"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Debit is used with these nouns as the object:",
+              "items": [
+                "account"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "从银行账户扣除；将款项记入账户借方",
+            "en": "to take money from a bank account or record it as taken from the account"
+          },
+          "examples": [
+            {
+              "en": "An extra £10 was debited from my savings account by mistake.",
+              "zh": "我的储蓄账户被误扣了额外的10英镑。"
+            },
+            {
+              "en": "The bank debited her account with the service charge.",
+              "zh": "银行从她的账户中扣除了服务费。"
+            }
+          ],
+          "explanation": {
+            "en": "You can debit an amount from an account, or debit an account with an amount.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "to enter an amount on the debit side of a financial account",
+            "zh": "将某笔金额记入财务账户的借方"
+          },
+          "examples": [
+            {
+              "en": "The company debited the cost of supplies to the project account.",
+              "zh": "公司将物资费用记入该项目账户的借方。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "debit something against/to something"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

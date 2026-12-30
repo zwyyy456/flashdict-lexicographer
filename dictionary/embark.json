@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "embark",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪmˈbɑːk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪmˈbɑːrk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "embarks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪmˈbɑːks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪmˈbɑːrks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "embarked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪmˈbɑːkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪmˈbɑːrkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "embarked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪmˈbɑːkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪmˈbɑːrkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "embarking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪmˈbɑːkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪmˈbɑːrkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "embark on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "embark upon"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "embark somebody/something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "disembark"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "immediately",
+                "reluctantly",
+                "recently"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "上船或飞机；使上船或飞机；装船或飞机",
+            "en": "to get onto a ship or plane, or put someone or something onto one"
+          },
+          "examples": [
+            {
+              "en": "Passengers embarked shortly before noon.",
+              "zh": "乘客们在中午前不久登船了。"
+            },
+            {
+              "en": "The crew embarked the supplies at the port.",
+              "zh": "船员们在港口把补给品装上船。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      },
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "embark on",
+          "senses": [
+            {
+              "definition": {
+                "en": "to start a new activity or project, often one that is difficult or exciting",
+                "zh": "开始从事；着手（新的、困难的或令人兴奋的事情）"
+              },
+              "relations": [
+                {
+                  "type": "variant",
+                  "text": "embark upon"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + embark on",
+                  "items": [
+                    "be about to",
+                    "be ready to"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "en": "They are about to embark on a three-year research project.",
+                  "zh": "他们即将着手开展一项为期三年的研究项目。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "embark upon",
+          "senses": [
+            {
+              "definition": {
+                "en": "to start a new activity or project, often one that is difficult or exciting",
+                "zh": "开始从事；着手（新的、困难的或令人兴奋的事情）"
+              },
+              "relations": [
+                {
+                  "type": "variant",
+                  "text": "embark on"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + embark upon",
+                  "items": [
+                    "be about to",
+                    "be ready to"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "en": "With the funding in place, the team was ready to embark upon its ambitious project.",
+                  "zh": "资金到位后，团队已准备好着手实施其宏大的项目。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

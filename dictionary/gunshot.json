@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gunshot",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɡʌnʃɒt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɡʌnʃɑːt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "gunshot + noun",
+              "items": [
+                "wound",
+                "victim"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "（射出的）枪弹",
+            "en": "bullets fired from a gun"
+          },
+          "examples": [
+            {
+              "en": "Doctors treated him for a gunshot wound to his leg.",
+              "zh": "医生为他治疗腿上的枪伤。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + gunshot",
+              "items": [
+                "hear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "gunshot + noun",
+              "items": [
+                "wound",
+                "victim"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the noise of a gunshot",
+                "the sound of a gunshot"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "枪击；枪声",
+            "en": "the firing of a gun, or the sound it makes"
+          },
+          "examples": [
+            {
+              "en": "A gunshot rang out behind the building.",
+              "zh": "楼后响起了一声枪响。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "out of/within gunshot"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ]
+          },
+          "definition": {
+            "zh": "枪炮射程",
+            "en": "the distance a bullet can travel from a gun"
+          },
+          "examples": [
+            {
+              "en": "The boat was already out of gunshot.",
+              "zh": "那艘船已经驶出了射程。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

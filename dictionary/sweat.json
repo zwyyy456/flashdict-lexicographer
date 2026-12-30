@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sweat",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "swet"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swet"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "liquid on skin",
+            "zh": "汗水"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "heavy",
+                    "light",
+                    "clammy"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of sweat",
+                  "items": [
+                    "bead",
+                    "drop",
+                    "trickle"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "sweat + verb",
+                  "items": [
+                    "appear",
+                    "break out",
+                    "glisten"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "sweat + noun",
+                  "items": [
+                    "gland"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "汗；汗水",
+                "en": "liquid that comes out through your skin when you are hot, ill, afraid or exercising"
+              },
+              "examples": [
+                {
+                  "en": "Sweat ran down his face after the race.",
+                  "zh": "赛跑后，汗水顺着他的脸流下来。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + sweat",
+                  "items": [
+                    "break into",
+                    "break out in",
+                    "break out into",
+                    "work up"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a sweat"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "break sweat",
+                    "break a sweat",
+                    "a cold sweat",
+                    "night sweats"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "出汗；一身汗；（常伴出汗的）恐惧或紧张状态",
+                "en": "a state of sweating, or a state of fear or nervousness often accompanied by sweating"
+              },
+              "examples": [
+                {
+                  "en": "When the lift suddenly stopped between floors, he was in a cold sweat.",
+                  "zh": "电梯突然停在两层楼之间，他吓得出了一身冷汗。"
+                },
+                {
+                  "en": "The climb soon worked up a sweat.",
+                  "zh": "爬山很快就让人出了一身汗。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示出汗的状态通常用单数 a sweat；night sweats 指夜间盗汗。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hard work",
+            "zh": "繁重的工作"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "艰苦劳动；辛苦努力",
+                "en": "hard work or effort"
+              },
+              "examples": [
+                {
+                  "en": "Building the shed took a lot of sweat.",
+                  "zh": "搭建这个棚子费了不少力气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "clothes",
+            "zh": "衣服"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ],
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "运动服；运动裤",
+                "en": "a sweatsuit or sweatpants"
+              },
+              "examples": [
+                {
+                  "en": "He changed into his sweats after work.",
+                  "zh": "下班后他换上了运动服。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be/get in a sweat (about something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（为某事）焦虑，害怕",
+                "en": "to be or become worried or frightened about something"
+              },
+              "examples": [
+                {
+                  "en": "Don't get in a sweat about the interview.",
+                  "zh": "别为面试担心。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "blood, sweat and tears",
+          "senses": [
+            {
+              "definition": {
+                "zh": "艰苦奋斗；血汗",
+                "en": "very hard work and effort"
+              },
+              "examples": [
+                {
+                  "en": "The garden was the result of years of blood, sweat and tears.",
+                  "zh": "这座花园是多年辛勤劳动的成果。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase means hard work, not actual blood or tears.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "break sweat | break a sweat",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to make a great effort, or to start sweating as a result of exertion",
+                "zh": "费很大力气；因用力而开始出汗"
+              },
+              "examples": [
+                {
+                  "en": "She climbed the stairs without breaking a sweat.",
+                  "zh": "她爬上楼梯，毫不费力。"
+                },
+                {
+                  "en": "I began to break a sweat on the steep path.",
+                  "zh": "在陡峭的小路上，我开始出汗了。"
+                }
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "不加冠词的 break sweat 多用于英式英语。"
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "no sweat",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "没什么；小事一桩；不难",
+                "en": "used to say that something is easy or causes no trouble"
+              },
+              "examples": [
+                {
+                  "en": "‘Can you carry this?’ ‘No sweat.’",
+                  "zh": "“你能搬这个吗？”“没问题。”"
+                },
+                {
+                  "en": "“Thanks for the lift.” “No sweat.”",
+                  "zh": "“谢谢你捎我一程。”“不客气。”"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "可表示事情容易办到，也可在别人提出请求时表示没问题，或在对方致谢时表示不客气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "break into a sweat/break out in a sweat",
+          "senses": [
+            {
+              "definition": {
+                "zh": "开始出汗",
+                "en": "to start sweating"
+              },
+              "examples": [
+                {
+                  "en": "He broke into a sweat in the crowded room.",
+                  "zh": "他在拥挤的房间里开始出汗。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "变得非常紧张或害怕",
+                "en": "to become very nervous or frightened"
+              },
+              "examples": [
+                {
+                  "en": "She breaks out in a sweat whenever she has to speak in public.",
+                  "zh": "她每次要当众讲话都会紧张得冒汗。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the sweat of somebody's brow",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "辛勤劳动；艰苦努力",
+                "en": "the hard work and effort someone puts into something"
+              },
+              "examples": [
+                {
+                  "en": "They built the business by the sweat of their brow.",
+                  "zh": "他们靠辛勤劳动创办了这家公司。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "swet"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swet"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sweats",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "swets"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "swets"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sweated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈswetɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswetɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sweated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈswetɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswetɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "sweating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈswetɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswetɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "sweat it out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "sweat off"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "produce liquid on skin/surface",
+            "zh": "出汗；渗出液体"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "sweat something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "freely",
+                    "heavily",
+                    "a lot"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + sweat",
+                  "items": [
+                    "begin to",
+                    "start to",
+                    "make somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "sweat buckets",
+                    "sweat bullets",
+                    "sweat like a pig"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "出汗；流汗",
+                "en": "to produce liquid through your skin because you are hot, ill, afraid or exercising"
+              },
+              "examples": [
+                {
+                  "en": "I sweated heavily during the run.",
+                  "zh": "跑步时我出了很多汗。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（物体表面）渗出水分或油脂",
+                "en": "to have liquid or fat appear on the surface"
+              },
+              "examples": [
+                {
+                  "en": "The cheese began to sweat in the heat.",
+                  "zh": "奶酪受热后开始在表面渗出油脂。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "work hard",
+            "zh": "努力工作"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "sweat (over something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "辛苦工作；努力干",
+                "en": "to work very hard"
+              },
+              "examples": [
+                {
+                  "en": "They sweated over the design for weeks.",
+                  "zh": "他们为这个设计辛苦忙了好几个星期。"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "worry",
+            "zh": "担心"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "both"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to be nervous or worry about something",
+                "zh": "担心；焦虑；为……操心"
+              },
+              "examples": [
+                {
+                  "en": "We sweated while waiting for the results.",
+                  "zh": "等待结果时我们十分焦虑。"
+                },
+                {
+                  "en": "You pick the date and let me sweat the details.",
+                  "zh": "你定日子，细节让我来操心。"
+                },
+                {
+                  "en": "I was sweating bullets before the interview.",
+                  "zh": "面试前我紧张得直冒汗。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "sweat something"
+                },
+                {
+                  "text": "sweat bullets"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "美式非正式用语 sweat bullets 除了表示大汗淋漓，还可形容非常紧张。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "heat food",
+            "zh": "烹调"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "sweat (something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "en": "to cook food slowly over low heat with a little oil, fat or water, often with the lid on, or to cook in this way",
+                "zh": "用少量油脂或水以小火慢煮或焖（食物，常加盖）；用这种方式烹调"
+              },
+              "examples": [
+                {
+                  "en": "Sweat the onions gently before adding the stock.",
+                  "zh": "加入高汤前先用小火焖洋葱。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "don’t sweat it",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "别担心",
+                "en": "used to tell someone not to worry"
+              },
+              "examples": [
+                {
+                  "en": "Don't sweat it; we have plenty of time.",
+                  "zh": "别担心，我们有的是时间。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "don’t sweat the small stuff",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "不要为小事伤脑筋",
+                "en": "used to tell someone not to worry about unimportant things"
+              },
+              "examples": [
+                {
+                  "en": "Don't sweat the small stuff when you're planning a party.",
+                  "zh": "筹备聚会时，别为琐事发愁。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "slog/sweat/work your guts out",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "拼命干活",
+                "en": "to work extremely hard to achieve something"
+              },
+              "examples": [
+                {
+                  "en": "She worked her guts out to finish the project.",
+                  "zh": "她拼命干活，把项目完成了。"
+                },
+                {
+                  "en": "He sweated his guts out preparing for the race.",
+                  "zh": "他为准备比赛拼命训练。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "sweat blood",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "埋头苦干",
+                "en": "to work extremely hard"
+              },
+              "examples": [
+                {
+                  "en": "We sweated blood to open the shop on time.",
+                  "zh": "我们拼命干活，才使商店按时开业。"
+                }
+              ],
+              "explanation": {
+                "en": "This means working very hard, not producing blood.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "breeze",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "briːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "briːz"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the breeze"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "faint",
+                "gentle",
+                "light"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "breeze + verb",
+              "items": [
+                "blow",
+                "come",
+                "drift"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + breeze",
+              "items": [
+                "feel"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the breeze"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "微风；和风",
+            "en": "a light wind"
+          },
+          "examples": [
+            {
+              "en": "A cool breeze came through the window.",
+              "zh": "一阵凉风从窗户吹进来。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "轻而易举的事",
+            "en": "something that is easy to do"
+          },
+          "examples": [
+            {
+              "en": "The first puzzle was a breeze.",
+              "zh": "第一道谜题轻而易举。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "shoot the breeze/bull",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "chat"
+                }
+              ],
+              "labels": {
+                "region": [
+                  "North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "闲聊；聊天",
+                "en": "to have an informal conversation"
+              },
+              "examples": [
+                {
+                  "en": "We sat on the porch shooting the breeze.",
+                  "zh": "我们坐在门廊上闲聊。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "briːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "briːz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "breezes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbriːzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbriːzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "breezed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "briːzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "briːzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "breezed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "briːzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "briːzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "breezing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbriːzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbriːzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "breeze through"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "definition": {
+            "zh": "从容、自信而轻快地走",
+            "en": "to move somewhere in a relaxed, confident and often cheerful way"
+          },
+          "examples": [
+            {
+              "en": "He breezed into the meeting ten minutes late.",
+              "zh": "他迟到了十分钟，轻松自信地走进会议室。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "轻松出色地完成（考试、作业等）；不费力地取得好成绩",
+            "en": "to do a test or piece of work very well with little effort"
+          },
+          "examples": [
+            {
+              "en": "She breezed the exam without much revision.",
+              "zh": "她没怎么复习就轻松通过了考试。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

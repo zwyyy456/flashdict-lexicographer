@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "likelihood",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlaɪklihʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlaɪklihʊd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable",
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "probability"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "every",
+                "greater",
+                "increased"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + likelihood",
+              "items": [
+                "decrease",
+                "diminish",
+                "lessen"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "likelihood + verb",
+              "items": [
+                "grow",
+                "diminish"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "likelihood for",
+                "likelihood of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "in all likelihood"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "可能；可能性",
+            "en": "the chance that something will happen"
+          },
+          "examples": [
+            {
+              "en": "Rain increases the likelihood of delays.",
+              "zh": "下雨会增加延误的可能性。"
+            },
+            {
+              "en": "In all likelihood, the shop will close early today.",
+              "zh": "这家店今天很可能会提前关门。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "the likelihood (that) + 从句"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "intelligible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈtelɪdʒəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈtelɪdʒəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "intelligible (to somebody)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "understandable"
+            },
+            {
+              "type": "antonym",
+              "text": "unintelligible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "fully",
+                "perfectly",
+                "easily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "容易理解的；明白易懂的",
+            "en": "easy to understand"
+          },
+          "examples": [
+            {
+              "en": "The guide makes the rules intelligible to beginners.",
+              "zh": "这份指南让初学者也能明白这些规则。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "soak",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səʊk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səʊk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "soaks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səʊks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səʊks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "soaked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səʊkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səʊkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "soaked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səʊkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səʊkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "soaking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsəʊkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsəʊkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "soak off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "soak out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "soak up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "soak something (in something)"
+            },
+            {
+              "text": "soak something with something"
+            },
+            {
+              "text": "soak (in something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "thoroughly",
+                "overnight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + soak",
+              "items": [
+                "leave something to",
+                "let something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "into",
+                "through"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "浸泡；浸湿",
+            "en": "to leave something in liquid until completely wet, or become wet this way"
+          },
+          "examples": [
+            {
+              "en": "Soak the dried mushrooms in warm water for twenty minutes.",
+              "zh": "把干蘑菇放在温水里浸泡二十分钟。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "soak somebody/something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "drench"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使湿透",
+            "en": "to make someone or something completely wet"
+          },
+          "examples": [
+            {
+              "en": "The rain soaked us on the way home.",
+              "zh": "回家路上雨把我们淋透了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "soak through something"
+            },
+            {
+              "text": "soak into something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "en": "for a liquid to enter or pass through a material",
+            "zh": "渗入；渗透"
+          },
+          "examples": [
+            {
+              "en": "The ink quickly soaked into the thin paper.",
+              "zh": "墨水很快渗入了薄纸。"
+            }
+          ],
+          "explanation": {
+            "en": "The liquid soaks into or through a material; the material does not soak into the liquid.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "soak somebody"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "敲竹杠；向……征重税",
+            "en": "to make someone pay too much in prices or taxes"
+          },
+          "examples": [
+            {
+              "en": "The hotel soaked tourists for every extra service.",
+              "zh": "酒店的每项额外服务都狠宰游客。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "泡澡",
+            "en": "to spend a long time in a bath"
+          },
+          "examples": [
+            {
+              "en": "She soaked in the tub after work.",
+              "zh": "她下班后在浴缸里泡了很久。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səʊk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səʊk"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "浸泡；浸湿",
+            "en": "an act of leaving something in liquid or making it wet"
+          },
+          "examples": [
+            {
+              "en": "The stained shirt needs a soak.",
+              "zh": "这件有污渍的衬衫需要泡一泡。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "泡澡",
+            "en": "a period of time spent in a bath"
+          },
+          "examples": [
+            {
+              "en": "A long soak helped him relax.",
+              "zh": "长时间泡澡让他放松下来。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "an old soak",
+          "senses": [
+            {
+              "definition": {
+                "zh": "酒鬼",
+                "en": "someone who is often drunk, said humorously"
+              },
+              "examples": [
+                {
+                  "en": "The old soak fell asleep at the bar.",
+                  "zh": "那个老酒鬼在酒吧睡着了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

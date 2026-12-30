@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "thread",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θred"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θred"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "strong",
+                "delicate",
+                "fine"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of thread",
+              "items": [
+                "length",
+                "piece"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + thread",
+              "items": [
+                "spin",
+                "pull",
+                "cut"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "hanging by a thread",
+                "needle and thread"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（缝纫或织布用的）线",
+            "en": "a very fine cord, made from materials such as cotton or silk, for stitching or weaving"
+          },
+          "examples": [
+            {
+              "en": "She chose blue thread to mend the shirt.",
+              "zh": "她选了蓝线来补衬衫。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "central",
+                "main",
+                "common"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + thread",
+              "items": [
+                "have",
+                "follow",
+                "trace"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "thread + verb",
+              "items": [
+                "run through something",
+                "connect",
+                "link"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "思路；贯穿始终的主线",
+            "en": "an idea or feature that connects parts of something, or the course of an explanation or thought"
+          },
+          "examples": [
+            {
+              "en": "Trust is a thread running through the novel.",
+              "zh": "信任是贯穿这部小说的一条主线。"
+            },
+            {
+              "en": "The noise made me lose the thread of her explanation.",
+              "zh": "噪声让我听不懂她的解释了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "thread (of something)"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "细长的一条；线状物",
+            "en": "a long, thin line of something"
+          },
+          "examples": [
+            {
+              "en": "A thread of smoke rose from the chimney.",
+              "zh": "一缕细烟从烟囱升起。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "comment",
+                "discussion"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + thread",
+              "items": [
+                "open",
+                "start"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（网上或电子邮件中的）相关消息串",
+            "en": "a series of connected messages about the same subject online or in email"
+          },
+          "examples": [
+            {
+              "en": "I added my question to the discussion thread.",
+              "zh": "我在讨论串里加上了我的问题。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "螺纹",
+            "en": "the raised line that goes around a screw"
+          },
+          "examples": [
+            {
+              "en": "The thread on this screw is damaged.",
+              "zh": "这颗螺丝的螺纹坏了。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "time": [
+              "old-fashioned"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "衣服",
+            "en": "clothes"
+          },
+          "examples": [
+            {
+              "en": "He showed up in some new threads.",
+              "zh": "他穿着一身新衣服出现了。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "a set of instructions that can run independently within a process, using its shared memory and other resources",
+            "zh": "（计算机）线程（进程内可独立执行并共享其资源的一组指令）"
+          },
+          "examples": [
+            {
+              "en": "The application uses a separate thread to download files while the main thread handles the user interface.",
+              "zh": "该应用使用一个独立的线程下载文件，同时由主线程处理用户界面。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "hang by a hair/thread",
+          "senses": [
+            {
+              "definition": {
+                "zh": "处于极大危险中；命悬一线",
+                "en": "to be in great danger"
+              },
+              "examples": [
+                {
+                  "en": "The injured climber's life hung by a thread.",
+                  "zh": "受伤登山者的生命危在旦夕。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pick up the threads",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（中断后）恢复先前的生活、关系等",
+                "en": "to return to an earlier way of life or relationship after an interruption"
+              },
+              "examples": [
+                {
+                  "en": "After the war they tried to pick up the threads of their lives.",
+                  "zh": "战后他们努力恢复原来的生活。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "这一短语也可用单数形式 pick up the thread。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θred"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θred"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "threads",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "θredz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "θredz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "threaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθredɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθredɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "threaded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθredɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθredɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "threading",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθredɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθredɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "thread something (+ adv./prep.)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "to feed a thin object such as a cord through an opening, often a small hole, or to put thread through the eye of a needle",
+            "zh": "把（线等）穿过；穿（针）"
+          },
+          "examples": [
+            {
+              "en": "She threaded the cord through the hole.",
+              "zh": "她把细绳穿过小孔。"
+            },
+            {
+              "en": "Can you thread this needle for me?",
+              "zh": "你能帮我穿这根针吗？"
+            }
+          ],
+          "explanation": {
+            "en": "You can thread a needle by passing thread through its eye.",
+            "priority": "high"
+          }
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "pick your way",
+              "lookup": "pick"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            },
+            {
+              "text": "thread your way + adv./prep."
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "en": "to make your way through a narrow space by going around things in your path, or to guide something through in the same way",
+            "zh": "（使）穿行，穿过"
+          },
+          "examples": [
+            {
+              "en": "The cyclist threaded his way between the cars.",
+              "zh": "骑车人在汽车间穿行。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "thread something (onto something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "把……穿成串",
+            "en": "to join objects by passing a string or something similar through them"
+          },
+          "examples": [
+            {
+              "en": "The children threaded shells onto a cord.",
+              "zh": "孩子们把贝壳穿在绳子上。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "thread something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "给（设备）装入胶片、磁带等",
+            "en": "to load a piece of equipment by feeding film, tape or string along the correct path through it"
+          },
+          "examples": [
+            {
+              "en": "He threaded the film into the projector.",
+              "zh": "他把胶片装进放映机。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "thread something (with something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "用线缝入；把线绞入",
+            "en": "to work a particular sort of thread into a material by stitching or twisting it in"
+          },
+          "examples": [
+            {
+              "en": "The cloth was threaded with silver.",
+              "zh": "这块布织入了银线。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pistol",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɪstl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɪstl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "automatic",
+                "machine",
+                "semi-automatic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + pistol",
+              "items": [
+                "load",
+                "reload",
+                "draw"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "pistol + noun",
+              "items": [
+                "shot",
+                "cartridge",
+                "grip"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "手枪",
+            "en": "a small gun that can be held and fired with one hand"
+          },
+          "examples": [
+            {
+              "en": "The officer kept the pistol in a locked box.",
+              "zh": "警官把手枪放在一个上锁的盒子里。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

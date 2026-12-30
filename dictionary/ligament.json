@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ligament",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɪɡəmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlɪɡəmənt"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "ankle",
+                "elbow",
+                "knee"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ligament",
+              "items": [
+                "injure",
+                "pull",
+                "rupture"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ligament + noun",
+              "items": [
+                "damage",
+                "injury",
+                "problem"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "韧带",
+            "en": "a strong band of tissue that joins bones or holds an organ in place"
+          },
+          "examples": [
+            {
+              "en": "She injured a ligament in her ankle while running.",
+              "zh": "她跑步时伤到了脚踝的一条韧带。"
+            }
+          ],
+          "explanation": {
+            "en": "A ligament joins bones, while a tendon joins a muscle to a bone.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "jog",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒɒɡ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒɑːɡ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "jogs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɒɡz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɑːɡz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "jogged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɒɡd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɑːɡd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "jogged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɒɡd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɑːɡd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "jogging",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒɒɡɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒɑːɡɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "jog along"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "jog on"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "slowly",
+                "steadily",
+                "briskly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "along",
+                "down",
+                "up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "go jogging",
+                "jog in place",
+                "jog on the spot"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "慢跑，尤指作为锻炼",
+            "en": "to run slowly and steadily, especially for exercise"
+          },
+          "examples": [
+            {
+              "en": "We jog around the park before breakfast.",
+              "zh": "我们早餐前绕公园慢跑。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "jog something/somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "nudge"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "不小心轻碰；轻撞",
+            "en": "to accidentally knock or push someone or something lightly"
+          },
+          "examples": [
+            {
+              "en": "I jogged her arm as she poured the tea.",
+              "zh": "她倒茶时我不小心碰了一下她的胳膊。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "jog somebody’s memory",
+          "senses": [
+            {
+              "definition": {
+                "zh": "唤起某人的记忆；提醒某人",
+                "en": "to make someone remember something"
+              },
+              "examples": [
+                {
+                  "en": "That old map might jog your memory.",
+                  "zh": "那张旧地图也许能唤起你的记忆。"
+                }
+              ],
+              "explanation": {
+                "en": "If something jogs your memory, it helps you remember something.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒɒɡ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒɑːɡ"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brisk",
+                "quick",
+                "slow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + jog",
+              "items": [
+                "go for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a jog"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "definition": {
+            "zh": "慢跑，尤指作为锻炼",
+            "en": "a slow, steady run, especially for exercise"
+          },
+          "examples": [
+            {
+              "en": "She went for a jog along the beach.",
+              "zh": "她沿着海滩慢跑了一趟。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "nudge"
+            }
+          ],
+          "definition": {
+            "zh": "轻碰；轻推",
+            "en": "a light knock or push"
+          },
+          "examples": [
+            {
+              "en": "An accidental jog of his arm sent the ink flying.",
+              "zh": "胳膊被意外轻碰了一下，墨水就飞溅了出去。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

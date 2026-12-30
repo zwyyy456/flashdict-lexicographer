@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "probation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəˈbeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəʊˈbeɪʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on probation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + probation",
+              "items": [
+                "give somebody",
+                "place somebody on",
+                "put somebody on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "probation + noun",
+              "items": [
+                "order",
+                "officer",
+                "department"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on probation"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "缓刑；缓刑制",
+            "en": "a legal arrangement under which an offender can avoid prison or be released from it, provided they behave well and meet regularly with a supervising officer for a set period"
+          },
+          "examples": [
+            {
+              "en": "The judge put him on probation for a year.",
+              "zh": "法官判处他一年缓刑。"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "probation + noun",
+              "items": [
+                "period"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on probation"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "试用期；见习期",
+            "en": "a period of training and testing at the start of a job to see if someone is suitable"
+          },
+          "examples": [
+            {
+              "en": "New employees are on probation for three months.",
+              "zh": "新员工有三个月的试用期。"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
+        },
+        {
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "（学生的）留校察看期；试读期",
+            "en": "a fixed period when a student whose work or behaviour has been unsatisfactory must improve it"
+          },
+          "examples": [
+            {
+              "en": "The college placed her on probation after poor grades.",
+              "zh": "她因成绩不佳被学院留校察看。"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "（雇员的）留任察看期",
+            "en": "a period when an employee must improve their work or behaviour to keep their job"
+          },
+          "examples": [
+            {
+              "en": "His manager put him on probation after repeated absences.",
+              "zh": "他多次缺勤后，经理将他置于留任察看期。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

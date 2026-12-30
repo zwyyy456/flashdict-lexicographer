@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "scissors",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪzəz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪzərz"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "blunt",
+                "sharp",
+                "kitchen"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of scissors",
+              "items": [
+                "pair"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + scissors",
+              "items": [
+                "cut something with",
+                "use"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "scissors + verb",
+              "items": [
+                "cut"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "剪刀",
+            "en": "a tool for cutting paper, cloth and other things, with two sharp blades joined in the middle"
+          },
+          "examples": [
+            {
+              "en": "Use a pair of scissors to cut the ribbon.",
+              "zh": "用剪刀剪断丝带。"
+            }
+          ],
+          "explanation": {
+            "en": "Scissors takes a plural verb; use a pair of scissors to talk about one tool.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      }
+    }
+  ]
+}

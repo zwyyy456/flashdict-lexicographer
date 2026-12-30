@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "compute",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəmˈpjuːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəmˈpjuːt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "computes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəmˈpjuːts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəmˈpjuːts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "computed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəmˈpjuːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəmˈpjuːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "computed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəmˈpjuːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəmˈpjuːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "computing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəmˈpjuːtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəmˈpjuːtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "compute (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Compute is used with these nouns as the object:",
+              "items": [
+                "average",
+                "index",
+                "ratio"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "计算；算出",
+            "en": "to calculate a number or result"
+          },
+          "examples": [
+            {
+              "en": "The program computes the total cost automatically.",
+              "zh": "这个程序会自动计算总费用。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "讲得通；有道理",
+            "en": "to make sense"
+          },
+          "examples": [
+            {
+              "en": "Her explanation doesn't compute: the shop was closed that day.",
+              "zh": "她的解释讲不通：那天商店关门了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

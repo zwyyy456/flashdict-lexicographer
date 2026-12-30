@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lacking",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlækɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlækɪŋ"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "lacking (in something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "seriously",
+                "severely",
+                "altogether"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "缺少的；不足的",
+            "en": "not having any or enough of something"
+          },
+          "examples": [
+            {
+              "en": "The proposal is lacking in detail.",
+              "zh": "这份提案缺少细节。"
+            }
+          ],
+          "explanation": {
+            "en": "The person or thing before ‘lacking in’ does not have enough of what follows it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "lacking from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "seriously",
+                "severely",
+                "altogether"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不存在的；缺失的；得不到的",
+            "en": "not present or available"
+          },
+          "examples": [
+            {
+              "en": "Reliable information was lacking from the report.",
+              "zh": "报告中缺少可靠的信息。"
+            }
+          ],
+          "explanation": {
+            "en": "The thing before ‘lacking from’ is missing from the place or thing that follows it.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

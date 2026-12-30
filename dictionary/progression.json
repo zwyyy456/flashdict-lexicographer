@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "progression",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəˈɡreʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəˈɡreʃn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "progression (from something) (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "rapid",
+                "gradual",
+                "slow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + progression",
+              "items": [
+                "inhibit",
+                "slow",
+                "halt"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "progression from… to…",
+                "progression through",
+                "progression within"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the progression of a disease"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "发展；逐步变化；进程",
+            "en": "the gradual process of changing or developing from one stage or state to another"
+          },
+          "examples": [
+            {
+              "en": "Doctors monitored the progression of her illness.",
+              "zh": "医生监测了她的病情发展。"
+            }
+          ],
+          "explanation": {
+            "en": "Progression can describe a change for the worse, as well as a change for the better.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "序列；一系列",
+            "en": "a series of things that come one after another"
+          },
+          "examples": [
+            {
+              "en": "The paintings show a progression of colors from blue to red.",
+              "zh": "这些画展示了从蓝色到红色的一系列颜色变化。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

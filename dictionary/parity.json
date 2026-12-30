@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "parity",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpærəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpærəti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "parities"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "parity with somebody/something"
+            },
+            {
+              "text": "parity between A and B"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "平等；相等；对等（尤指薪酬、权利或地位）",
+            "en": "the state of being equal, especially in pay, rights, or status"
+          },
+          "examples": [
+            {
+              "en": "The union is seeking pay parity with other hospitals.",
+              "zh": "工会正争取与其他医院同等的薪酬。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "parity with something"
+            },
+            {
+              "text": "parity between A and B"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（两国货币单位的）平价",
+            "en": "the state in which one unit of a country's money has the same value as one unit of another country's money"
+          },
+          "examples": [
+            {
+              "en": "The two currencies reached parity last month.",
+              "zh": "这两种货币上个月达到了平价。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "whether an integer is odd or even",
+            "zh": "（整数的）奇偶性"
+          },
+          "examples": [
+            {
+              "en": "Adding two integers of the same parity always gives an even number.",
+              "zh": "两个奇偶性相同的整数相加，结果一定是偶数。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "whether the number of 1s in binary data is odd or even, or an extra bit used to check the data for errors",
+            "zh": "（计算机）二进制数据中1的个数的奇偶性；奇偶校验位"
+          },
+          "examples": [
+            {
+              "en": "The receiver checks the parity of each block of data to detect errors.",
+              "zh": "接收端检查每个数据块的奇偶性，以检测错误。"
+            },
+            {
+              "en": "One bit in each byte is reserved for parity.",
+              "zh": "每个字节都预留一位作为奇偶校验位。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

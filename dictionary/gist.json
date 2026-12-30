@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "gist",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒɪst"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "the gist (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "general"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + the gist",
+              "items": [
+                "convey",
+                "give (somebody)",
+                "catch",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "gist of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "要点；主旨；大意",
+            "en": "the main meaning or idea of something said or written"
+          },
+          "examples": [
+            {
+              "en": "I missed a few words but understood the gist of her message.",
+              "zh": "我漏听了几个字，但听懂了她话里的大意。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

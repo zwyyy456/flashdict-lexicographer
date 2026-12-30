@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "adjacent",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈdʒeɪsnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈdʒeɪsnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "adjacent to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "be situated",
+                "lie"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "directly",
+                "immediately"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "邻近的；毗连的",
+            "en": "next to something"
+          },
+          "examples": [
+            {
+              "en": "The garden is adjacent to the station.",
+              "zh": "花园紧挨着车站。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

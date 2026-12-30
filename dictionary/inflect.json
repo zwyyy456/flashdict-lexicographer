@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inflect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈflekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈflekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "inflects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈflekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈflekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "inflected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈflektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈflektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "inflected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈflektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈflektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "inflecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈflektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈflektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Inflect is used with these nouns as the subject:",
+              "items": [
+                "verb"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（词语）发生屈折变化；（语言）有屈折变化",
+            "en": "for a word to change form according to its grammatical use, or for a language to have such words"
+          },
+          "examples": [
+            {
+              "en": "In this language, nouns inflect for number.",
+              "zh": "在这种语言中，名词随数发生屈折变化。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "be inflected (for something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "使（词语）按语法功能发生屈折变化",
+            "en": "to change the form of a word according to its grammatical use"
+          },
+          "examples": [
+            {
+              "en": "These adjectives are inflected for gender.",
+              "zh": "这些形容词会根据语法性（如阳性、阴性）发生屈折变化。"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "inflect + noun",
+              "items": [
+                "noun",
+                "verb"
+              ]
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "domain": [
+          "grammar"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "accustomed",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈkʌstəmd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈkʌstəmd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "accustomed to something"
+            },
+            {
+              "text": "accustomed to doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quite",
+                "well"
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          },
+          "definition": {
+            "zh": "习惯于……的",
+            "en": "familiar with something and accepting it as normal"
+          },
+          "examples": [
+            {
+              "en": "He soon became accustomed to the noise outside.",
+              "zh": "他很快就习惯了外面的噪声。"
+            },
+            {
+              "en": "I'm accustomed to getting up early.",
+              "zh": "我习惯早起。"
+            }
+          ],
+          "explanation": {
+            "en": "After accustomed to, use a noun or the -ing form of a verb.",
+            "priority": "medium"
+          }
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "habitual"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "usually before noun"
+            ]
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "惯常的，通常的",
+            "en": "usual for a particular person or thing"
+          },
+          "examples": [
+            {
+              "en": "She greeted us with her accustomed smile.",
+              "zh": "她带着惯常的微笑迎接我们。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

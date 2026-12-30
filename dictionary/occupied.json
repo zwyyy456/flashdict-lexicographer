@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "occupied",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɒkjupaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːkjupaɪd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "densely",
+                "entirely",
+                "permanently"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "使用中；有人居住",
+            "en": "being used or lived in by someone"
+          },
+          "examples": [
+            {
+              "en": "The bathroom is occupied, so please wait.",
+              "zh": "浴室有人在用，请稍等。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "occupied doing something"
+            },
+            {
+              "text": "occupied in (doing) something"
+            },
+            {
+              "text": "occupied with (doing) something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "keep somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "fully",
+                "happily"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "with"
+              ]
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "忙于；从事着",
+            "en": "busy doing something"
+          },
+          "examples": [
+            {
+              "en": "The children kept themselves occupied with a puzzle.",
+              "zh": "孩子们忙着拼拼图。"
+            },
+            {
+              "en": "She was occupied preparing dinner.",
+              "zh": "她正忙着准备晚饭。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "definition": {
+            "zh": "被军事占领的",
+            "en": "controlled by an army from another country or group"
+          },
+          "examples": [
+            {
+              "en": "Families fled the occupied city during the war.",
+              "zh": "战争期间，一些家庭逃离了被占领的城市。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

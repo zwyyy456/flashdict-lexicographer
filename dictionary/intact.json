@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "intact",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈtækt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈtækt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "undamaged"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "remarkably",
+                "substantially",
+                "very much"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "完好无损的；完整的",
+            "en": "complete and not damaged or spoiled"
+          },
+          "examples": [
+            {
+              "en": "The glass arrived intact despite the long journey.",
+              "zh": "尽管路途遥远，玻璃杯送到时仍完好无损。"
+            },
+            {
+              "en": "Her reputation remained intact after the inquiry.",
+              "zh": "调查之后，她的声誉依然完好。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

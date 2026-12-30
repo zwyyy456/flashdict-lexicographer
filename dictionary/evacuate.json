@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "evacuate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈvækjueɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈvækjueɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "evacuates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈvækjueɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈvækjueɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "evacuated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "evacuated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "evacuating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪˈvækjueɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "evacuate something"
+            },
+            {
+              "text": "evacuate somebody (from…) (to…)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "immediately",
+                "safely",
+                "successfully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + evacuate",
+              "items": [
+                "help (to)",
+                "need to",
+                "order somebody to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "疏散；转移（人）",
+            "en": "to move people from a dangerous place to a safer one"
+          },
+          "examples": [
+            {
+              "en": "Rescuers evacuated residents from the flooded village.",
+              "zh": "救援人员将居民从被洪水淹没的村庄转移出去。"
+            },
+            {
+              "en": "The police evacuated the station after the alarm.",
+              "zh": "警报响起后，警方疏散了车站里的人。"
+            }
+          ],
+          "explanation": {
+            "en": "You can evacuate people from a place or evacuate the place itself.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "evacuate (something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "immediately",
+                "safely",
+                "successfully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + evacuate",
+              "items": [
+                "help (to)",
+                "need to",
+                "order somebody to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（因危险）撤离；撤出",
+            "en": "to leave a place because of danger"
+          },
+          "examples": [
+            {
+              "en": "When smoke filled the hall, everyone evacuated immediately.",
+              "zh": "烟雾充满大厅时，所有人立即撤离。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "evacuate something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "排空（肠道）；排泄（粪便）",
+            "en": "to empty waste from the bowels"
+          },
+          "examples": [
+            {
+              "en": "The patient was unable to evacuate his bowels.",
+              "zh": "病人无法排便。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ache",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "aches",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "eɪks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "eɪks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "ached",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "eɪkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "eɪkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "ached",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "eɪkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "eɪkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "aching",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈeɪkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈeɪkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "ache from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "badly",
+                "really",
+                "terribly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "ache all over"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "definition": {
+            "zh": "隐隐作痛",
+            "en": "to feel a continuous, usually not sharp pain"
+          },
+          "examples": [
+            {
+              "en": "My legs ached after the long walk.",
+              "zh": "走了很长的路后，我的腿隐隐作痛。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "ache for somebody/something"
+            },
+            {
+              "text": "ache to do something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "渴望",
+            "en": "to want someone or something, or to do something, very much"
+          },
+          "examples": [
+            {
+              "en": "She ached for a quiet evening at home.",
+              "zh": "她渴望在家安静地度过一个晚上。"
+            },
+            {
+              "en": "He ached to tell her the news.",
+              "zh": "他迫切想把消息告诉她。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "explanation": {
+            "en": "Here, ache describes a strong desire, not a pain in the body.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "感到强烈的痛苦",
+            "en": "to feel a strong emotional pain"
+          },
+          "examples": [
+            {
+              "en": "His heart ached with grief after the loss.",
+              "zh": "失去亲人后，他悲痛万分。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, ache describes emotional pain, not pain in the body.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eɪk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "constant",
+                "deep",
+                "dull"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ache",
+              "items": [
+                "be aware of",
+                "feel",
+                "have"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ache + verb",
+              "items": [
+                "throb"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "ache in",
+                "ache inside",
+                "ache of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "aches and pains"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "隐痛；持续的疼痛",
+            "en": "a continuous pain in part of the body, usually not sharp"
+          },
+          "examples": [
+            {
+              "en": "A dull ache in her shoulder kept her awake.",
+              "zh": "肩膀的隐痛让她无法入睡。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "心中的痛苦",
+            "en": "a strong, usually unhappy feeling"
+          },
+          "examples": [
+            {
+              "en": "The ache of missing his family grew each day.",
+              "zh": "他思念家人的痛苦与日俱增。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "preservative",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈzɜːvətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈzɜːrvətɪv"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "防腐的",
+            "en": "preventing food or wood from decaying"
+          },
+          "examples": [
+            {
+              "en": "Salt has a preservative effect on meat.",
+              "zh": "盐对肉有防腐作用。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈzɜːvətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈzɜːrvətɪv"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "food",
+                "wood",
+                "artificial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + preservative",
+              "items": [
+                "apply",
+                "treat something with",
+                "contain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "additives and preservatives",
+                "additives or preservatives"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "防腐剂",
+            "en": "a substance used to stop food or wood from decaying"
+          },
+          "examples": [
+            {
+              "en": "Check the label for artificial preservatives before buying the sauce.",
+              "zh": "买这种酱料前，查看一下标签上是否列有人工防腐剂。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

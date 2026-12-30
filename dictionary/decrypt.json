@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "decrypt",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "diːˈkrɪpt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "diːˈkrɪpt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "decrypts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "diːˈkrɪpts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "diːˈkrɪpts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "decrypted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "diːˈkrɪptɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "diːˈkrɪptɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "decrypted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "diːˈkrɪptɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "diːˈkrɪptɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "decrypting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "diːˈkrɪptɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "diːˈkrɪptɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "decrypt something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "encrypt"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Decrypt is used with these nouns as the object:",
+              "items": [
+                "message"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "解密",
+            "en": "to change encrypted information back into a readable form"
+          },
+          "examples": [
+            {
+              "en": "The program decrypts the file using a key.",
+              "zh": "该程序用密钥解密文件。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

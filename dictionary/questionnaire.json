@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "questionnaire",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌkwestʃəˈneə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌkwestʃəˈner"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "questionnaire on/about something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "short",
+                "simple"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + questionnaire",
+              "items": [
+                "design",
+                "develop",
+                "prepare",
+                "fill in",
+                "fill out",
+                "complete"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "questionnaire about",
+                "questionnaire concerning",
+                "questionnaire on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "问卷；调查表",
+            "en": "a form containing questions that people are asked to answer so that their responses can be used to gather information"
+          },
+          "examples": [
+            {
+              "en": "Residents completed a questionnaire about local transport.",
+              "zh": "居民填写了一份关于当地交通的问卷。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

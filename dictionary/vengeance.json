@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "vengeance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvendʒəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvendʒəns"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "vengeance on/upon somebody"
+            },
+            {
+              "text": "vengeance against somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "terrible"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + vengeance",
+              "items": [
+                "exact",
+                "take",
+                "wreak"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "vengeance against",
+                "vengeance for",
+                "vengeance on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "报仇；复仇",
+            "en": "the act of harming or punishing someone in return for harm they did to you or people close to you"
+          },
+          "examples": [
+            {
+              "en": "He swore to take vengeance on his brother's killer.",
+              "zh": "他发誓要向杀害他兄弟的人报仇。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "with a vengeance",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "猛烈地；程度远超寻常地",
+                "en": "with great force or to a greater degree than usual or expected"
+              },
+              "examples": [
+                {
+                  "en": "The rain returned with a vengeance that evening.",
+                  "zh": "那天晚上，雨又猛烈地下了起来。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, vengeance does not mean that someone is trying to hurt another person.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "chord",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kɔːd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kɔːrd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "major",
+                "minor",
+                "C"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + chord",
+              "items": [
+                "play",
+                "strum"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "chord + noun",
+              "items": [
+                "change",
+                "progression",
+                "sequence"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "和弦；和音",
+            "en": "three or more musical notes played together"
+          },
+          "examples": [
+            {
+              "en": "She played a chord on the piano.",
+              "zh": "她在钢琴上弹了一个和弦。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "弦",
+            "en": "a straight line joining two points on a curve"
+          },
+          "examples": [
+            {
+              "en": "Draw a chord across the circle.",
+              "zh": "在圆内画一条弦。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "strike/touch a chord (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "en": "to make people feel a connection with something, for example because it seems familiar or true to them or because it arouses sympathy or enthusiasm",
+                "zh": "引起共鸣；触动心弦"
+              },
+              "examples": [
+                {
+                  "en": "Her story struck a chord with the audience.",
+                  "zh": "她的故事引起了听众的共鸣。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes an emotional connection, not playing music.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

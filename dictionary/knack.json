@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "knack",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "næk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "næk"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "knack of/for (doing) something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "real",
+                "amazing",
+                "incredible"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + knack",
+              "items": [
+                "have",
+                "demonstrate",
+                "display"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "knack for",
+                "knack of",
+                "knack to"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "窍门；本领，技能",
+            "en": "a special skill or ability that is natural or learned"
+          },
+          "examples": [
+            {
+              "en": "She has a knack for explaining difficult ideas simply.",
+              "zh": "她很擅长把难懂的概念讲得简单明了。"
+            },
+            {
+              "en": "Keep practicing and you'll get the knack of it.",
+              "zh": "继续练习，你会掌握窍门的。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "knack of doing something"
+            }
+          ],
+          "definition": {
+            "zh": "习惯；总会做某事的倾向",
+            "en": "a tendency to do something regularly"
+          },
+          "examples": [
+            {
+              "en": "He has a knack of arriving just as dinner is ready.",
+              "zh": "他总是刚好在晚饭做好时到。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a knack is something someone often does, not necessarily a skill.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "have a knack of doing something 表示经常做某事的倾向时，尤其见于英式英语。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

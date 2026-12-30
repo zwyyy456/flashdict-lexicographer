@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "presume",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈzjuːm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈzuːm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "presumes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈzjuːmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈzuːmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "presumed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈzjuːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈzuːmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "presumed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈzjuːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈzuːmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "presuming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪˈzjuːmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪˈzuːmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "presume on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "presume upon"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "assume"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "presume (that)…"
+            },
+            {
+              "text": "it is presumed that…"
+            },
+            {
+              "text": "presume somebody/something to be/have something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "correctly",
+                "wrongly",
+                "reasonably"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be presumed dead",
+                "be presumed guilty",
+                "be presumed innocent"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "料想；在没有确证时认为",
+            "en": "to suppose something is true without having proof"
+          },
+          "examples": [
+            {
+              "en": "I presume you've already met my sister.",
+              "zh": "我想你已经见过我妹妹了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "presume somebody/something + adj."
+            },
+            {
+              "text": "presume something"
+            },
+            {
+              "text": "presume somebody/something to be/have something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "correctly",
+                "wrongly",
+                "reasonably"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be presumed dead",
+                "be presumed guilty",
+                "be presumed innocent"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "推定，尤指在法律上认定直到有相反证据",
+            "en": "to treat a claim or fact as true unless evidence proves the opposite, particularly in legal matters"
+          },
+          "examples": [
+            {
+              "en": "The law presumes the defendant innocent until guilt is proved.",
+              "zh": "法律推定被告无罪，直到证明被告有罪。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "presume something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "设想；以……为前提",
+            "en": "to base an action or plan on the belief that something is true or already exists"
+          },
+          "examples": [
+            {
+              "en": "The lessons presume that students can already read music.",
+              "zh": "这些课程以学生已经识谱为前提。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "presume to do something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "冒昧行事；擅自做无权做的事",
+            "en": "to do something you have no right to do, showing a lack of respect"
+          },
+          "examples": [
+            {
+              "en": "I wouldn't presume to speak for the whole group.",
+              "zh": "我不会冒昧地代表整个小组发言。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

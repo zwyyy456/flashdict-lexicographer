@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "uranium",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "juˈreɪniəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "juˈreɪniəm"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "natural",
+                "enriched",
+                "depleted"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + uranium",
+              "items": [
+                "mine",
+                "produce",
+                "recover"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "uranium + noun",
+              "items": [
+                "deposits",
+                "ore",
+                "reserves"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "铀（一种银白色放射性金属元素）",
+            "en": "a heavy silver-white radioactive metal element used to produce nuclear energy and weapons"
+          },
+          "examples": [
+            {
+              "en": "The plant uses uranium as fuel.",
+              "zh": "这座电厂用铀作燃料。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

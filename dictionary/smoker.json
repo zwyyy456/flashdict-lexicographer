@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "smoker",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsməʊkə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsməʊkər"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "non-smoker"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "chain",
+                "heavy",
+                "light"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "smokers and non-smokers",
+                "a smoker’s cough"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "吸烟者",
+            "en": "a person who regularly smokes tobacco"
+          },
+          "examples": [
+            {
+              "en": "A heavy smoker, he decided to give up cigarettes.",
+              "zh": "他烟瘾很大，决定戒烟。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a device for cooking or preserving food using smoke, especially meat or fish",
+            "zh": "熏制食物的设备；烟熏炉"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "examples": [
+            {
+              "en": "We cooked the ribs slowly in an electric smoker.",
+              "zh": "我们用电烟熏炉慢慢烹制排骨。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

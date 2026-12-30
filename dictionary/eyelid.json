@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "eyelid",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈaɪlɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈaɪlɪd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lower",
+                "upper",
+                "closed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + eyelid",
+              "items": [
+                "lift",
+                "close",
+                "open"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "eyelid + verb",
+              "items": [
+                "droop",
+                "flutter"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "behind (your) eyelid"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "眼睑；眼皮",
+            "en": "either piece of skin that covers the eye when it closes"
+          },
+          "examples": [
+            {
+              "en": "His eyelids grew heavy as he listened.",
+              "zh": "他听着听着眼皮越来越沉。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "not bat an eyelid (British English) / not bat an eye (American English)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "不动声色；毫不惊讶或担忧",
+                "en": "to remain outwardly calm and give no sign of being surprised or worried by an unexpected event"
+              },
+              "examples": [
+                {
+                  "en": "She didn't bat an eyelid when the lights suddenly went out.",
+                  "zh": "灯突然熄灭时，她依然不动声色。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase describes how someone reacts, not whether they actually blink.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

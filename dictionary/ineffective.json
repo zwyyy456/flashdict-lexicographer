@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ineffective",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnɪˈfektɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnɪˈfektɪv"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "ineffective in doing something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "effective"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "无效的；不起作用的",
+            "en": "not producing the result intended"
+          },
+          "examples": [
+            {
+              "en": "The treatment was ineffective against the infection.",
+              "zh": "这种疗法对感染无效。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "constraint",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈstreɪnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈstreɪnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "restriction"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "constraint on something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "important",
+                "major",
+                "severe"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + constraint",
+              "items": [
+                "impose",
+                "place",
+                "put"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "within a/​the constraint",
+                "constraint on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "限制；约束因素",
+            "en": "a condition, rule or other factor that limits something or reduces your freedom to act"
+          },
+          "examples": [
+            {
+              "en": "Budget constraints prevented us from hiring another designer.",
+              "zh": "预算限制使我们无法再聘请一名设计师。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "（对行为的）约束，管制",
+            "en": "firm limits placed on people's freedom to act as they wish"
+          },
+          "examples": [
+            {
+              "en": "Among old friends, he could speak without constraint.",
+              "zh": "在老朋友面前，他可以无拘无束地说话。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

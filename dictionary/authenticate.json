@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "authenticate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɔːˈθentɪkeɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɔːˈθentɪkeɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "authenticates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "authenticated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "authenticated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "authenticating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɔːˈθentɪkeɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "authenticate something"
+            },
+            {
+              "text": "authenticate something as something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Authenticate is used with these nouns as the object:",
+              "items": [
+                "document"
+              ]
+            }
+          ],
+          "definition": {
+            "en": "to establish that something is genuine or that it really is what people say it is",
+            "zh": "证明…真实；鉴定…为真品"
+          },
+          "examples": [
+            {
+              "en": "An expert authenticated the signature as the artist's.",
+              "zh": "一位专家鉴定这个签名确为那位艺术家的。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "进行身份验证",
+            "en": "to have your identity checked by a computer system"
+          },
+          "examples": [
+            {
+              "en": "Employees must authenticate before accessing the database.",
+              "zh": "员工访问数据库之前必须进行身份验证。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

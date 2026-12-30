@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "throb",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θrɒb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θrɑːb"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "throbs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "θrɒbz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "θrɑːbz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "throbbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "θrɒbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "θrɑːbd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "throbbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "θrɒbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "θrɑːbd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "throbbing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈθrɒbɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈθrɑːbɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "throb (with something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "painfully"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + throb",
+              "items": [
+                "begin to",
+                "start to",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "阵阵抽痛",
+            "en": "to feel pain in a series of regular beats"
+          },
+          "examples": [
+            {
+              "en": "My ankle throbbed all night after the fall.",
+              "zh": "摔倒后，我的脚踝整夜阵阵抽痛。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "pulsate"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "throb with something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "有力而有节奏地跳动、震响；（心脏）比平常跳得更快或更猛烈",
+            "en": "to produce powerful, evenly repeated beats or sounds, or, of the heart, to beat faster or harder than usual"
+          },
+          "examples": [
+            {
+              "en": "The drums throbbed through the walls.",
+              "zh": "鼓声有节奏地震响，穿透了墙壁。"
+            },
+            {
+              "en": "Her heart throbbed as she waited for the result.",
+              "zh": "她等待结果时心脏怦怦直跳。"
+            },
+            {
+              "en": "As she spoke about her daughter, her voice throbbed with pride.",
+              "zh": "她说起女儿时，声音因自豪而激动得微微颤动。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "充满活力；热闹非凡",
+            "en": "to be full of life, energy, or activity"
+          },
+          "examples": [
+            {
+              "en": "The square throbbed with activity during the festival.",
+              "zh": "节日期间，广场上热闹非凡。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, throb means that a place is full of activity, not that it makes a regular beat.",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "θrɒb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "θrɑːb"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "阵阵抽痛",
+            "en": "a pain felt as a series of strong beats"
+          },
+          "examples": [
+            {
+              "en": "A dull throb remained in my shoulder.",
+              "zh": "我的肩膀仍一阵阵隐隐作痛。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dull",
+                "steady",
+                "bass"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + throb",
+              "items": [
+                "feel",
+                "hear"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "throb of"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "强而有规律的跳动或震动",
+            "en": "a strong, regular beat or vibration"
+          },
+          "examples": [
+            {
+              "en": "We felt the throb of the train beneath our feet.",
+              "zh": "我们感到脚下火车有规律的震动。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

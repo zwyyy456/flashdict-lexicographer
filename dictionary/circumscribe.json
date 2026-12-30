@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "circumscribe",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɜːkəmskraɪb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɜːrkəmskraɪb"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "circumscribes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɜːkəmskraɪbz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɜːrkəmskraɪbz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "circumscribed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɜːkəmskraɪbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɜːrkəmskraɪbd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "circumscribed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɜːkəmskraɪbd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɜːrkəmskraɪbd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "circumscribing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɜːkəmskraɪbɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɜːrkəmskraɪbɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "restrict"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "be circumscribed (by something)"
+            },
+            {
+              "text": "be circumscribed in something"
+            }
+          ],
+          "grammar": {
+            "voice": "often_passive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "限制；约束（权力、自由等）",
+            "en": "to limit someone's power, rights, freedom, or ability"
+          },
+          "examples": [
+            {
+              "en": "The rules circumscribe what the committee can do.",
+              "zh": "这些规则限制了委员会可以做的事。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "circumscribe something"
+            }
+          ],
+          "definition": {
+            "zh": "画（多边形）的外接圆",
+            "en": "to draw a circle that passes through every vertex of a polygon"
+          },
+          "examples": [
+            {
+              "en": "Circumscribe the triangle with a circle.",
+              "zh": "画出这个三角形的外接圆。"
+            }
+          ],
+          "explanation": {
+            "en": "For a triangle, the outside circle must pass through all three corners.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "画……的外接图形",
+            "en": "to draw a figure around another so that the outer curve passes through all the vertices of the inner polygon, or every side of the outer polygon (extended if necessary) is tangent to the inner convex curve"
+          },
+          "examples": [
+            {
+              "en": "A square can circumscribe a circle.",
+              "zh": "正方形可以外切于圆。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'A circumscribes B', A is the outer shape. In 'B is circumscribed by A' or 'circumscribe B with A', A is also the outer shape.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

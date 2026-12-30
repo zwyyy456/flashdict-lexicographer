@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "molecule",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɒlɪkjuːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɑːlɪkjuːl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complex",
+                "simple",
+                "individual"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + molecule",
+              "items": [
+                "form",
+                "attach",
+                "bind"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "molecule + verb",
+              "items": [
+                "combine",
+                "be composed of something",
+                "contain something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "molecule of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "分子",
+            "en": "a group of atoms forming the smallest unit of a substance that keeps its chemical nature"
+          },
+          "examples": [
+            {
+              "en": "Each oxygen molecule contains two oxygen atoms.",
+              "zh": "每个氧分子含有两个氧原子。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

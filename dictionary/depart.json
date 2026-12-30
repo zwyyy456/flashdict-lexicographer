@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "depart",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈpɑːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈpɑːrt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "departs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpɑːts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpɑːrts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "departed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpɑːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpɑːrtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "departed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpɑːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpɑːrtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "departing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈpɑːtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈpɑːrtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "depart from"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "depart (for…) (from…)"
+            },
+            {
+              "text": "depart something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "arrive"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + depart",
+              "items": [
+                "be due to",
+                "be scheduled to",
+                "be waiting to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "离开；出发",
+            "en": "to leave a place, especially to begin a journey"
+          },
+          "examples": [
+            {
+              "en": "Our ferry departs for the island at noon.",
+              "zh": "我们的渡船中午出发前往岛上。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "depart something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + depart",
+              "items": [
+                "be due to",
+                "be scheduled to",
+                "be waiting to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          },
+          "definition": {
+            "zh": "离开组织；离职；卸任",
+            "en": "to leave an organization, a job or a position"
+          },
+          "examples": [
+            {
+              "en": "The director departed the company last spring.",
+              "zh": "那位主管去年春天离开了公司。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "背离；偏离",
+            "en": "to do something differently from an established way or idea"
+          },
+          "examples": [
+            {
+              "en": "The design departs from the usual pattern.",
+              "zh": "这个设计有别于通常的模式。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, depart from means to do something differently, not to leave a place.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "depart this life",
+          "senses": [
+            {
+              "definition": {
+                "zh": "离世；去世（委婉说法）",
+                "en": "to die, said as a gentler way of speaking"
+              },
+              "examples": [
+                {
+                  "en": "She departed this life peacefully at home.",
+                  "zh": "她在家中安详离世。"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

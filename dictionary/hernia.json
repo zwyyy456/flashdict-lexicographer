@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hernia",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhɜːniə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhɜːrniə"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "hiatus",
+                "sports"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hernia",
+              "items": [
+                "have",
+                "suffer from",
+                "repair"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "hernia + noun",
+              "items": [
+                "operation",
+                "repair",
+                "surgery"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "疝；疝气",
+            "en": "a medical problem where muscle or other tissue has a weak spot that allows part of an organ to bulge through"
+          },
+          "examples": [
+            {
+              "en": "She needed an operation to repair a hernia.",
+              "zh": "她需要做手术修补疝。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

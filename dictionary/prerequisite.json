@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "prerequisite",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌpriːˈrekwəzɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌpriːˈrekwəzɪt"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "必备的；作为先决条件的",
+            "en": "needed before something else can happen or be done"
+          },
+          "examples": [
+            {
+              "en": "Applicants must have the prerequisite training.",
+              "zh": "申请者必须接受过必要的预备培训。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌpriːˈrekwəzɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌpriːˈrekwəzɪt"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "prerequisite (for/of/to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "absolute",
+                "essential",
+                "fundamental"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "prerequisite for",
+                "prerequisite to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "先决条件；前提",
+            "en": "something needed before something else can happen or be done"
+          },
+          "examples": [
+            {
+              "en": "A driving licence is a prerequisite for this job.",
+              "zh": "驾驶执照是做这份工作的先决条件。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

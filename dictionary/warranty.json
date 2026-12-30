@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "warranty",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈwɒrənti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈwɔːrənti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "warranties"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "guarantee"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "under warranty"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "general",
+                "specific",
+                "six-month"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + warranty",
+              "items": [
+                "give",
+                "offer",
+                "provide"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "warranty + verb",
+              "items": [
+                "cover something",
+                "expire",
+                "run out"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "warranty + noun",
+              "items": [
+                "period",
+                "claim",
+                "coverage"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "under warranty",
+                "warranty against",
+                "warranty on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "breach of warranty"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "保修协议；保修单",
+            "en": "a written agreement promising to repair or replace a product if it has a problem within a set period"
+          },
+          "examples": [
+            {
+              "en": "Keep the warranty in case the washing machine breaks.",
+              "zh": "把保修单留好，以防洗衣机坏了。"
+            },
+            {
+              "en": "The laptop is still under warranty.",
+              "zh": "这台笔记本电脑仍在保修期内。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a legally binding promise in a contract that something is true or that particular conditions are met",
+            "zh": "（法律）合同保证；对某事实为真或某条件得到满足所作的具有法律约束力的保证"
+          },
+          "examples": [
+            {
+              "en": "The seller gave a warranty that the company had no outstanding debts.",
+              "zh": "卖方在合同中保证该公司没有未偿债务。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

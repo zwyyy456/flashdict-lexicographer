@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "intercom",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪntəkɒm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪntərkɑːm"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "over the intercom"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "intercom + verb",
+              "items": [
+                "buzz",
+                "crackle",
+                "sound"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "intercom + noun",
+              "items": [
+                "system",
+                "button"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on the intercom",
+                "over the intercom"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "内部通话系统；内部通话设备",
+            "en": "a system or device used to speak to people in different parts of a building, aircraft, or other place"
+          },
+          "examples": [
+            {
+              "en": "The nurse called the doctor over the intercom.",
+              "zh": "护士通过内部通话系统呼叫医生。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

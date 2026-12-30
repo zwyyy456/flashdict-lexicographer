@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "proxy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprɒksi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprɑːksi"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "proxies"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by proxy"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "proxy + noun",
+              "items": [
+                "vote",
+                "voting",
+                "form"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by proxy"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "代理权；代表权",
+            "en": "the authority given to someone to act for another person"
+          },
+          "examples": [
+            {
+              "en": "Members unable to attend may vote by proxy.",
+              "zh": "无法出席的成员可以委托他人代为投票。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "proxy for somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + proxy",
+              "items": [
+                "appoint",
+                "act as",
+                "serve as"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "proxy + noun",
+              "items": [
+                "vote",
+                "voting",
+                "form"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by proxy",
+                "proxy for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "as a proxy"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "代理人；受托代表",
+            "en": "a person given authority to act for someone else"
+          },
+          "examples": [
+            {
+              "en": "I appointed my sister as my proxy at the meeting.",
+              "zh": "我委托姐姐在会议上担任我的代理人。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "proxy for something"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（测量或计算用的）替代指标",
+            "en": "something used to represent another thing that is being measured"
+          },
+          "examples": [
+            {
+              "en": "The researchers used income as a proxy for living standards.",
+              "zh": "研究人员用收入作为衡量生活水平的替代指标。"
+            }
+          ],
+          "explanation": {
+            "en": "A proxy gives an indirect measure, so it may not show the whole picture.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "多用于正式或专业语境。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "in computing, a program or device that acts as an intermediary between a client and a server",
+            "zh": "（计算机）代理；在客户端与服务器之间充当中介的程序或设备"
+          },
+          "examples": [
+            {
+              "en": "We use a proxy to control access to external websites.",
+              "zh": "我们使用代理来控制对外部网站的访问。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "代理的；代表的",
+            "en": "involving someone acting for another person"
+          },
+          "examples": [
+            {
+              "en": "The rules allow a proxy vote when a member is abroad.",
+              "zh": "规则允许身在国外的成员委托他人代为投票。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

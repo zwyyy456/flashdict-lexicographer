@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "verse",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "vɜːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "vɜːrs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "poetry"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "in verse"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "humorous",
+                "light",
+                "nonsense"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + verse",
+              "items": [
+                "compose",
+                "write",
+                "recite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verse + noun",
+              "items": [
+                "form",
+                "drama"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in verse"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "诗；韵文",
+            "en": "poetry, in which words are set out in separate lines that often follow a rhythm or rhyme scheme"
+          },
+          "examples": [
+            {
+              "en": "The author wrote the story in verse.",
+              "zh": "作者用诗体写了这个故事。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "诗节；歌曲的一段",
+            "en": "a group of lines forming one part of a poem or song"
+          },
+          "examples": [
+            {
+              "en": "We sang the first verse together.",
+              "zh": "我们一起唱了第一段歌词。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ]
+          },
+          "definition": {
+            "zh": "诗作",
+            "en": "poems"
+          },
+          "examples": [
+            {
+              "en": "She published a collection of humorous verses.",
+              "zh": "她出版了一本幽默诗集。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（《圣经》或《古兰经》章节中的）节",
+            "en": "a short numbered division of a chapter in the Bible or Quran"
+          },
+          "examples": [
+            {
+              "en": "He read a verse from the Bible aloud.",
+              "zh": "他大声读了一节《圣经》。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "chapter and verse",
+          "senses": [
+            {
+              "definition": {
+                "zh": "准确细节；确切出处",
+                "en": "precise information about a matter, particularly the specific source where it can be found"
+              },
+              "examples": [
+                {
+                  "en": "She gave chapter and verse for every claim in her report.",
+                  "zh": "她为报告中的每一项论断都提供了确切出处。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase asks for or gives exact details, not necessarily parts of a book.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

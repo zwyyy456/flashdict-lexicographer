@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "asthma",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæsmə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæzmə"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "severe",
+                "acute",
+                "chronic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + asthma",
+              "items": [
+                "have",
+                "suffer from",
+                "develop"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "asthma + noun",
+              "items": [
+                "attack",
+                "symptoms",
+                "sufferer"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "哮喘",
+            "en": "a medical condition that makes breathing difficult"
+          },
+          "examples": [
+            {
+              "en": "Her asthma gets worse when the air is cold.",
+              "zh": "天气寒冷时她的哮喘会加重。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

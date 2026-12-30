@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "consensus",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈsensəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈsensəs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "number": "singular_only",
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "consensus (about/on something)"
+            },
+            {
+              "text": "consensus (among somebody) (about/on something)"
+            },
+            {
+              "text": "consensus that…"
+            },
+            {
+              "text": "by consensus"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "broad",
+                "clear",
+                "common"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of consensus",
+              "items": [
+                "degree",
+                "level"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + consensus",
+              "items": [
+                "achieve",
+                "arrive at",
+                "reach"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "consensus + verb",
+              "items": [
+                "exist",
+                "emerge",
+                "form"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "consensus + noun",
+              "items": [
+                "opinion",
+                "view",
+                "statement"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by consensus",
+                "consensus about",
+                "consensus on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a consensus of opinion",
+                "a lack of consensus"
+              ]
+            }
+          ],
+          "definition": {
+            "en": "general agreement among members of a group about a particular matter, or a view that most or all of them share",
+            "zh": "共识；一致意见"
+          },
+          "examples": [
+            {
+              "en": "The committee reached a consensus on the budget.",
+              "zh": "委员会就预算达成了共识。"
+            },
+            {
+              "en": "There is a general consensus that the bridge needs repairs.",
+              "zh": "大家普遍认为这座桥需要修缮。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

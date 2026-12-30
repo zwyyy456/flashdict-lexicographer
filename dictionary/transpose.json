@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "transpose",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "trænˈspəʊz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "trænˈspəʊz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "transposes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "trænˈspəʊzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "trænˈspəʊzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "transposed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "trænˈspəʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "trænˈspəʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "transposed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "trænˈspəʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "trænˈspəʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "transposing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "trænˈspəʊzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "trænˈspəʊzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "voice": "often_passive"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "transpose something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "调换……的顺序或位置",
+            "en": "to change the order or positions of two or more things"
+          },
+          "examples": [
+            {
+              "en": "I transposed two digits when copying the number.",
+              "zh": "我抄写号码时把两个数字的顺序弄反了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "transpose something (from something) (to something)"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "转移；使换环境或形式",
+            "en": "to move or change something to another place, situation, or form"
+          },
+          "examples": [
+            {
+              "en": "The film transposes the story to a modern city.",
+              "zh": "这部电影把故事移到了现代城市。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "transpose something"
+            }
+          ],
+          "definition": {
+            "zh": "使（乐曲）移调",
+            "en": "to write or play music in a different key"
+          },
+          "examples": [
+            {
+              "en": "The pianist transposed the song into a lower key.",
+              "zh": "钢琴家把这首歌移到了较低的调。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to change a matrix or table by turning its rows into columns and its columns into rows",
+            "zh": "转置（矩阵或表格）；将行列互换"
+          },
+          "examples": [
+            {
+              "en": "Transpose the matrix before multiplying it by A.",
+              "zh": "将这个矩阵转置后再与 A 相乘。"
+            },
+            {
+              "en": "I transposed the table so that the months appeared across the top.",
+              "zh": "我将表格转置，使月份横向排列在顶部。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "en": "a matrix obtained by exchanging the rows and columns of another matrix",
+            "zh": "转置矩阵"
+          },
+          "examples": [
+            {
+              "en": "The transpose of a matrix with two rows and three columns has three rows and two columns.",
+              "zh": "一个两行三列矩阵的转置矩阵有三行两列。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

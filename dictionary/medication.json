@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "medication",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌmedɪˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌmedɪˈkeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "medication for something"
+            },
+            {
+              "text": "on medication (for something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "prescribed",
+                "prescription",
+                "non-prescription"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + medication",
+              "items": [
+                "be on",
+                "receive",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "medication for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "药物；药物治疗",
+            "en": "medicine used to prevent or treat illness, or treatment using such medicine"
+          },
+          "examples": [
+            {
+              "en": "She takes medication to prevent migraines.",
+              "zh": "她服药预防偏头痛。"
+            },
+            {
+              "en": "His condition improved after months of medication.",
+              "zh": "经过数月的药物治疗，他的病情有所好转。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

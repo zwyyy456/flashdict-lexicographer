@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "microphone",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmaɪkrəfəʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmaɪkrəfəʊn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "boom",
+                "cordless",
+                "headset"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + microphone",
+              "items": [
+                "speak into",
+                "use",
+                "check"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "microphone + verb",
+              "items": [
+                "pick something up",
+                "record something",
+                "amplify something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "microphone + noun",
+              "items": [
+                "input",
+                "jack",
+                "stand"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "behind a/​the microphone",
+                "in front of a/​the microphone"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "麦克风；话筒",
+            "en": "a device used to record sound or make a voice louder for an audience"
+          },
+          "examples": [
+            {
+              "en": "Please speak into the microphone so everyone can hear you.",
+              "zh": "请对着麦克风讲话，好让大家都听得见。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常简称为 mic 或 mike。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

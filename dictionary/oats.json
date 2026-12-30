@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "oats",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əʊts"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əʊts"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "whole",
+                "rolled",
+                "porridge"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of oats",
+              "items": [
+                "field"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + oats",
+              "items": [
+                "grow",
+                "sow",
+                "harvest"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "oats + verb",
+              "items": [
+                "grow"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "燕麦",
+            "en": "a grain used as food for people and animals and to make flour"
+          },
+          "examples": [
+            {
+              "en": "I added oats to the bread mixture.",
+              "zh": "我在面包面团里加了燕麦。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "sow (your) wild oats",
+          "senses": [
+            {
+              "definition": {
+                "zh": "年轻时放荡不羁，尤指有许多恋爱或性关系",
+                "en": "to behave wildly when young, especially by having many romantic or sexual relationships"
+              },
+              "examples": [
+                {
+                  "en": "He spent his early twenties sowing his wild oats.",
+                  "zh": "他二十出头的几年过着放荡不羁的生活。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression describes behavior, not planting actual oats.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

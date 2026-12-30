@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "transfusion",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "trænsˈfjuːʒn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "trænsˈfjuːʒn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "blood",
+                "emergency"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + transfusion",
+              "items": [
+                "get",
+                "have",
+                "receive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "transfusion + noun",
+              "items": [
+                "unit"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "输血",
+            "en": "the process of putting blood into a person or animal as medical treatment"
+          },
+          "examples": [
+            {
+              "en": "She needed a blood transfusion after the operation.",
+              "zh": "手术后她需要输血。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "transfusion of something"
+            }
+          ],
+          "definition": {
+            "zh": "（资金等的）注入",
+            "en": "the act of providing extra money or other needed resources"
+          },
+          "examples": [
+            {
+              "en": "The theatre survived thanks to a transfusion of funds.",
+              "zh": "剧院靠注入的资金得以维持。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

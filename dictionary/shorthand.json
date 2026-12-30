@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shorthand",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈʃɔːthænd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈʃɔːrthænd"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in shorthand"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + shorthand",
+              "items": [
+                "learn",
+                "do",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "shorthand + noun",
+              "items": [
+                "typist",
+                "writer",
+                "notes"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "速记法",
+            "en": "a quick way of writing using special signs or shortened forms"
+          },
+          "examples": [
+            {
+              "en": "She recorded the interview in shorthand.",
+              "zh": "她用速记记录了采访。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "shorthand (for something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "convenient",
+                "useful",
+                "visual"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + shorthand",
+              "items": [
+                "use something as",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "shorthand + noun",
+              "items": [
+                "description",
+                "term",
+                "way"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "shorthand for"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "简略的表达方式",
+            "en": "a short way of referring to something that may be less clear or exact than a full description"
+          },
+          "examples": [
+            {
+              "en": "The red flag became shorthand for the team's warning about pollution.",
+              "zh": "红旗成了这个团队发出污染警告的简略符号。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

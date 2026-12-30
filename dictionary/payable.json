@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "payable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpeɪəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpeɪəbl"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "immediately"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "on",
+                "to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "payable in instalments/​installments"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "应支付的；可支付的",
+            "en": "that must or can be paid"
+          },
+          "examples": [
+            {
+              "en": "The remaining fee is payable by the end of June.",
+              "zh": "剩余费用须在六月底前支付。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "make something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（支票等）应付给指定收款人的",
+            "en": "written with the name of the person or organization that should receive the payment"
+          },
+          "examples": [
+            {
+              "en": "Make the cheque payable to the museum.",
+              "zh": "请将支票的收款人写为博物馆。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

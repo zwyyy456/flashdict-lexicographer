@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sway",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sweɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sweɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sways",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sweɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "swayed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sweɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "swayed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sweɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "swaying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsweɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsweɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "(+ adv./prep.)"
+            },
+            {
+              "text": "sway something (+ adv./prep.)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "gently",
+                "lightly",
+                "a little"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sway",
+              "items": [
+                "begin to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）左右摇摆",
+            "en": "to move slowly from side to side, or make something do this"
+          },
+          "examples": [
+            {
+              "en": "The tall grass swayed in the wind.",
+              "zh": "高高的草在风中摇摆。"
+            },
+            {
+              "en": "He swayed his arms to the music.",
+              "zh": "他随着音乐摆动双臂。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "sway somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "influence"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "easily"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "影响；使改变看法或行动",
+            "en": "to influence someone to change what they believe or do"
+          },
+          "examples": [
+            {
+              "en": "The new evidence swayed several voters.",
+              "zh": "新证据改变了几位选民的看法。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sweɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sweɪ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "左右摇摆；摆动",
+            "en": "movement from side to side"
+          },
+          "examples": [
+            {
+              "en": "The sway of the boat helped the baby sleep.",
+              "zh": "小船的摇晃让宝宝睡着了。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "支配；影响力；统治",
+            "en": "power or influence over people"
+          },
+          "examples": [
+            {
+              "en": "The old customs still hold sway in the village.",
+              "zh": "旧习俗在这个村子里仍有影响力。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "hold sway (over somebody/something) 指对某人或某事拥有支配力或影响力；under somebody’s sway 指受某人控制或影响。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

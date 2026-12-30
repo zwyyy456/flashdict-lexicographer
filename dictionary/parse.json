@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "parse",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pɑːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pɑːrs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "parses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpɑːzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈpɑːrsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "parsed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pɑːzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pɑːrst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "parsed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pɑːzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pɑːrst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "parsing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpɑːzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈpɑːrsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "parse something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Parse is used with these nouns as the object:",
+              "items": [
+                "sentence"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "对句子或句中的词作语法分析",
+            "en": "to describe the grammar of a sentence or a word in it"
+          },
+          "examples": [
+            {
+              "en": "The teacher asked us to parse the final sentence.",
+              "zh": "老师让我们分析最后一个句子的语法。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to analyze the structure of computer code, text, or data so that a computer can process it",
+            "zh": "（计算机）解析（代码、文本或数据）"
+          },
+          "examples": [
+            {
+              "en": "The application parses the JSON file to extract the user settings.",
+              "zh": "应用程序解析 JSON 文件以提取用户设置。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
