@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pipeline",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpaɪplaɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpaɪplaɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gas",
+                "oil",
+                "water"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + pipeline",
+              "items": [
+                "build",
+                "construct",
+                "lay"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "pipeline + verb",
+              "items": [
+                "supply something",
+                "cross something",
+                "pass through something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "pipeline + noun",
+              "items": [
+                "route",
+                "network"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in the pipeline"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "输送管道；管线",
+            "en": "a line of connected pipes, often underground, used to carry oil, gas, or other substances over long distances"
+          },
+          "examples": [
+            {
+              "en": "A pipeline carries water across the valley.",
+              "zh": "一条管道将水输送过山谷。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a system or process in which things move or are dealt with through a series of stages",
+            "zh": "（数据、业务等的）处理流程；分阶段传递或处理事物的系统"
+          },
+          "examples": [
+            {
+              "en": "The data pipeline cleans the records before sending them to the database.",
+              "zh": "数据处理流程会先清理记录，再将其发送到数据库。"
+            },
+            {
+              "en": "The company tracks potential customers as they move through its sales pipeline.",
+              "zh": "公司会跟踪潜在客户在各个销售阶段的进展。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in the pipeline",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在筹备中；在酝酿中",
+                "en": "being discussed, planned, or prepared and expected to happen soon"
+              },
+              "examples": [
+                {
+                  "en": "Several new projects are in the pipeline.",
+                  "zh": "几个新项目正在筹备中。"
+                }
+              ],
+              "explanation": {
+                "en": "Something in the pipeline is being planned or prepared; it is not ready yet.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "detection",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈtekʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈtekʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "early",
+                "crime",
+                "fraud"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + detection",
+              "items": [
+                "avoid",
+                "escape",
+                "evade"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "detection + noun",
+              "items": [
+                "rate",
+                "method",
+                "system"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "发现；探测；侦查；被发现",
+            "en": "the process of looking for or finding something hard to notice, or the fact of being found"
+          },
+          "examples": [
+            {
+              "en": "Early detection of the leak prevented serious damage.",
+              "zh": "及早发现漏水避免了严重损失。"
+            },
+            {
+              "en": "The intruder escaped detection for several hours.",
+              "zh": "闯入者数小时内没有被发现。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

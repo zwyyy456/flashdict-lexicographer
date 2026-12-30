@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "duration",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "djuˈreɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "duˈreɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "short",
+                "limited"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + duration",
+              "items": [
+                "decrease",
+                "reduce",
+                "shorten"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for the duration (of)",
+                "of… duration",
+                "throughout the duration of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "持续时间；期间",
+            "en": "the length of time that something lasts"
+          },
+          "examples": [
+            {
+              "en": "The duration of the flight is about two hours.",
+              "zh": "飞行时间约为两小时。"
+            },
+            {
+              "en": "The library will be closed for the duration of the repairs.",
+              "zh": "维修期间图书馆将关闭。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "for the duration",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "直到结束；在整个期间",
+                "en": "until a particular situation, especially a war, ends"
+              },
+              "examples": [
+                {
+                  "en": "When the war began, the family moved inland for the duration.",
+                  "zh": "战争爆发后，这家人搬到了内陆，直到战争结束。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

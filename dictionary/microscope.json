@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "microscope",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmaɪkrəskəʊp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmaɪkrəskəʊp"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "under a/the microscope"
+            },
+            {
+              "text": "through a/the microscope"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "binocular",
+                "electron",
+                "high-powered"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "microscope + noun",
+              "items": [
+                "slide"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "through a/​the microscope",
+                "under a/​the microscope"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "显微镜",
+            "en": "an instrument that makes very small things look larger so they can be examined"
+          },
+          "examples": [
+            {
+              "en": "We looked at a leaf through a microscope.",
+              "zh": "我们用显微镜观察了一片叶子。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "under the microscope",
+          "senses": [
+            {
+              "definition": {
+                "zh": "受到仔细检查或研究",
+                "en": "being examined or studied in great detail"
+              },
+              "examples": [
+                {
+                  "en": "The company's spending is under the microscope.",
+                  "zh": "这家公司的开支正在接受仔细审查。"
+                }
+              ],
+              "explanation": {
+                "en": "This does not mean that anyone is using a real microscope.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "be under the microscope 表示受到仔细审查；put something under the microscope 表示仔细审查某事物。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "be under the microscope"
+                },
+                {
+                  "text": "put something under the microscope"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

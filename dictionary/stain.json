@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "stain",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "steɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "steɪn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "stains",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "steɪnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "steɪnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "stained",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "steɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "steɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "stained",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "steɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "steɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "staining",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsteɪnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsteɪnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "stain (something) (with something)"
+            },
+            {
+              "text": "stain something + adj."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be badly stained",
+                "be heavily stained",
+                "be slightly stained"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）沾上污渍；（被）染污",
+            "en": "to make a dirty or discoloured mark on something that is hard to clean off, or to get such a mark"
+          },
+          "examples": [
+            {
+              "en": "The tea stained her white shirt.",
+              "zh": "茶水弄脏了她的白衬衫。"
+            },
+            {
+              "en": "This fabric stains easily.",
+              "zh": "这种布料容易沾上污渍。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "stain something"
+            },
+            {
+              "text": "stain something + adj."
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "给……染色；给……着色",
+            "en": "to give something, especially wood, a new colour by applying a special liquid to it"
+          },
+          "examples": [
+            {
+              "en": "They stained the wooden door green.",
+              "zh": "他们把木门染成了绿色。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "stain something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "玷污，败坏（名声等）",
+            "en": "to damage the good opinion people have of someone or something"
+          },
+          "examples": [
+            {
+              "en": "The scandal stained his reputation.",
+              "zh": "这桩丑闻玷污了他的名声。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "steɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "steɪn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "stubborn",
+                "dark",
+                "blood"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + stain",
+              "items": [
+                "leave",
+                "get out",
+                "remove"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "stain + verb",
+              "items": [
+                "spread"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "stain + noun",
+              "items": [
+                "remover"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "stain on"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "污渍；污点",
+            "en": "a dirty or discoloured patch, often left by a liquid, that is hard to clean away"
+          },
+          "examples": [
+            {
+              "en": "There is a wine stain on the tablecloth.",
+              "zh": "桌布上有一块葡萄酒渍。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "染色剂；着色剂",
+            "en": "a liquid used to change the colour of wood, cloth or another material"
+          },
+          "examples": [
+            {
+              "en": "Apply the stain with a clean brush.",
+              "zh": "用干净的刷子涂上着色剂。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "a stain on something"
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（名誉上的）污点",
+            "en": "something that damages a person's reputation"
+          },
+          "examples": [
+            {
+              "en": "The conviction was a stain on his record.",
+              "zh": "这次定罪成了他履历上的污点。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unsuitable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈsuːtəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈsuːtəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unsuitable (for somebody/something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "suitable"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不合适的；不适宜的",
+            "en": "not right for a particular person, purpose or situation"
+          },
+          "examples": [
+            {
+              "en": "The ground is too rocky and is unsuitable for camping.",
+              "zh": "这块地石头太多，不适合露营。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

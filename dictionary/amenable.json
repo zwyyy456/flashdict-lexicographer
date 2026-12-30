@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "amenable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈmiːnəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈmiːnəbl"
+          },
+          {
+            "ipa": "əˈmenəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "amenable to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "highly",
+                "most",
+                "particularly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "顺从的；愿意接受别人建议或决定的；容易说服的",
+            "en": "willing to accept what others suggest or decide without much argument, or easy to persuade"
+          },
+          "examples": [
+            {
+              "en": "The manager was amenable to changing the schedule.",
+              "zh": "经理愿意调整日程。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "amenable to something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "可用某种方式处理的",
+            "en": "able to be treated or dealt with in a particular way"
+          },
+          "examples": [
+            {
+              "en": "The problem is amenable to a simple solution.",
+              "zh": "这个问题可以用简单的方法解决。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

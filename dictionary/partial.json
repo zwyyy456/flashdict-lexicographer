@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "partial",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɑːʃl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɑːrʃl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "remain"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "only",
+                "somewhat",
+                "necessarily"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "部分的；不完全的",
+            "en": "not complete or whole"
+          },
+          "examples": [
+            {
+              "en": "The repairs offered only a partial solution.",
+              "zh": "这些修理只能解决部分问题。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "partial to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "very",
+                "especially",
+                "somewhat"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ]
+          },
+          "definition": {
+            "zh": "非常喜欢；钟爱",
+            "en": "liking someone or something very much"
+          },
+          "examples": [
+            {
+              "en": "I'm partial to a cup of tea after dinner.",
+              "zh": "我很喜欢晚饭后喝杯茶。"
+            }
+          ],
+          "explanation": {
+            "en": "'Partial to' can express a personal liking (partial to tea) or suggest unfair support for one side (a referee partial to one team). The situation tells you which meaning is intended.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "partial (to/towards somebody/something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "biased"
+            },
+            {
+              "type": "antonym",
+              "text": "impartial"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "labels": {
+            "attitude": [
+              "disapproving"
+            ]
+          },
+          "definition": {
+            "zh": "偏袒的；偏颇的",
+            "en": "unfairly supporting one person, group or idea"
+          },
+          "examples": [
+            {
+              "en": "The referee was accused of being partial to the home team.",
+              "zh": "裁判被指偏袒主队。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

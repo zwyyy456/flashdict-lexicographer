@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "trickle",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtrɪkl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtrɪkl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "trickles",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtrɪklz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtrɪklz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "trickled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtrɪkld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtrɪkld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "trickled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtrɪkld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtrɪkld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "trickling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtrɪklɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtrɪklɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "trickle down"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "(+ adv./prep.)"
+            },
+            {
+              "text": "trickle something (+ adv./prep.)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）滴流；（使）小股流淌",
+            "en": "to flow, or make liquid flow, slowly in drops or a thin stream"
+          },
+          "examples": [
+            {
+              "en": "Water trickled from the broken pipe.",
+              "zh": "水从破裂的管子里慢慢流出。"
+            },
+            {
+              "en": "Trickle honey over the fruit.",
+              "zh": "把蜂蜜慢慢淋在水果上。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "trickle (something) + adv./prep."
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）零星缓慢地移动",
+            "en": "to move, or make something move, slowly and in small numbers or amounts"
+          },
+          "examples": [
+            {
+              "en": "Guests trickled into the room after lunch.",
+              "zh": "午饭后，客人们陆续走进房间。"
+            }
+          ],
+          "explanation": {
+            "en": "People or things can trickle in when they arrive slowly in small numbers.",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtrɪkl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtrɪkl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "small",
+                "thin",
+                "constant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + trickle",
+              "items": [
+                "dwindle to",
+                "slow to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "trickle of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "细流；涓流",
+            "en": "a small, slow flow of liquid"
+          },
+          "examples": [
+            {
+              "en": "Only a trickle of water came from the tap.",
+              "zh": "水龙头里只流出一小股水。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "trickle (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "small",
+                "thin",
+                "constant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + trickle",
+              "items": [
+                "dwindle to",
+                "slow to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "trickle of"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "零星缓慢来往的人或物",
+            "en": "a small number or amount of people or things arriving or leaving slowly"
+          },
+          "examples": [
+            {
+              "en": "A trickle of customers entered the shop all morning.",
+              "zh": "整个上午，顾客稀稀拉拉地走进商店。"
+            }
+          ],
+          "explanation": {
+            "en": "A trickle can describe a small, slow flow of people or things, not just liquid.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

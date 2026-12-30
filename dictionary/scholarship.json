@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "scholarship",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈskɒləʃɪp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈskɑːlərʃɪp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a scholarship"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "college",
+                "student",
+                "academic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + scholarship",
+              "items": [
+                "earn",
+                "gain",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "scholarship + noun",
+              "items": [
+                "programme/​program",
+                "scheme",
+                "student"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a scholarship",
+                "scholarship to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "奖学金",
+            "en": "money given by an organization to help someone pay for their education"
+          },
+          "examples": [
+            {
+              "en": "Maya received a scholarship to study engineering.",
+              "zh": "玛雅获得了学习工程学的奖学金。"
+            }
+          ]
+        },
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "learning"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "学术研究；学问",
+            "en": "serious academic study and the knowledge and methods it involves"
+          },
+          "examples": [
+            {
+              "en": "His book combines careful scholarship with clear writing.",
+              "zh": "他的书兼具严谨的学术研究和清晰的文笔。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

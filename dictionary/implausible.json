@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "implausible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪmˈplɔːzəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪmˈplɔːzəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "plausible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "sound"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "似乎不合情理的；难以置信的",
+            "en": "not seeming reasonable or likely to be true"
+          },
+          "examples": [
+            {
+              "en": "His explanation for the missing keys sounded implausible.",
+              "zh": "他对钥匙丢失的解释听起来不大可信。"
+            }
+          ],
+          "explanation": {
+            "en": "Something implausible seems unlikely to be true, but it is not necessarily impossible.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

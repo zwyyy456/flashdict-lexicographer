@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dictatorship",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdɪkˈteɪtəʃɪp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdɪkˈteɪtərʃɪp"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "under (a) dictatorship"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "communist",
+                "fascist",
+                "left-wing"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dictatorship",
+              "items": [
+                "establish",
+                "set up",
+                "support"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during a/​the dictatorship",
+                "under (a/​the) dictatorship"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "独裁统治；专政",
+            "en": "government by a dictator"
+          },
+          "examples": [
+            {
+              "en": "The country lived under a military dictatorship for years.",
+              "zh": "这个国家多年来处于军事独裁统治之下。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "communist",
+                "fascist",
+                "left-wing"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "独裁国家",
+            "en": "a country ruled by a dictator"
+          },
+          "examples": [
+            {
+              "en": "Trade between the two neighbouring dictatorships increased sharply.",
+              "zh": "这两个相邻的独裁国家之间的贸易大幅增长。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

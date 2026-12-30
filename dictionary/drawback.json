@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "drawback",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdrɔːbæk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdrɔːbæk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "drawback (of/to something)"
+            },
+            {
+              "text": "drawback (of/to doing something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "disadvantage"
+            },
+            {
+              "type": "synonym",
+              "text": "snag"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "main",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + drawback",
+              "items": [
+                "have (its, their, etc.)",
+                "suffer from",
+                "overcome"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "drawback of",
+                "drawback to",
+                "drawback with"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "缺点；不利条件",
+            "en": "a disadvantage or problem that makes something less attractive"
+          },
+          "examples": [
+            {
+              "en": "The main drawback of this apartment is its distance from the station.",
+              "zh": "这套公寓的主要缺点是离车站远。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

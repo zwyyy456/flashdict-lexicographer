@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "stance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "stæns"
+          },
+          {
+            "ipa": "stɑːns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "stæns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "stance (on something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "position"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "positive",
+                "critical",
+                "negative"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + stance",
+              "items": [
+                "adopt",
+                "assume",
+                "make"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "stance against",
+                "stance on",
+                "stance towards/​toward"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "（公开表明的）立场，观点，态度",
+            "en": "an opinion that someone expresses publicly"
+          },
+          "examples": [
+            {
+              "en": "The party adopted a firm stance on public transport funding.",
+              "zh": "该党就公共交通拨款采取了坚定立场。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "correct",
+                "good",
+                "natural"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + stance",
+              "items": [
+                "adopt",
+                "assume",
+                "get into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a stance",
+                "stance of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "站姿（尤指运动时的）",
+            "en": "the way someone stands, especially when playing a sport"
+          },
+          "examples": [
+            {
+              "en": "The coach corrected her stance before she hit the ball.",
+              "zh": "她击球前，教练纠正了她的站姿。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

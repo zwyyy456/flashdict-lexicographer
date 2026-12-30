@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ascent",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈsent"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈsent"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "ascent to something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "descent"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gradual",
+                "slow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ascent",
+              "items": [
+                "make",
+                "begin",
+                "start"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "ascent from",
+                "ascent to"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "攀登；上升",
+            "en": "the act of climbing or moving upwards"
+          },
+          "examples": [
+            {
+              "en": "Their ascent of the mountain took two days.",
+              "zh": "他们用了两天登上那座山。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "ascent (to something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "descent"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "steep",
+                "long"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ascent",
+              "items": [
+                "climb"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "上坡路；向上的斜坡",
+            "en": "a path or slope leading upwards"
+          },
+          "examples": [
+            {
+              "en": "A steep ascent leads from the lake to the village.",
+              "zh": "一条陡峭的上坡路从湖边通向村庄。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "ascent (to something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "rapid",
+                "gradual"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "ascent to"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "进步；地位或权力的提升",
+            "en": "the process of progressing or reaching a more important or successful position"
+          },
+          "examples": [
+            {
+              "en": "Her ascent to power was surprisingly rapid.",
+              "zh": "她掌权的过程快得出人意料。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

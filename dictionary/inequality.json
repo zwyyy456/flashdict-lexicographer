@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "inequality",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnɪˈkwɒləti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnɪˈkwɑːləti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "inequalities"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "equality"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "great",
+                "gross",
+                "substantial"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + inequality",
+              "items": [
+                "cause",
+                "create",
+                "lead to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "inequality + verb",
+              "items": [
+                "exist",
+                "arise from something",
+                "be based on something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "inequality between",
+                "inequality in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "inequalities of power, wealth, etc.",
+                "a pattern of inequality"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（社会上的）不平等",
+            "en": "an unfair difference between groups in society, such as in wealth, power or opportunities"
+          },
+          "examples": [
+            {
+              "en": "The report examines inequality between rural and urban schools.",
+              "zh": "这份报告考察了城乡学校之间的不平等。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a mathematical statement showing that two quantities or expressions are not necessarily equal, using signs such as <, >, ≤, ≥ or ≠",
+            "zh": "不等式（用 <、>、≤、≥ 或 ≠ 等符号表示两个量或表达式之间的关系）"
+          },
+          "examples": [
+            {
+              "en": "Write an inequality showing that x is at least 5.",
+              "zh": "写出一个表示 x 不小于 5 的不等式。"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ]
+    }
+  ]
+}

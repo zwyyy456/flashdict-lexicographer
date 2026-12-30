@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "thankful",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈθæŋkfl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈθæŋkfl"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "thankful (to do something)"
+            },
+            {
+              "text": "thankful for something"
+            },
+            {
+              "text": "thankful (that)…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "incredibly",
+                "really"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "感激的；欣慰的",
+            "en": "glad and grateful that something good has happened or something bad has not happened"
+          },
+          "examples": [
+            {
+              "en": "I was thankful that the rain stopped before the ceremony.",
+              "zh": "我很庆幸雨在仪式前停了。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be grateful/thankful for small mercies",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为情况不太坏而庆幸",
+                "en": "to be glad that a bad situation is not worse"
+              },
+              "examples": [
+                {
+                  "en": "The flight was late, but it wasn't cancelled, so let's be thankful for small mercies.",
+                  "zh": "航班晚点了，但至少没有取消，我们就为情况不算更糟而庆幸吧。"
+                }
+              ],
+              "explanation": {
+                "en": "You can also say ‘grateful for small favors’ or ‘thankful for small favors/favours’.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "liquidation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌlɪkwɪˈdeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌlɪkwɪˈdeɪʃn"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "compulsory",
+                "forced",
+                "voluntary"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + liquidation",
+              "items": [
+                "be forced into",
+                "be placed in",
+                "be put into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in liquidation"
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English",
+              "Australian English"
+            ],
+            "domain": [
+              "law"
+            ]
+          },
+          "definition": {
+            "en": "the process of winding up a company by selling its assets and using the money to pay its creditors",
+            "zh": "（公司）清算；清盘"
+          },
+          "examples": [
+            {
+              "en": "The firm went into liquidation after failing to pay its suppliers.",
+              "zh": "这家公司未能支付供应商货款，随后进入清算。"
+            },
+            {
+              "en": "The shareholders voted for a voluntary liquidation of the company.",
+              "zh": "股东们投票赞成对公司进行自愿清算。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          }
+        },
+        {
+          "definition": {
+            "zh": "（资产）变现；变卖",
+            "en": "the sale of assets to obtain money or avoid losses"
+          },
+          "examples": [
+            {
+              "en": "Liquidation of the shares raised money for the purchase.",
+              "zh": "变卖股票为这次收购筹集了资金。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "金融用语。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "repayment of a debt",
+            "zh": "（债务的）清偿"
+          },
+          "examples": [
+            {
+              "en": "The sale allowed liquidation of the remaining debt.",
+              "zh": "这次出售使剩余债务得以清偿。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

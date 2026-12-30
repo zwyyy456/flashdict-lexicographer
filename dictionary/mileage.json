@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mileage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmaɪlɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmaɪlɪdʒ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "annual",
+                "weekly",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mileage",
+              "items": [
+                "cover",
+                "do",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "mileage + noun",
+              "items": [
+                "allowance",
+                "rate",
+                "standard"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "both",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "（车辆行驶的）英里里程",
+            "en": "the distance a vehicle has travelled, measured in miles"
+          },
+          "examples": [
+            {
+              "en": "After two years of deliveries, the van's mileage had doubled.",
+              "zh": "两年送货下来，这辆货车的累计行驶里程翻了一番。"
+            },
+            {
+              "en": "My employer pays a mileage allowance when I drive to clients.",
+              "zh": "我开车去拜访客户时，雇主会按里程支付补贴。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "mileage allowance 指因公务使用自己的车辆时，按实际行驶英里数支付的费用补贴。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mileage",
+              "items": [
+                "get"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（车辆消耗一定量燃料可行驶的）英里数",
+            "en": "the number of miles a vehicle can travel on a particular amount of fuel"
+          },
+          "examples": [
+            {
+              "en": "This smaller car gets better gas mileage.",
+              "zh": "这辆较小的车每单位燃料能行驶更远的距离。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "美式和加拿大英语常用 gas mileage，指车辆每加仑汽油可行驶的英里数。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "好处；利用价值",
+            "en": "the amount of use or advantage you can get from something"
+          },
+          "examples": [
+            {
+              "en": "The campaign got a lot of mileage out of that one speech.",
+              "zh": "这场竞选从那一次演讲中获得了很多好处。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "（公路或铁路的）总英里长度",
+            "en": "the total length of roads or railways measured in miles"
+          },
+          "examples": [
+            {
+              "en": "The country's railway mileage has grown steadily.",
+              "zh": "这个国家的铁路总里程稳步增长。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "your mileage may vary",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "情况因人而异；你的体验可能不同",
+                "en": "used to say that other people may have a different experience"
+              },
+              "examples": [
+                {
+                  "en": "The app works well for me, but your mileage may vary.",
+                  "zh": "这个应用对我来说很好用，但你的体验可能不同。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常缩写为 YMMV。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    "milage"
+  ]
+}

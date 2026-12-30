@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "abundance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈbʌndəns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈbʌndəns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "number": "singular_only",
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "abundance (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "great",
+                "rich",
+                "sheer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + abundance",
+              "items": [
+                "have",
+                "produce",
+                "provide"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in abundance",
+                "abundance of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "大量；丰富；充裕",
+            "en": "a very large quantity of something"
+          },
+          "examples": [
+            {
+              "en": "The garden provides an abundance of fresh herbs.",
+              "zh": "这座花园出产大量新鲜香草。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in abundance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "大量地；充裕地",
+                "en": "in large quantities"
+              },
+              "examples": [
+                {
+                  "en": "Wild flowers grow in abundance along the path.",
+                  "zh": "小路旁长着大量野花。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

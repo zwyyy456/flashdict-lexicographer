@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "undertone",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈʌndətəʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈʌndərtəʊn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "undertone (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "undercurrent"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dark",
+                "sinister",
+                "subtle"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + undertone",
+              "items": [
+                "carry",
+                "have"
+              ]
+            }
+          ],
+          "definition": {
+            "en": "a subtle hint of an emotion, meaning or quality that comes through in someone's words or actions",
+            "zh": "言外之意；潜在的情绪或特质"
+          },
+          "examples": [
+            {
+              "en": "There was an undertone of concern in her voice.",
+              "zh": "她的声音中隐隐透着担忧。"
+            }
+          ],
+          "explanation": {
+            "en": "An undertone is a feeling or meaning that is suggested rather than stated directly.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in an undertone | in undertones",
+          "senses": [
+            {
+              "definition": {
+                "zh": "低声地",
+                "en": "in a quiet voice"
+              },
+              "examples": [
+                {
+                  "en": "They spoke in undertones during the meeting.",
+                  "zh": "他们在会议期间低声交谈。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "parameter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pəˈræmɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pəˈræmɪtər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Parameter is used after these nouns:",
+              "items": [
+                "performance"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "决定因素；界限；范围",
+            "en": "a condition or limit that decides how something can be done"
+          },
+          "examples": [
+            {
+              "en": "The team agreed on the parameters of the study.",
+              "zh": "团队商定了研究的范围。"
+            }
+          ],
+          "grammar": {
+            "number": "usually_plural"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "definition": {
+            "en": "a quantity or auxiliary variable used to specify a mathematical function, model or statistical distribution",
+            "zh": "（数学、统计学）参数"
+          },
+          "examples": [
+            {
+              "en": "Changing this parameter changes the shape of the curve.",
+              "zh": "改变这个参数会改变曲线的形状。"
+            },
+            {
+              "en": "The researchers estimated the model's parameters from the data.",
+              "zh": "研究人员根据数据估计了模型的参数。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "a variable declared in a function definition that receives a value when the function is called",
+            "zh": "（计算机程序设计）形参，形式参数"
+          },
+          "examples": [
+            {
+              "en": "The function has a parameter called length, and we pass the value 10 when we call it.",
+              "zh": "该函数有一个名为 length 的形参，调用时我们传入数值 10。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

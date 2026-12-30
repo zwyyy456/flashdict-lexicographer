@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "divisible",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈvɪzəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈvɪzəbl"
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "not usually before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "divisible (into something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "可分开的",
+            "en": "able to be divided into parts or groups"
+          },
+          "examples": [
+            {
+              "en": "The course is divisible into four units.",
+              "zh": "这门课程可分为四个单元。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "divisible (by something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "indivisible"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "infinitely",
+                "evenly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "into"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "可被除的；可被整除的",
+            "en": "able to be divided by a number, usually with no amount left over"
+          },
+          "examples": [
+            {
+              "en": "Twenty-one is divisible by seven.",
+              "zh": "二十一能被七整除。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

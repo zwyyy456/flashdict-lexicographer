@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "indebted",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈdetɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈdetɪd"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "indebted (to somebody) (for something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "remain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "deeply",
+                "greatly",
+                "much"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "感激的；蒙恩的",
+            "en": "grateful to someone for their help"
+          },
+          "examples": [
+            {
+              "en": "I am indebted to my teacher for her patient advice.",
+              "zh": "我很感激老师耐心的建议。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "remain"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "heavily",
+                "highly",
+                "severely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "负债的",
+            "en": "owing money to someone"
+          },
+          "examples": [
+            {
+              "en": "The company remains heavily indebted to its lenders.",
+              "zh": "这家公司仍欠贷款人大笔债务。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "motorway",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈməʊtəweɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈməʊtərweɪ"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "busy",
+                "four-lane",
+                "three-lane"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + motorway",
+              "items": [
+                "join",
+                "leave",
+                "turn off"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "motorway + noun",
+              "items": [
+                "driving",
+                "traffic",
+                "network"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "along the motorway",
+                "down the motorway",
+                "up the motorway"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "高速公路",
+            "en": "a wide road for fast travel over long distances that can be entered and left only at special junctions"
+          },
+          "examples": [
+            {
+              "en": "We stopped at a service station on the motorway.",
+              "zh": "我们在高速公路上的一个服务站停了下来。"
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      }
+    }
+  ]
+}

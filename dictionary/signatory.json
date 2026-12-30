@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "signatory",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪɡnətri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪɡnətɔːri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "signatories"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "signatory (to/of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "first",
+                "original",
+                "authorized"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of signatories",
+              "items": [
+                "list"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + signatory",
+              "items": [
+                "require"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "signatory + verb",
+              "items": [
+                "agree something",
+                "include"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "signatory + noun",
+              "items": [
+                "country",
+                "nation",
+                "state"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "signatory of",
+                "signatory to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（正式协议的）签署者；签署方；签署国",
+            "en": "a person, organization, or country that has signed an official agreement"
+          },
+          "examples": [
+            {
+              "en": "Each signatory to the treaty agreed to protect the river.",
+              "zh": "条约的各签署方都同意保护这条河流。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

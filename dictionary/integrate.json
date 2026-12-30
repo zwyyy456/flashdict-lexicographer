@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "integrate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪntɪɡreɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪntɪɡreɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "integrates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪntɪɡreɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪntɪɡreɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "integrated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "integrated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "integrating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪntɪɡreɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "integrate into/with something"
+            },
+            {
+              "text": "integrate A (into/with B)"
+            },
+            {
+              "text": "integrate A and B"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "closely",
+                "tightly",
+                "well"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into",
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "highly integrated",
+                "poorly integrated"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）结合；（使）成为一体",
+            "en": "to join parts into a whole in which they work together, or to become a working part of such a whole"
+          },
+          "examples": [
+            {
+              "en": "The app integrates with our payment system.",
+              "zh": "这个应用与我们的支付系统整合在一起。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "integrate (into/with something)"
+            },
+            {
+              "text": "integrate somebody (into/with something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "well",
+                "completely",
+                "fully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into",
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）融入群体",
+            "en": "to become accepted as part of a group or help someone do so"
+          },
+          "examples": [
+            {
+              "en": "The school helps new pupils integrate into the class.",
+              "zh": "学校帮助新生融入班级。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "region": [
+              "especially American English"
+            ]
+          },
+          "definition": {
+            "zh": "（使）取消种族隔离",
+            "en": "to end the separation of people of different races in a place such as a school"
+          },
+          "examples": [
+            {
+              "en": "The city voted to integrate its schools.",
+              "zh": "该市投票决定取消学校的种族隔离。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to find the integral of a mathematical expression, or to perform this mathematical operation",
+            "zh": "（数学）对……求积分；进行积分运算"
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "examples": [
+            {
+              "en": "Integrate the function from zero to one to find the area under the curve.",
+              "zh": "对该函数从零到一求定积分，以求出曲线下方的面积。"
+            },
+            {
+              "en": "When we integrate with respect to x, we treat y as a constant.",
+              "zh": "对 x 进行积分时，我们将 y 视为常数。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

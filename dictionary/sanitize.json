@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sanitize",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsænɪtaɪz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsænɪtaɪz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sanitizes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsænɪtaɪzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsænɪtaɪzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sanitized",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsænɪtaɪzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsænɪtaɪzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sanitized",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsænɪtaɪzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsænɪtaɪzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "sanitizing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsænɪtaɪzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsænɪtaɪzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sanitize something"
+            }
+          ],
+          "labels": {
+            "attitude": [
+              "disapproving"
+            ]
+          },
+          "definition": {
+            "zh": "删除（令人不快或难堪的内容）；粉饰",
+            "en": "to remove unpleasant or offensive details from something"
+          },
+          "examples": [
+            {
+              "en": "The report sanitized the account by leaving out the violence.",
+              "zh": "这份报告略去了暴力内容，对事件经过作了粉饰。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "也拼作 sanitise，词形为 sanitises、sanitised、sanitising。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "sanitize something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "disinfect"
+            }
+          ],
+          "definition": {
+            "zh": "对……进行卫生处理；消毒",
+            "en": "to clean something thoroughly to remove dirt and bacteria, often using chemicals"
+          },
+          "examples": [
+            {
+              "en": "Staff sanitize the tables after each meal.",
+              "zh": "工作人员每餐后都会给桌子消毒。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "也拼作 sanitise，词形为 sanitises、sanitised、sanitising。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to remove or change unwanted, harmful or sensitive content in data so that the data is safe to use or share",
+            "zh": "（计算机）清理数据，去除或处理不必要、有害或敏感的内容"
+          },
+          "examples": [
+            {
+              "en": "The application sanitizes user input before processing it.",
+              "zh": "应用程序在处理用户输入前先对其进行安全清理。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

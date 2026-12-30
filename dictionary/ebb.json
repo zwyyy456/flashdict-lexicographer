@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ebb",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eb"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "ebb + noun",
+              "items": [
+                "tide"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against an/​the ebb",
+                "on an/​the ebb",
+                "with an/​the ebb"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the ebb and flow of something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "退潮；落潮",
+            "en": "the time when the sea moves away from the land"
+          },
+          "examples": [
+            {
+              "en": "The boat left the harbour on the ebb.",
+              "zh": "船在退潮时驶离了港口。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at a low ebb",
+          "senses": [
+            {
+              "definition": {
+                "en": "in a bad or weaker-than-usual condition",
+                "zh": "处于低潮；状况不佳"
+              },
+              "examples": [
+                {
+                  "en": "Her confidence was at a low ebb after the defeat.",
+                  "zh": "失败之后，她的信心跌到了低谷。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the ebb and flow (of something/somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "起伏；涨落；消长",
+                "en": "the way something repeatedly increases and decreases or moves back and forth between different states"
+              },
+              "examples": [
+                {
+                  "en": "The ebb and flow of visitors changes the mood of the town.",
+                  "zh": "游客数量的起伏改变着小镇的气氛。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eb"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "ebbs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ebz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ebz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "ebbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ebd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ebd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "ebbed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ebd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ebd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "ebbing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈebɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈebɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "flow"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（潮水）退，落",
+            "en": "to flow away from the land"
+          },
+          "examples": [
+            {
+              "en": "As the tide ebbed, the rocks appeared.",
+              "zh": "潮水退去，岩石露了出来。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "ebb (away)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "decrease"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "away",
+                "slowly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ebb",
+              "items": [
+                "begin to",
+                "seem to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "逐渐减弱；衰退",
+            "en": "to gradually become weaker or less"
+          },
+          "examples": [
+            {
+              "en": "His anger ebbed away as they talked.",
+              "zh": "随着他们交谈，他的怒气渐渐消退了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

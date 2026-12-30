@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "upkeep",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈʌpkiːp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈʌpkiːp"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "upkeep (of something)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "maintenance"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + upkeep",
+              "items": [
+                "require",
+                "contribute (something) towards/​toward",
+                "go towards/​toward"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the maintenance and upkeep of something",
+                "responsibility for the upkeep of something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "保养；维修；保养费",
+            "en": "the work or cost of keeping something in good condition"
+          },
+          "examples": [
+            {
+              "en": "The village pays for the upkeep of the bridge.",
+              "zh": "村里支付这座桥的维护费用。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "upkeep (of somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + upkeep",
+              "items": [
+                "require",
+                "contribute (something) towards/​toward",
+                "go towards/​toward"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the maintenance and upkeep of something",
+                "responsibility for the upkeep of something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "抚养；饲养；抚养费；饲养费用",
+            "en": "the care or cost of providing what a child or animal needs"
+          },
+          "examples": [
+            {
+              "en": "They share the cost of their child's upkeep.",
+              "zh": "他们共同承担孩子的抚养费用。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

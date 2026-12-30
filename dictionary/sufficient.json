@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sufficient",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səˈfɪʃnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səˈfɪʃnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sufficient to do something"
+            },
+            {
+              "text": "sufficient for something/somebody"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "insufficient"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "prove",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quite",
+                "barely",
+                "hardly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "足够的；充足的",
+            "en": "enough for a particular purpose or need"
+          },
+          "examples": [
+            {
+              "en": "We have sufficient food for everyone.",
+              "zh": "我们有足够所有人吃的食物。"
+            },
+            {
+              "en": "The light was sufficient to read by.",
+              "zh": "光线足够看书。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "比 enough 更正式。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

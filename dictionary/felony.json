@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "felony",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfeləni"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfeləni"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "felonies"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "federal",
+                "serious",
+                "first-degree"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + felony",
+              "items": [
+                "commit",
+                "be punishable by",
+                "be charged with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "felony + noun",
+              "items": [
+                "charge",
+                "conviction",
+                "offense"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "重罪；犯重罪",
+            "en": "a serious crime, or the act of committing one"
+          },
+          "examples": [
+            {
+              "en": "He was convicted of a felony and sent to prison.",
+              "zh": "他被判犯有重罪并被送入监狱。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "法律用语，指法律上归为重罪的犯罪。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "US English or old-fashioned"
+        ]
+      }
+    }
+  ]
+}

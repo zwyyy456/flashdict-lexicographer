@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "exclusion",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈskluːʒn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈskluːʒn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "exclusion (of somebody/something) (from something)"
+            },
+            {
+              "text": "to the exclusion of something"
+            }
+          ],
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "inclusion"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "systematic",
+                "total"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "exclusion + noun",
+              "items": [
+                "zone",
+                "order"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to the exclusion of",
+                "exclusion from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1",
+              "wordLists": [
+                "Oxford5000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "排斥；排除在外",
+            "en": "the act of preventing someone or something from entering or taking part"
+          },
+          "examples": [
+            {
+              "en": "Several members complained about their exclusion from the committee's discussions.",
+              "zh": "几位成员抱怨自己被排除在委员会的讨论之外。"
+            },
+            {
+              "en": "He thought about work to the exclusion of everything else.",
+              "zh": "他一心想着工作，什么别的都顾不上。"
+            }
+          ],
+          "explanation": {
+            "en": "If you do one thing to the exclusion of others, you focus on it so much that you leave other things out or have no time for them.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "不包括在内的人或事物",
+            "en": "a person or thing that is not included"
+          },
+          "examples": [
+            {
+              "en": "The insurance policy lists flood damage as an exclusion.",
+              "zh": "这份保险单将洪水损失列为不承保项目。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "exclusion (of something)"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "排除；认定不可能",
+            "en": "the act of deciding that something is not possible"
+          },
+          "examples": [
+            {
+              "en": "The test allows the exclusion of several possible causes.",
+              "zh": "这项检查可以排除几种可能的原因。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "exclusion from school"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "（因行为不端而）被学校停课或开除",
+            "en": "a punishment for a pupil's bad behaviour in which the school makes them stay away for a time or permanently"
+          },
+          "examples": [
+            {
+              "en": "The school reported a rise in exclusions for violence.",
+              "zh": "学校报告称，因暴力行为而被停课或开除的情况有所增加。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "syllabus",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪləbəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪləbəs"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "syllabuses"
+          },
+          {
+            "text": "syllabi",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪləbaɪ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪləbaɪ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on the syllabus"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "class",
+                "course",
+                "exam"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + syllabus",
+              "items": [
+                "design",
+                "develop",
+                "write"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "syllabus + verb",
+              "items": [
+                "contain something",
+                "cover something",
+                "include something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "syllabus + noun",
+              "items": [
+                "design",
+                "content"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from syllabus",
+                "in a/​the syllabus",
+                "on a/​the syllabus"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "教学大纲；课程大纲",
+            "en": "a plan or list of what students should study in a subject"
+          },
+          "examples": [
+            {
+              "en": "Climate change is on the geography syllabus this year.",
+              "zh": "气候变化列在今年的地理教学大纲中。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

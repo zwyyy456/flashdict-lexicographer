@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "iterate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪtəreɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪtəreɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "iterates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪtəreɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪtəreɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "iterated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪtəreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪtəreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "iterated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪtəreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪtəreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "iterating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɪtəreɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɪtəreɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "definition": {
+            "zh": "迭代",
+            "en": "to carry out a mathematical process or a series of computer instructions repeatedly, often using the result of one step as the input for the next"
+          },
+          "examples": [
+            {
+              "en": "The program iterates until the result is close enough.",
+              "zh": "程序反复迭代，直到结果足够接近目标值。"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "重复；复述",
+            "en": "to say or do something again"
+          },
+          "examples": [
+            {
+              "en": "She iterated her request for more time.",
+              "zh": "她再次提出需要更多时间。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "to go through the items in a collection of data one at a time",
+            "zh": "（计算机）逐项遍历（数据）"
+          },
+          "examples": [
+            {
+              "en": "The function iterates the elements of an array.",
+              "zh": "该函数逐项遍历数组中的元素。"
+            },
+            {
+              "en": "The loop iterates through the records one by one.",
+              "zh": "该循环逐条遍历记录。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

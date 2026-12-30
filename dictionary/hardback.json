@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hardback",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhɑːdbæk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhɑːrdbæk"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in hardback"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + hardback/​hardcover",
+              "items": [
+                "publish",
+                "come out in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "hardback/​hardcover + noun",
+              "items": [
+                "book",
+                "edition"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in hardback"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "精装书；精装版",
+            "en": "a book with a stiff cover, or this form of a book"
+          },
+          "examples": [
+            {
+              "en": "I borrowed the hardback from the library.",
+              "zh": "我从图书馆借了这本精装书。"
+            },
+            {
+              "en": "The novel first appeared in hardback.",
+              "zh": "这部小说最初以精装版出版。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

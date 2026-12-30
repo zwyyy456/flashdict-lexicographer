@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dialect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdaɪəlekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdaɪəlekt"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "local",
+                "native",
+                "regional"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dialect",
+              "items": [
+                "speak",
+                "speak in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "dialect + noun",
+              "items": [
+                "form",
+                "word",
+                "speaker"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "方言；地方话",
+            "en": "a form of a language spoken in an area, with its own words, grammar or pronunciation"
+          },
+          "examples": [
+            {
+              "en": "My grandfather still speaks the local dialect.",
+              "zh": "我祖父仍然说当地方言。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

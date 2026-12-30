@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "redundancy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈdʌndənsi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈdʌndənsi"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "redundancies"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large-scale",
+                "major",
+                "mass"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of redundancies",
+              "items": [
+                "round",
+                "wave"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + redundancy",
+              "items": [
+                "make",
+                "lead to",
+                "result in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "redundancy + noun",
+              "items": [
+                "programme",
+                "notice",
+                "package"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the threat of redundancy"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "both",
+            "number": "usually_plural"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "裁员；因职位不再需要而失业",
+            "en": "a situation in which someone has to leave a job because their work is no longer needed"
+          },
+          "examples": [
+            {
+              "en": "The plant's closure led to fifty redundancies.",
+              "zh": "工厂关闭导致五十人被裁。"
+            },
+            {
+              "en": "She accepted voluntary redundancy after working there for ten years.",
+              "zh": "她在那里工作十年后，自愿接受了裁员。"
+            }
+          ],
+          "explanation": {
+            "en": "The job is no longer needed, so the person does not lose it because of a mistake they made.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "多余；累赘",
+            "en": "the state of being unnecessary or not useful"
+          },
+          "examples": [
+            {
+              "en": "The editor removed redundancy from the report.",
+              "zh": "编辑删去了报告中多余的内容。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "the use of extra or duplicate parts in a system, or repeated information, to keep the system working if something fails or to reduce errors",
+            "zh": "（技术系统中的）冗余；通过备用或重复的部件或重复信息来保证系统可靠运行或减少错误"
+          },
+          "examples": [
+            {
+              "en": "The network has built-in redundancy, so it can keep running if one connection fails.",
+              "zh": "该网络内置冗余设计，因此一条连接发生故障时仍能继续运行。"
+            },
+            {
+              "en": "The software adds redundancy to the data to help detect errors.",
+              "zh": "该软件在数据中加入冗余信息，以帮助检测错误。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "allegation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌæləˈɡeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌæləˈɡeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "accusation"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "allegation of something"
+            },
+            {
+              "text": "allegation (of something) against somebody"
+            },
+            {
+              "text": "allegation about somebody/something"
+            },
+            {
+              "text": "allegation that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "damaging",
+                "serious",
+                "baseless"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + allegation",
+              "items": [
+                "level",
+                "make",
+                "publish"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "amid allegations",
+                "allegation about",
+                "allegation concerning"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "未经证实的指控（指称某人有不当或违法行为）",
+            "en": "a claim accusing someone of wrongdoing or breaking the law, whose truth has yet to be established"
+          },
+          "examples": [
+            {
+              "en": "The school is investigating an allegation of cheating against a student.",
+              "zh": "学校正在调查一项针对学生作弊的指控。"
+            },
+            {
+              "en": "She denied the allegation that she had taken the money.",
+              "zh": "她否认了她拿走那笔钱的指控。"
+            }
+          ],
+          "explanation": {
+            "en": "An allegation is a claim, not proof that something happened.",
+            "priority": "high"
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用复数 allegations。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

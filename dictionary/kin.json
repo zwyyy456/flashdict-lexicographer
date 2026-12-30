@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "kin",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kɪn"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "close",
+                "near",
+                "blood"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "kin + noun",
+              "items": [
+                "group",
+                "network",
+                "relationships"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "between kin"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "next of kin"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "家属；亲属；亲戚",
+            "en": "your family or relatives"
+          },
+          "examples": [
+            {
+              "en": "Her kin came from several towns for the gathering.",
+              "zh": "她的亲属从好几个城镇赶来参加聚会。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示家人、亲属时，kin 可以带旧式色彩，也用于当代正式场合（如儿童照护领域）；有些词典也将这一用法标为非正式。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "kith and kin",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "亲戚朋友",
+                "en": "friends and relatives"
+              },
+              "examples": [
+                {
+                  "en": "He invited his kith and kin to the feast.",
+                  "zh": "他邀请亲朋好友参加宴会。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "next of kin",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "your closest relative or relatives, especially in official matters",
+                "zh": "最近的亲属；近亲（尤用于正式事务）"
+              },
+              "examples": [
+                {
+                  "en": "The hospital asked him for the contact details of his next of kin.",
+                  "zh": "医院请他提供近亲的联系方式。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

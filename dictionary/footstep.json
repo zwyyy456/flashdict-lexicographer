@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "footstep",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfʊtstep"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfʊtstep"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_plural"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "heavy",
+                "light",
+                "dragging"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + footstep",
+              "items": [
+                "hear",
+                "listen to",
+                "listen for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "footstep + verb",
+              "items": [
+                "run",
+                "walk",
+                "halt"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the sound of (somebody’s) footsteps"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "脚步声；足迹",
+            "en": "the sound or mark made by a foot touching the ground while walking or running"
+          },
+          "examples": [
+            {
+              "en": "Footsteps echoed outside the door.",
+              "zh": "门外回响着脚步声。"
+            },
+            {
+              "en": "We found footsteps in the snow.",
+              "zh": "我们在雪地里发现了脚印。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "follow in somebody’s footsteps",
+          "senses": [
+            {
+              "definition": {
+                "zh": "追随某人的足迹；仿效某人",
+                "en": "to do the same kind of work or live in the same way as someone, especially a family member"
+              },
+              "examples": [
+                {
+                  "en": "He followed in his mother's footsteps and became a doctor.",
+                  "zh": "他追随母亲的脚步，成了一名医生。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression means copying someone's life or work, not walking where they walked.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

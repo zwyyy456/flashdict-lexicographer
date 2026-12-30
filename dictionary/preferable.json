@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "preferable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprefrəbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprefrəbl"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "preferable (to something)"
+            },
+            {
+              "text": "preferable (to doing something)"
+            },
+            {
+              "text": "preferable (to do something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "far",
+                "greatly",
+                "highly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "更可取的；更合适的",
+            "en": "more attractive or suitable than something else"
+          },
+          "examples": [
+            {
+              "en": "Taking the train is preferable to driving in heavy traffic.",
+              "zh": "交通拥堵时，坐火车比开车更可取。"
+            },
+            {
+              "en": "For this recipe, ripe fruit is preferable.",
+              "zh": "做这道菜，用成熟的水果更合适。"
+            }
+          ],
+          "explanation": {
+            "en": "Use preferable to, not preferable than, when naming the other choice.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

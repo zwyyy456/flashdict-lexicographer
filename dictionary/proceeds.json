@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "proceeds",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprəʊsiːdz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprəʊsiːdz"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "proceeds of/from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "total",
+                "gross",
+                "net"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + proceeds",
+              "items": [
+                "use",
+                "invest",
+                "split"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "proceeds + verb",
+              "items": [
+                "benefit something",
+                "go to something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on the proceeds",
+                "with the proceeds",
+                "proceeds from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "your share of the proceeds"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "收入；收益；进款",
+            "en": "money received from an activity or sale"
+          },
+          "examples": [
+            {
+              "en": "The proceeds from the sale will fund the library.",
+              "zh": "销售所得将用于资助图书馆。"
+            }
+          ],
+          "explanation": {
+            "en": "Proceeds are the money received, and are not always the profit left after costs.",
+            "priority": "medium"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "较正式的用词。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

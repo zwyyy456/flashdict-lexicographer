@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "equator",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˈkweɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˈkweɪtər"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + equator",
+              "items": [
+                "cross",
+                "straddle"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "around the equator",
+                "at the equator",
+                "close to the equator"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "north of the equator",
+                "south of the equator"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "赤道",
+            "en": "an imaginary line around the middle of the Earth, equally far from the North and South Poles"
+          },
+          "examples": [
+            {
+              "en": "The sun rises early near the equator.",
+              "zh": "赤道附近太阳升起得早。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

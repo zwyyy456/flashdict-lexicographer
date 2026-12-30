@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "rumour",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈruːmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈruːmər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford5000"
+          ],
+          "cefr": "C1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "rumour of something"
+            },
+            {
+              "text": "rumour about something"
+            },
+            {
+              "text": "rumour that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "malicious",
+                "nasty",
+                "scurrilous"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + rumour/​rumor",
+              "items": [
+                "start",
+                "fuel",
+                "spread"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "rumour/​rumor + verb",
+              "items": [
+                "circulate",
+                "get around",
+                "go around"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "rumour/​rumor + noun",
+              "items": [
+                "factory",
+                "mill"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "amid rumours",
+                "rumour about",
+                "rumour concerning"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "rumour has it that…",
+                "there is no truth in the rumour"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "谣言；传闻",
+            "en": "a story or piece of information passed between people that may not be true"
+          },
+          "examples": [
+            {
+              "en": "A rumour about the shop closing spread through town.",
+              "zh": "商店要关门的传闻传遍了全镇。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语拼作 rumour，美式英语拼作 rumor。"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the rumour mill",
+          "senses": [
+            {
+              "definition": {
+                "zh": "散布传闻的人群",
+                "en": "the people who talk about something and pass rumours to each other"
+              },
+              "examples": [
+                {
+                  "en": "The rumour mill says the team may get a new coach.",
+                  "zh": "传闻圈里的人说这支队伍可能要换教练。"
+                }
+              ],
+              "explanation": {
+                "en": "A rumour mill is not a real mill; it is people passing stories around.",
+                "priority": "high"
+              }
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈruːmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈruːmər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "rumours",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈruːməz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈruːmərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "rumoured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈruːməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈruːmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "rumoured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈruːməd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈruːmərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "rumouring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈruːmərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈruːmərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "it is rumoured that…"
+            },
+            {
+              "text": "be rumoured to be/have something"
+            }
+          ],
+          "definition": {
+            "zh": "被谣传；据传说",
+            "en": "to be reported as a rumour that may not be true"
+          },
+          "examples": [
+            {
+              "en": "The actor is rumoured to be moving abroad.",
+              "zh": "据传这位演员要搬到国外去。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用于被动语态。美式英语拼写为 rumor，过去式和过去分词为 rumored。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
