@@ -1,6 +1,8 @@
 """End-to-end replay of a failed final review with independent Codex groups."""
 import json
 import sqlite3
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from contextlib import closing
 from unittest import TestCase
 from unittest.mock import Mock, patch
@@ -13,6 +15,42 @@ from review_queue import digest, rows
 from test_production import FIX, PASS, URL
 from llm import Usage
 from word_v4 import read, write
+
+
+class DisputedSourceTests(TestCase):
+    def setUp(self):
+        self.db = Path(self.enterContext(TemporaryDirectory()))
+        for name in ("ldoce6", "oaldpe"):
+            with closing(sqlite3.connect(self.db / (name + ".sqlite"))) as conn:
+                conn.execute("CREATE TABLE nodes(id INTEGER PRIMARY KEY,parent_id,last_id,kind,value)")
+                conn.executemany("INSERT INTO nodes VALUES(?,?,?,?,?)", [
+                    (10, 1, 13, "sense", None), (11, 10, 11, "pattern", "test something"),
+                    (12, 10, 12, "label", "formal"), (13, 12, 13, "example_en", name),
+                    (14, 1, 14, "label", "unrelated")])
+                conn.commit()
+
+    def test_original_ordinal_and_parent_survive_older_export(self):
+        def leaf(book):
+            return dict(source=dict(book=book, node=10, facts=[dict(kind="label")]))
+        doc = dict(lexemes=[dict(senses=[leaf("ldoce6"), leaf("oaldpe")])],
+                   longman=[dict(senses=[leaf("ldoce6")])])
+        data, = recovery.disputed_sources(doc, "O1 L1", self.db).values()
+        self.assertEqual(set(data), {"O1", "L1"})
+        self.assertEqual(data["O1"], [10, [[11, 10, "pattern", "test something"],
+                                           [12, 10, "label", "formal"], [13, 12, "example_en", "oaldpe"]]])
+        self.assertEqual(data["L1"][1][-1][-1], "ldoce6")
+        self.assertEqual(recovery.disputed_sources(doc, "O10 L10", self.db), {})
+
+    def test_unmentioned_links_do_not_trigger_export(self):
+        links = [dict(type="phrasal_verb", text=t) for t in ("draw down", "draw up")]
+        doc = dict(lexemes=[dict(relations=links)])
+        source = dict(node=42, definitions=dict(en=["reduce"]))
+        ref = dict(lexemes=[dict(senses=[dict(source=source)])])
+        with patch("export_editorial.word_draft", return_value=ref) as draft:
+            data, = recovery.disputed_sources(doc, "补编 draw down", self.db).values()
+        self.assertEqual(data, {"draw down": [[42, None, ["reduce"]]]})
+        self.assertEqual(draft.call_count, 1)
+        self.assertEqual(draft.call_args.args[-1], "draw down")
 
 
 class RecoveryTests(TestCase):

@@ -382,14 +382,16 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
 
 
 def _merged_references(jobs, owners, db, explicit):
-    from recovery import local_material
+    from recovery import disputed_sources, local_material
     merged = {}
     for word, (doc, _, _) in jobs.items():
         ref = {}
         if owners.get(word) and db and (db / "oaldpe.sqlite").is_file():
             ref.update(local_material(owners[word], word, doc, db))
             from mode_b import addition_options
-            codes = set(re.findall(r"(?<![A-Za-z0-9])L[1-9]\d*", compact(jobs[word][1])))
+            questions = compact(jobs[word][1])
+            ref.update(disputed_sources(doc, questions, db))
+            codes = set(re.findall(r"(?<![A-Za-z0-9])L[1-9]\d*", questions))
             if codes:
                 ref["朗文来源可用位置（仍须判定缺义）"] = {
                     code: route for code, route in addition_options(doc) if code in codes}

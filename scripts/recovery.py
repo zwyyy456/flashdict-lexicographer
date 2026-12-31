@@ -51,6 +51,57 @@ def numbered_references(con, node):
                     yield dict(row, entry=entry, firstDefinition=meaning[0])
 
 
+def disputed_sources(doc, questions, db):
+    """Show scope and adjacent patterns only for disputed senses and links."""
+    import re
+    from export_editorial import MissingLexeme, word_draft
+    from mode_b import entries, supplements
+
+    codes = set(re.findall(r"(?<![A-Za-z0-9])[OL][1-9]\d*", questions))
+    targets = dict.fromkeys(link["text"] for lex in doc["lexemes"] for link in lex.get("relations", [])
+                            if link.get("type") == "phrasal_verb" and link["text"] in questions)
+    result = {}
+    if not (codes or targets):
+        return result
+    with closing(connect(db / "oaldpe.sqlite")) as ox, closing(connect(db / "ldoce6.sqlite")) as lm:
+        if codes:
+            senses = [s for *_, s in entries(doc) if s["source"]["book"] == "oaldpe"]
+            by_code = {f"O{i}": s for i, s in enumerate(senses, 1)}
+            by_code.update({k: s for k, (_, _, s) in supplements(doc).items()})
+            facts = {}
+            for key in sorted(codes.intersection(by_code)):
+                source = by_code[key]["source"]
+                rows = source.get("facts", [])
+                if not any(f["kind"] in ("context_label", "label", "grammar", "pattern") for f in rows):
+                    continue
+                # Older drafts lack examples. Read the ordered source, retaining
+                # actual parents to distinguish a pattern label from a sense label.
+                con = ox if key.startswith("O") else lm
+                node = source["node"]
+                rows = [list(row) for row in con.execute("""
+                    SELECT id,parent_id,kind,value FROM nodes
+                    WHERE id BETWEEN ? AND (SELECT last_id FROM nodes WHERE id=?)
+                      AND kind IN ('pattern','label','context_label','grammar','example_en','fixed_expression')
+                    ORDER BY id LIMIT 24""", (node, node))]
+                if rows:
+                    facts[key] = [node, rows]
+            if facts:
+                result["争议原义节选 [义节点,[[节点,父节点,类型,原文]]]"] = facts
+        links = {}
+        for target in targets:
+            try:
+                ref = word_draft(ox, lm, target)
+            except MissingLexeme:
+                continue
+            rows = [[s["source"]["node"], group.get("pattern"), s["source"]["definitions"]["en"]]
+                    for _, _, group, s in entries(ref) if s["source"].get("definitions", {}).get("en")]
+            if rows:
+                links[target] = rows
+        if links:
+            result["牛津独立词头 [节点,句型,义]，仅核归属，补编另验"] = links
+    return result
+
+
 def local_material(owner, word, doc, db):
     """Audit R numbers belong to the original entry, before edits renumbered its senses."""
     material = {}
@@ -81,6 +132,10 @@ def local_material(owner, word, doc, db):
             with closing(connect(db / "oaldpe.sqlite")) as con:
                 material["scope 层级"] = [dict(r) for node in sorted(parents) for r in con.execute(
                     "SELECT id, parent_id, cls FROM nodes WHERE id=?", (node,))]
+    ipa = {lex["source"]["node"]: [f["text"] for f in lex["source"].get("facts", [])
+                                  if f["kind"] == "pronunciation"] for lex in doc.get("longman", [])}
+    if any(ipa.values()):
+        material["朗文词元读音（空表不推断）"] = ipa
     for book, section in (("ldoce6", "longman"), ("oaldpe", "lexemes")):
         nodes = [lex["source"]["node"] for lex in doc.get(section, []) if lex["source"]["book"] == book]
         if nodes:
