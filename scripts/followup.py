@@ -321,6 +321,7 @@ def adopt(doc, lex, fields, db, original=None):
             raise ValueError(f"{code} 已采纳")
         if existing.get("definition") == fields["definition"]:
             raise ValueError("已有相同释义")
+    phrase_count = len(lex.get("expressions", []))
     if "groupPattern" in fields:
         dest = matching_phrasal_group(doc, lex, row)
         if dest is None or dest["pattern"] != fields["groupPattern"] or not nonempty(fields.get("titleReview")):
@@ -331,7 +332,26 @@ def adopt(doc, lex, fields, db, original=None):
         dest = reviewed_phrase(doc, lex, row, db, fields["titleReview"], original)
     new = added_sense(doc, row)
     new.update(definition=deepcopy(fields["definition"]), examples=deepcopy(fields["examples"]))
-    append_sense(dest, new)
+    # Case order is independent of source order. Only insert the new
+    # Longman material before the review suffix, preserving their relative order.
+    phrases = lex.get("expressions", [])
+    if len(phrases) > phrase_count:
+        first_review = next((i for i, p in enumerate(phrases) if p["source"]["book"] == "review"), None)
+        if first_review is not None:
+            phrases.insert(first_review, phrases.pop())
+    groups = dest.get("senseGroups")
+    if groups and groups[-1]["senses"][0]["source"]["book"] == "review":
+        tail = groups.pop()
+        if groups:
+            append_sense(dest, new)
+        else:
+            groups.append({"senses": [new]})
+        groups.append(tail)
+    elif not groups and dest.get("senses") and dest["senses"][-1]["source"]["book"] == "review":
+        senses = dest["senses"]
+        senses.insert(next(i for i, s in enumerate(senses) if s["source"]["book"] == "review"), new)
+    else:
+        append_sense(dest, new)
 
 
 def apply_plan(doc, cases, evidence, answer, db):

@@ -96,6 +96,11 @@ class StructuralRepairTests(TestCase):
         added, = [s for *_, s in entries(updated) if s["source"]["book"] == "ldoce6"]
         self.assertEqual(added["source"], supplements(doc)["L1"][2]["source"])
         self.assertEqual(added["definition"], fields["definition"])
+        web = ["add", 1, dict(body("另义"), definition=dict(en="to measure a result", zh="测量"))]
+        for changes in ([web, ["adopt", 1, fields]], [["adopt", 1, fields], web]):
+            combined = self.repair(doc, changes)
+            sources = [s["source"]["book"] for l, b, _, s in entries(combined) if b is l]
+            self.assertEqual(sources[-2:], ["ldoce6", "review"])
         with self.assertRaisesRegex(ValueError, "已采纳"):
             resolve(updated, fields)
         for data in (dict(fields, source="L999"), dict(fields, source={"node": 1}),
@@ -123,6 +128,12 @@ class StructuralRepairTests(TestCase):
         phrase = product(updated)["lexemes"][0]["expressions"][-1]
         self.assertEqual(phrase["text"], "test (something) now")
         self.assertNotIn("titleReview", phrase)
+        web = [["add", 1, dict(body("试探限度"), title="test the limits",
+                                definition=dict(en="to see how far one can go", zh="试探限度"))]]
+        combined = self.repair(doc, web, plan)
+        expressions = combined["lexemes"][0]["expressions"]
+        self.assertEqual([p["text"] for p in expressions[-2:]], ["test (something) now", "test the limits"])
+        self.assertEqual(expressions[-1]["source"]["url"], "https://example.org/0")
         supplements(doc)["L3"][2]["source"]["definitions"]["en"] = ["different"]
         with self.assertRaisesRegex(ValueError, "朗文原题"):
             self.repair(doc, plan)
