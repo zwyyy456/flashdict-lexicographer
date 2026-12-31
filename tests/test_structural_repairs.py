@@ -90,3 +90,18 @@ class StructuralRepairTests(TestCase):
         for op in (["group", 1, {"label": "test for"}], ["sense", 1, {"examples": []}]):
             with self.assertRaisesRegex(ValueError, "group.pattern"):
                 self.repair(doc, [op])
+
+    def test_phrase_title_alias_uses_the_same_validation_and_keeps_the_signed_plan(self):
+        doc = self.original()
+        original = doc["lexemes"][0]["expressions"][0]["text"]
+        replacement = original + " | test the waters"
+        op = ["phrase", 3, {"title": replacement}]
+        expected = self.repair(doc, [["phrase", 3, {"text": replacement}]])
+        self.assertEqual(self.repair(doc, [op]), expected)
+        self.assertEqual(op[2], {"title": replacement})
+        with self.assertRaisesRegex(ValueError, "不可修改"):
+            self.repair(doc, [["phrase", 3, {"title": replacement, "text": original}]])
+        with self.assertRaisesRegex(ValueError, "未实改"):
+            self.repair(doc, [["phrase", 3, {"title": original}]])
+        with self.assertRaisesRegex(ValueError, "缺少对应"):
+            self.repair(doc, [["phrase", 1, {"title": replacement}]])

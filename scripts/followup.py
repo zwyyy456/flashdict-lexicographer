@@ -86,7 +86,7 @@ def strip_evidence_mode(cases):
     return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
 
 
-STRUCTURE = """有直接依据才调整结构。用原义序，先修字段再移动，不得丢义或限制。labels 用对象。
+STRUCTURE = """有直接依据才调整结构。用原义序，先修字段再移动，不得丢义或限制。改已有短语用 phrase.text，新增用 add 的 title。labels 用对象。
 拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
 
 
@@ -307,6 +307,11 @@ def apply_plan(doc, cases, evidence, answer, db):
                 raise ValueError(f"{key} {layer} 缺网页来源，必须引用直接证据")
             if layer not in FIELDS:
                 raise ValueError(f"{key} 未知层 {layer}，可用 {sorted(FIELDS)} 或有来源的 add、split")
+            if layer == "phrase" and "title" in fields and "text" not in fields:
+                # Accept the add syntax only for the same field on an existing phrase.
+                # Leave the signed reply untouched and run all regular scope checks.
+                fields = dict(fields)
+                fields["text"] = fields.pop("title")
             if invalid := fields.keys() - FIELDS[layer]:
                 raise ValueError(f"{key} {layer} 不可修改 {sorted(invalid)}，只可用 {sorted(FIELDS[layer])}")
             if layer == "entry" and index != 0:
