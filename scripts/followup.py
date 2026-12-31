@@ -486,6 +486,14 @@ def apply_plan(doc, cases, evidence, answer, db):
                 else:
                     obj[field] = value
         validate_scope(case, changes, locations)
+    if retagged and any(l["source"]["book"] == "ldoce6" and l["pos"] == "interjection"
+                        and l.get("expressions") for l in candidate["lexemes"]):
+        # Keep the supplement's phrases and labels even if all its main
+        # senses are about to be merged. Ordinals still refer to the input.
+        combine_interjections(candidate, retagged)
+        retagged.clear()
+        current = {id(row[-1]): row for row in entries(candidate)}
+        locations = [current[id(s)] for s in senses]
     for action, index, fields in structural:
         if action == "merge":
             from editorial_merge import merge_senses
@@ -503,6 +511,8 @@ def apply_plan(doc, cases, evidence, answer, db):
                     for p in s.get("patterns", []) if isinstance(p, dict) and "text" in p}
         if not set(variants).issubset(patterns):
             raise ValueError("下放变体须在所属短语的具体义项中完整保留原句型")
+        if len(variants) == 1 and obj["source"]["book"] == "oaldpe" and "titleReview" not in obj:
+            obj["titleReview"] = "分义原题 " + variants[0]
     EDITORIAL.validate(candidate)
     FINAL.validate(product(candidate))
     if candidate != doc:

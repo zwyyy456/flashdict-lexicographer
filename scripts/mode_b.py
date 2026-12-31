@@ -503,7 +503,14 @@ def reviewed_title(doc, lex, parent, sense):
         # in the attested title in headword order.
         tokens = iter(re.findall(r"[a-z]+", forms[0].casefold()))
         head = doc["headword"].casefold().split()
-        if (len(head) >= 2 and sense["source"].get("entry") in lex.get("longmanNodes", [])
+        nodes = lex.get("longmanNodes", [])
+        # In embedded phrasal verbs, the leaf's entry identifies the base
+        # verb. The enclosing phrasal node is the one matched by this lexeme.
+        matched = sense["source"].get("entry") in nodes or any(
+            entry["source"]["node"] in nodes and entry["source"].get("entry") == sense["source"].get("entry")
+            and origin(leaf) == origin(sense) and fixed_phrases(group, leaf) == forms
+            for entry, group, leaf in supplements(doc).values())
+        if (len(head) >= 2 and matched
                 and all(token in tokens for token in head)):
             return forms[0]
         return None
@@ -595,7 +602,11 @@ def validate_additions(doc):
                 if len(forms) != 1 or compound_heads(forms[0]):
                     raise ValueError(f"{key} 固定表达归属不明")
                 title = forms[0]
-            if block not in existing_titles(lex, title):
+            scoped = (block.get("titleReview") == "分义原题 " + title
+                      and {"text": title} in item.get("patterns", [])
+                      and title in fixed_phrases(parent, sense)
+                      and not existing_titles(lex, title))
+            if not scoped and block not in existing_titles(lex, title):
                 raise ValueError(f"{key} 与目标短语的固定表达不符")
         if group is not block:
             groups = block["senseGroups"]

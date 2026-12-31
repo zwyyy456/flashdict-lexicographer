@@ -210,6 +210,25 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "固定表达"):
             product(doc)
 
+    def test_scoped_longman_title_must_remain_on_the_correct_leaf(self):
+        from mode_b import added_sense
+        title = "test (something) now"
+        lm = LM.replace("test for</span>", title + '</span><span class="def">do this</span>')
+        self.books(lm={"test": lm})
+        doc = prepare(self.root, "test", self.root)
+        merge(doc, self.reply)
+        sense = added_sense(doc, supplements(doc)["L3"])
+        sense.update(body("新义"), patterns=[{"text": title}])
+        block = doc["lexemes"][0]["expressions"][0]
+        block["senses"].append(sense)
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(doc)
+        block["titleReview"] = "分义原题 " + title
+        self.assertNotIn("titleReview", product(doc)["lexemes"][0]["expressions"][0])
+        sense["patterns"][0]["text"] = "test now"
+        with self.assertRaisesRegex(ValueError, "固定表达"):
+            product(doc)
+
     def test_reviewed_particle_title_requires_the_same_source_and_word_order(self):
         from mode_b import reviewed_title
         doc = dict(type="phrasal_verb", headword="get off", structureVersion=1)
@@ -221,6 +240,17 @@ class ModeBTests(unittest.TestCase):
         for text in ("off you get", "get somebody on"):
             fact["text"] = text
             self.assertIsNone(reviewed_title(doc, lex, {}, sense))
+
+    def test_embedded_phrasal_heading_cannot_use_a_siblings_sense(self):
+        from mode_b import reviewed_title
+        fact = dict(kind="fixed_expression", text="play somebody along")
+        leaf = dict(source=dict(node=21, entry=10, facts=[fact], definitions={"en": ["deceive"]}))
+        nested = dict(source=dict(node=20, entry=10), senses=[leaf])
+        doc = dict(type="phrasal_verb", headword="play along", structureVersion=1, longman=[nested])
+        lex = dict(longmanNodes=[20])
+        self.assertEqual(reviewed_title(doc, lex, {}, leaf), fact["text"])
+        self.assertIsNone(reviewed_title(doc, dict(longmanNodes=[30]), {}, leaf))
+        self.assertIsNone(reviewed_title(doc, lex, {}, dict(source=dict(leaf["source"], node=22))))
 
     def test_missing_pos_frames_require_matching_title_and_source_pos(self):
         from mode_b import added_sense, main_frame, missing_pos
