@@ -86,7 +86,7 @@ def strip_evidence_mode(cases):
     return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
 
 
-STRUCTURE = """有直接依据才调整结构。用原义序，先修字段再移动，不得丢义或限制。改已有短语用 phrase.text，新增用 add 的 title。labels 用对象。
+STRUCTURE = """有据才改结构。用原义序，先修字段再移动，保留义和限制。新增义用 fix 动作、add 层。短语已有用 phrase.text，新增用 title。labels 用对象。
 拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
 
 
