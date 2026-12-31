@@ -509,6 +509,11 @@ def reviewed_title(doc, lex, parent, sense):
         return None
     spellings = {doc["headword"].casefold()}
     spellings.update(f["text"].casefold() for slot in lex.get("inflections", {}).values() for f in slot)
+    # Missing inflection tables do not invalidate a plural printed verbatim
+    # in the matched noun's fixed expression. Never generate a new title.
+    if (lex["pos"] == "noun" and sense["source"].get("entry") in lex.get("longmanNodes", [])
+            and "plural" not in lex.get("inflections", {})):
+        spellings.add(doc["headword"].casefold() + "s")
     if spellings.intersection(re.findall(r"[a-z]+", forms[0].casefold())):
         return forms[0]
     return None

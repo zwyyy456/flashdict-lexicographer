@@ -29,6 +29,54 @@ class StructuralRepairTests(TestCase):
         evidence = {k: [dict(url=f"https://example.org/{k}")] for k in answer}
         return apply_plan(doc, {k: {} for k in answer}, evidence, answer, self.root)
 
+    def test_phrase_variant_must_reappear_on_a_child(self):
+        doc = self.original()
+        n, phrase = next((i, b) for i, (l, b, _, _) in enumerate(entries(doc), 1) if l is not b)
+        phrase["variants"] = ["test something now"]
+        move = ["phrase", n, dict(variants=None)]
+        with self.assertRaisesRegex(ValueError, "完整保留"):
+            self.repair(doc, [move])
+        result = self.repair(doc, [move, ["sense", n, dict(patterns=[dict(text="test something now")])]])
+        self.assertNotIn("variants", list(entries(result))[n-1][1])
+
+    def test_interjection_keeps_spoken_and_informal_separate_from_other_senses(self):
+        from followup import combine_interjections
+        first = dict(pos="interjection", pronunciations=readings("a"), source=dict(book="oaldpe"), senses=[{}])
+        extra = dict(pos="interjection", pronunciations=readings("a"), source=dict(book="ldoce6"),
+                     labels={"register": ["informal"]}, longmanNodes=[1], expressions=[dict(text="no thanks")],
+                     senses=[dict(labels={"register": ["spoken"]})])
+        doc = dict(lexemes=[first, extra])
+        combine_interjections(doc, {id(first)})
+        self.assertEqual(len(doc["lexemes"]), 1)
+        self.assertNotIn("labels", first["senses"][0])
+        self.assertEqual(first["senses"][1]["labels"]["register"], ["spoken", "informal"])
+        self.assertEqual(first["expressions"][0]["labels"]["register"], ["informal"])
+
+    def test_original_plural_in_fixed_title_requires_matched_noun(self):
+        from mode_b import reviewed_title
+        doc = dict(headword="test", structureVersion=1)
+        lex = dict(pos="noun", longmanNodes=[1])
+        sense = dict(source=dict(entry=1, definitions={"en": ["test"]},
+                                 facts=[dict(kind="fixed_expression", text="pass (all) the tests")]))
+        self.assertEqual(reviewed_title(doc, lex, {}, sense), "pass (all) the tests")
+        for unrelated in (dict(lex, pos="verb"), dict(lex, longmanNodes=[2])):
+            self.assertIsNone(reviewed_title(doc, unrelated, {}, sense))
+
+    def test_split_combining_form_requires_original_group_heading(self):
+        from followup import split_pos
+        sense = dict(source=dict(book="oaldpe", node=1))
+        group = dict(source=dict(node=2, facts=[dict(kind="signpost", text="-tested")]),
+                     label={"en": "-tested"}, senses=[sense])
+        lex = dict(pos="noun", senseGroups=[group, dict(senses=[dict(source=dict(node=3))])],
+                   inflections=dict(plural=[dict(text="tests")]))
+        doc = dict(lexemes=[lex])
+        with patch("followup._source_draft", return_value=deepcopy(doc)):
+            with patch.dict(group["label"], en="-other"), self.assertRaisesRegex(ValueError, "原书"):
+                split_pos(doc, next(entries(doc)), dict(pos="combining_form"), None)
+            split_pos(doc, next(entries(doc)), dict(pos="combining_form"), None)
+        self.assertEqual(doc["lexemes"][1]["senseGroups"], [group])
+        self.assertNotIn("inflections", doc["lexemes"][1])
+
     def test_adopt_uses_only_a_valid_unused_longman_node(self):
         from mode_b import supplements
         doc = self.original()

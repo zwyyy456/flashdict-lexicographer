@@ -52,7 +52,7 @@ FIELDS = {
     "lex": {"pos", "inflections", "pronunciations", "relations", "grammar", "labels", "patterns", "notes", "collocations"},
     "sense": {"definition", "examples", "explanation", "grammar", "labels", "notes", "patterns", "collocations", "relations"},
     "group": {"label", "grammar", "labels", "notes", "patterns", "collocations"},
-    "phrase": {"grammar", "labels", "notes", "patterns", "collocations", "text"},
+    "phrase": {"grammar", "labels", "notes", "patterns", "collocations", "text", "variants"},
 }
 
 
@@ -154,8 +154,8 @@ def combine_interjections(doc, retagged):
         if len(matches) != 1 or sum(lex["pos"] == first["pos"] for lex in doc["lexemes"]) != 2:
             raise ValueError("同词性的感叹词词元归属不明确")
         second, = matches
-        allowed = {"pos", "source", "longmanNodes", "senses", "pronunciations", "levels", "labels"}
-        if (set(first) - allowed - {"expressions"} or set(second) - allowed
+        allowed = {"pos", "source", "longmanNodes", "senses", "pronunciations", "levels", "labels", "expressions"}
+        if (set(first) - allowed or set(second) - allowed
                 or (first.get("expressions") and first.get("labels") != second.get("labels"))
                 or not first.get("senses") or not second.get("senses")
                 or not first.get("pronunciations") or first["pronunciations"] != second.get("pronunciations")):
@@ -166,10 +166,18 @@ def combine_interjections(doc, retagged):
         if first.get("labels") != second.get("labels"):
             for lex in (first, second):
                 for key, value in lex.pop("labels", {}).items():
-                    for sense in lex["senses"]:
-                        if sense.setdefault("labels", {}).setdefault(key, deepcopy(value)) != value:
+                    for sense in [*lex["senses"], *lex.get("expressions", [])]:
+                        existing = sense.setdefault("labels", {}).setdefault(key, deepcopy(value))
+                        if existing == value:
+                            continue
+                        if (key == "register" and isinstance(existing, list) and isinstance(value, list)
+                                and set(existing + value) == {"spoken", "informal"}):
+                            sense["labels"][key] = list(dict.fromkeys(existing + value))
+                        else:
                             raise ValueError("感叹词的义项限制冲突，请核对原始标签")
         first["senses"].extend(second["senses"])
+        if second.get("expressions"):
+            first.setdefault("expressions", []).extend(second["expressions"])
         first["longmanNodes"] = list(dict.fromkeys(first.get("longmanNodes", []) + second["longmanNodes"]))
         doc["lexemes"].remove(second)
 
@@ -184,6 +192,21 @@ def split_pos(doc, location, fields, db):
     """Move one Oxford sense, retaining provenance without leaking header constraints."""
     lex, block, group, sense = location
     source = sense["source"]
+    if (lex is block and group is not lex and fields == {"pos": "combining_form"}
+            and set(group) == {"source", "label", "senses"} and group["senses"] == [sense]
+            and len(lex.get("senseGroups", [])) > 1 and source["book"] == "oaldpe"):
+        from mode_b import values
+        sign = group["label"].get("en", "")
+        fresh = _source_draft(doc, db)
+        if (not sign.startswith("-") or not sign[1:].isalpha()
+                or not any(g.get("source", {}).get("node") == group["source"]["node"]
+                           and s["source"]["node"] == source["node"]
+                           and values(g, "signpost") == [sign] for _, _, g, s in entries(fresh))):
+            raise ValueError("构词成分须有相同的原书分组及标题")
+        lex["senseGroups"].remove(group)
+        lexeme = dict(pos="combining_form", source=deepcopy(group["source"]), senseGroups=[group])
+        doc["lexemes"].insert(doc["lexemes"].index(lex) + 1, lexeme)
+        return
     if (lex is not block or source["book"] != "oaldpe" or "pos" not in fields
             or fields.keys() - {"pos", "pronunciations"}
             or not isinstance(fields["pos"], str) or fields["pos"] not in SUPPORTED_POS
@@ -240,8 +263,8 @@ def _local_pos(db, doc, pos):
     raise ValueError("本地两书缺少该词性依据，请用 need_web 查证")
 
 
-def reviewed_phrase(doc, lex, row, db, reason):
-    from mode_b import matches_pos, origin, reviewed_title, supplements, values
+def reviewed_phrase(doc, lex, row, db, reason, original=None):
+    from mode_b import main_frame, matches_pos, origin, reviewed_title, supplements, values
     entry, group, sense = row
     if not nonempty(reason) or not matches_pos(lex, entry):
         raise ValueError("须核对原题的归属与词性")
@@ -264,16 +287,22 @@ def reviewed_phrase(doc, lex, row, db, reason):
                             for e, g, s in supplements(fresh).values()):
         raise ValueError("须对应同一词头的唯一朗文原题及原义")
     if "structureVersion" not in doc:
-        if product(doc) != product(dict(doc, structureVersion=fresh["structureVersion"])):
+        # Other operations in this plan may be halfway through regrouping.
+        # Check compatibility against the unmodified input, then validate
+        # the complete candidate after all moves and merges.
+        before = original if original is not None else doc
+        if product(before) != product(dict(before, structureVersion=fresh["structureVersion"])):
             raise ValueError("旧底稿的结构与现版不兼容")
         doc["structureVersion"] = fresh["structureVersion"]
+    if main_frame(doc, row):
+        return lex
     owner = sense if values(sense, "fixed_expression") else group
     block = dict(type="phrase", text=title, source=origin(owner), titleReview=reason)
     lex.setdefault("expressions", []).append(block)
     return block
 
 
-def adopt(doc, lex, fields, db):
+def adopt(doc, lex, fields, db, original=None):
     """Use the authoring route and its original node, never a model-supplied source object."""
     from mode_b import added_sense, addition_route, append_sense, phrase_block, supplements
     code = fields.get("source")
@@ -295,7 +324,7 @@ def adopt(doc, lex, fields, db):
     if op:
         dest = phrase_block(doc, lex, row) if op == "add_expression" else lex
     else:
-        dest = reviewed_phrase(doc, lex, row, db, fields["titleReview"])
+        dest = reviewed_phrase(doc, lex, row, db, fields["titleReview"], original)
     new = added_sense(doc, row)
     new.update(definition=deepcopy(fields["definition"]), examples=deepcopy(fields["examples"]))
     append_sense(dest, new)
@@ -313,6 +342,7 @@ def apply_plan(doc, cases, evidence, answer, db):
     new_lexemes = []
     structural = []
     check_move_target = []
+    scoped_variants = []
     escalations = {}
     node = max((s["source"]["node"] for s in senses if s["source"]["book"] == "review"), default=0)
     for key, case in cases.items():
@@ -384,7 +414,7 @@ def apply_plan(doc, cases, evidence, answer, db):
                 split_pos(candidate, indexed(locations, index), fields, db)
                 continue
             if layer == "adopt" and (local_structural_ok or citation):
-                adopt(candidate, indexed(lexemes, index), fields, db)
+                adopt(candidate, indexed(lexemes, index), fields, db, original=doc)
                 continue
             if layer == "add" and citation:
                 node += 1
@@ -438,6 +468,10 @@ def apply_plan(doc, cases, evidence, answer, db):
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
                     raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
                                      "相同义的不同句型须分别保留完整释义和例句，可用 group.patterns 区分句型，勿改成空互见")
+                if layer == "phrase" and field == "variants":
+                    if value is not None or not obj.get("variants") or not (local_structural_ok or citation):
+                        raise ValueError("只可将已有短语变体下放到对应义的 patterns")
+                    scoped_variants.append((obj, obj["variants"]))
                 if field == "pos" and not citation:
                     if not local_structural_ok:
                         raise ValueError(f"{key} 修改词性需要来源")
@@ -464,6 +498,11 @@ def apply_plan(doc, cases, evidence, answer, db):
             move_sense(candidate, locations, index, fields)
     if retagged:
         combine_interjections(candidate, retagged)
+    for obj, variants in scoped_variants:
+        patterns = {p["text"] for _, b, _, s in entries(candidate) if b is obj
+                    for p in s.get("patterns", []) if isinstance(p, dict) and "text" in p}
+        if not set(variants).issubset(patterns):
+            raise ValueError("下放变体须在所属短语的具体义项中完整保留原句型")
     EDITORIAL.validate(candidate)
     FINAL.validate(product(candidate))
     if candidate != doc:

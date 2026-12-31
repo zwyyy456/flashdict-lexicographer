@@ -62,6 +62,26 @@ class MergeTests(TestCase):
         merge_senses(doc, locations, 1, {"from": 5})
         self.assertEqual(doc["lexemes"][0]["senseGroups"], groups[:1])
 
+    def test_duplicate_idiom_can_keep_the_verb_without_deleting_the_noun(self):
+        def lexeme(pos, node):
+            leaf = sense(node + 2)
+            leaf["source"]["definitions"] = {"en": ["to check"]}
+            source = dict(book="oaldpe", node=node + 1, entry=node,
+                          facts=[dict(kind="expression_title", text="test the test")])
+            phrase = dict(text="test the test", type="idiom", source=source, senses=[leaf])
+            return dict(pos=pos, source=dict(book="oaldpe", node=node),
+                        senses=[sense(node)], expressions=[phrase])
+        doc = dict(lexemes=[lexeme("noun", 1), lexeme("verb", 4)])
+        locations = list(entries(doc))
+        earlier = locations[1][-1]
+        earlier["source"]["definitions"]["en"] = ["another meaning"]
+        with self.assertRaises(ValueError):
+            merge_senses(doc, locations, 4, {"from": 2})
+        earlier["source"]["definitions"]["en"] = ["to check"]
+        merge_senses(doc, locations, 4, {"from": 2})
+        self.assertEqual([s["source"]["node"] for *_, s in entries(doc)], [1, 4, 6])
+        self.assertIn(earlier["examples"][0], locations[-1][-1]["examples"])
+
     def test_alternatives_may_reverse_only_in_the_same_slot(self):
         groups = [dict(pattern="a/b with/against", senses=[sense(1)]),
                   dict(pattern="against/with a/b", senses=[sense(2)])]

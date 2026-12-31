@@ -36,6 +36,28 @@ def _patterns(value):
     return {tuple(slot(t) for t in p.split()) for p in value.split("|")}
 
 
+def _duplicate_idiom(retained, removed):
+    """An Oxford idiom can be indexed under both the noun and the verb."""
+    lex, block, group, keep = retained
+    other, phrase, section, drop = removed
+    if lex is other or not lex.get("senses") or not other.get("senses"):
+        return False
+    if (block is not group or phrase is not section
+            or {lex.get("pos"), other.get("pos")} != {"noun", "verb"}
+            or not block.get("text") or block["text"] != phrase.get("text")
+            or any(item.get("labels") or item.get("grammar") for item in (lex, other))):
+        return False
+    for parent, item, _, sense in (retained, removed):
+        if (item.get("type") != "idiom" or len(item["senses"]) != 1
+                or set(item) != {"type", "senses", "text", "source"}
+                or item["source"]["book"] != "oaldpe" or sense["source"]["book"] != "oaldpe"
+                or values(item, "expression_title") != [item["text"]]
+                or item["source"].get("entry") != parent["source"]["node"]):
+            return False
+    return bool(keep["source"].get("definitions")
+                and keep["source"]["definitions"] == drop["source"].get("definitions"))
+
+
 def merge_senses(candidate, locations, index, fields):
     """Validate the shape before touching the candidate. Semantic approval is a separate check."""
     if not isinstance(fields, dict) or fields.keys() != {"from"}:
@@ -43,8 +65,10 @@ def merge_senses(candidate, locations, index, fields):
     current = list(entries(candidate))
     retained = _location(locations, current, index)
     lex, block, group, keep = retained
-    other, phrase, section, drop = _location(locations, current, fields["from"])
-    if index >= fields["from"] or keep is drop:
+    removed = _location(locations, current, fields["from"])
+    other, phrase, section, drop = removed
+    duplicate_idiom = _duplicate_idiom(retained, removed)
+    if (index >= fields["from"] and not duplicate_idiom) or keep is drop:
         raise ValueError("合并须保留原序在前的义项")
     source = drop["source"]
     if (keep["source"]["book"] != "oaldpe" or source["book"] not in ("oaldpe", "ldoce6")
@@ -61,7 +85,7 @@ def merge_senses(candidate, locations, index, fields):
                for k in ("en", "zh")):
         raise ValueError("合并须有相同中释或英释，先核实并完整保留共同义及适用范围")
     _check_metadata(drop, retained, {"source", "definition", "examples", "longmanNodes"})
-    if other is not lex:
+    if other is not lex and not duplicate_idiom:
         # A supplementary numeral may duplicate the noun's quantifying use,
         # and a Longman interjection may duplicate an Oxford exclamation/interjection.
         linking = (lex["pos"] == "linking_verb" and other["pos"] == "verb"
@@ -108,7 +132,11 @@ def merge_senses(candidate, locations, index, fields):
         nodes.append(source["node"])
     if nodes:
         keep["longmanNodes"] = list(dict.fromkeys(nodes))
-    if other is not lex:
+    if duplicate_idiom:
+        other["expressions"] = [b for b in other["expressions"] if b is not phrase]
+        if not other["expressions"]:
+            del other["expressions"]
+    elif other is not lex:
         lex["longmanNodes"] = list(dict.fromkeys([*lex.get("longmanNodes", []), *other["longmanNodes"]]))
         if "levels" in other:
             lex.setdefault("levels", {}).update(other["levels"])
