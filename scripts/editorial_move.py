@@ -5,6 +5,28 @@ from export_editorial import SUPPORTED_POS, matches_pos
 from mode_b import append_sense, distinct_readings, existing_titles, origin, values
 
 
+def rehome_expressions(candidate, moves):
+    """Move a complete Oxford idiom after its duplicate senses have been merged."""
+    for lex, block, target, selected in moves.values():
+        if (not all(any(l is x for x in candidate["lexemes"]) for l in (lex, target))
+                or not any(b is block for b in lex.get("expressions", []))
+                or {lex["pos"], target["pos"]} != {"noun", "verb"}
+                or any(obj["source"]["book"] != "oaldpe" for obj in (lex, block, target))
+                or block["source"].get("entry") != lex["source"]["node"]
+                or any(l.get("labels") or l.get("grammar") for l in (lex, target))
+                or block["type"] != "idiom" or values(block, "expression_title") != [block["text"]]
+                or not block.get("senses") or selected != {id(s) for s in block["senses"]}
+                or any(s["source"]["book"] != "oaldpe" for s in block["senses"])
+                or any(existing_titles(target, part.strip()) for part in block["text"].split("|"))):
+            raise ValueError("须完整移动同一牛津习语，保留原题和各义，目标词元中不可重复")
+        lex["expressions"] = [b for b in lex["expressions"] if b is not block]
+        if not lex["expressions"]:
+            del lex["expressions"]
+        blocks = target.setdefault("expressions", [])
+        at = next((i for i, item in enumerate(blocks) if item["source"]["book"] != "oaldpe"), len(blocks))
+        blocks.insert(at, block)
+
+
 def move_phrase(locations, row, target):
     """Rehome a single Longman addition under its attested Oxford expression."""
     if type(target) is not int or not 1 <= target <= len(locations):

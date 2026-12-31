@@ -28,6 +28,26 @@ def document(pos, supplement, count=1):
 
 
 class MoveTests(unittest.TestCase):
+    def test_oxford_idiom_changes_lexeme_only_as_a_whole(self):
+        from editorial_move import rehome_expressions
+        source = dict(book="oaldpe", node=3, entry=1,
+                      facts=[dict(kind="expression_title", text="let go")])
+        noun, verb = oxford("noun"), oxford("verb")
+        verb["source"]["node"] = 4
+        first, second = [deepcopy(noun["senses"][0]) for _ in range(2)]
+        block = dict(source=source, text="let go", type="idiom", senses=[first, second])
+        noun["expressions"] = [block]
+        doc = dict(lexemes=[noun, verb])
+        selected = {id(first)}
+        moves = {id(block): (noun, block, verb, selected)}
+        with self.assertRaises(ValueError):
+            rehome_expressions(doc, moves)
+        selected.add(id(second))
+        rehome_expressions(doc, moves)
+        self.assertNotIn("expressions", noun)
+        self.assertIs(verb["expressions"][0], block)
+        self.assertEqual(len(noun["senses"]), 1)
+
     def test_original_multiword_variant_can_become_a_phrase_once(self):
         lex = oxford("exclamation")
         leaf = deepcopy(lex["senses"][0])

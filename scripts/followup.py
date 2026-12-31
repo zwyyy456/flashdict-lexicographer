@@ -498,6 +498,7 @@ def apply_plan(doc, cases, evidence, answer, db):
         retagged.clear()
         current = {id(row[-1]): row for row in entries(candidate)}
         locations = [current[id(s)] for s in senses]
+    phrases = {}
     for action, index, fields in structural:
         if action == "merge":
             from editorial_merge import merge_senses
@@ -507,7 +508,18 @@ def apply_plan(doc, cases, evidence, answer, db):
             # A preceding move may have created the destination lexeme.
             if [action, index, fields] in check_move_target:
                 _local_node(db, indexed(candidate["lexemes"], fields["lex"]))
+            lex, block, _, sense = indexed(locations, index)
+            if lex is not block and fields.keys() == {"lex"}:
+                parent = indexed(lexemes, fields["lex"])
+                _, _, target, moved = phrases.setdefault(id(block), (lex, block, parent, set()))
+                if parent is not target:
+                    raise ValueError("同一习语不能指向多个词元")
+                moved.add(id(sense))
+                continue
             move_sense(candidate, locations, index, fields)
+    if phrases:
+        from editorial_move import rehome_expressions
+        rehome_expressions(candidate, phrases)
     if retagged:
         combine_interjections(candidate, retagged)
     for obj, variants in scoped_variants:
