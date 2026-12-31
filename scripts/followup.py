@@ -512,7 +512,16 @@ def apply_plan(doc, cases, evidence, answer, db):
         if not set(variants).issubset(patterns):
             raise ValueError("下放变体须在所属短语的具体义项中完整保留原句型")
         if len(variants) == 1 and obj["source"]["book"] == "oaldpe" and "titleReview" not in obj:
-            obj["titleReview"] = "分义原题 " + variants[0]
+            from mode_b import existing_titles, fixed_phrases, supplements
+            # Only an adopted Longman leaf can lose its title binding.
+            # Oxford-only variants need no extra provenance on replay.
+            bound = {s["source"]["node"] for _, b, _, s in entries(candidate)
+                     if b is obj and s["source"]["book"] == "ldoce6"
+                     and {"text": variants[0]} in s.get("patterns", [])}
+            if (bound and not existing_titles({"expressions": [obj]}, variants[0])
+                    and any(s["source"]["node"] in bound and fixed_phrases(g, s) == variants
+                            for _, g, s in supplements(candidate).values())):
+                obj["titleReview"] = "分义原题 " + variants[0]
     EDITORIAL.validate(candidate)
     FINAL.validate(product(candidate))
     if candidate != doc:

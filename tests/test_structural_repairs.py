@@ -37,7 +37,9 @@ class StructuralRepairTests(TestCase):
         with self.assertRaisesRegex(ValueError, "完整保留"):
             self.repair(doc, [move])
         result = self.repair(doc, [move, ["sense", n, dict(patterns=[dict(text="test something now")])]])
-        self.assertNotIn("variants", list(entries(result))[n-1][1])
+        revised = list(entries(result))[n-1][1]
+        self.assertNotIn("variants", revised)
+        self.assertNotIn("titleReview", revised)
 
     def test_interjection_keeps_spoken_and_informal_separate_from_other_senses(self):
         from followup import combine_interjections
