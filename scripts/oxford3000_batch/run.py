@@ -13,6 +13,7 @@ root = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(root))
 import batch
 import cli_slots
+import usage_report
 from oxford3000_batch.group_cli import run_group
 from oxford3000_batch.stage_queues import dispatch, retry_delay, stage_caps
 from random3000 import load_groups
@@ -24,14 +25,21 @@ parser.add_argument("--batch-dir", type=Path, help="random3000.py 生成的独�
 parser.add_argument("--share-slots-with", type=Path, metavar="BATCH_DIR",
                     help="共享已有的 20 路并发池，独立复查全池保底 2 路，空闲时借出")
 parser.add_argument("--finish", action="store_true", help="整批定稿后继续用 Codex 查证、修订、补编和结案")
-parser.add_argument("--rolling", type=int, choices=range(11), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
+parser.add_argument("--max-extra", type=int, default=100, help="提前补编和整批验收共享的新增词头上限")
+parser.add_argument("--direct", action="store_true", help="常规修订使用独立 Codex 会话，保留子代理验收")
+parser.add_argument("--rolling", type=int, choices=range(21), help="首轮后处理并发组数，默认 10，0 关闭提前处理")
 parser.add_argument("--retry-parallel", type=int, choices=range(5), help="提前重试并发组数，默认 4，0 关闭")
 parser.add_argument("--publish-and-commit", action="store_true", help="随机批次结案后在 main 分组提交")
 parser.add_argument("--parallel", type=int, help="主编纂基础组数，默认 6，单独指定时固定并发上限")
 parser.add_argument("--max-parallel", type=int, help="主编纂借用空位后的上限，默认调度范围为 6 至 20 组")
 parser.add_argument("--stage-limit", action="append", default=[], metavar="STAGE=N",
                     help="设置单环节并发上限，例如 --stage-limit audit=3，可重复")
+parser.add_argument("--max-uncached-tokens", type=int, help="本批新账本的网页未缓存输入上限，续跑沿用")
 options = parser.parse_args()
+if options.max_extra < 0:
+    parser.error("补编上限须为非负整数")
+if options.max_uncached_tokens is not None and options.max_uncached_tokens < 0:
+    parser.error("网页预算须为非负整数")
 random_batch = options.random3000
 if not random_batch and (options.parallel is not None or options.max_parallel is not None or options.stage_limit):
     parser.error("--parallel、--max-parallel 和 --stage-limit 仅适用于 --random3000")
@@ -46,7 +54,7 @@ try:
     caps = stage_caps(batch.OPERATIONS, options.max_parallel, options.stage_limit)
 except ValueError as exc:
     parser.error(str(exc))
-if (options.rolling is not None or options.retry_parallel is not None) and not (random_batch and options.finish):
+if (options.direct or options.rolling is not None or options.retry_parallel is not None) and not (random_batch and options.finish):
     parser.error("--rolling 和 --retry-parallel 需 --random3000 --finish")
 if options.rolling is None:
     options.rolling = 10 if random_batch and options.finish else 0
@@ -91,7 +99,6 @@ actions = [*stages, "finalize"]
 labels = dict(zip(actions, ["编纂", "讲解", "反选", "审核", "修订", "复核", "定稿"]))
 done = {stage: set() for stage in actions}
 bad = collections.Counter()
-stats = collections.Counter()
 group_of = {word: i for i, group in groups.items() for word in group}
 args = SimpleNamespace(
     work=W, delegate=random_batch, resume=True, replay=False, dry_run=False, scopes={scope: set(scope.read_text().splitlines())}
@@ -100,8 +107,6 @@ args = SimpleNamespace(
 
 def account(r):
     if r.get("kind") == "group_usage":
-        for name in ("requests", "input_tokens", "cached_tokens", "output_tokens"):
-            stats[name] += r.get(name, 0)
         return
     k = (r["action"], r["word"])
     if r["status"] != "failed":
@@ -109,14 +114,22 @@ def account(r):
         bad.pop(k, None)
     elif not r.get("error", "").startswith("Codex CLI ") or "unexpected tool" in r.get("error", ""):
         bad[k] += 1
-    for name in ("requests", "input_tokens", "cached_tokens", "output_tokens", "repairs"):
-        stats[name] += r.get(name, 0)
 
 
-def progress(message):
+usage_refresh = 0
+usage_table = ""
+
+
+def progress(message, *, refresh=False):
+    global usage_refresh, usage_table
+    if refresh or time.monotonic() >= usage_refresh:
+        report = usage_report.summarize_usage(W)
+        usage_table = usage_report.format_markdown(report)
+        write(W / "usage.json", report)
+        usage_refresh = time.monotonic() + 30
     complete = sum(set(ws) <= done["finalize"] for ws in groups.values())
     lines = [
-        f"# Random {len(words)} · 第 001–{len(groups):03} 组" if random_batch else "# Oxford 3000 · 第 002–100 组",
+        f"# {W.parent.name} · 第 001–{len(groups):03} 组" if random_batch else "# Oxford 3000 · 第 002–100 组",
         "",
         message,
         "",
@@ -129,7 +142,7 @@ def progress(message):
         "",
         " | ".join(f"{labels[s]} {len(done[s])}" for s in actions),
         "",
-        f"Codex CLI 调度会话已记录 {stats['requests']:,} 次会话（不含直接派发的子代理，令牌仅计 CLI 上报值），输入 {stats['input_tokens']:,}，缓存 {stats['cached_tokens']:,}，输出 {stats['output_tokens']:,} tokens。",
+        "下表每 30 秒刷新一次，含主编纂、后处理、补编及网页查证。",
         "",
         "讲解与反选等进度包含按规则无需操作的词。每组每阶段一场 CLI 会话，定稿在本地完成。漏交或失败词按组补跑。",
         "",
@@ -141,6 +154,7 @@ def progress(message):
             f"- {group_of[word]:03} {word} · {labels[stage]} · {n} 次失败"
             for (stage, word), n in bad.items()
         ]
+    lines += ["", usage_table]
     write(progress_path, "\n".join(lines) + "\n")
     print(now().astimezone().isoformat(timespec="seconds"), message, flush=True)
 
@@ -319,9 +333,10 @@ def process():
 
         summarize(W)
         progress("全部定稿完成。成品位于 production/final/dictionary，待处理意见见 reports/queue.tsv。"
-                 if random_batch else "第 002–100 组全部完成。成品位于 final/dictionary，待处理意见位于 reports/queue.tsv。")
+                 if random_batch else "第 002–100 组全部完成。成品位于 final/dictionary，待处理意见位于 reports/queue.tsv。",
+                 refresh=True)
     else:
-        progress(f"本轮已结束，仍有 {len(words)-len(done['finalize'])} 个词待处理，详情见 failed 目录。")
+        progress(f"本轮已结束，仍有 {len(words)-len(done['finalize'])} 个词待处理，详情见 failed 目录。", refresh=True)
         raise SystemExit(1)
 
 
@@ -338,12 +353,15 @@ if __name__ == "__main__":
     worker = None
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        usage_report.configure(W, options.max_uncached_tokens)
+        if usage_report.web_exhausted(W):
+            raise SystemExit("网页查证预算已用完，暂停派发")
         if options.rolling and not (W / "release/closure.json").exists():
             with (W.parent / "followup.log").open("ab") as log:
                 worker = subprocess.Popen(
                     [sys.executable, "-B", "-u", str(root / "scripts/rolling.py"), "--batch-dir", str(W.parent),
                      "--parallel", str(options.rolling), "--retry-parallel", str(options.retry_parallel),
-                     "--acceptance"],
+                     "--max-extra", str(options.max_extra), "--acceptance", *(["--direct"] if options.direct else [])],
                     env=environment(), stdin=subprocess.DEVNULL,
                     stdout=log, stderr=subprocess.STDOUT)
         if random_batch and elastic:
@@ -352,14 +370,22 @@ if __name__ == "__main__":
         else:
             process()
     if options.finish:
-        if worker and worker.wait():
-            progress("提前处理已中断，整批验收将复用已核实结果并补齐剩余任务")
+        while worker and worker.poll() is None:
+            try:
+                worker.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                progress("整批已定稿，正在核对查证、修订和补编", refresh=True)
+        if usage_report.web_exhausted(W):
+            progress("网页查证预算已用完，暂停派发", refresh=True)
+            raise SystemExit(1)
+        if worker and worker.returncode:
+            progress("提前处理已中断，整批验收将复用已核实结果并补齐剩余任务", refresh=True)
         # batch.main takes the same exclusive lock and verifies the whole word list.
         if batch.main(["finish", "--codex", "--work", str(W), "--words", str(scope), "--index", str(idx),
-                       "--teaching", "--resume"]):
-            progress("尚未结案，详见 release/closure.json")
+                       "--teaching", "--resume", "--max-extra", str(options.max_extra)]):
+            progress("尚未结案，详见 release/closure.json", refresh=True)
             raise SystemExit(1)
-        progress("已结案，交付目录为 release/final")
+        progress("已结案，交付目录为 release/final", refresh=True)
         if options.publish_and_commit:
             from publish_dictionary import publish_group
             with (W / ".batch.lock").open("a") as lock:

@@ -29,6 +29,26 @@ class RollingTests(TestCase):
         self.client.invoke = Mock(return_value=(json.dumps({"1": [
             dict(url=URL, text="to try"), dict(url=URL+"-unvisited", text="irrelevant")]}), {URL}))
 
+    def test_direct_edit_keeps_a_separate_delegated_review_and_can_replay(self):
+        from acceptance import Replay
+        from production import check_word
+        reviewer = self.client.settings
+        self.client.settings = Settings(model="gpt-6.2-sol", reasoning_effort="medium")
+        self.client.check_settings = reviewer
+        cases, _ = rolling.inspect_group(self.work, 1, ["test"])
+        with patch("oxford3000_batch.group_cli.delegate_prompts",
+                   side_effect=[({"test": json.dumps(answer)}, {}, Usage()) for answer in (FIX, PASS)]) as send:
+            result = rolling.process_group(self.work, 1, cases, {"test": self.work}, self.client,
+                                           self.db, delegate=False)
+            self.assertEqual(result["accepted"], ["test"])
+            self.assertEqual([(c.args[1], c.args[2].reasoning_effort, c.kwargs.get("delegate", True))
+                              for c in send.call_args_list], [("修订", "medium", False), ("验收", "high", True)])
+            _, _, _, cost, err = check_word(self.work, self.work / "release/final", self.work,
+                                             "test", cases["test"], self.db, Replay(reviewer))
+            self.assertIsNone(err)
+            self.assertEqual(cost.requests, 0)
+            self.assertEqual(send.call_count, 2)
+
     def test_reuse_after_ledger_renumbering(self):
         original = read(self.work / "final/editorial/test.json")
         cases, links = rolling.inspect_group(self.work, 1, ["test"])

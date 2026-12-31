@@ -28,7 +28,7 @@ def costs(work, per_word):
     for path in sorted(work.glob("runs/*/results.jsonl")):
         for line in path.read_text(encoding="utf8").splitlines():
             r = json.loads(line)
-            if r["requests"]:
+            if r.get("requests"):
                 totals = result.setdefault(r["action"], Counter())
                 totals.update({k: r[k] for k in ("requests", "repairs", "input_tokens", "output_tokens", "missing_usage")})
                 totals["tokens"] += r["input_tokens"] + r["output_tokens"]

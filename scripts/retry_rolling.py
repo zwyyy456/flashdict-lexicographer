@@ -187,4 +187,5 @@ if __name__ == "__main__":
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         client = rolling.CodexClient(rolling.Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
         client.limits = PhaseLimits(args.parallel, log=rolling.log)
+        rolling.attach_researcher(client)
         watch(work, groups, client, args.parallel, rolling.ROOT / "work/structured_vocabulary")

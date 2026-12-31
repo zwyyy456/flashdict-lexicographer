@@ -7,13 +7,9 @@ from export_editorial import connect
 from followup import FIELDS
 from word_v4 import filename, read, write
 
-GUIDE = """逐项区分已证事实、待证推断及本地结构问题。外部证据用于查语言事实，原稿编号及重合原文以本地材料为准。
-有据表明原稿达标可 keep，缺证据用 unknown。保留例句数量、互补信息，不能由孤例推断常用程度。
-独立词头用 target，列出各词头及各自应补的义，系统另编并逐词验证实际正文。
-coverage 只处理本词，必须有实际义项。对有据部分作最小实改，保留其他信息；不得因缺证据强行通过。
-层字段见下。relations 用 [{"type":"variant","text":"…"}]，说明用 notes:[{"type":"usage","zh":"…"}]。
-inflections 各槽为 [{"text":"…"}]，pronunciations 的 uk/us 各为 [{"ipa":"…","condition":"适用义项"}]。
-add 只用 sense 字段和可选 title；新词性首义 add 0 加 pos，后续同来源义用新词元序号，不重复 pos。"""
+GUIDE = """原稿编号、重合和归属按本地材料核对。缺关键证据且无网页用 need_web，查后仍不足用 unknown。
+保留互补例句。变体 relations 用 [{"type":"variant","text":"…"}]，notes 用 [{"type":"usage","zh":"…"}]。
+词形各槽为 [{"text":"…"}]，英美读音用 [{"ipa":"…","condition":"适用义项"}]。同一来源新增同音同词性时复用新词元号。"""
 GUIDE += "\n" + "；".join(f"{layer} {','.join(sorted(fields))}" for layer, fields in FIELDS.items())
 
 
@@ -71,8 +67,8 @@ def local_material(owner, word, doc, db):
     headers = []
     for lex in doc["lexemes"]:
         for group in [lex, *lex.get("senseGroups", []), *lex.get("expressions", [])]:
-            source = group["source"]
-            if source["book"] != "oaldpe":
+            source = group.get("source")
+            if not source or source.get("book") != "oaldpe":
                 continue
             facts = [f for f in source.get("facts", [])
                      if f["kind"] in ("label", "context_label", "variant", "pronunciation")]
@@ -97,22 +93,14 @@ def local_material(owner, word, doc, db):
 
 def repair_group(root, number, words, cases, owners, errors, client, db, *, refresh=True):
     import rolling
-    jobs = {w: rolling.prepare_word(root, owners[w], w, cases[w]) for w in words}
-    hints = {w: str(errors[w])[:700] for w in words}
+    hints = {w: str(errors[w])[:700] + "\n" + GUIDE for w in words}
     rolling.log(f"专项第 {number} 组核实 {words}")
-    try:
-        rolling.research(root, number, jobs, client, feedback=hints if refresh else None, refresh=refresh)
-    except (RuntimeError, ValueError) as exc:
-        rolling.log(f"第 {number} 组补查未完成，仍须逐项校验证据：{str(exc)[:150]}")
-    if client.blocked or client.limits.blocked:
-        raise RuntimeError(client.blocked or client.limits.blocked)
-    references = {w: ref for w in words if (ref := local_material(owners[w], w, jobs[w][0], db))}
-    results, failed = rolling.revise(root, number, jobs, client.settings, db, limits=client.limits,
-                                     references=references,
-                                     feedback={w: hints[w] + "\n" + GUIDE for w in words})
-    row = dict(words=words, accepted=sorted(results), failed=failed)
+    group = {w: cases[w] for w in words}
+    result = rolling.process_group(root, number, group, owners, client, db, feedback=hints,
+                                   refresh=refresh, search_client=rolling.attach_researcher(client))
+    row = dict(words=words, accepted=result["accepted"], failed=result["failed"])
     write(root / "rolling/recovery/results" / f"{number}.json", row)
-    rolling.log(f"专项第 {number} 组独立验收通过 {sorted(results)}，未通过 {sorted(failed)}")
+    rolling.log(f"专项第 {number} 组独立验收通过 {row['accepted']}，未通过 {sorted(row['failed'])}")
     return row
 
 
@@ -120,6 +108,7 @@ def recover(root, pending, cases, owners, failures, client, db, parallel, replay
     """Re-check successful repairs with the original cases and publication validators."""
     import rolling
     from acceptance import Replay
+    rolling.attach_researcher(client)
     candidates = {w for w in pending if w in failures and cases.get(w)}
     for attempt, limit in enumerate((3, 1, 1), 1):
         if not candidates or client.blocked or client.limits.blocked:

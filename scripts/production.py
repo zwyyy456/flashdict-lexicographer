@@ -7,7 +7,7 @@ from dataclasses import replace
 import sys
 
 from export_editorial import MissingLexeme, connect, filename, word_draft
-from followup import resolve
+from followup import indexed, resolve, strip_evidence_mode as legacy_cases
 from llm import Usage, make_client
 from mode_b import entries, product
 from publish_dictionary import verified
@@ -75,7 +75,7 @@ def settle(work, out, dictionary, items, results, links, versions, model):
                 decisions, proof, cited = results[target]
                 _, reason, n = proof[task]
                 cite = decisions[task][2]
-                urls.append(cited[task][cite-1]["url"])
+                urls.append(indexed(cited[task], cite)["url"])
                 reasons.append(f"{target} 第{n}义，{reason}")
             first.append(dict(id=key, action="expand", targets=targets, reason=why, evidence=evidence))
             last.append(dict(id=key, action="complete", published={t: versions[t] for t in targets},
@@ -102,6 +102,14 @@ def settle(work, out, dictionary, items, results, links, versions, model):
     return summary
 
 
+def evidence_mode(item, record):
+    if item["category"] == "原创性复核":
+        return "local"
+    if item["category"] == "潜在缺义":
+        return "web"
+    return "auto"
+
+
 def route_cases(items, cases, link):
     for key, item in items.items():
         word, stage = item["word"], item["stage"]
@@ -110,7 +118,8 @@ def route_cases(items, cases, link):
             link(word, key, record["raw"]["关联"], item["note"], record["raw"]["编号或义序"])
         elif stage != "本轮略过":
             cases[word][key] = dict(question=item["note"], issues=record["issues"],
-                                    detail=record["raw"], local=item["category"] == "原创性复核")
+                                    detail=record["raw"], local=item["category"] == "原创性复核",
+                                    evidence_mode=evidence_mode(item, record))
 
 
 def ready_words(dirty, cases):
@@ -217,6 +226,10 @@ def _produce(args, settings, run):
         print(f"{len(words)} 词，{plan} → 查证、修订、补编、验收 → {release}")
         return 0
 
+    if getattr(args, "codex", False):
+        import usage_report
+        usage_report.configure(root)
+
     admission = root / "rolling/acceptance/plan.json"
     if args.action == "finish" and getattr(args, "codex", False) and admission.is_file():
         plan = read(admission)
@@ -252,6 +265,13 @@ def _produce(args, settings, run):
     versions, proofs, failures = {}, {}, {}
     dest = release / "final"
     client = None
+
+    def review_client():
+        reviewer = make_client(args, settings)
+        if getattr(args, "codex", False):
+            from rolling import attach_researcher
+            attach_researcher(reviewer)
+        return reviewer
 
     def link(word, key, target, why, evidence):
         if not target or target == word or target != " ".join(target.split()):
@@ -306,7 +326,7 @@ def _produce(args, settings, run):
                         unfinished = [w for w in normal if not (
                             release / "batches" / digest([w])[:16] / "final/reports" / filename(w)).is_file()]
                         if unfinished and not client:
-                            client = make_client(args, settings)
+                            client = review_client()
                         if unfinished:
                             status("running", phase="extras", checked=len(versions), failures=failures,
                                    total=len(owners) + len(missing), compiling=unfinished)
@@ -328,7 +348,7 @@ def _produce(args, settings, run):
                 dirty.update(missing)
                 dirty.update(w for w in cases if w in owners and w in results and cases[w].keys() != results[w][0].keys())
             if not client and any(cases.get(w) for w in dirty):
-                client = make_client(args, settings)
+                client = review_client()
             pending = ready_words(dirty, cases)
             dirty.difference_update(pending)
             status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)

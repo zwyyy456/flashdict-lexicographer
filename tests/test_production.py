@@ -12,8 +12,9 @@ from word_v4 import read, write
 
 reply = fixture.response
 URL = "https://dictionary.example.org/test"
-ISSUE = dict(n=1, field="definition", target="definition.zh", evidence=["O1"],
+WORDING = dict(n=1, field="definition", target="definition.zh", evidence=["O1"],
              original="试", level="verify", qualityPriority="P0", reason="核对范围", suggestion="查证")
+ISSUE = dict(WORDING, n=0, field="sense", target="entry", original="未收")
 DEFER = dict(headword="test", decisions={"F1": ["defer", "P0", "需独立证据", []]}, patches={}, risks=[])
 FIX = {"Q001": ["fix", "仅表示尝试", 1, [["sense", 1, {"definition": {"en": "to check", "zh": "尝试"}}]]]}
 PASS = {"Q001": ["pass", "已限定范围", 1]}
@@ -72,6 +73,16 @@ class ProductionTests(TestCase):
         write(self.release / path, read(self.work / path))
         with self.assertRaises(ValueError):
             publish(self.release, self.work / "published")
+
+    def test_deferred_definition_is_checked_locally_unless_escalated(self):
+        audit = reply(dict(fixture.AUDIT, findings=[WORDING]))
+        keep = {"Q001": ["keep", "两书已核实此义", 0, []]}
+        self.http.side_effect = [reply(fixture.REPLY), audit, reply(DEFER), reply(keep), reply(PASS)]
+        self.assertEqual(self.flow()["outcomes"], {"已保留": 1})
+        self.assertEqual(self.http.call_count, 5)
+        self.assertFalse(any(call.args[0].full_url.endswith("/responses") for call in self.http.call_args_list))
+        self.flow(action="finish")
+        self.assertEqual(self.http.call_count, 5)
 
     def test_prior_editor_decision_is_revalidated_on_resume(self):
         from unittest.mock import patch
@@ -242,7 +253,7 @@ class ProductionTests(TestCase):
     def test_equal_polish_rolls_back_without_search(self):
         plan = dict(headword="test", decisions={"F1": ["accept", "P2", "可读性", ["P1"]]},
                     patches={"P1": ["replace_definition", 1, {"zh": "尝试"}]}, risks=[])
-        audit = dict(fixture.AUDIT, findings=[dict(ISSUE, level="improve", qualityPriority="P2")])
+        audit = dict(fixture.AUDIT, findings=[dict(WORDING, level="improve", qualityPriority="P2")])
         self.http.side_effect = [reply(fixture.REPLY), reply(audit), reply(plan), reply({"P1": ["same", "等效"]})]
         self.assertEqual(self.flow()["outcomes"], {"已关闭": 1})
         self.assertEqual(self.http.call_count, 4)

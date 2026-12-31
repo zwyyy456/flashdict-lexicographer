@@ -10,6 +10,7 @@ import time
 import rolling
 import cli_slots
 from phase_limits import PhaseLimits
+from followup import case_variants
 from production import check_word, route_cases
 from retry_rolling import sources, tasks_for
 from review_queue import collect, digest
@@ -72,7 +73,8 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
             path = out / "receipts" / filename(word)
             if path.exists():
                 saved = read(path)
-                if saved.get("input") == digest([group, word, cases, reason]):
+                if any(saved.get("input") == digest([group, word, variant, reason])
+                       for variant in case_variants(cases)):
                     if saved.get("error"):
                         finished[word] = saved
                     else:
@@ -220,4 +222,5 @@ if __name__ == "__main__":
         cli_slots.configure(work, 20, final=True)
         client = rolling.CodexClient(rolling.Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
         client.limits = PhaseLimits(20, log=rolling.log)
+        rolling.attach_researcher(client)
         watch(work, groups, client, rolling.ROOT / "work/structured_vocabulary", retry=not args.no_retry)

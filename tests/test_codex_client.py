@@ -42,6 +42,7 @@ class CodexTests(TestCase):
 
         with patch("codex_client.shutil.which", return_value="/fake/codex"), \
                 patch("codex_client.subprocess.run", side_effect=cli), \
+                patch("codex_client._run_bounded", side_effect=cli), \
                 patch("llm.Client", side_effect=AssertionError("unexpected API request")), \
                 patch.dict(os.environ, {"OPENAI_MODEL": "other", "OPENAI_BASE_URL": "invalid"}):
             self.assertEqual(batch.main(["produce", "test", "--codex", *self.opts]), 0)

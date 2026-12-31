@@ -57,9 +57,11 @@ def merge_senses(candidate, locations, index, fields):
         raise ValueError("合并须有相同中释或英释，先核实并完整保留共同义及适用范围")
     _check_metadata(drop, retained, {"source", "definition", "examples", "longmanNodes"})
     if other is not lex:
-        # A supplementary numeral may duplicate the noun's quantifying use.
-        if not (lex["pos"] == "noun" and other["pos"] == "numeral"
-                and other["source"]["book"] == source["book"] == "ldoce6"
+        # A supplementary numeral may duplicate the noun's quantifying use,
+        # and a Longman interjection may duplicate an Oxford exclamation/interjection.
+        same_role = ((lex["pos"] == "noun" and other["pos"] == "numeral")
+                     or (lex["pos"] in ("exclamation", "interjection") and other["pos"] == "interjection"))
+        if not (same_role and other["source"]["book"] == source["book"] == "ldoce6"
                 and block is lex and phrase is section is other and len(section["senses"]) == 1
                 and not other.get("expressions") and other.get("longmanNodes")):
             raise ValueError("不可合并独立词元")

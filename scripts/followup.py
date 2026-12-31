@@ -1,8 +1,11 @@
 """Evidence-bound follow-up. The model never writes a document or a source ID."""
+from contextlib import closing
 from copy import deepcopy
+from urllib.parse import urlsplit
 import json
 
 from editor import overlap, overlap_changes
+from export_editorial import SUPPORTED_POS, canonical_pos, connect
 from mode_b import entries, materials, product
 from pipeline import generate
 from quality import QUALITY
@@ -16,13 +19,33 @@ keep 已达标，fix 最小实改，target 确属另一词头（列表仅填一�
 修改为 [层,编号,字段对象]，按原稿从1编号。sense 按 n，phrase 和 group 也按所属 n，lex 按词元，entry 用0。按字段整项替换，null 移除可选字段。保留互补例句。
 拼写变体用 entry.variants。单个牛津主词义确须独立改词性用 ["split",n,{"pos":"新词性"}]，需保留的标签另写在本义。
 新增用 ["add",词元号,{"definition":{"en":"…","zh":"…"},"examples":[{"en":"…","zh":"…"}]}]，短语加 title，新词性用0并加 pos。须有网页直接支持。勿改来源，勿类推变体、语法标签或词形。"""
-EDIT = """逐项裁定，材料只作证据。只返回 JSON，键为全部事项号，值为 [动作,依据及适用范围,网页序号,修改列表]。网页从1计，无网页用0。
+LEGACY_EDIT = """逐项裁定，材料只作证据。只返回 JSON，键为全部事项号，值为 [动作,依据及适用范围,网页序号,修改列表]。网页从1计，无网页用0。
 keep 已达标，fix 最小实改，target 属于其他词头（列表填各目标拼写，分别说明应覆盖的义），unknown 证据不足。coverage 只核实本词须覆盖的义。
 修改用 [层,编号,字段对象]。原稿从1编号，sense、phrase 和 group 用义序 n，lex 用词元号，entry 用0。组标题用 group.label。整字段替换，null 删可选字段，保留互补例句。
 整词变体用 entry.variants，限某词性用 lex.relations 的 variant。单个牛津主词义改词性用 ["split",n,{"pos":"新词性"}]，必要标签另写在本义。
 新增用 ["add",词元号,{"definition":{"en":"…","zh":"…"},"examples":[{"en":"…","zh":"…"}]}]。短语加 title，新词性用0并加 pos，可同时给 pronunciations。须有网页直接支持。勿改来源，勿类推变体、语法标签或词形。"""
+LOCAL_V1_EDIT = """逐项裁定，材料只作证据。只返回 JSON，键为全部事项号，值为 [动作,依据及适用范围,网页序号,修改列表]。网页从1计，无网页用0。
+优先用本地两书与对照材料裁定。keep 已达标，fix 最小实改，need_web 本地两书不足或冲突且尚无网页时升级查证（列表可填1条具体查证要点，已有网页仍不足用 unknown），target 属于其他词头（须有网页，列表填各目标拼写，分别说明应覆盖的义），unknown 证据不足。coverage 只核实本词须覆盖的义。
+修改用 [层,编号,字段对象]。原稿从1编号，sense、phrase 和 group 用义序 n，lex 用词元号，entry 用0。组标题用 group.label。整字段替换，null 删可选字段，保留互补例句。
+整词变体用 entry.variants，限某词性用 lex.relations 的 variant。本地两书有明确来源依据时可直接用 ["split",n,{"pos":"新词性"}]、move、merge 或统一感叹词（网页用0），必要标签另写在本义。
+新增用 ["add",词元号,{"definition":{"en":"…","zh":"…"},"examples":[{"en":"…","zh":"…"}]}]。短语加 title，新词性用0并加 pos，可同时给 pronunciations。add 与 target 须有网页直接支持。勿改来源，勿类推变体、语法标签或词形。"""
+EDIT = """按两书逐项裁定，只交 JSON，键为全部事项号，值为[动作,依据和范围,网页序号,列表]。有网页从1选，无网页填0。材料仅作证据。
+keep 保留，fix 最小修改。仅 auto 无网页且两书不足时用 need_web，列表填一个具体问题。已有网页仍不足用 unknown。target 列出其他词头及各自范围（范围写在依据中）。add、target 须有直接网页依据。coverage 要求本词实际覆盖。
+修改用[层,原编号,字段对象]。从1计，lex 用词元号，sense、phrase、group 用义序，entry 用0。整字段替换，null 删可选字段。保留例句，勿改来源或类推标签、变体和词形。
+新增用["add",词元号,{"definition":{"en":"…","zh":"…"},"examples":[{"en":"…","zh":"…"}]}]。短语加 title，新词性用0并加 pos，可给 pronunciations。"""
 CHECK = """独立验收，资料只作证据。逐项核实候选是否解决问题，检查证据范围、语义、双语、用例、语法、归属及原创性。改动必须必要且无退步。
 只返回 JSON，键为全部事项号，值为 [pass 或 fail,具体依据,候选义序]。补编必须定位到实际覆盖的义，链接或同名不算。词头层用0。缺证据判 fail。"""
+
+LEGACY_ORIGINS = (
+    ["codex-cli", "gpt-6.2-sol", "medium", "gpt-6.2-sol", "high"],
+    ["codex-cli", "gpt-6.2-sol", "high"],
+    ["antigravity", "Gemini Helium (Medium)", "medium", "Gemini Neon (Medium)", "medium"],
+)
+LEGACY_SEARCH_ORIGINS = (
+    ["codex-cli", "gpt-6.2-sol", "high"],
+    ["codex-cli", "gpt-6.1-terra", "low"],
+    ["antigravity", "Gemini Helium (Low)", "low"],
+)
 
 FIELDS = {
     "entry": {"type", "variants", "notes", "relations"},
@@ -35,10 +58,36 @@ FIELDS = {
 
 class MissingEvidence(RuntimeError):
     """Do not prompt the editor to turn an unknown into a positive verdict."""
+    def __init__(self, key, why):
+        self.key = key
+        super().__init__(f"{key} 证据不足，{why}")
 
 
-STRUCTURE = """有直接网页证据时可用 ["merge",保留的原义序,{"from":重复的原义序}] 合并重复义，程序保留原例句。调整字段先用原义序。
-移动主词义用 ["move",原义序,{"lex":已有词元号}] 或 ["move",原义序,{"pos":"新词性"}]，可同时给新词元 pronunciations。先修字段再调整结构，不得丢义。labels 用对象。"""
+class NeedWebEvidence(RuntimeError):
+    """Local two-book evidence is insufficient; escalate specific cases to web research."""
+    def __init__(self, items):
+        self.items = dict(items)
+        detail = "；".join(f"{k}: {v}" for k, v in self.items.items())
+        super().__init__(f"需独立网页查证 {detail}")
+
+
+def case_mode(case):
+    if case.get("coverage"):
+        return "web"
+    if "evidence_mode" in case:
+        mode = case["evidence_mode"]
+        if mode not in ("local", "auto", "web"):
+            raise ValueError(f"未知证据模式 {mode}")
+        return mode
+    return "local" if case.get("local") else "web"
+
+
+def strip_evidence_mode(cases):
+    return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
+
+
+STRUCTURE = """有直接依据才调整结构。用原义序，先修字段再移动，不得丢义或限制。labels 用对象。
+拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
 
 
 def compact(obj):
@@ -113,14 +162,45 @@ def split_pos(doc, location, fields):
     lex, block, group, sense = location
     source = sense["source"]
     if (lex is not block or source["book"] != "oaldpe" or fields.keys() != {"pos"}
+            or not isinstance(fields["pos"], str) or fields["pos"] not in SUPPORTED_POS
             or fields["pos"] == lex["pos"] or len(group["senses"]) < 2
             or not any(item is sense for item in group["senses"])):
-        raise ValueError("只能从多义的牛津主词组中拆出一个异词性义项")
+        raise ValueError("只能从多义的牛津主词组中拆出一个有效异词性义项")
     group["senses"].remove(sense)
     origin = {k: source[k] for k in ("book", "entry", "node", "lookup", "anchor") if k in source}
     index = next((i for i, lexeme in enumerate(doc["lexemes"])
                   if lexeme["source"]["book"] != "oaldpe"), len(doc["lexemes"]))
     doc["lexemes"].insert(index, dict(pos=fields["pos"], source=origin, senses=[sense]))
+
+
+def _local_node(db, item):
+    """Only verified nodes from one of the two source databases can authorize local changes."""
+    source = item["source"]
+    book = source["book"]
+    if book not in ("oaldpe", "ldoce6"):
+        raise ValueError("结构调整缺少本地两书来源")
+    with closing(connect(db / f"{book}.sqlite")) as con:
+        row = con.execute("""
+            SELECT p.lookup, n.entry_id FROM nodes n JOIN pages p ON p.id=n.page_id
+            WHERE n.id=? AND n.kind IN ('entry','sense','subsense','phrasal_verb','idiom','run_on')
+            """, (source["node"],)).fetchone()
+    if not row or tuple(row) != (source["lookup"], source.get("entry", source["node"])):
+        raise ValueError("结构调整所指原书节点或归属不符")
+
+
+def _local_pos(db, doc, pos):
+    """Don't invent a new part of speech by disguising an addition as a move."""
+    if isinstance(pos, str) and pos in SUPPORTED_POS:
+        for lex in [*doc["lexemes"], *doc.get("longman", [])]:
+            source = lex["source"]
+            if source["book"] not in ("oaldpe", "ldoce6"):
+                continue
+            values = {canonical_pos(part) for f in source.get("facts", []) if f["kind"] == "pos"
+                      for part in f["text"].split(", ")}
+            if pos in values:
+                _local_node(db, lex)
+                return
+    raise ValueError("本地两书缺少该词性依据，请用 need_web 查证")
 
 
 def apply_plan(doc, cases, evidence, answer, db):
@@ -134,18 +214,41 @@ def apply_plan(doc, cases, evidence, answer, db):
     retagged = set()
     new_lexemes = []
     structural = []
+    escalations = {}
     node = max((s["source"]["node"] for s in senses if s["source"]["book"] == "review"), default=0)
     for key, case in cases.items():
         row = answer[key]
         if not isinstance(row, list) or len(row) != 4:
             raise ValueError(f"{key} 裁定格式不符")
         action, why, cite, changes = row
-        if action == "unknown":
-            raise MissingEvidence(f"{key} 证据不足，{why}")
         if not nonempty(why) or not isinstance(changes, list) or type(cite) is not int:
             raise ValueError(f"{key} 缺依据、来源或修改列表")
         notes = evidence[key]
+        mode = case_mode(case)
+        if action == "need_web":
+            if mode != "auto" or notes or cite != 0 or len(changes) > 1 or not all(nonempty(c) for c in changes):
+                raise ValueError(f"{key} 仅限尚无网页证据的本地优先项使用 need_web，已有网页仍不足请用 unknown")
+            escalations[key] = "；".join(changes) if changes else why
+            continue
+    if escalations:
+        raise NeedWebEvidence(escalations)
+    for key, case in cases.items():
+        row = answer[key]
+        action, why, cite, changes = row
+        if action == "unknown":
+            raise MissingEvidence(key, why)
+        notes = evidence[key]
+        mode = case_mode(case)
+        local_structural_ok = mode == "auto"
         citation = indexed(notes, cite) if notes or cite else None
+        if citation:
+            url = citation.get("url", "")
+            parsed = urlsplit(url)
+            if (parsed.scheme != "https" or not parsed.hostname or not parsed.path.strip("/")
+                    or parsed.username is not None or any(c.isspace() for c in url)):
+                raise ValueError(f"{key} 缺独立 HTTPS 网页依据")
+        if case.get("coverage") and not citation:
+            raise ValueError(f"{key} 补编验收缺少独立网页依据")
         if action == "keep" and not changes:
             continue
         if action == "target" and citation and not case.get("coverage") and changes:
@@ -161,14 +264,22 @@ def apply_plan(doc, cases, evidence, answer, db):
             layer, index, fields = op
             if type(index) is not int or not isinstance(layer, str):
                 raise ValueError("层和编号格式不符")
+            if local_structural_ok and not citation and layer in ("move", "merge", "split"):
+                _local_node(db, indexed(locations, index)[-1])
+                if layer == "merge":
+                    _local_node(db, indexed(locations, fields.get("from"))[-1])
+                elif "pos" in fields:
+                    _local_pos(db, doc, fields["pos"])
+                elif "lex" in fields:
+                    _local_node(db, indexed(lexemes, fields["lex"]))
             if layer in ("move", "merge"):
-                if not citation:
+                if not citation and not local_structural_ok:
                     raise ValueError(f"{key} {layer} 需要独立网页依据")
                 indexed(locations, index)
                 if op not in structural:
                     structural.append(op)
                 continue
-            if layer == "split" and citation:
+            if layer == "split" and (citation or local_structural_ok):
                 split_pos(candidate, indexed(locations, index), fields)
                 continue
             if layer == "add" and citation:
@@ -218,7 +329,12 @@ def apply_plan(doc, cases, evidence, answer, db):
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
                     raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
                                      "相同义的不同句型须分别保留完整释义和例句，可用 group.pattern 区分句型，勿改成空互见")
-                if (field == "pos" and citation and obj["source"]["book"] == "oaldpe"
+                if field == "pos" and not citation:
+                    if not local_structural_ok:
+                        raise ValueError(f"{key} 修改词性需要来源")
+                    _local_node(db, obj)
+                    _local_pos(db, doc, value)
+                if (field == "pos" and (citation or local_structural_ok) and obj["source"]["book"] == "oaldpe"
                         and obj["pos"] == "exclamation" and value == "interjection"):
                     retagged.add(id(obj))
                 changed[loc] = value
@@ -291,14 +407,115 @@ def save_notes(path, origin, query, notes):
     write(path, dict(query=query, notes=notes, stamp=digest([origin, query, notes])))
 
 
+def search_origin_of(client):
+    cfg = getattr(client, "search_settings", None) or client.settings
+    backend = getattr(client, "search_backend", None) or getattr(client, "backend", cfg.base_url)
+    return [backend, cfg.model, cfg.reasoning_effort]
+
+
+def resolve_origin_of(client):
+    cfg = client.settings
+    base = [getattr(client, "backend", cfg.base_url), cfg.model, cfg.reasoning_effort]
+    check_cfg = getattr(client, "check_settings", None)
+    if check_cfg and (check_cfg.model, check_cfg.reasoning_effort) != (cfg.model, cfg.reasoning_effort):
+        return [*base, check_cfg.model, check_cfg.reasoning_effort]
+    return base
+
+
+def cached_notes(word, case, origin, folder):
+    """Read the exact query first, then the pre-routing version, always checking the stamp."""
+    variants = [case]
+    if "evidence_mode" in case:
+        variants.append({k: v for k, v in case.items() if k != "evidence_mode"})
+    for variant in variants:
+        for source in [origin, *(o for o in LEGACY_SEARCH_ORIGINS if o != origin)]:
+            query, path = search_request(word, variant, source, folder)
+            if not path.is_file():
+                continue
+            record = read(path)
+            notes = record.get("notes")
+            if not notes or record.get("query") != query or record.get("stamp") != digest([source, query, notes]):
+                raise ValueError(f"{word} 来源校验失败")
+            return notes, path
+    return None, None
+
+
+def case_variants(cases):
+    # The first local-first driver used web mode for every defer. A stamped decision
+    # under that stricter rule is reusable; it still must pass current validation.
+    prior = {k: dict(v, evidence_mode="web") if v.get("detail", {}).get("类型") == "defer"
+             and v.get("evidence_mode") == "auto" else v for k, v in cases.items()}
+    variants = [cases]
+    for previous in (prior, strip_evidence_mode(cases)):
+        if previous not in variants:
+            variants.append(previous)
+    return variants
+
+
+def _find_cached_accepted(doc, cases, db, folder, current_origin, search_origin, required):
+    """Reconstruct sources from each recorded plan's citations, never 2**N combinations."""
+    saved = sorted(folder.glob("*/accepted.json"))
+    if not saved:
+        return None
+    word = doc["headword"]
+    before = numbered(doc)
+    base_material = materials(doc)
+    origins = [current_origin, *(o for o in LEGACY_ORIGINS if o != current_origin)]
+    records = [(path.parent.name, read(path)) for path in saved]
+    for variant in case_variants(cases):
+        for stamp, record in records:
+            plan = record["plan"]
+            if plan.keys() != variant.keys():
+                continue
+            # A custom Codex search/edit profile can differ from the final replay runner.
+            # The recorded model locates a candidate only. Recompute both stamps below.
+            sources = [search_origin, *(o for o in LEGACY_SEARCH_ORIGINS if o != search_origin)]
+            profiles = list(origins)
+            if current_origin[0] == "codex-cli":
+                for field, options in (("search_origin", sources), ("origin", profiles)):
+                    profile = record.get(field)
+                    if (isinstance(profile, list) and len(profile) in (3, 5)
+                            and profile[0] == "codex-cli" and profile not in options):
+                        options.insert(0, profile)
+            for source in sources:
+                evidence = {}
+                for key, case in variant.items():
+                    if not plan[key][2]:
+                        if key in required or case_mode(case) == "web":
+                            break
+                        evidence[key] = []
+                    else:
+                        notes, _ = cached_notes(word, case, source, folder)
+                        if not notes or case_mode(case) == "local":
+                            break
+                        evidence[key] = notes
+                else:
+                    payload = compact(dict(before=before, cases=variant, sources=evidence))
+                    context = "\n".join([QUALITY, base_material, payload])
+                    prompts = (EDIT, LOCAL_V1_EDIT, LEGACY_EDIT, PREVIOUS_EDIT)
+                    if not any(stamp == digest([origin, context, prompt, CHECK, doc])
+                               for origin in profiles for prompt in prompts):
+                        continue
+                    candidate = apply_plan(doc, variant, evidence, plan, db)
+                    check = verdicts(record["check"], variant, candidate)
+                    if (record["stamp"] != digest([stamp, plan, check, candidate])
+                            or any(row[0] != "pass" for row in check.values())):
+                        raise ValueError(f"{word} 验收记录不符")
+                    return candidate, plan, check, evidence
+    return None
+
+
 def resolve(doc, cases, db, client, usage, folder):
     # A later group may sort before this one. Keep the model's IDs local and
     # translate them back to the current ledger only after replaying validation.
-    if cases and getattr(client, "backend", None) == "codex-cli":
+    if cases and getattr(client, "backend", None) in ("codex-cli", "antigravity"):
         order = sorted(cases, key=lambda k: compact(cases[k]) if cases[k].get("coverage") else "")
         keys = {f"Q{i:03}": key for i, key in enumerate(order, 1)}
         local = {key: cases[value] for key, value in keys.items()}
-        candidate, *results = resolve_local(doc, local, db, client, usage, folder)
+        try:
+            candidate, *results = resolve_local(doc, local, db, client, usage, folder)
+        except NeedWebEvidence as exc:
+            raise NeedWebEvidence({keys[k]: v for k, v in exc.items.items()}) from None
         return (candidate, *({keys[k]: v for k, v in result.items()} for result in results))
     return resolve_local(doc, cases, db, client, usage, folder)
 
@@ -309,75 +526,117 @@ def resolve_local(doc, cases, db, client, usage, folder):
         return doc, {}, {}, {}
     word = doc["headword"]
     cfg = client.settings
-    origin = [getattr(client, "backend", cfg.base_url), cfg.model, cfg.reasoning_effort]
+    origin = resolve_origin_of(client)
+    s_origin = search_origin_of(client)
+    # An interrupted or unsuccessful escalation must never silently revert to local keep.
+    required = {}
+    markers = {k: folder / "need_web" / (digest([word, case]) + ".json")
+               for k, case in cases.items() if case_mode(case) == "auto"}
+    for key, marker in markers.items():
+        if marker.is_file():
+            required[key] = read(marker)["question"]
+    cached = _find_cached_accepted(doc, cases, db, folder, origin, s_origin, required)
+    if cached is not None:
+        return cached
+
     evidence, paths = {}, {}
     for key, case in cases.items():
-        if case.get("local"):
+        mode = case_mode(case)
+        if mode == "local":
             evidence[key] = []
             continue
-        query, path = search_request(word, case, origin, folder)
+        query, path = search_request(word, case, s_origin, folder)
         paths[key] = path
-        if not path.exists():
-            notes = client.search(query, usage)
-            save_notes(path, origin, query, notes)
+        notes, found = cached_notes(word, case, s_origin, folder)
+        if notes or mode == "auto":
+            evidence[key] = notes or []
+            if found:
+                paths[key] = found
+            continue
+        notes = client.search(query, usage)
+        save_notes(path, s_origin, query, notes)
         record = read(path)
         evidence[key] = record["notes"]
-        if not evidence[key] or record.get("stamp") != digest([origin, query, evidence[key]]):
+        if not evidence[key] or record.get("stamp") != digest([s_origin, query, evidence[key]]):
             raise ValueError(f"{key} 无独立来源")
-    context = "\n".join([QUALITY, materials(doc), compact(dict(before=numbered(doc), cases=cases, sources=evidence))])
-    stamp = digest([origin, context, EDIT, CHECK, doc])
-    # Older batches can reuse a saved decision only after the current validators
-    # replay it against the identical document, evidence, model and review prompt.
-    if not (folder / stamp / "accepted.json").exists():
-        prior = digest([origin, context, PREVIOUS_EDIT, CHECK, doc])
-        if (folder / prior / "accepted.json").is_file():
-            stamp = prior
-    job = folder / stamp
-    saved = job / "accepted.json"
 
-    def apply(reply):
-        return apply_plan(doc, cases, evidence, reply, db), reply
+    def run_pass():
+        context = "\n".join([QUALITY, materials(doc), compact(dict(before=numbered(doc), cases=cases, sources=evidence))])
+        stamp = digest([origin, context, EDIT, CHECK, doc])
+        job = folder / stamp
+        saved = job / "accepted.json"
 
-    def check_prompt(candidate, plan):
-        targets = {k: r[3][0] if len(r[3]) == 1 else r[3] for k, r in plan.items() if r[0] == "target"}
-        citations = {k: row[2] for k, row in plan.items()}
-        scope = []
-        if targets:
-            scope.append("targets 中的事项本步只验收归属、目标拼写及应补范围是否准确，原词层用0。"
-                         "不得把链接当作已补；另一步逐目标验收 coverage 的实际义项，全部通过才结案。")
-        if any(case.get("coverage") for case in cases.values()):
-            scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，必须给出本词非零义序，其他目标逐词另验。")
-        return "\n".join([CHECK, "每项只填一个主要义序整数，其他义序写入依据。词元按词性和读音组织，同词性同音可分义，核对共享字段的适用范围。", *scope, context,
-                          compact(dict(candidate=numbered(candidate), targets=targets, citations=citations))])
+        def apply(reply):
+            return apply_plan(doc, cases, evidence, reply, db), reply
 
-    if saved.exists():
-        record = read(saved)
-        candidate, plan = apply(record["plan"])
-        check = verdicts(record["check"], cases, candidate)
-        if (record["stamp"] != digest([stamp, plan, check, candidate])
-                or any(row[0] != "pass" for row in check.values())):
-            raise ValueError(f"{word} 验收记录不符")
-        return candidate, plan, check, evidence
+        def check_prompt(candidate, plan):
+            targets = {k: r[3][0] if len(r[3]) == 1 else r[3] for k, r in plan.items() if r[0] == "target"}
+            citations = {k: row[2] for k, row in plan.items()}
+            scope = []
+            if targets:
+                scope.append("targets 中的事项本步只验收归属、目标拼写及应补范围是否准确，原词层用0。"
+                             "不得把链接当作已补；另一步逐目标验收 coverage 的实际义项，全部通过才结案。")
+            if any(case.get("coverage") for case in cases.values()):
+                scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，必须给出本词非零义序，其他目标逐词另验。")
+            return "\n".join([CHECK, "每项只填一个主要义序整数，其他义序写入依据。词元按词性和读音组织，同词性同音可分义，核对共享字段的适用范围。", *scope, context,
+                              compact(dict(candidate=numbered(candidate), targets=targets, citations=citations))])
 
-    feedback = ""
-    for attempt in range(cfg.repair_retries + 1):
-        trial = job / str(attempt)
-        edit = trial / digest(feedback)
-        try:
-            candidate, plan = generate(client, usage, EDIT + "\n" + STRUCTURE + "\n" + context + feedback, edit, apply)
-        except MissingEvidence as exc:
-            (edit / "pending.json").replace(edit / "unresolved.json")
-            for path in paths.values():
-                if path.exists():
-                    path.replace(edit / path.name)
-            raise ValueError(str(exc)) from None
-        question = check_prompt(candidate, plan)
-        check = generate(client, usage, question, trial / digest(question),
-                         lambda reply: verdicts(reply, cases, candidate))
-        failed = {k: row[1] for k, row in check.items() if row[0] != "pass"}
-        if not failed:
-            write(saved, dict(plan=plan, check=check, stamp=digest([stamp, plan, check, candidate])))
+        if saved.exists():
+            record = read(saved)
+            candidate, plan = apply(record["plan"])
+            check = verdicts(record["check"], cases, candidate)
+            if (record["stamp"] != digest([stamp, plan, check, candidate])
+                    or any(row[0] != "pass" for row in check.values())):
+                raise ValueError(f"{word} 验收记录不符")
             return candidate, plan, check, evidence
-        write(trial / "failed.json", dict(plan=plan, check=check))
-        feedback = "\n上次方案及未通过原因，请从原稿重新修正\n" + compact([plan, failed])
-    raise ValueError(f"{word} 独立验收未通过 {failed}")
+
+        feedback = ""
+        for attempt in range(cfg.repair_retries + 1):
+            trial = job / str(attempt)
+            edit = trial / digest(feedback)
+            try:
+                candidate, plan = generate(client, usage, EDIT + "\n" + STRUCTURE + "\n" + context + feedback, edit, apply)
+            except MissingEvidence as exc:
+                if (edit / "pending.json").exists():
+                    (edit / "pending.json").replace(edit / "unresolved.json")
+                path = paths.get(exc.key)
+                if path and path.exists():
+                    path.replace(edit / path.name)
+                raise ValueError(str(exc)) from None
+            except NeedWebEvidence as exc:
+                for key, hint in exc.items.items():
+                    write(markers[key], dict(question=hint))
+                if (edit / "pending.json").exists():
+                    (edit / "pending.json").replace(edit / "escalated.json")
+                raise
+            question = check_prompt(candidate, plan)
+            check = generate(client, usage, question, trial / digest(question),
+                             lambda reply: verdicts(reply, cases, candidate))
+            failed = {k: row[1] for k, row in check.items() if row[0] != "pass"}
+            if not failed:
+                write(saved, dict(plan=plan, check=check, origin=origin, search_origin=s_origin,
+                                  stamp=digest([stamp, plan, check, candidate])))
+                return candidate, plan, check, evidence
+            write(trial / "failed.json", dict(plan=plan, check=check))
+            feedback = "\n上次方案及未通过原因，请从原稿重新修正\n" + compact([plan, failed])
+        raise ValueError(f"{word} 独立验收未通过 {failed}")
+
+    try:
+        missing = {k: hint for k, hint in required.items() if not evidence[k]}
+        if missing:
+            raise NeedWebEvidence(missing)
+        return run_pass()
+    except NeedWebEvidence as exc:
+        if getattr(client, "defer_web", False):
+            raise
+        for key, hint in exc.items.items():
+            query, path = search_request(word, cases[key], s_origin, folder)
+            focused = query + "\n具体待查要点：" + hint
+            notes = client.search(focused, usage)
+            save_notes(path, s_origin, query, notes)
+            record = read(path)
+            evidence[key] = record["notes"]
+            paths[key] = path
+            if not evidence[key] or record.get("stamp") != digest([s_origin, query, evidence[key]]):
+                raise ValueError(f"{key} 无独立来源")
+        return run_pass()

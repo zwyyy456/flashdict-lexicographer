@@ -232,7 +232,7 @@ def execute(folder, group, stage, cfg, inputs, *, delegate=False, static=False):
     return info, usage, reason
 
 
-def delegate_prompts(group, stage, cfg, prompts):
+def delegate_prompts(group, stage, cfg, prompts, *, delegate=True):
     """Collect one independent offline pass. Each word is validated by the caller."""
     if not prompts:
         return {}, dict(group=group, stage=stage, words=[], missing=[], reason=None), Usage()
@@ -243,7 +243,7 @@ def delegate_prompts(group, stage, cfg, prompts):
         folder = Path(temp)
         out = folder / "out"
         out.mkdir()
-        info, usage, reason = execute(folder, group, stage, cfg, inputs, delegate=True, static=True)
+        info, usage, reason = execute(folder, group, stage, cfg, inputs, delegate=delegate, static=True)
         for item in inputs:
             path = out / f"{item.key}.json"
             if out.is_symlink() or path.is_symlink() or not path.is_file():

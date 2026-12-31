@@ -111,3 +111,57 @@ class ResearchTests(TestCase):
             self.run_research(feedback={"test": "Q002 证据不足"}, refresh=True)
         self.assertFalse(self.path(self.first).exists())
         self.client.invoke.assert_not_called()
+
+    def test_local_number_does_not_shadow_escalated_ledger_key(self):
+        self.tasks = {"Q002": dict(self.first, evidence_mode="auto"),
+                      "Q015": dict(self.second, evidence_mode="auto")}
+        self.client.invoke.return_value = (json.dumps({"1": [self.new]}), {self.new["url"]})
+        self.assertEqual(self.run_research(only_keys={"test": {"Q002": "specific"}}), (1, 1))
+        self.assertIn("first issue", self.client.invoke.call_args.args[0])
+        self.assertNotIn("second issue", self.client.invoke.call_args.args[0])
+
+    def test_repair_feedback_alone_does_not_force_all_auto_items_online(self):
+        self.tasks = {k: dict(v, evidence_mode="auto") for k, v in self.tasks.items()}
+        self.assertEqual(self.run_research(feedback={"test": "结构校验失败"}, refresh=True), (0, 0))
+        self.client.invoke.assert_not_called()
+
+    def test_reuse_old_verified_search_across_new_model(self):
+        query, path = search_request("test", self.first, ["codex-cli", "gpt-6.2-sol", "high"], self.folder)
+        save_notes(path, ["codex-cli", "gpt-6.2-sol", "high"], query, [self.old])
+        self.tasks = {"Q034": dict(self.first, evidence_mode="web")}
+        self.assertEqual(self.run_research(), (0, 0))
+        self.client.invoke.assert_not_called()
+
+    def test_escalated_lookup_runs_alongside_other_words_check(self):
+        import threading
+        from unittest.mock import patch
+        from followup import CHECK, NeedWebEvidence
+        from llm import Usage
+
+        checking, evidence_ready = threading.Event(), threading.Event()
+        jobs = {w: ({"headword": w}, {}, self.folder / w) for w in ("first", "second")}
+
+        def lookup(items):
+            self.assertEqual(items, {"first": {"Q032": "resolve scope"}})
+            self.assertTrue(checking.wait(2))
+            evidence_ready.set()
+
+        def resolve(doc, cases, db, agent, usage, folder):
+            if agent.word == "first":
+                if not evidence_ready.is_set():
+                    raise NeedWebEvidence({"Q032": "resolve scope"})
+                return "cited"
+            return agent.complete([{"content": CHECK}], usage)
+
+        def check(group, stage, cfg, prompts):
+            self.assertEqual(list(prompts), ["second"])
+            checking.set()
+            self.assertTrue(evidence_ready.wait(2))
+            return {"second": "passed"}, {}, Usage()
+
+        with patch("rolling.resolve", side_effect=resolve), \
+                patch("oxford3000_batch.group_cli.delegate_prompts", side_effect=check):
+            result, failed = rolling.revise(self.work, 1, jobs, self.client.settings,
+                                            self.work, escalate=lookup)
+        self.assertEqual(failed, {})
+        self.assertEqual(result, {"first": "cited", "second": "passed"})

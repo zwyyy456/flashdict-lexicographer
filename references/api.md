@@ -23,7 +23,9 @@
 
 ## 整批自动运行
 
-整批或分步命令可加 `--codex` 全程使用已登录 ChatGPT 的 Codex CLI。该模式不读取 API 密钥，禁止 `--key-file`，忽略 OPENAI 环境变量。常规请求使用独立只读会话，查证时开启内置网页搜索。未登录、额度不足、引用未匹配网页访问记录时保留未解决事项，绝不切换到 API。批量分组使用 `scripts/oxford3000_batch/run.py --random3000 --batch-dir 目录 --finish`，各组各阶段由新子代理完成，定稿后自动使用 Codex 模式接续。
+整批或分步命令可加 `--codex` 全程使用已登录 ChatGPT 的 Codex CLI。该模式不读取 API 密钥，禁止 `--key-file`，忽略 OPENAI 环境变量。常规请求使用独立只读会话，查证时开启内置网页搜索。未登录、额度不足、引用未匹配网页访问记录时保留未解决事项，绝不切换到 API。批量分组使用 `scripts/oxford3000_batch/run.py --random3000 --batch-dir 目录 --finish`，主编纂和独立验收用子代理，查证用轻量独立会话，常规修订可用 `--direct`。
+
+查证先核两书，同词问题合并。每项最多开 3 页，单次查证默认限 12 次网页操作。分组命令加 `--max-uncached-tokens N` 设置本批新账本网页未缓存输入上限，续跑沿用。按回执停止新搜索，已派发的请求可能超额。用 `python3 scripts/usage_report.py 批次目录` 核对各环节，未上报用量单列。
 
 以下为另行授权的 API 模式。
 
