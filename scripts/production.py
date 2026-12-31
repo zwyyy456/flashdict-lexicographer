@@ -7,7 +7,7 @@ from dataclasses import replace
 import sys
 
 from export_editorial import MissingLexeme, connect, filename, word_draft
-from followup import indexed, resolve, strip_evidence_mode as legacy_cases
+from followup import ReplayMiss, indexed, resolve, strip_evidence_mode as legacy_cases
 from llm import Usage, make_client
 from mode_b import entries, product
 from publish_dictionary import verified
@@ -185,6 +185,8 @@ def check_word(root, dest, owner, word, cases, db, client):
                     for suffix in (".html", ".fragment.html")]
             write(dest / "stamps" / name, {"stamp": digest([updated, entry, html])})
         return (plan, check, evidence), version, proof, cost, None
+    except ReplayMiss:
+        raise
     except Exception as exc:
         return None, None, None, cost, str(exc)[:500] or type(exc).__name__
 
@@ -314,7 +316,9 @@ def _produce(args, settings, run):
             core(root, words, True)
         register(root, words)
         dirty = set(words)
-        while dirty or cases.keys() - owners.keys():
+        deferred = set()
+        routes = defaultdict(set)
+        while dirty or deferred or cases.keys() - owners.keys():
             missing = sorted(cases.keys() - owners.keys())
             if len(owners) + len(missing) > len(words) + args.max_extra:
                 raise ValueError("补编数超过 --max-extra 上限，未结案")
@@ -347,16 +351,37 @@ def _produce(args, settings, run):
                     owners.setdefault(word, None)
                 dirty.update(missing)
                 dirty.update(w for w in cases if w in owners and w in results and cases[w].keys() != results[w][0].keys())
+            # Drain signed receipts first. A later referral can complete a
+            # target's case set before a new edit or search is needed.
+            probing = incremental and bool(dirty)
+            if not dirty:
+                dirty, deferred = deferred, set()
             if not client and any(cases.get(w) for w in dirty):
                 client = review_client()
             pending = ready_words(dirty, cases)
             dirty.difference_update(pending)
+            deferred.difference_update(pending)
+            reviewer = client
+            if probing and client:
+                reviewer = copy(client)
+                reviewer.replay_only = True
             status("running", phase="followup", total=len(owners), checked=len(versions), failures=failures)
             with ThreadPoolExecutor(max_workers=settings.concurrency) as pool:
                 # Persist completed words even when an earlier lookup is still waiting.
-                tasks = {pool.submit(process, word): word for word in pending}
+                tasks = {pool.submit(process, word, reviewer): word for word in pending}
                 for task in as_completed(tasks):
-                    record(tasks[task], task.result())
+                    word = tasks[task]
+                    try:
+                        record(word, task.result())
+                    except ReplayMiss:
+                        if not probing:
+                            raise
+                        deferred.add(word)
+                        results.pop(word, None)
+                        versions.pop(word, None)
+                        proofs.pop(filename(word), None)
+                        failures.pop(word, None)
+            pending = [word for word in pending if word not in deferred]
             if incremental and failures and client:
                 from recovery import recover
                 recover(root, pending, cases, owners, failures, client, db, settings.concurrency,
@@ -372,11 +397,14 @@ def _produce(args, settings, run):
                     if prior:
                         if action != "target" or not set(prior[0]).issubset(changes):
                             raise ValueError(f"{word} 补编归属不一致")
-                        if set(prior[0]) == set(changes):
+                        if set(prior[0]) == set(changes) and prior[2:] == (why, notes[key][cite-1]["url"]):
                             continue
-                        # A newly received obligation can expand an approved route.
-                        # Replace the scope under the same task ID and revalidate
-                        # every target, including those checked against the old plan.
+                        # A new brief or citation also changes the target's
+                        # obligations, even when the headwords stay the same.
+                        history = routes[word, key]
+                        history.add(digest([sorted(prior[0]), *prior[2:]]))
+                        if digest([sorted(changes), why, notes[key][cite-1]["url"]]) in history:
+                            raise ValueError(f"{word} 补编范围反复变化，请核对互相引用的词条")
                         del links[word, key]
                     if action == "target":
                         for target in changes:

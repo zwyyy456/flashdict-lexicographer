@@ -68,6 +68,25 @@ class AcceptanceTests(TestCase):
         self.assertEqual(self.check()["passed"], 0)
         self.assertEqual(self.client.invoke.call_count, 3)
 
+    def test_finish_retries_cache_miss_after_local_replay_without_new_search(self):
+        import followup
+        replies = [({"test": json.dumps(v)}, {}, Usage()) for v in (FIX, PASS)]
+        with patch("oxford3000_batch.group_cli.delegate_prompts", side_effect=replies):
+            rolling.watch(self.work, self.groups, self.client, 1, self.db, None)
+        lookup = followup._find_cached_accepted
+        calls = []
+
+        def appear_on_retry(*args):
+            calls.append(True)
+            return lookup(*args) if len(calls) > 1 else None
+
+        with patch("production.make_client", return_value=self.client), \
+                patch("followup._find_cached_accepted", side_effect=appear_on_retry):
+            self.assertEqual(batch.main(["finish", "test", "--codex", *self.opts]), 0)
+        self.assertEqual(len(calls), 2)
+        self.client.invoke.assert_called_once()
+        self.assertFalse(hasattr(self.client, "replay_only"))
+
     def test_queue_at_least_two_reviews_even_when_saturated(self):
         slots = dict(capacity=20, regular=18, waiting_regular=0)
         self.assertEqual(acceptance.budget(slots, 0), 2)

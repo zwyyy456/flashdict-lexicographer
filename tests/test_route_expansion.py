@@ -81,3 +81,9 @@ class RouteExpansionTests(TestCase):
         manifest = self.flow(1)
         self.assertEqual(manifest["state"], "pending")
         self.assertIn("补编归属不一致", manifest["error"])
+
+    def test_same_target_receives_latest_scope_after_new_obligation(self):
+        self.targets = ["test out"]
+        manifest = self.flow(0)
+        self.assertEqual(manifest["dependencies"]["test"], self.targets)
+        self.assertEqual(self.scopes, [("test out", "补全范围")])

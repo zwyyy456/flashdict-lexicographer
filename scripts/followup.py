@@ -769,6 +769,10 @@ def resolve(doc, cases, db, client, usage, folder):
     return resolve_local(doc, cases, db, client, usage, folder)
 
 
+class ReplayMiss(Exception):
+    """The complete current case set has no reusable acceptance yet."""
+
+
 def resolve_local(doc, cases, db, client, usage, folder):
     """Cache only independently accepted answers. Replay all structural checks on resume."""
     if not cases:
@@ -787,6 +791,8 @@ def resolve_local(doc, cases, db, client, usage, folder):
     cached = _find_cached_accepted(doc, cases, db, folder, origin, s_origin, required)
     if cached is not None:
         return cached
+    if getattr(client, "replay_only", False) is True:
+        raise ReplayMiss()
 
     evidence, paths = {}, {}
     for key, case in cases.items():
