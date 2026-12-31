@@ -108,6 +108,26 @@ class MergeTests(TestCase):
         self.assertEqual(keep["longmanNodes"], [7, 8, 2])
         self.assertEqual(keep["examples"], sense(1)["examples"] + sense(2)["examples"])
 
+    def test_linking_verb_requires_source_grammar_and_keeps_the_other_senses(self):
+        keep = dict(pos="linking_verb", senses=[sense(1), sense(2)], levels={"oxford": {"cefr": "A2"}})
+        other = dict(pos="verb", source=dict(book="ldoce6", node=13), longmanNodes=[13],
+                     senses=[sense(3, "ldoce6"), sense(4, "ldoce6")], levels={"longman": {"spoken": 1}})
+        for s in other["senses"]:
+            s["source"]["entry"] = 13
+        row = dict(pos=["verb"], source=dict(node=13, facts=[]))
+        doc = dict(lexemes=[keep, other], longman=[row])
+        locations = list(entries(doc))
+        with self.assertRaisesRegex(ValueError, "独立词元"):
+            merge_senses(doc, locations, 1, {"from": 3})
+        row["source"]["facts"].append(dict(kind="grammar", text="[linking verb]"))
+        merge_senses(doc, locations, 1, {"from": 3})
+        self.assertEqual(other["senses"], [locations[3][-1]])
+        self.assertEqual(len(doc["lexemes"]), 2)
+        merge_senses(doc, locations, 2, {"from": 4})
+        self.assertEqual(doc["lexemes"], [keep])
+        self.assertEqual(set(keep["levels"]), {"oxford", "longman"})
+        self.assertEqual(keep["senses"][1]["longmanNodes"], [4])
+
     def test_reject_bad_references_disparate_meanings_and_review_sources(self):
         for ordinal, fields in [(1, {"from": True}), (0, {"from": 2}), (1, {"from": 3}),
                                 (1, {"from": 2, "source": {}}), (2, {"from": 1}), (1, {"from": 1})]:

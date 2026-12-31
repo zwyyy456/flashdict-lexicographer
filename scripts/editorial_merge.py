@@ -1,5 +1,5 @@
 """Merge a cited duplicate by frozen ordinal. The original and plan retain both sources."""
-from mode_b import entries, phrase_forms
+from mode_b import entries, phrase_forms, values
 
 
 def _covers(retained, other):
@@ -59,13 +59,20 @@ def merge_senses(candidate, locations, index, fields):
     if other is not lex:
         # A supplementary numeral may duplicate the noun's quantifying use,
         # and a Longman interjection may duplicate an Oxford exclamation/interjection.
-        same_role = ((lex["pos"] == "noun" and other["pos"] == "numeral")
+        linking = (lex["pos"] == "linking_verb" and other["pos"] == "verb"
+                   and any(row.get("pos") == ["verb"] and row["source"]["node"] == source.get("entry")
+                           and "[linking verb]" in values(row, "grammar") for row in candidate.get("longman", [])))
+        same_role = (linking or (lex["pos"] == "noun" and other["pos"] == "numeral")
                      or (lex["pos"] in ("exclamation", "interjection") and other["pos"] == "interjection"))
         if not (same_role and other["source"]["book"] == source["book"] == "ldoce6"
-                and block is lex and phrase is section is other and len(section["senses"]) == 1
+                and block is lex and phrase is section is other
+                and (len(section["senses"]) == 1 or linking or other["pos"] == "interjection")
                 and not other.get("expressions") and other.get("longmanNodes")):
             raise ValueError("不可合并独立词元")
-        _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes"})
+        _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes", "levels"})
+        for key, value in other.get("levels", {}).items():
+            if lex.get("levels", {}).get(key, value) != value:
+                raise ValueError("跨词元合并的分级信息冲突")
     elif block is not phrase:
         if phrase is other:
             raise ValueError("不能将主词义并入短语")
@@ -98,7 +105,12 @@ def merge_senses(candidate, locations, index, fields):
         keep["longmanNodes"] = list(dict.fromkeys(nodes))
     if other is not lex:
         lex["longmanNodes"] = list(dict.fromkeys([*lex.get("longmanNodes", []), *other["longmanNodes"]]))
-        candidate["lexemes"] = [item for item in candidate["lexemes"] if item is not other]
+        if "levels" in other:
+            lex.setdefault("levels", {}).update(other["levels"])
+        if remove_block:
+            candidate["lexemes"] = [item for item in candidate["lexemes"] if item is not other]
+        else:
+            section["senses"] = [s for s in section["senses"] if s is not drop]
     elif remove_block:
         lex["expressions"] = [p for p in lex["expressions"] if p is not phrase]
         if not lex["expressions"]:

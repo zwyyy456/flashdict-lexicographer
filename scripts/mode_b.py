@@ -431,7 +431,8 @@ def distinct_readings(left, right):
 
 def separated_longman(doc, lex, entry):
     """Allow a mapped supplement to leave a mixed POS or unrelated inflection table."""
-    if (doc["type"] != "word" or entry.get("pos") != [lex["pos"]] or not lex.get("senses")
+    numeric = lex["pos"] == "noun" and entry.get("pos") == ["number", "noun"]
+    if (doc["type"] != "word" or (not numeric and entry.get("pos") != [lex["pos"]]) or not lex.get("senses")
             or "inflections" in lex or "expressions" in lex):
         return False
     sources = {s["source"]["node"]: s["source"] for s in leaves(entry)}
@@ -440,6 +441,11 @@ def separated_longman(doc, lex, entry):
     node = entry["source"]["node"]
     parents = [l for l in doc["lexemes"] if l["source"]["book"] == "oaldpe"
                and matches_pos(l, entry)]
+    if numeric:
+        return (len(parents) == 1 and parents[0]["pos"] == "numeral"
+                and node in parents[0].get("longmanNodes", [])
+                and all(set(values(s, "grammar")) & {"[countable]", "[uncountable]"}
+                        for s in lex["senses"]))
     if parents and all(distinct_readings(lex, other) and node not in other.get("longmanNodes", [])
                        for other in parents):
         return True
@@ -491,6 +497,15 @@ def reviewed_title(doc, lex, parent, sense):
     forms = fixed_phrases(parent, sense)
     if (not doc.get("structureVersion") or len(forms) != 1 or compound_heads(forms[0])
             or not sense["source"].get("definitions")):
+        return None
+    if doc.get("type") == "phrasal_verb":
+        # A separable particle can follow the object, but must be present
+        # in the attested title in headword order.
+        tokens = iter(re.findall(r"[a-z]+", forms[0].casefold()))
+        head = doc["headword"].casefold().split()
+        if (len(head) >= 2 and sense["source"].get("entry") in lex.get("longmanNodes", [])
+                and all(token in tokens for token in head)):
+            return forms[0]
         return None
     spellings = {doc["headword"].casefold()}
     spellings.update(f["text"].casefold() for slot in lex.get("inflections", {}).values() for f in slot)

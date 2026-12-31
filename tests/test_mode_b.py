@@ -210,6 +210,18 @@ class ModeBTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "固定表达"):
             product(doc)
 
+    def test_reviewed_particle_title_requires_the_same_source_and_word_order(self):
+        from mode_b import reviewed_title
+        doc = dict(type="phrasal_verb", headword="get off", structureVersion=1)
+        lex = dict(longmanNodes=[5])
+        fact = dict(kind="fixed_expression", text="get somebody off")
+        sense = dict(source=dict(entry=5, facts=[fact], definitions={"en": ["a definition"]}))
+        self.assertEqual(reviewed_title(doc, lex, {}, sense), "get somebody off")
+        self.assertIsNone(reviewed_title(doc, dict(longmanNodes=[4]), {}, sense))
+        for text in ("off you get", "get somebody on"):
+            fact["text"] = text
+            self.assertIsNone(reviewed_title(doc, lex, {}, sense))
+
     def test_missing_pos_frames_require_matching_title_and_source_pos(self):
         from mode_b import added_sense, main_frame, missing_pos
         lex = dict(pos="adjective", source=dict(book="oaldpe"))

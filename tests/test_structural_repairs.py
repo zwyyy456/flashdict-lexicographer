@@ -29,6 +29,54 @@ class StructuralRepairTests(TestCase):
         evidence = {k: [dict(url=f"https://example.org/{k}")] for k in answer}
         return apply_plan(doc, {k: {} for k in answer}, evidence, answer, self.root)
 
+    def test_adopt_uses_only_a_valid_unused_longman_node(self):
+        from mode_b import supplements
+        doc = self.original()
+        fields = body("考验", source="L1")
+        fields["definition"]["en"] = "to put someone's skill to a demanding test"
+        fields["examples"] = [dict(en="The final climb tested our patience.", zh="最后一段爬坡考验了我们的耐心。")]
+
+        def resolve(before, data, mode="auto"):
+            return apply_plan(before, {"q": {"evidence_mode": mode}}, {"q": []},
+                              {"q": ["fix", "朗文原义", 0, [["adopt", 1, data]]]}, self.root)
+
+        before = deepcopy(doc)
+        updated = resolve(doc, fields)
+        self.assertEqual(before, doc)
+        added, = [s for *_, s in entries(updated) if s["source"]["book"] == "ldoce6"]
+        self.assertEqual(added["source"], supplements(doc)["L1"][2]["source"])
+        self.assertEqual(added["definition"], fields["definition"])
+        with self.assertRaisesRegex(ValueError, "已采纳"):
+            resolve(updated, fields)
+        for data in (dict(fields, source="L999"), dict(fields, source={"node": 1}),
+                     dict(fields, title="unrelated"), dict(fields, source="L3")):
+            with self.assertRaises(ValueError):
+                resolve(doc, data)
+        with self.assertRaises(ValueError):
+            resolve(doc, fields, "local")
+        supplements(doc)["L1"][2]["source"]["node"] = 999999
+        with self.assertRaisesRegex(ValueError, "节点"):
+            resolve(doc, fields)
+
+    def test_reviewed_title_is_extracted_from_the_original_book(self):
+        from mode_b import supplements
+        lm = test_mode_b.LM.replace("test for</span>", 'test (something) now</span><span class="def">do this</span>')
+        self.books(lm={"test": lm})
+        prepare(self.root, "test", self.root)
+        doc = build(self.root, "test", reply=fixture.REPLY)[0]
+        doc.pop("structureVersion")
+        fields = body("立即测试", source="L3", titleReview="原题含可选宾语，与动词词元对应")
+        fields["definition"]["en"] = "to find out at once whether something works"
+        plan = [["adopt", 1, fields]]
+        updated = self.repair(doc, plan)
+        self.assertNotIn("structureVersion", doc)
+        phrase = product(updated)["lexemes"][0]["expressions"][-1]
+        self.assertEqual(phrase["text"], "test (something) now")
+        self.assertNotIn("titleReview", phrase)
+        supplements(doc)["L3"][2]["source"]["definitions"]["en"] = ["different"]
+        with self.assertRaisesRegex(ValueError, "朗文原题"):
+            self.repair(doc, plan)
+
     def test_independent_citations_share_one_new_pos_without_losing_sources(self):
         before = self.original()
         plans = [[["add", 0, dict(body(zh, pos="noun"), definition=dict(zh=zh, en=en))]]
@@ -84,6 +132,28 @@ class StructuralRepairTests(TestCase):
         limited["lexemes"][1]["notes"] = [dict(type="usage", zh="仅口语")]
         with self.assertRaisesRegex(ValueError, "感叹词"):
             self.repair(limited, changes)
+        tagged = deepcopy(before)
+        a, b = tagged["lexemes"]
+        a.update(levels={"oxford": {"cefr": "A2"}}, labels={"register": ["informal"]})
+        b.update(levels={"longman": {"frequencyBand": 1}}, labels={"time": ["old-fashioned"]})
+        combined, = self.repair(tagged, changes)["lexemes"]
+        self.assertEqual(combined["levels"], {**a["levels"], **b["levels"]})
+        self.assertNotIn("labels", combined)
+        self.assertEqual([s["labels"] for s in combined["senses"]], [a["labels"], b["labels"]])
+
+    def test_same_pos_split_requires_a_verified_inflection_of_another_word(self):
+        doc = self.original()
+        lex = doc["lexemes"][0]
+        lex["senses"] = [s for g in lex.pop("senseGroups") for s in g["senses"]]
+        lex["inflections"] = {"past": [{"text": "tested"}]}
+        source = next(entries(doc))[-1]["source"]
+        source["facts"] = [dict(node=9, kind="ptof", text="past tense of other", targets=["other#other"])]
+        with self.assertRaisesRegex(ValueError, "其他动词"):
+            self.repair(doc, [["split", 1, {"pos": "verb"}]])
+        with patch("followup._source_draft", return_value=doc):
+            result = self.repair(doc, [["split", 1, {"pos": "verb"}]])
+        self.assertNotIn("inflections", result["lexemes"][1])
+        self.assertEqual(result["lexemes"][1]["senses"][0]["source"], source)
 
     def test_keep_examples_and_distinguish_patterns_from_bilingual_labels(self):
         doc = self.original()

@@ -8,7 +8,8 @@ from unittest.mock import Mock
 
 import batch
 import rolling
-from followup import save_notes, search_request
+from followup import cached_notes, save_notes, search_request
+from review_queue import digest
 from llm import Settings
 from word_v4 import read, write
 
@@ -41,6 +42,27 @@ class ResearchTests(TestCase):
         save_notes(archived, self.origin, query, [self.old])
         write(archived.parent / "unresolved.json", {})
         return archived
+
+    def test_coverage_reuses_only_a_verified_target_page_without_owning_the_path(self):
+        parent = self.folder.parent / "parent"
+        case = dict(coverage=True, origin="parent", question="cover this", evidence="https://example.org/test")
+        notes = [dict(url=case["evidence"], text="confirmed scope")]
+        query, path = search_request("parent", self.first, self.origin, parent)
+        save_notes(path, self.origin, query, notes)
+        lookup = lambda: cached_notes("test", case, self.origin, self.folder)
+        self.assertEqual(lookup(), (None, None))
+        plan = {"Q001": ["target", case["question"], 1, ["test"]]}
+        check = {"Q001": ["pass", "verified", 0]}
+        write(parent / "job/accepted.json", dict(plan=plan, check=check, stamp=digest(["job", plan, check, self.doc])))
+        write(self.work / "rolling/candidates/parent.json",
+              dict(editorial=self.doc, decisions=plan, evidence={"Q001": notes}))
+        self.assertEqual(lookup(), (notes, None))
+        case["evidence"] = "https://example.org/parent"
+        self.assertEqual(lookup(), (None, None))
+        case["evidence"] = notes[0]["url"]
+        write(path, dict(read(path), stamp="invalid"))
+        with self.assertRaisesRegex(ValueError, "来源校验失败"):
+            lookup()
 
     def test_partial_response_only_retries_missing_item_and_verifies_its_own_pages(self):
         self.client.invoke.side_effect = [

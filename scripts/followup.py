@@ -1,7 +1,7 @@
 """Evidence-bound follow-up. The model never writes a document or a source ID."""
 from contextlib import closing
 from copy import deepcopy
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 import json
 
 from editor import overlap, overlap_changes
@@ -86,7 +86,7 @@ def strip_evidence_mode(cases):
     return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
 
 
-STRUCTURE = """有据才改结构。用原义序，先修字段再移动，保留义和限制。新增义用 fix 动作、add 层。短语已有用 phrase.text，新增用 title。labels 用对象。
+STRUCTURE = """用原义序，保留例句和限制。fix 中采纳未用朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]；复杂原题另加 titleReview 说明归属。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
 拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
 
 
@@ -144,33 +144,70 @@ def append(doc, index, payload, source):
 
 def combine_interjections(doc, retagged):
     """Keep all senses when a sourced retag unifies two equivalent POS labels."""
-    for i in reversed(range(len(doc["lexemes"]) - 1)):
-        first, second = doc["lexemes"][i:i+2]
-        if id(first) not in retagged or first["pos"] != second["pos"] or second["source"]["book"] != "ldoce6":
+    for first in list(doc["lexemes"]):
+        if id(first) not in retagged:
             continue
-        allowed = {"pos", "source", "longmanNodes", "senses", "pronunciations"}
-        if (set(first) - allowed or set(second) - allowed or not first.get("senses") or not second.get("senses")
+        matches = [other for other in doc["lexemes"] if other["pos"] == first["pos"]
+                   and other["source"]["book"] == "ldoce6"]
+        if not matches:
+            continue
+        if len(matches) != 1 or sum(lex["pos"] == first["pos"] for lex in doc["lexemes"]) != 2:
+            raise ValueError("同词性的感叹词词元归属不明确")
+        second, = matches
+        allowed = {"pos", "source", "longmanNodes", "senses", "pronunciations", "levels", "labels"}
+        if (set(first) - allowed - {"expressions"} or set(second) - allowed
+                or (first.get("expressions") and first.get("labels") != second.get("labels"))
+                or not first.get("senses") or not second.get("senses")
                 or not first.get("pronunciations") or first["pronunciations"] != second.get("pronunciations")):
             raise ValueError("统一感叹词须有相同且有据的发音，不能合并有独立限制的词元。可保留原词性标记并分词元修订")
+        for key, value in second.get("levels", {}).items():
+            if first.setdefault("levels", {}).setdefault(key, value) != value:
+                raise ValueError("感叹词的分级信息冲突")
+        if first.get("labels") != second.get("labels"):
+            for lex in (first, second):
+                for key, value in lex.pop("labels", {}).items():
+                    for sense in lex["senses"]:
+                        if sense.setdefault("labels", {}).setdefault(key, deepcopy(value)) != value:
+                            raise ValueError("感叹词的义项限制冲突，请核对原始标签")
         first["senses"].extend(second["senses"])
         first["longmanNodes"] = list(dict.fromkeys(first.get("longmanNodes", []) + second["longmanNodes"]))
-        del doc["lexemes"][i+1]
+        doc["lexemes"].remove(second)
 
 
-def split_pos(doc, location, fields):
+def _source_draft(doc, db):
+    from export_editorial import word_draft
+    with closing(connect(db / "oaldpe.sqlite")) as ox, closing(connect(db / "ldoce6.sqlite")) as lm:
+        return word_draft(ox, lm, doc["headword"])
+
+
+def split_pos(doc, location, fields, db):
     """Move one Oxford sense, retaining provenance without leaking header constraints."""
     lex, block, group, sense = location
     source = sense["source"]
-    if (lex is not block or source["book"] != "oaldpe" or fields.keys() != {"pos"}
+    if (lex is not block or source["book"] != "oaldpe" or "pos" not in fields
+            or fields.keys() - {"pos", "pronunciations"}
             or not isinstance(fields["pos"], str) or fields["pos"] not in SUPPORTED_POS
-            or fields["pos"] == lex["pos"] or len(group["senses"]) < 2
+            or len(group["senses"]) < 2
             or not any(item is sense for item in group["senses"])):
         raise ValueError("只能从多义的牛津主词组中拆出一个有效异词性义项")
+    if fields["pos"] == lex["pos"]:
+        if lex["pos"] != "verb" or not lex.get("inflections"):
+            raise ValueError("同词性拆分仅适用于其他动词的屈折形式")
+        _local_node(db, sense)
+        fresh = _source_draft(doc, db)
+        if not (any(s["source"] == source for *_, s in entries(fresh))
+                and any(f.get("kind") in ("ptof", "ppof", "ptppof", "presptof", "thirdpsof")
+                        and any(t.split("#")[0] not in ("", doc["headword"]) for t in f.get("targets", []))
+                        for f in source.get("facts", []))):
+            raise ValueError("同词性拆分须有原书指向其他动词的词形记录")
+    if "pronunciations" in fields and (not lex.get("pronunciations")
+                                      or lex["pronunciations"] != fields["pronunciations"]):
+        raise ValueError("split 只可保留经核实的同音读法")
     group["senses"].remove(sense)
     origin = {k: source[k] for k in ("book", "entry", "node", "lookup", "anchor") if k in source}
     index = next((i for i, lexeme in enumerate(doc["lexemes"])
                   if lexeme["source"]["book"] != "oaldpe"), len(doc["lexemes"]))
-    doc["lexemes"].insert(index, dict(pos=fields["pos"], source=origin, senses=[sense]))
+    doc["lexemes"].insert(index, dict(deepcopy(fields), source=origin, senses=[sense]))
 
 
 def _local_node(db, item):
@@ -203,6 +240,67 @@ def _local_pos(db, doc, pos):
     raise ValueError("本地两书缺少该词性依据，请用 need_web 查证")
 
 
+def reviewed_phrase(doc, lex, row, db, reason):
+    from mode_b import matches_pos, origin, reviewed_title, supplements, values
+    entry, group, sense = row
+    if not nonempty(reason) or not matches_pos(lex, entry):
+        raise ValueError("须核对原题的归属与词性")
+    # Never infer a phrase from the spelling alone. Re-extract the current
+    # source before using the reviewed-title route with an older draft.
+    fresh = _source_draft(doc, db)
+    title = reviewed_title(fresh, lex, group, sense)
+    def matches_source(source):
+        # Earlier exports omitted example sentences. Keep every other fact,
+        # including scope, spelling, grammar, definition and source IDs.
+        if source == sense["source"]:
+            return True
+        older = dict(source, facts=[f for f in source.get("facts", []) if f["kind"] != "example_en"])
+        if not older["facts"]:
+            older.pop("facts")
+        return older == sense["source"]
+
+    if not title or not any(matches_source(s["source"]) and matches_pos(lex, e)
+                            and reviewed_title(fresh, lex, g, s) == title
+                            for e, g, s in supplements(fresh).values()):
+        raise ValueError("须对应同一词头的唯一朗文原题及原义")
+    if "structureVersion" not in doc:
+        if product(doc) != product(dict(doc, structureVersion=fresh["structureVersion"])):
+            raise ValueError("旧底稿的结构与现版不兼容")
+        doc["structureVersion"] = fresh["structureVersion"]
+    owner = sense if values(sense, "fixed_expression") else group
+    block = dict(type="phrase", text=title, source=origin(owner), titleReview=reason)
+    lex.setdefault("expressions", []).append(block)
+    return block
+
+
+def adopt(doc, lex, fields, db):
+    """Use the authoring route and its original node, never a model-supplied source object."""
+    from mode_b import added_sense, addition_route, append_sense, phrase_block, supplements
+    code = fields.get("source")
+    if not isinstance(code, str) or fields.keys() - {"titleReview"} != {"source", "definition", "examples"}:
+        raise ValueError("adopt 需要朗文编号 source、definition 和 examples，可另给 titleReview")
+    row = supplements(doc).get(code)
+    if not row or row[2]["source"]["book"] != "ldoce6":
+        raise ValueError("缺少对应的朗文来源")
+    _local_node(db, row[2])
+    op, reason = addition_route(doc, row, lex)
+    if not op and "titleReview" not in fields:
+        raise ValueError(f"{code} 不可采纳，{reason}")
+    for *_, existing in entries(doc):
+        if (existing["source"]["book"] == "ldoce6" and
+                existing["source"]["node"] == row[2]["source"]["node"]):
+            raise ValueError(f"{code} 已采纳")
+        if existing.get("definition") == fields["definition"]:
+            raise ValueError("已有相同释义")
+    if op:
+        dest = phrase_block(doc, lex, row) if op == "add_expression" else lex
+    else:
+        dest = reviewed_phrase(doc, lex, row, db, fields["titleReview"])
+    new = added_sense(doc, row)
+    new.update(definition=deepcopy(fields["definition"]), examples=deepcopy(fields["examples"]))
+    append_sense(dest, new)
+
+
 def apply_plan(doc, cases, evidence, answer, db):
     if not isinstance(answer, dict) or answer.keys() != cases.keys():
         raise ValueError(f"须逐项裁定 {list(cases)}")
@@ -214,6 +312,7 @@ def apply_plan(doc, cases, evidence, answer, db):
     retagged = set()
     new_lexemes = []
     structural = []
+    check_move_target = []
     escalations = {}
     node = max((s["source"]["node"] for s in senses if s["source"]["book"] == "review"), default=0)
     for key, case in cases.items():
@@ -270,8 +369,8 @@ def apply_plan(doc, cases, evidence, answer, db):
                     _local_node(db, indexed(locations, fields.get("from"))[-1])
                 elif "pos" in fields:
                     _local_pos(db, doc, fields["pos"])
-                elif "lex" in fields:
-                    _local_node(db, indexed(lexemes, fields["lex"]))
+                elif layer == "move" and "lex" in fields:
+                    check_move_target.append(op)
             if layer in ("move", "merge"):
                 if not citation and not local_structural_ok:
                     raise ValueError(f"{key} {layer} 需要独立网页依据")
@@ -280,7 +379,10 @@ def apply_plan(doc, cases, evidence, answer, db):
                     structural.append(op)
                 continue
             if layer == "split" and (citation or local_structural_ok):
-                split_pos(candidate, indexed(locations, index), fields)
+                split_pos(candidate, indexed(locations, index), fields, db)
+                continue
+            if layer == "adopt" and (local_structural_ok or citation):
+                adopt(candidate, indexed(lexemes, index), fields, db)
                 continue
             if layer == "add" and citation:
                 node += 1
@@ -317,7 +419,7 @@ def apply_plan(doc, cases, evidence, answer, db):
             if layer == "entry" and index != 0:
                 raise ValueError(f"{key} entry 编号必须用 0")
             if layer == "group" and "label" in fields and isinstance(fields["label"], str):
-                raise ValueError("group.label 须为含 en、zh 的双语对象。要区分句型请用 group.pattern 英文字符串")
+                raise ValueError('group.label 须为含 en、zh 的双语对象。要区分句型请用 group.patterns 如 [{"text":"test for"}]')
             if layer in ("phrase", "group", "sense"):
                 lex, block, group, sense = indexed(locations, index)
                 if (layer == "phrase" and lex is block) or (layer == "group" and group is block):
@@ -333,7 +435,7 @@ def apply_plan(doc, cases, evidence, answer, db):
                     raise ValueError(f"{layer} {index} {field} 修改冲突或未实改")
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
                     raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
-                                     "相同义的不同句型须分别保留完整释义和例句，可用 group.pattern 区分句型，勿改成空互见")
+                                     "相同义的不同句型须分别保留完整释义和例句，可用 group.patterns 区分句型，勿改成空互见")
                 if field == "pos" and not citation:
                     if not local_structural_ok:
                         raise ValueError(f"{key} 修改词性需要来源")
@@ -354,6 +456,9 @@ def apply_plan(doc, cases, evidence, answer, db):
             merge_senses(candidate, locations, index, fields)
         else:
             from editorial_move import move_sense
+            # A preceding move may have created the destination lexeme.
+            if [action, index, fields] in check_move_target:
+                _local_node(db, indexed(candidate["lexemes"], fields["lex"]))
             move_sense(candidate, locations, index, fields)
     if retagged:
         combine_interjections(candidate, retagged)
@@ -427,6 +532,47 @@ def resolve_origin_of(client):
     return base
 
 
+def linked_notes(word, case, origin, folder):
+    """A verified referral can cite the destination's own dictionary page."""
+    from word_v4 import filename
+    parent, url = case.get("origin"), case.get("evidence")
+    if (not case.get("coverage") or not nonempty(parent) or parent == word
+            or not nonempty(url) or not url.startswith("https://")):
+        return None
+    slug = unquote(urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1])
+    if slug.replace("-", " ").replace("_", " ").casefold() != word.replace("-", " ").casefold():
+        return None
+    job = folder.parent / filename(parent)[:-5]
+    saved = folder.parent.parent.parent / "rolling/candidates" / filename(parent)
+    if not saved.is_file():
+        return None
+    candidate = read(saved)
+    for accepted in sorted(job.glob("*/accepted.json")):
+        record = read(accepted)
+        if record.get("stamp") != digest([accepted.parent.name, record["plan"], record["check"],
+                                           candidate["editorial"]]):
+            continue
+        for key, (action, why, cite, targets) in record["plan"].items():
+            if (action != "target" or word not in targets or why != case["question"]
+                    or record["check"][key][0] != "pass" or not cite):
+                continue
+            for path in sorted((job / "search").glob("*.json")):
+                receipt = read(path)
+                query, notes = receipt["query"], receipt["notes"]
+                if (len(notes) < cite or notes[cite-1]["url"] != url or
+                        not any(row == record["plan"][key] and candidate["evidence"][k] == notes
+                                for k, row in candidate["decisions"].items())):
+                    continue
+                if not query.startswith(SEARCH + "\n") or json.loads(query.split("\n")[-1])[0] != parent:
+                    continue
+                for source in [origin, *LEGACY_SEARCH_ORIGINS]:
+                    if path.stem == digest([source, query]):
+                        if receipt["stamp"] != digest([source, query, notes]):
+                            raise ValueError(f"{parent} 来源校验失败")
+                        return [notes[cite-1]]
+    return None
+
+
 def cached_notes(word, case, origin, folder):
     """Read the exact query first, then the pre-routing version, always checking the stamp."""
     variants = [case]
@@ -442,7 +588,9 @@ def cached_notes(word, case, origin, folder):
             if not notes or record.get("query") != query or record.get("stamp") != digest([source, query, notes]):
                 raise ValueError(f"{word} 来源校验失败")
             return notes, path
-    return None, None
+    # Keep the parent's path private. An unresolved coverage decision must
+    # never move the original word's receipt into the child's archive.
+    return linked_notes(word, case, origin, folder), None
 
 
 def case_variants(cases):

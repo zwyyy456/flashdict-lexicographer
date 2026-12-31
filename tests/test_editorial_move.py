@@ -28,6 +28,20 @@ def document(pos, supplement, count=1):
 
 
 class MoveTests(unittest.TestCase):
+    def test_number_headword_only_splits_senses_with_noun_evidence(self):
+        doc = document("numeral", "noun", 2)
+        primary, extra = doc["lexemes"]
+        primary["longmanNodes"] = [100]
+        source = doc["longman"][0]
+        source["pos"] = ["number", "noun"]
+        for item, original in zip(extra["senses"], source["senses"]):
+            facts = [dict(kind="grammar", text="[countable]")]
+            original["source"]["facts"] = item["source"]["facts"] = facts
+        product(doc)
+        extra["senses"][1]["source"]["facts"].clear()
+        with self.assertRaisesRegex(ValueError, "增补词元"):
+            product(doc)
+
     def test_homograph_needs_distinct_readings_in_both_regions(self):
         doc = document("exclamation", "adverb")
         primary, extra = doc["lexemes"]

@@ -7,7 +7,7 @@ from export_editorial import connect
 from followup import FIELDS
 from word_v4 import filename, read, write
 
-GUIDE = """原稿编号、重合和归属按本地材料核对。缺关键证据且无网页用 need_web，查后仍不足用 unknown。
+GUIDE = """按证据裁定实际缺口。区分收义与标频，重要用法可按确证范围收录，未证实的频率和标签不写。缺关键证据且无网页用 need_web，查后仍不足用 unknown。
 保留互补例句。变体 relations 用 [{"type":"variant","text":"…"}]，notes 用 [{"type":"usage","zh":"…"}]。
 词形各槽为 [{"text":"…"}]，英美读音用 [{"ipa":"…","condition":"适用义项"}]。同一来源新增同音同词性时复用新词元号。"""
 GUIDE += "\n" + "；".join(f"{layer} {','.join(sorted(fields))}" for layer, fields in FIELDS.items())
