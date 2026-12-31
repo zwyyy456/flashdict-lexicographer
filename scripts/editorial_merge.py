@@ -98,7 +98,11 @@ def merge_senses(candidate, locations, index, fields):
                 and (len(section["senses"]) == 1 or linking or other["pos"] == "interjection")
                 and not other.get("expressions") and other.get("longmanNodes")):
             raise ValueError("不可合并独立词元")
-        _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes", "levels"})
+        if other["pos"] == "interjection" and "labels" in other:
+            _check_metadata({"labels": other["labels"]}, [lex, keep], set())
+            _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes", "levels", "labels"})
+        else:
+            _check_metadata(other, [lex], {"source", "pos", "senses", "longmanNodes", "levels"})
         for key, value in other.get("levels", {}).items():
             if lex.get("levels", {}).get(key, value) != value:
                 raise ValueError("跨词元合并的分级信息冲突")

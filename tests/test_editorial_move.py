@@ -28,6 +28,22 @@ def document(pos, supplement, count=1):
 
 
 class MoveTests(unittest.TestCase):
+    def test_original_multiword_variant_can_become_a_phrase_once(self):
+        lex = oxford("exclamation")
+        leaf = deepcopy(lex["senses"][0])
+        leaf["source"].update(node=3, facts=[dict(kind="variant", text="no test")])
+        lex["senses"].append(leaf)
+        doc = dict(headword="test", lexemes=[lex])
+        locations = list(entries(doc))
+        with self.assertRaises(ValueError):
+            move_sense(doc, locations, 2, dict(expression="other test"))
+        move_sense(doc, locations, 2, dict(expression="no test"))
+        self.assertEqual(len(lex["senses"]), 1)
+        self.assertEqual(lex["expressions"][0]["text"], "no test")
+        self.assertIs(lex["expressions"][0]["senses"][0], leaf)
+        with self.assertRaises(ValueError):
+            move_sense(doc, locations, 2, dict(expression="no test"))
+
     def test_regroup_only_exact_unrestricted_expressions(self):
         doc = document("verb", "verb")
         ox, lm = doc["lexemes"]

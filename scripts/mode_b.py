@@ -526,6 +526,26 @@ def reviewed_title(doc, lex, parent, sense):
     return None
 
 
+def matching_phrasal_group(doc, lex, row):
+    """A printed Longman frame can exactly name an existing Oxford group."""
+    entry, parent, sense = row
+    titles = fixed_phrases(parent, sense)
+    if (doc.get("type") != "phrasal_verb" or len(titles) != 1
+            or entry["source"]["node"] not in lex.get("longmanNodes", [])
+            or not matches_pos(lex, entry)):
+        return None
+    matches = [g for g in lex.get("senseGroups", []) if g.get("pattern") == titles[0]]
+    if len(matches) != 1:
+        return None
+    group, = matches
+    if (set(group) == {"pattern", "source", "senses"}
+            and group["source"]["book"] == "oaldpe"
+            and group["senses"][0]["source"]["book"] == "oaldpe"
+            and values(group, "expression_title") == titles):
+        return group
+    return None
+
+
 def validate_additions(doc):
     """Recheck additions against Longman leaves even after manual edits."""
     validate_containers(doc)
@@ -584,7 +604,9 @@ def validate_additions(doc):
         frame = main_frame(doc, (entry, parent, sense))
         if frame and (block is not lex or {"text": frame} not in item.get("patterns", [])):
             raise ValueError(f"{key} 应保留主词义句型 {frame}")
-        if block is lex and fixed_phrases(parent, sense) and not frame:
+        matched = block is lex and group is not block and matching_phrasal_group(
+            doc, lex, (entry, parent, sense)) is group
+        if block is lex and fixed_phrases(parent, sense) and not frame and not matched:
             raise ValueError(f"{key} 是多词固定表达，不能追加为主词义项")
         if new_phrase:
             owner = sense if values(sense, "fixed_expression") else parent
@@ -608,7 +630,7 @@ def validate_additions(doc):
                       and not existing_titles(lex, title))
             if not scoped and block not in existing_titles(lex, title):
                 raise ValueError(f"{key} 与目标短语的固定表达不符")
-        if group is not block:
+        if group is not block and not matched:
             groups = block["senseGroups"]
             # A separate reviewed group may follow the final Longman group.
             last = -2 if groups[-1]["senses"][0]["source"]["book"] == "review" else -1

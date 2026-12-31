@@ -122,6 +122,19 @@ class MergeTests(TestCase):
         self.assertNotIn("expressions", lex)
         self.assertEqual(lex["senses"][0]["longmanNodes"], [2])
 
+    def test_interjection_region_can_be_retained_on_the_matching_sense(self):
+        first = dict(pos="interjection", senses=[sense(1), sense(2)])
+        second = dict(pos="interjection", source=dict(book="ldoce6", node=12), longmanNodes=[12],
+                      senses=[sense(3, "ldoce6")], labels={"region": ["American English"]})
+        doc = dict(lexemes=[first, second])
+        locations = list(entries(doc))
+        with self.assertRaisesRegex(ValueError, "labels"):
+            merge_senses(doc, locations, 1, {"from": 3})
+        first["senses"][0]["labels"] = deepcopy(second["labels"])
+        merge_senses(doc, locations, 1, {"from": 3})
+        self.assertEqual(doc["lexemes"], [first])
+        self.assertNotIn("labels", first["senses"][1])
+
     def test_numeral_keeps_ordered_nodes_and_examples(self):
         keep = sense(1, longmanNodes=[7])
         drop = sense(2, "ldoce6", longmanNodes=[7, 8])

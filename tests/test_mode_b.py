@@ -241,6 +241,22 @@ class ModeBTests(unittest.TestCase):
             fact["text"] = text
             self.assertIsNone(reviewed_title(doc, lex, {}, sense))
 
+    def test_phrasal_group_needs_exact_spelling_and_unrestricted_oxford_frame(self):
+        from mode_b import matching_phrasal_group
+        title = "run over something"
+        doc = dict(type="phrasal_verb")
+        group = dict(pattern=title, source=dict(book="oaldpe", facts=[dict(kind="expression_title", text=title)]),
+                     senses=[dict(source=dict(book="oaldpe"))])
+        lex = dict(pos="verb", senseGroups=[group], longmanNodes=[1])
+        row = (dict(pos=["verb"], source=dict(node=1)), {},
+               dict(source=dict(facts=[dict(kind="fixed_expression", text=title)])))
+        self.assertIs(matching_phrasal_group(doc, lex, row), group)
+        with patch.dict(group, pattern="run somebody over"):
+            self.assertIsNone(matching_phrasal_group(doc, lex, row))
+        with patch.dict(group, labels={"register": ["formal"]}):
+            self.assertIsNone(matching_phrasal_group(doc, lex, row))
+        self.assertIsNone(matching_phrasal_group(doc, dict(lex, longmanNodes=[2]), row))
+
     def test_embedded_phrasal_heading_cannot_use_a_siblings_sense(self):
         from mode_b import reviewed_title
         fact = dict(kind="fixed_expression", text="play somebody along")

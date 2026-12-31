@@ -86,8 +86,8 @@ def strip_evidence_mode(cases):
     return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
 
 
-STRUCTURE = """用原义序，保留例句和限制。fix 中采纳未用朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]；复杂原题另加 titleReview 说明归属。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
-拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，单义朗文短语移入同题牛津短语用 {"phrase":目标义序}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
+STRUCTURE = """用原义序，保留例句和限制。fix 采纳朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]，复杂原题加 titleReview 说明归属，归入同名短语动词组再加 groupPattern 原句型。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
+拆词性 ["split",n,{"pos":"词性"}]，移义 ["move",n,{"lex":词元号}]，目标也可用 pos 新词性、phrase 同题短语义序或 expression 牛津多词变体原文。合并 ["merge",保留义序,{"from":被并义序}]，通常保留在前义。"""
 
 
 def compact(obj):
@@ -304,9 +304,9 @@ def reviewed_phrase(doc, lex, row, db, reason, original=None):
 
 def adopt(doc, lex, fields, db, original=None):
     """Use the authoring route and its original node, never a model-supplied source object."""
-    from mode_b import added_sense, addition_route, append_sense, phrase_block, supplements
+    from mode_b import added_sense, addition_route, append_sense, matching_phrasal_group, phrase_block, supplements
     code = fields.get("source")
-    if not isinstance(code, str) or fields.keys() - {"titleReview"} != {"source", "definition", "examples"}:
+    if not isinstance(code, str) or fields.keys() - {"titleReview", "groupPattern"} != {"source", "definition", "examples"}:
         raise ValueError("adopt 需要朗文编号 source、definition 和 examples，可另给 titleReview")
     row = supplements(doc).get(code)
     if not row or row[2]["source"]["book"] != "ldoce6":
@@ -321,7 +321,11 @@ def adopt(doc, lex, fields, db, original=None):
             raise ValueError(f"{code} 已采纳")
         if existing.get("definition") == fields["definition"]:
             raise ValueError("已有相同释义")
-    if op:
+    if "groupPattern" in fields:
+        dest = matching_phrasal_group(doc, lex, row)
+        if dest is None or dest["pattern"] != fields["groupPattern"] or not nonempty(fields.get("titleReview")):
+            raise ValueError("须核实两书同属该短语动词且题名与目标组句型完全一致")
+    elif op:
         dest = phrase_block(doc, lex, row) if op == "add_expression" else lex
     else:
         dest = reviewed_phrase(doc, lex, row, db, fields["titleReview"], original)

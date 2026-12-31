@@ -2,7 +2,7 @@
 from copy import deepcopy
 
 from export_editorial import SUPPORTED_POS, matches_pos
-from mode_b import append_sense, distinct_readings, existing_titles, origin
+from mode_b import append_sense, distinct_readings, existing_titles, origin, values
 
 
 def move_phrase(locations, row, target):
@@ -41,6 +41,18 @@ def move_sense(candidate, locations, index, fields):
     if (lex is not block or group is not lex or not any(item is lex for item in lexemes)
             or not any(item is sense for item in old) or source["book"] not in ("oaldpe", "ldoce6")):
         raise ValueError("只能移动仍在原处的未分组主词义")
+    if fields.keys() == {"expression"}:
+        title = fields["expression"]
+        if (source["book"] != "oaldpe" or len(old) < 2 or not isinstance(title, str)
+                or len(title.split()) < 2 or values(sense, "variant") != [title]
+                or candidate["headword"].casefold() not in title.casefold().split()
+                or existing_titles(lex, title)):
+            raise ValueError("短语须对应原书唯一的多词变体且未重复收录")
+        old.pop(next(i for i, item in enumerate(old) if item is sense))
+        expressions = lex.setdefault("expressions", [])
+        at = next((i for i, b in enumerate(expressions) if b["source"]["book"] != "oaldpe"), len(expressions))
+        expressions.insert(at, dict(type="phrase", text=title, source=origin(sense), senses=[sense]))
+        return
     entry = None
     if source["book"] == "ldoce6":
         entry = next((e for e in candidate["longman"] if e["source"]["node"] == source["entry"]), None)
