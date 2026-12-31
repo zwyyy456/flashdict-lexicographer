@@ -62,6 +62,18 @@ class MergeTests(TestCase):
         merge_senses(doc, locations, 1, {"from": 5})
         self.assertEqual(doc["lexemes"][0]["senseGroups"], groups[:1])
 
+    def test_alternatives_may_reverse_only_in_the_same_slot(self):
+        groups = [dict(pattern="a/b with/against", senses=[sense(1)]),
+                  dict(pattern="against/with a/b", senses=[sense(2)])]
+        doc = dict(lexemes=[dict(pos="verb", senseGroups=groups)])
+        locations = list(entries(doc))
+        with self.assertRaisesRegex(ValueError, "句型"):
+            merge_senses(doc, locations, 1, {"from": 2})
+        groups[1]["pattern"] = "a/b against/with"
+        merge_senses(doc, locations, 1, {"from": 2})
+        self.assertEqual(groups[0]["pattern"], "a/b with/against")
+        self.assertEqual(len(list(entries(doc))), 1)
+
     def test_no_loss_of_qualifiers_variants_or_sibling_phrases(self):
         a = dict(type="idiom", text="bet the farm/ranch", senses=[sense(1)])
         b = dict(type="idiom", text="bet the ranch", senses=[sense(2)])

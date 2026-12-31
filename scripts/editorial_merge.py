@@ -28,7 +28,12 @@ def _location(locations, current, index):
 def _patterns(value):
     if not isinstance(value, str):
         raise ValueError("合并句型须为文本")
-    return {p.strip() for p in value.split("|")}
+    # Alternate spellings in a slot can be listed in reverse order. Keep
+    # slot boundaries, order and spelling in the published pattern.
+    def slot(token):
+        parts = token.split("/")
+        return tuple(sorted(parts)) if all(p.isalpha() for p in parts) else (token,)
+    return {tuple(slot(t) for t in p.split()) for p in value.split("|")}
 
 
 def merge_senses(candidate, locations, index, fields):

@@ -1,8 +1,31 @@
-"""Move existing main senses only. The caller requires an independent citation."""
+"""Redistribute sourced senses without discarding a title or extending a label."""
 from copy import deepcopy
 
 from export_editorial import SUPPORTED_POS, matches_pos
-from mode_b import distinct_readings, origin
+from mode_b import append_sense, distinct_readings, existing_titles, origin
+
+
+def move_phrase(locations, row, target):
+    """Rehome a single Longman addition under its attested Oxford expression."""
+    if type(target) is not int or not 1 <= target <= len(locations):
+        raise ValueError("目标短语义序无效")
+    lex, block, group, sense = row
+    other, dest, _, _ = locations[target - 1]
+    blocks = lex.get("expressions", [])
+    if (other is not lex or dest is block or group is not block
+            or any(not any(b is item for b in blocks) for item in (block, dest))
+            or dest["source"]["book"] != "oaldpe" or block["source"]["book"] != "ldoce6"
+            or sense["source"]["book"] != "ldoce6" or block.get("type") != "phrase"
+            or len(block.get("senses", [])) != 1 or block["senses"][0] is not sense
+            or set(block) - {"text", "source", "type", "senses"}
+            or set(dest) - {"text", "source", "type", "senses", "senseGroups", "variants"}):
+        raise ValueError("限同词元单义朗文短语移到牛津原题，先逐义核对并保留共有标签")
+    remaining = [b for b in blocks if b is not block]
+    matches = existing_titles(dict(expressions=remaining), block["text"])
+    if len(matches) != 1 or matches[0] is not dest:
+        raise ValueError("目标短语须唯一且完整保留朗文原题")
+    lex["expressions"] = remaining
+    append_sense(dest, sense)
 
 
 def move_sense(candidate, locations, index, fields):
@@ -10,6 +33,8 @@ def move_sense(candidate, locations, index, fields):
     if type(index) is not int or not 1 <= index <= len(locations) or not isinstance(fields, dict):
         raise ValueError("移动须指定有效的原义序及目标")
     lex, block, group, sense = locations[index - 1]
+    if fields.keys() == {"phrase"}:
+        return move_phrase(locations, locations[index - 1], fields["phrase"])
     lexemes = candidate["lexemes"]
     old = lex.get("senses", [])
     source = sense["source"]

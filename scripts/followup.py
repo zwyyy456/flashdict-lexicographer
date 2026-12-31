@@ -87,7 +87,7 @@ def strip_evidence_mode(cases):
 
 
 STRUCTURE = """用原义序，保留例句和限制。fix 中采纳未用朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]；复杂原题另加 titleReview 说明归属。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
-拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
+拆词性 ["split",n,{"pos":"词性"}]，移主词义 ["move",n,{"lex":目标词元号}] 或 {"pos":"词性"}，单义朗文短语移入同题牛津短语用 {"phrase":目标义序}，合并重复义 ["merge",较前义序,{"from":较后义序}]。"""
 
 
 def compact(obj):
@@ -371,6 +371,8 @@ def apply_plan(doc, cases, evidence, answer, db):
                     _local_pos(db, doc, fields["pos"])
                 elif layer == "move" and "lex" in fields:
                     check_move_target.append(op)
+                elif layer == "move" and "phrase" in fields:
+                    _local_node(db, indexed(locations, fields["phrase"])[-1])
             if layer in ("move", "merge"):
                 if not citation and not local_structural_ok:
                     raise ValueError(f"{key} {layer} 需要独立网页依据")

@@ -28,6 +28,27 @@ def document(pos, supplement, count=1):
 
 
 class MoveTests(unittest.TestCase):
+    def test_regroup_only_exact_unrestricted_expressions(self):
+        doc = document("verb", "verb")
+        ox, lm = doc["lexemes"]
+        first = dict(type="idiom", text="test me", senses=ox.pop("senses"), source=ox["source"])
+        extra = dict(type="phrase", text="test you", senses=lm["senses"], source=lm["source"])
+        ox["expressions"] = [first, extra]
+        doc["lexemes"] = [ox]
+        locations = list(entries(doc))
+        with self.assertRaisesRegex(ValueError, "原题"):
+            move_sense(doc, locations, 2, dict(phrase=1))
+        first.update(text="test me | test you", labels={"register": ["formal"]})
+        with self.assertRaisesRegex(ValueError, "标签"):
+            move_sense(doc, locations, 2, dict(phrase=1))
+        first["senses"][0]["labels"] = first.pop("labels")
+        move_sense(doc, locations, 2, dict(phrase=1))
+        self.assertIs(first["senses"][1], lm["senses"][0])
+        self.assertNotIn("labels", first["senses"][1])
+        self.assertEqual(ox["expressions"], [first])
+        with self.assertRaises(ValueError):
+            move_sense(doc, locations, 2, dict(phrase=1))
+
     def test_number_headword_only_splits_senses_with_noun_evidence(self):
         doc = document("numeral", "noun", 2)
         primary, extra = doc["lexemes"]
