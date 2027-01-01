@@ -80,7 +80,7 @@ def select(pool, seed, check, count=3000):
 
 
 def load_groups(folder):
-    """Only an explicitly exhausted selection may end in a partial batch."""
+    """Verify the frozen selection before scheduling any work."""
     path = folder / "selection.json"
     meta = read(path) if path.is_file() else {}
     size = 3000
@@ -89,6 +89,13 @@ def load_groups(folder):
         if type(size) is not int or not 1 <= size <= 3000 or size + len(meta["rejected"]) != meta["candidates"]:
             raise ValueError("末批选词数量不符")
     words = (folder / "words.txt").read_text().splitlines()
+    if meta.get("kind") == "phrasal_verbs":
+        from review_queue import digest
+        plan = read(folder / "pv-plan.json")
+        size = len(words)
+        if (not size or words != plan["words"] or meta.get("selected") != size
+                or meta.get("plan") != digest(plan) or set(read(folder / "sources.json")) != set(words)):
+            raise ValueError("短语动词任务与取材清单不符")
     if len(words) != size or len(set(words)) != size or not all(words):
         raise ValueError("词表数量不符或含重复词头")
     directory = folder / "groups"

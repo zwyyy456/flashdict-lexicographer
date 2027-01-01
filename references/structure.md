@@ -107,3 +107,16 @@ SELECT p.book, p.lookup, p.title, p.node, group_concat(DISTINCT m.sense) AS sens
 FROM form f JOIN phrase p USING(book,node) LEFT JOIN meaning m USING(book,node)
 WHERE f.norm='as well as' GROUP BY p.book, p.node;
 ```
+
+## 短语动词批次
+
+从引用核查的 `evidence.json` 冻结任务。每项含目标拼写、任务主词、优先级、来源引用、牛津结构组、朗文短语节点及在库线索。每个拼写独立交稿，同组形式保留在相同的逻辑分组。复用目标另见 `pv-plan.json` 的 `reuse`，不交给主队列重写。
+
+```sh
+B=work/pv-batch
+E=work/pv-audit/results/evidence.json
+uv run --script scripts/pv_batch.py freeze "$B" "$E"
+uv run --script scripts/pv_batch.py preflight "$B" "$E"
+```
+
+预检逐项核对两书来源，核对通过后用[分组命令](api.md#整批自动运行)运行。朗文按短语索引或原库跳转找候选，核对父动词、结构节点和标题。同形词按原词头读音绑定。索引命中只提供材料，不能代替判义。

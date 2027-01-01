@@ -5,7 +5,7 @@ description: 独立裁定 FlashDict 审核意见，最小修订并复核，追�
 
 # FlashDict 责任编辑
 
-先读[共同标准](../references/quality.md)和[补丁约定](references/revision.md)。逐词独立，先核对原稿和两书，再看意见。达标用 reject，实质问题用 accept 或 partial，缺直接证据用 defer。按原义序最小实改，结构调整用 manual，其他重要风险记入 risks。
+按[共同标准](../references/quality.md)和[补丁约定](references/revision.md)先核原稿与两书，再看意见。短语变体只共享有据的义项。达标用 reject，实质问题用 accept 或 partial，缺证用 defer。按原义序最小实改，结构调整用 manual，其他重要风险记入 risks。
 
 保留原稿和审核记录。按[运行说明](../references/api.md)依次执行 edit、recheck、finalize。独立复核只看两版、证据和变更位置。等效润色判 same，关联补丁共同回退。
 

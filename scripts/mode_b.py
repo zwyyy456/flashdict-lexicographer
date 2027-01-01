@@ -8,8 +8,8 @@ from export_editorial import (SUPPORTED_POS, add, canonical_pos, facts, grammar,
 
 PROMPT = QUALITY + "\n" + """独立编写 FlashDict。只读本题，输出纯 JSON 至 source.json。
 {"lexemes":[{"senses":[{"definition":{"zh":"精确中释","en":"简明英文释义"},"examples":[{"en":"能区分本义的原创例句","zh":"自然中译"}]}]}]}
-按牛津 O 的词元、组、义和短语原序写，不合并、删拆或重排。逐项核对朗文 L 与跨条归属。重要用法优先融入现义，仅独立缺义按增补权限追加到对应 senses 末尾，标 "source":"L数字"。
-中释自然精确，英释优先 A2–B1，避免循环和生僻同义词。每义至少一例，含目标形式。不同重要用法加互补例句。逐例反选并核对例译，避免套改原书。
+按牛津 O 的词元、组、义和短语原序写，不合并、删拆或重排。逐项核对朗文 L 与跨条归属。重要用法融入现义，独立缺义按权限增补。
+英释优先 A2–B1，避免循环和生僻同义词。每义至少一例，含目标形式。重要用法加互补例句。逐例反选，核对例译。
 必要的 notes 用 [{"type":"usage","zh":"…"}]，type 也可为 common_mistake 或 distinction。首稿不写 explanation。词形、标签、搭配表和关系由程序处理。"""
 
 
@@ -77,6 +77,14 @@ def compound_heads(form):
     return parts if all(re.fullmatch(r"[A-Za-z]+(?:-[A-Za-z]+)+", p) for p in parts) else []
 
 
+def phrasal_frame(headword, title):
+    """Only object slots and a separability mark may interrupt the head."""
+    words = title.replace("↔", " ").split()
+    slots = {"somebody", "something", "somebody/something", "something/somebody"}
+    fixed = [w for w in words if w not in slots and not (w.startswith("(") and w.endswith(")") and w[1:-1] in slots)]
+    return bool(fixed) and words[0] == fixed[0] and " ".join(fixed) == headword
+
+
 def main_frame(doc, row):
     """Recognize attested frames that belong on a main sense, not a separate idiom."""
     entry, group, sense = row
@@ -92,6 +100,8 @@ def main_frame(doc, row):
             return "a/an … " + doc["headword"]
     if entry.get("pos") != ["verb"]:
         return None
+    if doc["type"] == "phrasal_verb" and phrasal_frame(doc["headword"], title):
+        return title
     if doc.get("structureVersion"):
         if title == "be " + doc["headword"] and title.endswith("ed"):
             return title
@@ -205,11 +215,21 @@ def existing_titles(lex, title):
     return matches
 
 
+def phrasal_owner(doc, lex, entry):
+    # normalize_additions uses a shallow copy of the lexeme with a private
+    # expressions list. Compare the Oxford node, not the dictionary object.
+    return any(owner["source"]["node"] == lex["source"]["node"]
+               and other["source"]["node"] == entry["source"]["node"]
+               for owner, other, _, _ in lexeme_pairs(doc))
+
+
 def addition_route(doc, row, lex):
     """A route only authorizes a destination. The writer must still establish a missing meaning."""
     entry, group, sense = row
     if not matches_pos(lex, entry):
         return None, "词性不匹配"
+    if doc["type"] == "phrasal_verb" and not phrasal_owner(doc, lex, entry):
+        return None, "短语来源与目标词元不匹配"
     forms = fixed_phrases(group, sense)
     if any(compound_heads(form) for form in forms):
         return None, "复合词须查独立词条"
@@ -240,9 +260,10 @@ def addition_options(doc):
             yield code, "已增补，不再追加"
             continue
         options = []
-        reason = "无对应词性"
+        pv = doc["type"] == "phrasal_verb"
+        reason = "短语来源与目标词元不匹配" if pv else "无对应词性"
         for i, lex in enumerate(doc["lexemes"], 1):
-            if matches_pos(lex, row[0]):
+            if matches_pos(lex, row[0]) and (not pv or phrasal_owner(doc, lex, row[0])):
                 op, reason = addition_route(doc, row, lex)
                 if op:
                     options.append(f"{reason} {op} 词元{i}")
@@ -264,12 +285,10 @@ def author_text(doc, hints=()):
     if any("senseGroups" in b for lex in doc["lexemes"] for b in [lex, *lex.get("expressions", [])]):
         lines.append("组仅供理解。同一词元或短语的各组按序连续写入同一个 senses。")
     if doc.get("longman"):
-        lines.append("下列权限仅说明如何增补。只追加确有必要且未覆盖的独立义，不为搭配、变体或罕见细分另立义项。"
-                     "add_sense 写在指定词元 senses 末尾，句型由程序保留。add_expression 也写在该词元 senses 末尾，"
-                     "程序自动归入短语。斜杠并列共用原题，每个 L 只交一次。"
-                     "只交 source、definition、examples 和必要 notes，不回传标题或操作名。"
-                     "牛津缺词性且允许增加时，在 lexemes 末尾另加一个 {\"senses\":[…]}，逐义标 source，不填 pos。"
-                     "无法归属的内容不自行建条，审核会逐项核对全部 L。")
+        lines.append('只补重要独立缺义。add_sense 和 add_expression 均追加到指定词元 senses 末尾，每义标 "source":"L数字"，'
+                     '每个 L 只用一次。程序保留句型、归入短语。只交 source、definition、examples 和必要 notes。')
+        if any(missing_pos(doc, e) for e in doc["longman"]):
+            lines.append('允许补词性时在 lexemes 末尾追加 {"senses":[…]}，逐义标 source，不填 pos。')
         lines.extend(f"{key} {hint}" for key, hint in addition_options(doc))
     return "\n".join([*lines, "", "分义与用法参考", materials(doc, hints, writing=True)])
 
@@ -323,7 +342,8 @@ def materials(doc, hints=(), *, writing=False):
                 lines.append("参见 " + link.get("lookup", link["text"]))
     codes = iter(sources)
     for entry in doc.get("longman", []):
-        lines.append("朗文 " + ", ".join(entry.get("pos", [])) + " " + detail(entry, writing))
+        title = " | ".join(values(entry, "expression_title"))
+        lines.append(" ".join(filter(None, ("朗文", ", ".join(entry.get("pos", [])), title, detail(entry, writing)))))
         lines.extend(boxes(entry, writing))
         if not sections(entry):
             lines.extend(values(entry, "reference", "phrasal_verb"))
@@ -603,15 +623,21 @@ def validate_additions(doc):
             raise ValueError(f"{key} 与增补词元的朗文来源不符")
         if entry.get("pos") and not matches_pos(lex, entry):
             raise ValueError(f"{key} 与目标词元 {lex['pos']} 词性不符")
+        if doc["type"] == "phrasal_verb" and not phrasal_owner(doc, lex, entry):
+            raise ValueError(f"{key} 短语来源与目标词元不匹配")
         if (block is lex and not lex.get("expressions") and not lex.get("relations")
                 and sections(lex)[0]["senses"][0]["source"]["book"] == "ldoce6"
                 and entry["source"]["node"] not in lex.get("longmanNodes", [])):
             raise ValueError(f"{key} 与仅有词头的词元所匹配的朗文来源不符")
         frame = main_frame(doc, (entry, parent, sense))
-        if frame and (block is not lex or {"text": frame} not in item.get("patterns", [])):
-            raise ValueError(f"{key} 应保留主词义句型 {frame}")
         matched = block is lex and group is not block and matching_phrasal_group(
             doc, lex, (entry, parent, sense)) is group
+        # Older reviewed phrases can already carry the frame on their heading.
+        if frame and not matched:
+            if block is lex and {"text": frame} not in item.get("patterns", []):
+                raise ValueError(f"{key} 应保留主词义句型 {frame}")
+            if block is not lex and doc["type"] != "phrasal_verb":
+                raise ValueError(f"{key} 应保留主词义句型 {frame}")
         if block is lex and fixed_phrases(parent, sense) and not frame and not matched:
             raise ValueError(f"{key} 是多词固定表达，不能追加为主词义项")
         if new_phrase:
@@ -655,6 +681,10 @@ def added_sense(doc, row):
     # guesses from text matches, or restrictions scoped to examples/variants.
     constraints = {}
     frame = main_frame(doc, row)
+    if doc["type"] == "phrasal_verb" and not fixed_phrases(group, sense):
+        titles = values(entry, "expression_title")
+        if len(titles) == 1 and titles[0] != doc["headword"] and phrasal_frame(doc["headword"], titles[0]):
+            frame = titles[0]
     inherit = not fixed_phrases(group, sense) or (doc.get("structureVersion") and frame)
     scopes = [entry] if len(entry.get("pos", [])) == 1 and inherit else []
     if group is not entry:

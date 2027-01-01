@@ -114,6 +114,9 @@ def compile_word(work, word, db, index, resume, client, usage):
     if f"词头 {word}" not in prompt.splitlines():
         raise ValueError("题面与词头不符，请核对 author.txt")
     prompt = prompt.replace("输出纯 JSON 至 source.json", "直接返回纯 JSON", 1)
+    coverage = work / "coverage" / path.name
+    if coverage.is_file():
+        prompt += "\n补编线索（以两书为准，写全本词，不套用同组特有义）" + json.dumps(read(coverage), ensure_ascii=False)
     if client is None:
         return dict(status="prepared", prompt_chars=len(prompt))
     _, used = generate(client, usage, prompt, job / "build",

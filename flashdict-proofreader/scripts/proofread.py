@@ -374,6 +374,9 @@ def evidence_for(work, doc, db, index=None, scope=None):
     """Prepare a single selected word's evidence. Do not edit or recompile it."""
     report = check(doc, db)
     report["additionOptions"] = dict(addition_options(doc))
+    coverage = work / "coverage" / filename(doc["headword"])
+    if coverage.is_file():
+        report["补编线索（核对本词覆盖和变体范围）"] = read(coverage)
     stem = filename(doc["headword"])[:-5]
     normalized = work / "jobs" / stem / "build/normalization.json"
     report["held"] = [c["code"] for c in read(normalized) if "held" in c] if normalized.exists() else []

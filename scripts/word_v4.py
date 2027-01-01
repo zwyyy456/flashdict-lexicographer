@@ -84,7 +84,7 @@ def prepare(work, word, db, index=None):
     if editorial.exists() or folder.exists() or (work / "dictionary" / filename(word)).exists():
         raise FileExistsError(f"{word}: 已有任务或底稿，请使用原任务或新工作目录")
     with closing(connect(db / "oaldpe.sqlite")) as ox, closing(connect(db / "ldoce6.sqlite")) as lm:
-        doc = word_draft(ox, lm, word)
+        doc = word_draft(ox, lm, word, index)
         EDITORIAL.validate(doc)
         hints = list(cross_hints(doc, ox, index))
     text = author_text(doc, hints)

@@ -16,6 +16,8 @@ import unicodedata
 from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
 
+from extract_phrase_links import norm as phrase_norm
+
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 SUPPORTED_POS = set(json.loads((ASSETS / "entry.v4.schema.json").read_text(encoding="utf8"))["$defs"]["pos"]["enum"])
 WORDS = "advice borrow expensive bank order match give go turn as if to refuse left bow".split()
@@ -505,8 +507,19 @@ def lexeme_pairs(doc):
         matches = [e for e in doc.get("longman", []) if matches_pos(lex, e)]
         basis, match = "pos", pos
         if doc.get("type") == "phrasal_verb":
-            matches = [e for e in matches if doc["headword"] in facts(e["source"], "expression_title")]
             basis, match = "expression", doc["headword"]
+            nodes = {c["node"] for c in lex.get("longmanCandidates", [])
+                     if c["basis"] == basis and c["match"] == match}
+            if nodes:
+                for entry in matches:
+                    if entry["source"]["node"] in nodes:
+                        yield lex, entry, basis, match
+                continue
+            # Older drafts only recorded the literal printed title. Never infer
+            # a homograph assignment merely because one of the titles is bare.
+            if len(doc["lexemes"]) != 1:
+                continue
+            matches = [e for e in matches if match in facts(e["source"], "expression_title")]
         elif len(matches) > 1:
             ipa = {p["ipa"] for p in lex.get("pronunciations", {}).get("uk", [])}
             matches = [e for e in matches if ipa.intersection(facts(e["source"], "pronunciation")[:1])]
@@ -773,30 +786,105 @@ class MissingLexeme(ValueError):
     """No matching Oxford entry. Do not confuse malformed source data with absence."""
 
 
-def word_draft(ox, lm, word):
+def phrasal_nodes(lm, word, index):
+    """Resolve attested Longman aliases. Keep every target of a shared key."""
+    if index is not None:
+        return {node: (base, entry, title) for node, base, entry, title in index.execute("""
+            SELECT p.node,p.lookup,p.entry,p.title FROM form f JOIN phrase p USING(book,node)
+            WHERE f.book='ldoce6' AND f.norm=? AND p.kind='phrasal_verb'""", (phrase_norm(word),))}
+    # The optional index is derived from these same query pages and redirects.
+    pending, seen, targets = {word}, set(), {}
+    while pending:
+        key = pending.pop()
+        seen.add(key)
+        pending.update(k for k, in lm.execute("""
+            SELECT l.target_key FROM pages p JOIN links l ON l.page_id=p.id
+            WHERE p.lookup=? AND l.relation='redirect'""", (key,)) if k not in seen)
+        for node, base, entry in lm.execute("""
+                SELECT n.id,p.lookup,n.entry_id FROM expression_sources x
+                JOIN nodes n ON n.id=x.target_node JOIN pages p ON p.id=n.page_id
+                WHERE x.lookup=? AND n.kind='phrasal_verb' AND n.box_id IS NULL""", (key,)):
+            targets[node] = (base, entry, None)
+    return targets
+
+
+def phrasal_base(verbs, word, tree):
+    """A stale href fragment is not enough to distinguish two homographs."""
+    hm = attrs(tree.rows[tree.root]).get("hm")
+    bases = []
+    for verb in verbs:
+        for ref in verb.collect(verb.root)["source"].get("facts", []):
+            if (ref["kind"] != "pvref" or ref["text"] != word
+                    or ref["targets"][0].split("#")[0] != tree.lookup):
+                continue
+            if hm and not any(r["cls"] == "xhm" and verb.text(r) == hm
+                              for r in verb.under(verb.rows[ref["node"]])):
+                continue
+            bases.append(verb)
+            break
+    return bases[0] if len(bases) == 1 else None
+
+
+def base_reading(tree):
+    # Longman /tiə/ and Oxford /tɪə(r)/ use different UK conventions.
+    ipa = tree.first(tree.root, "pronunciation") or ""
+    return ipa.strip("/").removesuffix("(r)").replace("iə", "ɪə")
+
+
+def phrasal_material(ox, lm, word, main, index):
+    targets = phrasal_nodes(lm, word, index)
+    # "not care for" and "get caught up in" are listed under care and catch.
+    # Check explicit Oxford phrasal references, not general cross-references.
+    parents = {p for p, in ox.execute("""
+        SELECT p.lookup FROM links l JOIN nodes n ON n.id=l.node_id JOIN pages p ON n.page_id=p.id
+        WHERE l.target_key=? AND n.cls='Ref' AND EXISTS (
+            SELECT 1 FROM nodes b WHERE b.page_id=n.page_id AND b.kind='phrasal_references'
+            AND n.id BETWEEN b.id AND b.last_id)""", (main[0][0].lookup,))}
+    base = next(iter(parents)) if len(parents) == 1 else word.split()[0]
+    verbs = trees(ox, "oaldpe", base)
+    readings = defaultdict(list)
+    for tree, lex in main:
+        if not sections(lex) or any("senses" not in g for g in sections(lex)):
+            resolve_phrasal_header(ox, word, lex, verbs)
+        owner = phrasal_base(verbs, word, tree)
+        if owner:
+            lex["inflectionBase"] = owner.origin(owner.root)
+            if ipa := base_reading(owner):
+                readings[ipa].append(lex)
+    pending = {node for node, (parent, _, _) in targets.items() if parent == base}
+    for tree in trees(lm, "ldoce6", base):
+        for node in tree.groups[tree.root]:
+            if tree.rows[node]["kind"] != "phrasal_verb":
+                continue
+            title = tree.first(node, "expression_title")
+            if node in targets:
+                parent, entry, printed = targets[node]
+                if parent != tree.lookup or entry != tree.root or printed not in (None, title):
+                    raise ValueError(f"{word}: 朗文短语索引与结构库不一致，节点 {node}")
+                pending.discard(node)
+            elif title != word:
+                continue
+            # Each distinct structure is material, not a decision to add a sense.
+            owners = [main[0][1]] if len(main) == 1 else readings[base_reading(tree)]
+            if len(owners) == 1:
+                add(owners[0], "longmanCandidates", dict(node=node, basis="expression", match=word))
+            yield tree.longman(node)
+    if pending:
+        raise ValueError(f"{word}: 朗文短语节点不在源词下 {sorted(pending)}")
+
+
+def word_draft(ox, lm, word, index=None):
     """Select all homographs, preserving the actual lookup key in each source."""
     main = [(tree, lex) for tree in trees(ox, "oaldpe", word) for lex in oxford_lexemes(tree)]
     if not main:
         raise MissingLexeme(f"{word}: no Oxford lexeme with a POS and this spelling")
     doc = dict(schemaVersion=4, structureVersion=1, type="word", headword=word,
                lexemes=[lex for _, lex in main])
-    other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]
     if all(tree.pos == ["phrasal verb"] for tree, _ in main):
         doc["type"] = "phrasal_verb"
-        base = word.split()[0]
-        verbs = trees(ox, "oaldpe", base)
-        for lex in doc["lexemes"]:
-            if not sections(lex) or any("senses" not in g for g in sections(lex)):
-                resolve_phrasal_header(ox, word, lex, verbs)
-            # Inflect only from a unique base entry that actually links to this phrase.
-            bases = [t for t in verbs if any(
-                f["kind"] == "pvref" and f["text"] == word
-                and f["targets"][0].split("#")[0] == lex["source"]["lookup"]
-                for f in t.collect(t.root)["source"].get("facts", []))]
-            if len(bases) == 1:
-                lex["inflectionBase"] = bases[0].origin(bases[0].root)
-        other.extend(t.longman(i) for t in trees(lm, "ldoce6", base) for i in t.groups[t.root]
-                     if t.rows[i]["kind"] == "phrasal_verb" and t.first(i, "expression_title") == word)
+        other = list(phrasal_material(ox, lm, word, main, index))
+    else:
+        other = [t.longman(t.root) for t in trees(lm, "ldoce6", word)]
     if other:
         doc["longman"] = other
     if doc["type"] == "word":
