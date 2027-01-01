@@ -2,6 +2,20 @@
 
 英汉学习词典编纂工具。可用 Python 调用模型 API 批量编纂，也可用 Codex Skill 逐词编写和调试。两种方式共用 v4 精简模式 B，程序整理牛津十和朗文六的结构化材料，回填并校验正文，生成词条 JSON、独立 HTML 和 FlashDict 可嵌入片段。
 
+## 将定稿 JSON 导出为 HTML
+
+从 `dictionary/` 读取 v4 词条，逐条校验并渲染，无需词典源库或模型。依赖就绪后可离线运行。
+
+```sh
+uv run --script scripts/export_html.py --fragments
+# 仅导出指定词头到 work/html-sample/
+uv run --script scripts/export_html.py apple arrive bank "bank on" --fragments
+```
+
+- 浏览器直接打开 `work/html/index.html`，按 `/` 搜索词头、变体或词形。整页放在 `entries/`，可通过目录跳转，点击带虚线的词形展开音标。复制网页时保留目录结构和根目录的 CSS、JS。
+- `--fragments` 额外生成 `fragments/`。FlashDict 加载 [entry.css](assets/entry.css) 和词条片段，用 [提取规则](assets/flashdict_simple_extract_spec.js) 取义。片段保留 `entry://` 链接，不依赖网页脚本。网页外框由 [reader.html](assets/reader.html) 和 [reader.css](assets/reader.css) 控制。
+- 可用 `--source` 和 `--output` 指定目录。导出只覆盖同名产物，缩减词表时请使用新的输出目录。词条文件名沿用 JSON 的编码，网页中的链接会再次转义字面百分号。
+
 ## 整批自动编纂
 
 准备[结构库](references/structure.md)，用 ChatGPT 账户登录 Codex CLI。下例全程使用 Codex 额度和内置网页搜索，无需 API 密钥。每批指定独立工作目录和完整词表。

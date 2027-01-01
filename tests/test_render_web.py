@@ -1,8 +1,10 @@
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import export_html
 import render_v4
 from word_v4 import ROOT, read
 
@@ -71,6 +73,31 @@ class RenderWebTests(unittest.TestCase):
         self.assertLess(s20.index('class="patterns"'), s20.index('class="examples"'))
         self.assertIn('<details class="patterns-more"><summary>其余 3 个句型</summary>', s20)
         self.assertIn('<h3 class="expressions-heading">短语与习语</h3>', html_run)
+
+    def test_phrasal_verb_and_expression_highlighting(self):
+        account = read(ROOT / "dictionary" / "account.json")
+        account_for = read(ROOT / "dictionary" / "account%20for.json")
+        vforms = export_html._collect_verb_forms([account])
+        html = render_v4.render(account_for, link=lambda w: w + ".html", verb_forms=vforms)
+        self.assertIn("<mark class=\"target\">accounts for</mark>", html)
+        self.assertIn("<mark class=\"target\">accounted for</mark>", html)
+
+        align = read(ROOT / "dictionary" / "align.json")
+        align_with = read(ROOT / "dictionary" / "align%20yourself%20with.json")
+        vforms2 = export_html._collect_verb_forms([align])
+        html2 = render_v4.render(align_with, link=lambda w: w + ".html", verb_forms=vforms2)
+        self.assertIn('<mark class="target">aligned</mark> herself <mark class="target">with</mark>', html2)
+
+    def test_export_indexes_embedded_phrases_and_static_anchors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            export_html.export(ROOT / "dictionary", out, ["run", "amount"], False)
+            cat = (out / "catalog.js").read_text(encoding="utf8")
+            self.assertIn("window.flashDictWords=", cat)
+            self.assertIn("window.flashDictPhrases=", cat)
+            self.assertIn('"in the long run"', cat)
+            run_html = (out / "entries" / "run.html").read_text(encoding="utf8")
+            self.assertIn('id="e1"', run_html)
 
 
 if __name__ == "__main__":

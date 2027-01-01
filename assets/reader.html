@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>$title · FlashDict</title>
+<link rel="stylesheet" href="${base}entry.css">
+<link rel="stylesheet" href="${base}reader.css">
+<script defer src="${base}catalog.js"></script>
+<script defer src="${base}reader.js"></script>
+</head>
+<body data-prefix="$prefix">
+<header class="bar">
+  <div class="tools">
+    <a class="brand" href="${base}index.html" aria-label="FlashDict 首页">
+      <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="currentColor" d="M2 5Q10 4 16 9V32Q10 27 2 28ZM20 9Q26 4 34 5V28Q26 27 20 32Z"/>
+        <path fill="var(--gold)" d="M24 6V19L27 16L30 18V3Z"/>
+      </svg>FlashDict
+    </a>
+    <div class="search" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+      <input type="search" placeholder="查词或短语" aria-label="查单词、词形或短语" autocomplete="off" spellcheck="false"
+             role="combobox" aria-controls="results" aria-expanded="false" aria-autocomplete="list">
+      <kbd>/</kbd><div id="results" role="listbox" hidden></div>
+    </div>
+    <div class="actions" hidden>
+      <button id="size" aria-label="切换字号" title="切换字号">Aa</button>
+      <button id="theme" aria-label="切换明暗模式" title="切换明暗模式">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="paper">
+  <aside hidden>
+    <details open>
+      <summary aria-label="词条目录" title="词条目录">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11"/></svg>
+        <span>目录</span>
+      </summary>
+      <nav aria-label="词条目录"></nav>
+    </details>
+  </aside>
+  <main>
+    $article
+    <nav class="adjacent" aria-label="相邻词条">$prev$next</nav>
+  </main>
+</div>
+</body>
+</html>

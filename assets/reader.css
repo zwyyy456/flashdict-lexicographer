@@ -1,0 +1,319 @@
+/* One neutral paper palette for the reader and its embedded entry. */
+:root {
+  color-scheme: light;
+  --fd-font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Segoe UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  --fd-serif: "Iowan Old Style", "Sitka Text", Georgia, "Noto Serif", "Liberation Serif", var(--fd-font-family);
+  --fd-ipa: "Lucida Grande", "Segoe UI", "Noto Sans", "DejaVu Sans", Roboto, Arial, sans-serif;
+  --fd-offset: 80px;
+  --fd-muted: var(--muted);
+  --fd-tint: var(--tint);
+  --fd-rule: var(--rule);
+  --fd-warn: var(--warn);
+  --fd-warn-tint: var(--warn-tint);
+  --gold: var(--fd-accent);
+  --paper: #fff;
+  --ink: #1d1d20;
+  --muted: #606168;
+  --rule: #e3e3e7;
+  --tint: #f5f5f7;
+  --fd-accent: #405f96;
+  --warn: #9e442c;
+  --warn-tint: #f9ede9;
+  --shadow: #0000001c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    color-scheme: dark;
+    --paper: #18181a;
+    --ink: #ebebee;
+    --muted: #b2b2ba;
+    --rule: #38383e;
+    --tint: #252528;
+    --fd-accent: #aac5f5;
+    --warn: #e89c84;
+    --warn-tint: #2f211e;
+    --shadow: #00000055;
+  }
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --paper: #18181a;
+  --ink: #ebebee;
+  --muted: #b2b2ba;
+  --rule: #38383e;
+  --tint: #252528;
+  --fd-accent: #aac5f5;
+  --warn: #e89c84;
+  --warn-tint: #2f211e;
+  --shadow: #00000055;
+}
+:root[data-size=small] { --fd-font-size: 15px; }
+:root[data-size=large] { --fd-font-size: 20px; }
+@supports (font: -apple-system-body) {
+  :root { --fd-serif: ui-serif, "Iowan Old Style", Georgia, var(--fd-font-family); }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.55 var(--fd-font-family); }
+a { color: inherit; text-decoration: none; }
+button, input { color: inherit; background: transparent; border: 0; font: inherit; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--fd-accent); outline-offset: 3px; }
+::selection { background: color-mix(in srgb, var(--fd-accent) 24%, transparent); }
+.bar { position: sticky; top: 0; z-index: 4; border-bottom: 1px solid var(--rule); background: var(--paper); }
+.tools, .paper { width: min(1080px, 90%); margin: 0 auto; }
+.tools, .actions, .brand, .search, button { display: flex; align-items: center; }
+.tools { height: 60px; justify-content: space-between; gap: 24px; }
+.brand { font-weight: 650; font-size: 22px; letter-spacing: -.02em; gap: 10px; }
+.search { position: relative; width: min(45%, 440px); background: var(--tint); border: 1px solid transparent; border-radius: 10px; gap: 10px; padding: 0 13px; height: 38px; margin-right: 6%; }
+.search:focus-within { border-color: var(--fd-accent); }
+.search input { outline: none; min-width: 0; flex: 1; height: 100%; font-size: 15px; }
+.search input::placeholder { color: var(--muted); }
+.search svg, button svg, aside svg { flex: none; width: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.search svg { color: var(--muted); }
+kbd { font: 13px/1.5 monospace; border: 1px solid var(--rule); color: var(--muted); border-radius: 5px; padding: 0 6px; background: var(--paper); }
+#results { position: absolute; top: calc(100% + 7px); left: 0; right: 0; padding: 8px; max-height: 54vh; overflow: auto; background: var(--paper); box-shadow: 0 10px 40px var(--shadow); border-radius: 12px; border: 1px solid var(--rule); }
+#results a { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 7px 12px; border-radius: 6px; font-size: 15px; }
+#results .hit-main { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#results .hit-meta { flex: none; font-size: 12.5px; color: var(--muted); max-width: 44%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#results .results-empty { padding: 8px 12px; font-size: 14px; color: var(--muted); }
+#results a:is(:hover,[aria-selected=true]), button:hover { color: var(--fd-accent); background: var(--tint); }
+#results a:is(:hover,[aria-selected=true]) .hit-meta { color: var(--fd-accent); opacity: .82; }
+.actions { gap: 7px; }
+button { justify-content: center; width: 39px; height: 39px; border-radius: 9px; position: relative; }
+#size { font-size: 18px; font-weight: 500; }
+#size[data-size=small]::after, #size[data-size=large]::after {
+  content: ""; position: absolute; bottom: 5px; width: 4px; height: 4px; border-radius: 50%; background: var(--fd-accent);
+}
+#theme .icon-sun { display: none; }
+:root[data-effective-theme=dark] #theme .icon-moon { display: none; }
+:root[data-effective-theme=dark] #theme .icon-sun { display: block; }
+.paper { display: grid; grid-template-columns: minmax(0,1fr) clamp(200px, 21vw, 246px); gap: clamp(36px, 6vw, 72px); align-items: start; padding-top: 22px; }
+main { grid-area: 1/1; min-width: 0; }
+.paper:not(:has(aside:not([hidden]))) main { grid-column: 1/-1; width: min(100%, 756px); margin-inline: auto; }
+aside { grid-area: 1/2; position: sticky; top: 82px; margin-top: 4px; }
+aside summary { color: var(--muted); font-size: 13px; font-weight: 600; letter-spacing: .1em; margin-bottom: 10px; }
+aside summary svg { display: none; }
+aside nav { max-height: calc(100vh - 140px); overflow: auto; scrollbar-width: thin; }
+aside a, aside h3, aside h4.toc-group { display: block; padding: 4px 10px 4px 16px; font-size: 13.5px; line-height: 1.42; color: var(--muted); border-left: 2px solid var(--rule); white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+aside h3 { margin: 0; padding-top: 13px; padding-bottom: 4px; font-size: 12px; font-weight: 600; letter-spacing: .05em; }
+aside h4.toc-group { margin: 0; padding: 8px 10px 2px 16px; font-size: 12px; font-weight: 600; color: var(--ink); opacity: .72; white-space: nowrap; }
+aside .part { font-size: 14.5px; font-weight: 600; padding-block: 5px; }
+aside .meaning.grouped { padding-left: 24px; }
+aside .meaning span { display: inline-block; width: 2em; text-align: right; padding-right: .35em; font-variant-numeric: tabular-nums; font-size: .9em; }
+aside .phrase { padding-left: 24px; white-space: normal; overflow-wrap: anywhere; }
+aside a:hover { background: var(--tint); color: var(--ink); }
+aside [aria-current] { color: var(--fd-accent); border-color: var(--fd-accent); font-weight: 600; }
+
+/* Embedded dictionary refinements (compact rhythm + serif/sans/italic hierarchy) */
+.fd-dict { line-height: 1.54; }
+.fd-dict .entry-header { margin: 0 0 .45em; }
+.fd-dict .headword { font: 700 2.8em/1.12 var(--fd-serif); letter-spacing: -.015em; }
+.fd-dict .variants { font-family: var(--fd-serif); font-style: italic; }
+.fd-dict .lexeme + .lexeme { margin-top: 1.5em; padding-top: 1.25em; border-top: 2px solid var(--rule); }
+.fd-dict .lexeme-header { padding-bottom: .8em; }
+.fd-dict .lexeme-title { gap: .3em 1.15em; }
+.fd-dict .pos { font: italic 600 1.06em/1.4 var(--fd-serif); color: var(--fd-accent); }
+.fd-dict .lexeme-title .pronunciation { color: var(--muted); line-height: 1.45; }
+.fd-dict .lexeme-title > .grammar { margin: 0; align-self: center; }
+.fd-dict .inflections { margin-top: .42em; gap: .25em 1em; }
+.fd-dict .inflection { font-family: var(--fd-serif); }
+.fd-dict .inflection small { font-family: var(--fd-font-family); }
+.fd-dict .form summary { font-family: var(--fd-serif); font-weight: 600; }
+.fd-dict .pron-region { color: var(--muted); font-size: .88em; font-family: var(--fd-font-family); }
+.fd-dict .pron-cond { font-size: .78em; font-family: var(--fd-font-family); color: var(--muted); background: var(--tint); padding: .04em .36em; border-radius: .24em; }
+.fd-dict .ipa { color: var(--muted); font-family: var(--fd-ipa); font-size: .95em; }
+
+/* Three restrained badge tiers: neutral (default), sensitive warning, softened level */
+.fd-dict .grammar span { max-width: 100%; }
+.fd-dict .grammar span.badge-warn { color: var(--warn); background: var(--warn-tint); }
+.fd-dict .grammar span.badge-level {
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--rule);
+  font-size: .76em;
+  font-weight: 450;
+  padding: .08em .46em;
+}
+
+/* Inflection pronunciation popover (avoids inline row reflow) */
+.fd-dict .form { position: relative; display: inline-block; }
+.fd-dict .form[open] > summary { color: var(--fd-accent); text-decoration-color: var(--fd-accent); }
+.fd-dict .form .form-prons {
+  position: absolute; top: calc(100% + .32em); left: 0; z-index: 3;
+  min-width: max-content; max-width: min(280px, 78vw);
+  padding: .42em .72em; border-radius: .45em;
+  background: var(--paper); border: 1px solid var(--rule);
+  box-shadow: 0 8px 24px var(--shadow);
+  display: flex; flex-direction: column; gap: .18em;
+}
+.fd-dict .form[data-align=right] .form-prons { left: auto; right: 0; }
+.fd-dict .form .pronunciation { display: block; font-size: .9em; line-height: 1.5; white-space: nowrap; }
+
+/* The definition stays a separate text node for the outline. Each tag can wrap independently. */
+.fd-dict :is(.sense-title,.expression-title,.group-title) {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25em .45em;
+}
+.fd-dict :is(.sense-title,.expression-title,.group-title) > .grammar { display: contents; }
+.fd-dict :is(.sense-title,.expression-title,.group-title) > :first-child { margin-right: .18em; }
+.fd-dict .group-title { margin-top: .85em; }
+.fd-dict .group-title .group-heading { margin-top: 0; }
+.fd-dict .group-title + .sense { padding-top: .6em; }
+.fd-dict .group-title + .sense > .sense-number { top: .6em; }
+.fd-dict :is(.pattern,.collocation:not(:has(.slot))) > .grammar {
+  display: inline-flex;
+  max-width: 100%;
+  margin: 0 0 0 .25em;
+  vertical-align: baseline;
+}
+.fd-dict .def-zh { line-height: 1.45; font-weight: 600; }
+.fd-dict .def-en { margin-top: .18em; font: 400 1.04em/1.48 var(--fd-serif); font-variant-numeric: lining-nums; }
+.fd-dict :is(.patterns,.collocations,.explanation) { margin-top: .6em; gap: .15em 0; }
+.fd-dict h5 { line-height: 1.75; }
+.fd-dict .def-en + .patterns { margin-top: .42em; row-gap: .1em; }
+.fd-dict .pattern { font-weight: 500; font-size: .93em; }
+.fd-dict .pat-zh { color: var(--soft); font-weight: 400; font-size: .92em; margin-left: .25em; }
+.fd-dict .patterns-more { grid-column: 2; margin-top: .12em; }
+.fd-dict .patterns-more summary { width: fit-content; cursor: pointer; font-size: .84em; color: var(--fd-accent); }
+.fd-dict .patterns-more[open] summary { margin-bottom: .14em; }
+.fd-dict .patterns-more .pattern + .pattern { margin-top: .14em; }
+
+.fd-dict .sense { padding-block: .88em .95em; }
+.fd-dict .sense-number { top: .88em; line-height: 1.55; }
+.fd-dict .examples { display: block; margin-top: .5em; }
+.fd-dict .example + .example { margin-top: .34em; }
+.fd-dict .ex-en { font: italic 1.02em/1.52 var(--fd-serif); font-variant-numeric: lining-nums; }
+.fd-dict .ex-en mark.target { font-weight: 700; font-style: italic; }
+.fd-dict .ex-zh { margin-top: .08em; line-height: 1.45; font-size: .89em; }
+.fd-dict .examples h5 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fd-dict .values { font-family: var(--fd-serif); line-height: 1.48; }
+.fd-dict .explanation-more { margin-top: .45em; }
+.fd-dict .explanation-en { font: 400 .98em/1.5 var(--fd-serif); padding: .48em .78em; }
+.fd-dict .usage-note { margin-top: .55em; line-height: 1.58; padding: .52em .85em; }
+.fd-dict .related-senses { margin-top: .5em; line-height: 1.68; }
+.fd-dict .related-senses a, .fd-dict .rel-plain { font-family: var(--fd-serif); }
+
+/* Expressions section divider and target highlight */
+.fd-dict .expressions { margin-top: 1.05em; }
+.fd-dict .expressions-heading {
+  font-size: .86em; font-weight: 600; letter-spacing: .06em; color: var(--muted);
+  padding: .65em 0 .35em; border-top: 2px solid var(--rule);
+}
+.fd-dict .expressions-heading + .expression > .expression-header { border-top: 0; padding-top: .35em; }
+.fd-dict .expression-header { padding-top: .9em; }
+.fd-dict .expression-text { font: 700 1.18em/1.38 var(--fd-serif); }
+.fd-dict .expression-header + .sense { padding-top: .55em; }
+.fd-dict .expression-header + .sense > .sense-number { top: .55em; }
+.fd-dict .expression:target > .expression-header {
+  background: var(--tint); margin-inline: -.6em; padding: .5em .6em .45em; border-radius: .45em; border-top-color: transparent;
+}
+.fd-dict .expression:target > .expression-header .expression-text { color: var(--fd-accent); }
+
+/* Relations & collapsible notes */
+.fd-dict .rel-group { display: inline; }
+.fd-dict .rel-group + .rel-group { margin-left: 1.15em; }
+.fd-dict .rel-label { color: var(--muted); font-size: .9em; margin-right: .45em; }
+.fd-dict .rel-plain { color: var(--muted); }
+.fd-dict :is(.usage-more,.relations-more) { margin-top: .45em; }
+.fd-dict :is(.usage-more,.relations-more) summary { width: fit-content; cursor: pointer; font-size: .86em; color: var(--fd-accent); }
+.fd-dict .relations-more .related-senses { margin-top: .28em; }
+.fd-dict .usage-more .usage-note { margin-top: .32em; }
+.fd-dict .lexeme-header .usage-notes:has(> .usage-more:only-child:not([open])) { display: inline-block; margin-right: 1.3em; }
+.fd-dict .lexeme-header .usage-notes:has(> .usage-more:only-child:not([open])) + :is(.related-senses,.relations-more) { display: inline-block; }
+
+/* One hanging gutter for numbers and labels. Wrapped lines stay with their text. */
+@media (min-width: 561px) {
+  .fd-dict { --gutter: 2.8em; }
+  .fd-dict .sense { padding-inline-start: var(--gutter); }
+  .fd-dict .sense > :is(.patterns,.collocations,.explanation) {
+    margin-inline-start: calc(-1 * var(--gutter));
+    grid-template-columns: var(--gutter) minmax(0,1fr);
+  }
+  .fd-dict .example { position: relative; border: 0; padding-inline-start: 0; }
+  .fd-dict .example::before { content: ""; position: absolute; inset: .22em auto .22em -.85em; border-left: 2px solid var(--rule); }
+  .fd-dict .collocation:has(> .slot):not(.collocation-long) {
+    display: grid;
+    grid-template-columns: minmax(0, min(28%, 7.2em)) minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: .85em;
+  }
+  .fd-dict .collocation:not(.collocation-long) .slot { min-width: 0; margin: 0; }
+  .fd-dict .collocation:has(> .slot):not(.collocation-long) .grammar { grid-column: 2; }
+  .fd-dict .collocation.collocation-long .slot { display: block; min-width: 0; margin: 0 0 .1em; }
+  .fd-dict .collocation.collocation-long .values { display: block; }
+}
+
+/* Mobile balanced alignment: keep short patterns inline, give complex collocations full width */
+@media (max-width: 560px) {
+  .fd-dict .sense-title { display: block; }
+  .fd-dict .sense-title > .def-zh { display: inline; margin-right: .35em; }
+  .fd-dict .sense-title > .grammar { display: inline; }
+  .fd-dict .sense-title > .grammar span { display: inline-block; margin: .12em .32em .12em 0; vertical-align: .05em; }
+  .fd-dict .collocations,
+  .fd-dict .explanation,
+  .fd-dict .patterns:has(.patterns-more),
+  .fd-dict .patterns:has(.pattern:nth-of-type(3)) { display: block; }
+  .fd-dict :is(.collocations,.explanation,.patterns:has(.patterns-more),.patterns:has(.pattern:nth-of-type(3))) > h5 {
+    line-height: 1.4; margin-bottom: .3em;
+  }
+  .fd-dict .collocation + .collocation { margin-top: .38em; }
+  .fd-dict .collocation .slot { display: block; margin: 0; line-height: 1.45; }
+  .fd-dict .collocation .values { display: block; }
+  .fd-dict .form .pronunciation { white-space: normal; }
+}
+
+.adjacent { border-top: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 15px; padding: 16px 0 28px; }
+.adjacent a { display: flex; align-items: baseline; gap: .6em; color: var(--fd-accent); overflow-wrap: anywhere; }
+.adjacent a:last-child { flex-direction: row-reverse; text-align: right; }
+.adjacent a:hover { text-decoration: underline; }
+@media (max-width: 850px), (orientation: landscape) and (max-height: 540px) {
+  .tools, .paper { width: min(90%, 756px); }
+  .tools { position: relative; }
+  .paper { display: block; padding-top: 14px; }
+  aside { position: static; margin: 0; }
+  aside summary { display: grid; place-items: center; width: 39px; height: 39px; margin: 0; list-style: none; color: var(--ink); }
+  aside summary::-webkit-details-marker { display: none; }
+  aside summary span { display: none; }
+  aside summary svg { display: block; }
+  aside details[open] summary { color: var(--fd-accent); background: var(--tint); border-radius: 9px; }
+  aside nav { position: absolute; top: 100%; right: 0; width: min(360px, 100%); max-height: 64vh; overscroll-behavior: contain;
+    background: var(--paper); padding: 10px; border: 1px solid var(--rule); border-radius: 12px; box-shadow: 0 10px 40px var(--shadow); }
+  aside a { padding-block: 7px; }
+  .fd-dict .headword { font-size: 2.25em; }
+  .tools { height: 54px; gap: 10px; }
+  .search { margin-right: 0; flex: 1; }
+}
+@media (orientation: landscape) and (max-height: 540px) {
+  :root { --fd-offset: 66px; }
+  .tools { height: 52px; }
+  .search { height: 36px; }
+  .paper { padding-top: 16px; }
+  .fd-dict { --gutter: 2.4em; }
+  .fd-dict .headword { font-size: 2.05em; }
+  .fd-dict .entry-header { margin-bottom: .4em; }
+  .fd-dict .lexeme-header { padding-bottom: .72em; }
+  .fd-dict .lexeme-header > :is(.grammar,.inflections) { margin-top: .45em; }
+  .fd-dict .lexeme-header .related-senses { line-height: 1.6; }
+  .fd-dict .sense { padding-block: 1em; }
+  .fd-dict .sense-number { top: 1em; }
+}
+@media (max-width: 600px) {
+  .brand { font-size: 0; gap: 0; }
+  .tools { gap: 7px; }
+  .search { padding: 0 10px; gap: 5px; min-width: 0; }
+  .search input { font-size: 16px; }
+  kbd { display: none; }
+  .actions { gap: 0; }
+  .fd-dict .lexeme-title { gap: .25em .75em; }
+  .fd-dict .sense { padding-block: .85em .9em; }
+  .fd-dict .group-title + .sense { padding-top: .55em; }
+}
+@media print {
+  .bar, aside, .adjacent { display: none; }
+  .paper { display: block; padding: 0; width: 100%; }
+  .fd-dict .sense { break-inside: avoid; }
+  .fd-dict :is(.usage-more,.relations-more,.patterns-more)::details-content { content-visibility: visible; }
+}
