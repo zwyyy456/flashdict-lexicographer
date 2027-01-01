@@ -92,7 +92,8 @@ def strip_evidence_mode(cases):
     return {k: {fk: fv for fk, fv in v.items() if fk != "evidence_mode"} for k, v in cases.items()}
 
 
-STRUCTURE = """用原义序，保留例句和限制。fix 采纳朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]，复杂原题加 titleReview 说明归属，归入同名短语动词组再加 groupPattern 原句型。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
+STRUCTURE = """用原义序，保留例句和限制。采纳朗文义用 ["adopt",词元号,{"source":"L1","definition":…,"examples":…}]，复杂原题加 titleReview，归入同句型组才加 groupPattern 原题。两书外用 add。已有短语用 phrase.text，新增用 title。patterns 是 text 对象数组。
+短语动词 group.pattern 只用已核原书变体或宾语修正。组末义另有朗文原题用 ["separate_frame",n,{"pattern":"原题"}]。
 拆词性 ["split",n,{"pos":"词性"}]，移义 ["move",n,{"lex":词元号}]，目标也可用 pos 新词性、phrase 同题短语义序或 expression 牛津多词变体原文。合并 ["merge",保留义序,{"from":被并义序}]，通常保留在前义。"""
 
 
@@ -360,7 +361,7 @@ def adopt(doc, lex, fields, db, original=None):
         append_sense(dest, new)
 
 
-def verify_group_pattern(doc, lex, group, pattern, db):
+def verify_group_pattern(doc, lex, group, pattern, db, frames):
     """Only a printed variant or an attested object-slot correction can replace a PV heading."""
     from mode_b import fixed_phrases, origin, phrasal_frame, phrasal_owner, supplements, values
     if (doc["type"] != "phrasal_verb" or not nonempty(pattern) or not group.get("pattern")
@@ -376,6 +377,17 @@ def verify_group_pattern(doc, lex, group, pattern, db):
                 continue
             if pattern in values(original, "variant"):
                 return
+            # Keep the printed heading and its separate complement cues together.
+            if pattern == doc["headword"] and isinstance(frames, list) and frames:
+                for entry, parent, sense in supplements(fresh).values():
+                    if pattern not in values(entry, "expression_title") or not phrasal_owner(fresh, owner, entry):
+                        continue
+                    cues = {p for p in values(parent, "pattern") + values(sense, "pattern")
+                            if p.startswith(pattern + " ")}
+                    if len(cues) > 1 and all(isinstance(f, dict) and nonempty(f.get("text")) for f in frames):
+                        if {f["text"].rsplit(" ", 1)[0] for f in frames} == cues and all(
+                                f["text"].endswith((" somebody", " something")) for f in frames):
+                            return
             # A wider object range must not move an object to a different slot.
             slots = {"somebody", "something", "somebody/something", "something/somebody"}
             before, after = group["pattern"].split(), pattern.split()
@@ -388,6 +400,30 @@ def verify_group_pattern(doc, lex, group, pattern, db):
                 if pattern in forms and phrasal_owner(fresh, owner, entry):
                     return
     raise ValueError("句型须为该组的原书变体或同词元朗文原题")
+
+
+def separate_frame(doc, location, fields, db):
+    """Keep original sense order when a trailing sense needs its own printed frame."""
+    from mode_b import origin, phrasal_frame, phrasal_owner, values
+    lex, block, group, sense = location
+    title = fields.get("pattern")
+    if (doc["type"] != "phrasal_verb" or lex is not block or set(fields) != {"pattern"}
+            or set(group) != {"source", "pattern", "senses"} or len(group["senses"]) < 2
+            or group["senses"][-1] is not sense or sense["source"]["book"] != "oaldpe"
+            or not nonempty(title) or title == group["pattern"] or not phrasal_frame(doc["headword"], title)):
+        raise ValueError("限独立句型明确且无共享限制的短语动词组末义")
+    fresh = _source_draft(doc, db)
+    for owner, _, parent, original in entries(fresh):
+        if (origin(owner) != origin(lex) or origin(original) != origin(sense)
+                or origin(parent) != origin(group)):
+            continue
+        for entry in fresh.get("longman", []):
+            if title in values(entry, "expression_title") and phrasal_owner(fresh, owner, entry):
+                position = next(i for i, g in enumerate(lex["senseGroups"]) if g is group)
+                lex["senseGroups"].insert(position + 1, dict(pattern=title, source=origin(entry),
+                                                               senses=[group["senses"].pop()]))
+                return
+    raise ValueError("另组句型须与同词元的朗文短语动词原题一致")
 
 
 def apply_plan(doc, cases, evidence, answer, db):
@@ -473,6 +509,9 @@ def apply_plan(doc, cases, evidence, answer, db):
             if layer == "split" and (citation or local_structural_ok):
                 split_pos(candidate, indexed(locations, index), fields, db)
                 continue
+            if layer == "separate_frame" and (citation or local_structural_ok):
+                separate_frame(candidate, indexed(locations, index), fields, db)
+                continue
             if layer == "adopt" and (local_structural_ok or citation):
                 adopt(candidate, indexed(lexemes, index), fields, db, original=doc)
                 continue
@@ -528,7 +567,7 @@ def apply_plan(doc, cases, evidence, answer, db):
                 if layer == "group" and field == "pattern":
                     if block is not lex or not (local_structural_ok or citation):
                         raise ValueError("主词句型更正须核对原书来源")
-                    verify_group_pattern(doc, lex, obj, value, db)
+                    verify_group_pattern(doc, lex, obj, value, db, fields.get("patterns"))
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
                     raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
                                      "相同义的不同句型须分别保留完整释义和例句，可用 group.patterns 区分句型，勿改成空互见")

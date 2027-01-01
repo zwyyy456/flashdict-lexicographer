@@ -120,8 +120,14 @@ def merge_senses(candidate, locations, index, fields):
             raise ValueError("合并的短语须有相同类型和相同完整变体")
         _check_metadata(phrase, retained, {"source", "text", "type", "senses", "senseGroups"})
     if section is not group and section is not phrase:
-        if "pattern" in section and not _patterns(section["pattern"]) <= _patterns(group.get("pattern", "")):
-            raise ValueError("目标组缺少原句型")
+        if "pattern" in section:
+            frames = _patterns(group.get("pattern", ""))
+            if candidate.get("type") == "phrasal_verb" and block is phrase is lex and group is not lex:
+                for frame in group.get("patterns", []):
+                    if isinstance(frame, dict) and set(frame) == {"text"}:
+                        frames.update(_patterns(frame["text"]))
+            if not _patterns(section["pattern"]) <= frames:
+                raise ValueError("目标组须在主句型或 group.patterns 中保留原句型")
         _check_metadata(section, retained, {"source", "senses", "pattern"})
 
     # Never erase a parent that still carries other senses or independent expressions.
