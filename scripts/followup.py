@@ -3,6 +3,7 @@ from contextlib import closing
 from copy import deepcopy
 from urllib.parse import unquote, urlsplit
 import json
+import re
 
 from jsonschema import ValidationError
 
@@ -51,6 +52,7 @@ LEGACY_SEARCH_ORIGINS = (
     # Independent sources checked in the parent Codex session retain their
     # own provenance and go through the same query, stamp and verdict checks.
     ["codex", "web.run", "find"],
+    ["codex", "web.run", "search"],
 )
 
 FIELDS = {
@@ -365,7 +367,7 @@ def verify_group_pattern(doc, lex, group, pattern, db, frames):
     """Only a printed variant or an attested object-slot correction can replace a PV heading."""
     from mode_b import fixed_phrases, origin, phrasal_frame, phrasal_owner, supplements, values
     if (doc["type"] != "phrasal_verb" or not nonempty(pattern) or not group.get("pattern")
-            or not group.get("source") or not phrasal_frame(doc["headword"], pattern)):
+            or not group.get("source")):
         raise ValueError("只允许按原书更正已有短语动词组的句型")
     fresh = _source_draft(doc, db)
     for owner in fresh["lexemes"]:
@@ -374,6 +376,14 @@ def verify_group_pattern(doc, lex, group, pattern, db, frames):
         for original in owner.get("senseGroups", []):
             if (not original.get("source") or origin(original) != origin(group)
                     or original.get("pattern") != group["pattern"]):
+                continue
+            # A shared printed title can cover both a reflexive headword and
+            # a different object. Keep any optional complement verbatim.
+            for title in values(original, "expression_title"):
+                if (" | " in title and pattern in title.split(" | ")
+                        and re.sub(r" \([^()]+\)$", "", pattern) == doc["headword"]):
+                    return
+            if not phrasal_frame(doc["headword"], pattern):
                 continue
             if pattern in values(original, "variant"):
                 return
