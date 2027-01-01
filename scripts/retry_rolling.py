@@ -182,6 +182,7 @@ if __name__ == "__main__":
     directory = args.batch_dir.resolve()
     work = directory / "production"
     cli_slots.configure(work)
+    rolling.usage_report.configure(work)
     groups = {int(p.stem): p.read_text().splitlines() for p in sorted((directory / "groups").glob("*.txt"))}
     with (work / ".retry.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)

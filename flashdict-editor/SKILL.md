@@ -9,4 +9,4 @@ description: 独立裁定 FlashDict 审核意见，最小修订并复核，追�
 
 保留原稿和审核记录。按[运行说明](../references/api.md)依次执行 edit、recheck、finalize。独立复核只看两版、证据和变更位置。等效润色判 same，关联补丁共同回退。
 
-整批定稿后用 `uv run --script batch.py finish --codex --work "$W" --words "$LIST" --resume`。按原书节点修结构，保留义项、例句与限制。两书冲突或不足时用 `need_web` 写明最小问题。缺义与补编核对直接网页证据，查后不足用 `unknown`。按[结案记录](../references/review-queue.md)核对来源、实际覆盖义和版本，未解决事项保留待办。
+整批定稿后用 `uv run --script batch.py finish --codex --work "$W" --words "$LIST" --resume`。只改争议义，按原编号保留例句和限制。结构调整核对整词及来源节点。两书不足用 `need_web` 提一个问题，查后不足用 `unknown`。新增义和跨条补编须有网页依据。按[结案记录](../references/review-queue.md)核对实际覆盖义和版本。

@@ -26,7 +26,7 @@ def fingerprint(prompt):
     return hashlib.sha256(prompt.encode()).hexdigest()
 
 
-def generate(client, usage, prompt, folder, accept, *, preflight=None):
+def generate(client, usage, prompt, folder, accept, *, preflight=None, on_reject=None):
     """Checkpoint the response before validation. A repair sees only this word."""
     pending = folder / "pending.json"
     question = {"role": "user", "content": prompt}
@@ -55,6 +55,8 @@ def generate(client, usage, prompt, folder, accept, *, preflight=None):
             why = explain(exc)
             write(folder / "rejected.json", dict(error=why, text=text, prompt=digest, **origin))
             pending.unlink()
+            if on_reject:
+                on_reject(why)
             if attempt == client.settings.repair_retries:
                 raise ValueError(f"回稿校验失败，{why}") from None
             messages = [question, {"role": "assistant", "content": text},

@@ -26,6 +26,56 @@ def _claim(file):
     return True
 
 
+class Quota:
+    """A cooldown belongs to the entire pool. Only its probe can reopen it."""
+    def __init__(self, pool=None):
+        self.pool = pool
+        self.probe = None
+        self.state = None
+        if pool:
+            self.path = pool.folder / "quota.json"
+
+    def read(self):
+        return json.loads(self.path.read_text()) if self.path.exists() else None
+
+    def ready(self):
+        # Called under the same guard as permit allocation.
+        self.state = self.read()
+        if not self.state:
+            return True
+        if self.state["until"] > time.time():
+            return False
+        self.probe = (self.pool.folder / "quota-probe.lock").open("a")
+        if _claim(self.probe):
+            return True
+        self.release()
+        return False
+
+    def release(self):
+        if self.probe:
+            self.probe.close()
+            self.probe = None
+
+    def pause(self, delay):
+        if not self.pool:
+            return False
+        with self.pool.guard():
+            old = self.read() or {}
+            strikes = min(5, old.get("strikes", 0) + int(bool(self.probe) or not old))
+            seconds = max(1, delay) if delay is not None else min(3600, 300 * 2 ** (strikes - 1))
+            until = max(old.get("until", 0), time.time() + seconds)
+            with NamedTemporaryFile("w", dir=self.pool.folder, delete=False) as tmp:
+                json.dump(dict(until=until, strikes=strikes), tmp)
+            Path(tmp.name).replace(self.path)
+        return True
+
+    def success(self):
+        if self.probe:
+            with self.pool.guard():
+                if self.read() == self.state:
+                    self.path.unlink()
+
+
 class _Pool:
     def __init__(self, work, total, final, *, guest=False):
         if type(total) is not int or total < 1:
@@ -134,10 +184,11 @@ class _Pool:
     @contextmanager
     def acquire(self):
         ticket = permit = None
+        quota = Quota(self)
         try:
             while True:
                 with self.guard():
-                    permit = self.reserve(ticket)
+                    permit = self.reserve(ticket) if quota.ready() else None
                     if permit is not None:
                         # Loans belong to the process, independent of which call
                         # finishes first. Old workers still see regular permits.
@@ -148,15 +199,18 @@ class _Pool:
                             ticket.close()
                             ticket = None
                         break
+                    quota.release()
                     # A speculative call must never queue ahead of actual work.
                     if self.held >= self.base and ticket:
                         ticket.close()
                         ticket = None
                     elif self.held < self.base and ticket is None:
                         ticket = self.marker(self.ticket)
-                time.sleep(0.1)
-            yield
+                delay = (quota.state or {}).get("until", 0) - time.time()
+                time.sleep(min(5, max(0.1, delay)))
+            yield quota
         finally:
+            quota.release()
             if ticket or permit:
                 with self.guard():
                     if ticket:
@@ -175,6 +229,9 @@ class _Pool:
             if borrowed:
                 counts["borrowed"] = borrowed
             waiting = {role: self.waiting(role) for role in _ORDER}
+            quota = Quota(self).read()
+            if quota:
+                counts["quota_resume_at"] = quota["until"]
             if self.base < self.total:
                 queued = sum(waiting.values())
                 target = max(self.base, self.held + self.total - active - queued)
@@ -224,11 +281,11 @@ def elastic_main(base):
 def slot(*, final=False):
     pool = _pool
     if pool is None:
-        yield
+        yield Quota()
     else:
         # A mixed finish process may run independent checks alongside editors.
         # Do not change the role of any other thread or create another budget.
         if final and pool.role != "final":
             pool = _Pool(pool.folder.parent, pool.total, True, guest=pool.ticket.startswith("guest_"))
-        with pool.acquire():
-            yield
+        with pool.acquire() as quota:
+            yield quota

@@ -43,6 +43,12 @@ def retry_seconds(text):
     return None
 
 
+def quota_error(errors):
+    return any(marker in errors for marker in (
+        "usage limit", "usage_limit", "insufficient_quota", "quota exceeded", "quota_exceeded",
+        "exceeded your current quota"))
+
+
 def error_signals(stream, stderr):
     # Search error events only. Articles, answers and token counters are not limit signals.
     rows = []
@@ -125,16 +131,20 @@ class CodexClient:
                 raise RuntimeError(self.blocked)
             with TemporaryDirectory(prefix="flashdict-cli-") as tmp:
                 try:
-                    with cli_slots.slot(final=final):
-                        response = self._attempt([*cmd, "-"], tmp, question, usage, search, final)
+                    while True:
+                        with cli_slots.slot(final=final) as gate:
+                            response = self._attempt([*cmd, "-"], tmp, question, usage, search, final)
+                            errors = error_signals(response.stdout, response.stderr if response.returncode else "")
+                            if quota_error(errors) and gate and gate.pause(retry_seconds(errors)):
+                                continue
+                            if gate and not response.returncode and not errors and '"turn.completed"' in response.stdout:
+                                gate.success()
+                            break
                 except subprocess.TimeoutExpired:
                     pass
                 else:
-                    errors = error_signals(response.stdout, response.stderr if response.returncode else "")
-                    if any(s in errors for s in ("usage limit", "usage_limit", "insufficient_quota",
-                                                 "quota exceeded", "quota_exceeded", "exceeded your current quota",
-                                                 "not logged", "unauthorized",
-                                                 "model is not available", "not supported")):
+                    if quota_error(errors) or any(s in errors for s in (
+                            "not logged", "unauthorized", "model is not available", "not supported")):
                         self.blocked = "Codex 额度、登录或模型不可用，请检查后续跑"
                         raise RuntimeError(self.blocked)
                     if re.search(r'\brate[_ -]limit|too many requests|\b429\b', errors):
@@ -159,8 +169,16 @@ class CodexClient:
         if work and search and usage_report.web_exhausted(work):
             self.blocked = "网页查证未缓存输入预算已用完"
             raise SearchBudgetExceeded(self.blocked)
-        phase = "web" if search else "check" if final else "direct"
+        phase = "web" if search else "check" if final else "revision"
         receipt = usage_report.start_receipt(work, search, self.settings.model, phase) if work else None
+        if receipt:
+            for task in receipt[1]["tasks"].values():
+                if len(receipt[1]["tasks"]) == 1:
+                    task["chars"] = len(question)
+                if "校验失败，" in question:
+                    task["retry"] = "validation"
+                elif '"repair":' in question:
+                    task["retry"] = "verification"
         usage.requests += 1
         counts = Usage()
         stream, status = "", "failed"
@@ -174,6 +192,8 @@ class CodexClient:
                                         text=True, capture_output=True, timeout=timeout)
             stream = result.stdout
             status = "exited" if not result.returncode else "failed"
+            if quota_error(error_signals(stream, result.stderr if result.returncode else "")):
+                status = "quota"
             return result
         except (subprocess.TimeoutExpired, SearchBudgetExceeded) as exc:
             stream = getattr(exc, "output", "") or ""

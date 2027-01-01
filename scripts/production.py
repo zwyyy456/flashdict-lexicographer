@@ -6,6 +6,8 @@ from copy import copy
 from dataclasses import replace
 import sys
 
+import usage_report
+
 from export_editorial import MissingLexeme, connect, filename, word_draft
 from followup import ReplayMiss, indexed, resolve, strip_evidence_mode as legacy_cases
 from llm import Usage, make_client
@@ -163,8 +165,9 @@ def check_word(root, dest, owner, word, cases, db, client):
             raise ValueError(f"{word} 底稿或定稿报告的词头不符")
         tasks = {k: dict(case) for k, case in cases.items()}
         locate(tasks, doc, owner)
-        updated, plan, check, evidence = resolve(doc, tasks, db, client, cost,
-                                                  root / "release/jobs" / name[:-5])
+        with usage_report.scope({word: dict(senses=sum(1 for _ in entries(doc)))}):
+            updated, plan, check, evidence = resolve(doc, tasks, db, client, cost,
+                                                      root / "release/jobs" / name[:-5])
         entry = product(updated)
         staged = root / "rolling/acceptance/staged"
         write(dest / "editorial" / name, updated)
@@ -229,7 +232,9 @@ def _produce(args, settings, run):
         return 0
 
     if getattr(args, "codex", False):
-        import usage_report
+        import cli_slots
+        if not cli_slots.snapshot():
+            cli_slots.configure(root)
         usage_report.configure(root)
 
     admission = root / "rolling/acceptance/plan.json"
@@ -382,9 +387,10 @@ def _produce(args, settings, run):
                         proofs.pop(filename(word), None)
                         failures.pop(word, None)
             pending = [word for word in pending if word not in deferred]
-            if incremental and failures and client:
+            repairs = pending if incremental else [w for w in pending if "专项裁定" in failures.get(w, "")]
+            if repairs and failures and client and getattr(args, "codex", False):
                 from recovery import recover
-                recover(root, pending, cases, owners, failures, client, db, settings.concurrency,
+                recover(root, repairs, cases, owners, failures, client, db, settings.concurrency,
                         lambda w, reviewer: record(w, process(w, reviewer)),
                         lambda attempt, remaining: status("running", phase="recovery", attempt=attempt,
                             remaining=remaining, total=len(owners), checked=len(versions), failures=failures))

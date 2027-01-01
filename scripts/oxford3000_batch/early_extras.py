@@ -32,9 +32,8 @@ def compile_pending(work, words, db, index, log, *, limits, parallel):
         raise ValueError("补编需要正整数并发上限和共享限流器")
     if any(not w or w != " ".join(w.split()) for w in words):
         raise ValueError("补编词头不规范")
-    workers = min(parallel, limits.parallel, len(words))
-    # Striding balances the last few groups and bounds each CLI session to four words.
-    count = max(workers, (len(words) + 3) // 4)
+    count = (len(words) + 3) // 4
+    workers = min(parallel, limits.parallel, count)
 
     def compile_group(i):
         if limits.blocked:

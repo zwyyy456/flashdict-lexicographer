@@ -4,6 +4,9 @@ from copy import deepcopy
 from urllib.parse import unquote, urlsplit
 import json
 
+from jsonschema import ValidationError
+
+from incremental import Checkpoints, FOCUS, WHOLE, focused, independent
 from editor import overlap, overlap_changes
 from export_editorial import SUPPORTED_POS, canonical_pos, connect
 from mode_b import entries, materials, product
@@ -628,6 +631,18 @@ def resolve_origin_of(client):
     return base
 
 
+def acceptance_stamp(stamp, record, candidate):
+    parts = [stamp, record["plan"], record["check"], candidate]
+    if "whole" in record or "reused" in record:
+        whole = record.get("whole")
+        if (not isinstance(whole, list) or len(whole) != 3 or whole[0] != "pass"
+                or not nonempty(whole[1]) or whole[2] != 0
+                or not record.get("reused") or not set(record["reused"]) <= record["check"].keys()):
+            raise ValueError("整词验收记录不符")
+        parts.extend([whole, record["reused"]])
+    return digest(parts)
+
+
 def linked_notes(word, case, origin, folder):
     """A verified referral can cite the destination's own dictionary page."""
     from word_v4 import filename
@@ -645,8 +660,7 @@ def linked_notes(word, case, origin, folder):
     candidate = read(saved)
     for accepted in sorted(job.glob("*/accepted.json")):
         record = read(accepted)
-        if record.get("stamp") != digest([accepted.parent.name, record["plan"], record["check"],
-                                           candidate["editorial"]]):
+        if record.get("stamp") != acceptance_stamp(accepted.parent.name, record, candidate["editorial"]):
             continue
         for key, (action, why, cite, targets) in record["plan"].items():
             if (action != "target" or word not in targets or why != case["question"]
@@ -747,7 +761,7 @@ def _find_cached_accepted(doc, cases, db, folder, current_origin, search_origin,
                         continue
                     candidate = apply_plan(doc, variant, evidence, plan, db)
                     check = verdicts(record["check"], variant, candidate)
-                    if (record["stamp"] != digest([stamp, plan, check, candidate])
+                    if (record["stamp"] != acceptance_stamp(stamp, record, candidate)
                             or any(row[0] != "pass" for row in check.values())):
                         raise ValueError(f"{word} 验收记录不符")
                     return candidate, plan, check, evidence
@@ -767,6 +781,10 @@ def resolve(doc, cases, db, client, usage, folder):
             raise NeedWebEvidence({keys[k]: v for k, v in exc.items.items()}) from None
         return (candidate, *({keys[k]: v for k, v in result.items()} for result in results))
     return resolve_local(doc, cases, db, client, usage, folder)
+
+
+class WidenScope(Exception):
+    """A local edit also changes shared or structural data."""
 
 
 class ReplayMiss(Exception):
@@ -816,7 +834,8 @@ def resolve_local(doc, cases, db, client, usage, folder):
             raise ValueError(f"{key} 无独立来源")
 
     def run_pass():
-        context = "\n".join([QUALITY, materials(doc), compact(dict(before=numbered(doc), cases=cases, sources=evidence))])
+        before_word, books = numbered(doc), materials(doc)
+        context = "\n".join([QUALITY, books, compact(dict(before=before_word, cases=cases, sources=evidence))])
         stamp = digest([origin, context, EDIT, CHECK, doc])
         job = folder / stamp
         saved = job / "accepted.json"
@@ -824,74 +843,197 @@ def resolve_local(doc, cases, db, client, usage, folder):
         def apply(reply):
             return apply_plan(doc, cases, evidence, reply, db), reply
 
-        def check_prompt(candidate, plan):
+        def excerpt(tasks):
+            if getattr(client, "specialist", False):
+                return None
+            subset = focused(doc, tasks)
+            if subset and len(compact(subset)) < len(books) + len(compact(before_word)):
+                return subset
+            return None
+
+        def check_prompt(candidate, plan, passed):
             targets = {k: r[3][0] if len(r[3]) == 1 else r[3] for k, r in plan.items() if r[0] == "target"}
-            citations = {k: row[2] for k, row in plan.items()}
-            scope = []
+            scope = ["核对整词各义、共享限制及改动影响。每项填一个主要义序整数。"]
             if targets:
-                scope.append("targets 中的事项本步只验收归属、目标拼写及应补范围是否准确，原词层用0。"
-                             "不得把链接当作已补；另一步逐目标验收 coverage 的实际义项，全部通过才结案。")
+                scope.append("target 只验归属、目标拼写和范围，用0。各目标实际覆盖另验。")
             if any(case.get("coverage") for case in cases.values()):
-                scope.append(f"coverage 只验收 {word} 应覆盖的实际义项，必须给出本词非零义序，其他目标逐词另验。")
-            return "\n".join([CHECK, "每项只填一个主要义序整数，其他义序写入依据。词元按词性和读音组织，同词性同音可分义，核对共享字段的适用范围。", *scope, context,
-                              compact(dict(candidate=numbered(candidate), targets=targets, citations=citations))])
+                scope.append(f"coverage 须定位到 {word} 的非零义序。")
+            requested = {k: case for k, case in cases.items() if k not in passed}
+            brief = excerpt(requested) if passed else None
+            if passed:
+                requested[WHOLE] = dict(question="整词有无退步、冲突或遗漏？通过填 pass 和0，异常指出具体位置。")
+                scope.append("只返回 cases 各项及 whole。已验事项有退步须判 whole 失败。")
+            if brief:
+                scope.append("before 仅列待核义及邻义。candidate 为完整成品。")
+            payload = dict(before=brief or before_word, cases=requested, sources={k: evidence[k] for k in cases if k not in passed})
+            return "\n".join([CHECK, *scope, QUALITY, "" if brief else books, compact(payload),
+                              compact(dict(candidate=numbered(candidate), targets=targets,
+                                           citations={k: r[2] for k, r in plan.items() if k not in passed}))])
 
         if saved.exists():
             record = read(saved)
             candidate, plan = apply(record["plan"])
             check = verdicts(record["check"], cases, candidate)
-            if (record["stamp"] != digest([stamp, plan, check, candidate])
+            if (record["stamp"] != acceptance_stamp(stamp, record, candidate)
                     or any(row[0] != "pass" for row in check.values())):
                 raise ValueError(f"{word} 验收记录不符")
             return candidate, plan, check, evidence
 
-        feedback = ""
+        protocol = [origin, s_origin, QUALITY, EDIT, STRUCTURE, CHECK, FOCUS]
+        drafts = Checkpoints(folder, protocol, doc, cases, evidence)
+        # Older receipts predate per-case drafts. Only import an exact, validated
+        # subset (e.g. the original word before a new coverage request arrived).
+        if len(cases) > 1 and not drafts.saved:
+            for old in sorted(folder.glob("*/accepted.json")):
+                keys = read(old)["plan"].keys()
+                if not keys < cases.keys():
+                    continue
+                subset = {k: cases[k] for k in cases if k in keys}
+                prior = _find_cached_accepted(doc, subset, db, folder, origin, s_origin, required)
+                if prior:
+                    _, plans, _, notes = prior
+                    for k in subset:
+                        if evidence[k] == notes[k]:
+                            drafts.store(k, plans[k])
+                    break
+        history = job / "failure.json"
+
+        def rejected(why):
+            previous = read(history) if history.exists() else {}
+            repeated = previous.get("error") == why
+            write(history, dict(error=why, repeated=repeated))
+            if repeated:
+                raise ValueError(f"专项裁定，同一错误连续两次，{why}")
+
+        def propose(prompt, edit, active, limited):
+            def combine(reply):
+                if isinstance(reply, dict) and reply.keys() == cases.keys() and all(
+                        reply[k] == data["plan"] for k, data in drafts.saved.items()):
+                    reply = {k: reply[k] for k in active}
+                if not isinstance(reply, dict) or reply.keys() != active.keys():
+                    raise ValueError(f"须逐项裁定 {list(active)}")
+                plan = {k: reply[k] if k in active else drafts.saved[k]["plan"] for k in cases}
+                try:
+                    result = apply(plan)
+                except (NeedWebEvidence, MissingEvidence):
+                    # Keep independent proposals only. Revalidate the combined plan on every reuse.
+                    for k, row in reply.items():
+                        if row[0] in ("keep", "fix", "target"):
+                            try:
+                                apply_plan(doc, {k: cases[k]}, {k: evidence[k]}, {k: row}, db)
+                            except (ValueError, ValidationError, NeedWebEvidence, MissingEvidence):
+                                continue
+                            if not limited or independent(cases[k], row):
+                                drafts.store(k, row)
+                    raise
+                if limited and any(not independent(active[k], row) for k, row in reply.items()):
+                    raise WidenScope()
+                return result
+            return generate(client, usage, prompt, edit, combine, on_reject=rejected)
+
+        feedback = {}
+        if getattr(client, "specialist", False) and history.exists() and read(history).get("repeated"):
+            # An immutable proposal may itself be responsible for a repeated conflict.
+            feedback = dict(error=read(history)["error"], previous={k: v["plan"] for k, v in drafts.saved.items()})
+            drafts.forget(k for k, data in drafts.saved.items() if data["plan"][0] != "target")
         for attempt in range(cfg.repair_retries + 1):
             trial = job / str(attempt)
-            edit = trial / digest(feedback)
-            try:
-                candidate, plan = generate(client, usage, EDIT + "\n" + STRUCTURE + "\n" + context + feedback, edit, apply)
-            except MissingEvidence as exc:
-                if (edit / "pending.json").exists():
-                    (edit / "pending.json").replace(edit / "unresolved.json")
-                path = paths.get(exc.key)
-                if path and path.exists():
-                    path.replace(edit / path.name)
-                raise ValueError(str(exc)) from None
-            except NeedWebEvidence as exc:
-                for key, hint in exc.items.items():
-                    write(markers[key], dict(question=hint))
-                if (edit / "pending.json").exists():
-                    (edit / "pending.json").replace(edit / "escalated.json")
-                raise
-            question = check_prompt(candidate, plan)
-            check = generate(client, usage, question, trial / digest(question),
-                             lambda reply: verdicts(reply, cases, candidate))
+            active = {k: v for k, v in cases.items() if k not in drafts.saved}
+            if not active:
+                try:
+                    candidate, plan = apply({k: drafts.saved[k]["plan"] for k in cases})
+                except (ValueError, ValidationError):
+                    drafts.forget(cases)
+                    active = cases
+            narrow = excerpt(active)
+            while active:
+                sources = {k: evidence[k] for k in active}
+                payload = dict(before=narrow or before_word, cases=active, sources=sources)
+                if drafts.saved:
+                    payload["reserved"] = {k: row["plan"][3] for k, row in drafts.saved.items()
+                                           if row["plan"][0] in ("fix", "target")}
+                if feedback:
+                    payload["repair"] = feedback
+                extra = "只回答 cases。reserved 是已保留的修改或补编，repair 是待纠正的方案及原因。" if drafts.saved or feedback else ""
+                prompt = "\n".join([EDIT, FOCUS if narrow else STRUCTURE, QUALITY, extra,
+                                    "" if narrow else books, compact(payload)])
+                edit = trial / digest(prompt)
+                try:
+                    candidate, plan = propose(prompt, edit, active, bool(narrow))
+                    break
+                except MissingEvidence as exc:
+                    if (edit / "pending.json").exists():
+                        (edit / "pending.json").replace(edit / "unresolved.json")
+                    if exc.key in markers and evidence[exc.key]:
+                        write(markers[exc.key], dict(question=str(exc)))
+                    path = paths.get(exc.key)
+                    if path and path.exists():
+                        path.replace(edit / path.name)
+                    raise ValueError(str(exc)) from None
+                except NeedWebEvidence as exc:
+                    for key, hint in exc.items.items():
+                        write(markers[key], dict(question=hint))
+                    if (edit / "pending.json").exists():
+                        (edit / "pending.json").replace(edit / "escalated.json")
+                    raise
+                except WidenScope:
+                    (edit / "pending.json").replace(edit / "widened.json")
+                    narrow = None
+                except ValueError as exc:
+                    if not drafts.saved or not str(exc).startswith("回稿校验失败"):
+                        raise
+                    # A cached operation may conflict with a later referral or structural edit.
+                    feedback = dict(error=str(exc), previous={k: v["plan"] for k, v in drafts.saved.items()})
+                    drafts.forget(cases)
+                    active, narrow = cases, None
+
+            # Checkpoint valid plans before the independent call, including if it is interrupted.
+            for k in active:
+                drafts.store(k, plan[k])
+            passed = drafts.passed(candidate, plan)
+            question = check_prompt(candidate, plan, passed)
+            requested = {k: v for k, v in cases.items() if k not in passed}
+            if passed:
+                requested[WHOLE] = {}
+            response = generate(client, usage, question, trial / digest(question),
+                                lambda reply: verdicts(reply, requested, candidate), on_reject=rejected)
+            whole = response.pop(WHOLE, None) if passed else None
+            check = verdicts({**passed, **response}, cases, candidate)
             failed = {k: row[1] for k, row in check.items() if row[0] != "pass"}
+            if whole and (whole[0] != "pass" or whole[2] != 0):
+                failed = {k: whole[1] for k in cases}
+            drafts.forget(failed)
+            for k in cases.keys() - failed.keys():
+                drafts.store(k, plan[k], candidate, check[k])
             if not failed:
-                write(saved, dict(plan=plan, check=check, origin=origin, search_origin=s_origin,
-                                  stamp=digest([stamp, plan, check, candidate])))
+                record = dict(plan=plan, check=check, origin=origin, search_origin=s_origin)
+                if passed:
+                    record.update(whole=whole, reused=list(passed))
+                write(saved, dict(record, stamp=acceptance_stamp(stamp, record, candidate)))
+                history.unlink(missing_ok=True)
                 return candidate, plan, check, evidence
-            write(trial / "failed.json", dict(plan=plan, check=check))
-            feedback = "\n上次方案及未通过原因，请从原稿重新修正\n" + compact([plan, failed])
+            write(trial / "failed.json", dict(plan=plan, check=check, whole=whole))
+            rejected("独立验收未通过 " + compact(failed))
+            feedback = {k: [plan[k], why] for k, why in failed.items()}
         raise ValueError(f"{word} 独立验收未通过 {failed}")
 
-    try:
+    while True:
         missing = {k: hint for k, hint in required.items() if not evidence[k]}
-        if missing:
-            raise NeedWebEvidence(missing)
-        return run_pass()
-    except NeedWebEvidence as exc:
-        if getattr(client, "defer_web", False):
-            raise
-        for key, hint in exc.items.items():
+        try:
+            if missing:
+                raise NeedWebEvidence(missing)
+            return run_pass()
+        except NeedWebEvidence as exc:
+            if getattr(client, "defer_web", False):
+                raise
+            questions = exc.items
+        for key, hint in questions.items():
             query, path = search_request(word, cases[key], s_origin, folder)
-            focused = query + "\n具体待查要点：" + hint
-            notes = client.search(focused, usage)
+            focused_query = query + "\n具体待查要点：" + hint
+            notes = client.search(focused_query, usage)
             save_notes(path, s_origin, query, notes)
             record = read(path)
             evidence[key] = record["notes"]
             paths[key] = path
             if not evidence[key] or record.get("stamp") != digest([s_origin, query, evidence[key]]):
                 raise ValueError(f"{key} 无独立来源")
-        return run_pass()

@@ -16,6 +16,9 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import batch
+import usage_report
+from incremental import FOCUS
+from session_groups import portions
 from codex_client import CodexClient, evidence
 from followup import (
     NeedWebEvidence,
@@ -109,7 +112,7 @@ def prepare_word(work, owner, word, cases):
 
 
 def _prior_notes(path, origin, query):
-    # An unknown decision archives *all* queries from that word together.
+    # Only unresolved questions need their archived evidence restored.
     # Reuse only the matching stamped search receipt, never an editor's answer.
     receipts = (p for p in path.parent.parent.glob("*/*/*/" + path.name)
                 if (p.parent / "unresolved.json").is_file())
@@ -207,7 +210,7 @@ def research(work, group, jobs, client, *, feedback=None, refresh=False, only_ke
                     continue
             query, path = search_request(word, case, origin, folder)
             focus = not cited or local_id in cited
-            more = focus and (refresh or "独立验收未通过" in note or "证据不足" in note)
+            more = focus and "证据不足" in note and (bool(cited) or len(tasks) == 1)
             if not more and not extra_hint:
                 if cached_notes(word, case, origin, folder)[0]:
                     continue
@@ -239,7 +242,10 @@ def research(work, group, jobs, client, *, feedback=None, refresh=False, only_ke
         log(f"第 {group:03} 组查证 {len(portion)} 项")
         limits = getattr(client, "limits", None)
         def lookup():
-            return client.invoke(prompt, cost, search=True)
+            reason = "web_retry" if single_retry else "need_web" if only_keys else "evidence" if feedback else None
+            with usage_report.scope({path_word[p]: dict(retry=reason, senses=sum(
+                    1 for _ in entries(jobs[path_word[p]][0]))) for p in portion}):
+                return client.invoke(prompt, cost, search=True)
         text, pages = limits.call("research", lookup, retries=2) if limits else lookup()
         if budget is not None:
             budget.record(cost, len(pages))
@@ -290,6 +296,9 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
     requests = Queue()
     results, failures, escalated = {}, {}, set()
     reviewer_settings = check_settings or settings
+    sizes = {word: sum(1 for _ in entries(job[0])) for word, job in jobs.items()}
+    retries = {}
+    upgraded = set()
 
     class Agent:
         backend = "codex-cli"
@@ -297,6 +306,7 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
 
         def __init__(self, word):
             self.word = word
+            self.specialist = "专项裁定" in str((feedback or {}).get(word, ""))
             self.settings = settings
             self.check_settings = reviewer_settings
             self.search_settings = search_settings or settings
@@ -307,10 +317,15 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
         def complete(self, messages, usage):
             phase = "验收" if messages[0]["content"].startswith(CHECK) else "修订"
             prompt = "\n".join(m["content"] for m in messages)
-            if references and self.word in references:
+            retries[self.word] = ("validation" if len(messages) > 1 else
+                                  "specialist" if self.specialist else
+                                  "verification" if '"repair":' in prompt else
+                                  "need_web" if self.word in upgraded else
+                                  "recovery" if feedback else None)
+            if references and self.word in references and FOCUS not in prompt:
                 prompt += "\n本地对照材料，核对原稿、归属和覆盖范围，不作外部引文。\n" + compact(references[self.word])
             if feedback and phase == "修订":
-                prompt += "\n前次未通过的原因仅供排查，请根据原稿和已查证资料重新独立裁定。两书不足且无网页的 auto 项用 need_web，查后不足用 unknown。\n" + compact(feedback[self.word])
+                prompt += "\n前次未通过原因，仅供排查。\n" + compact(feedback[self.word])
             response = Future()
             requests.put((self.word, phase, prompt, response))
             return response.result()
@@ -335,9 +350,11 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
                     try:
                         results[word] = workers.pop(word).result()
                     except NeedWebEvidence as exc:
-                        if escalate and word not in escalated:
-                            pending_web[word] = exc.items
-                            escalated.add(word)
+                        fresh = {k: v for k, v in exc.items.items() if (word, k) not in escalated}
+                        if escalate and fresh:
+                            pending_web[word] = fresh
+                            escalated.update((word, k) for k in fresh)
+                            upgraded.add(word)
                         else:
                             failures[word] = str(exc)[:500]
                     except Exception as exc:
@@ -345,30 +362,34 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
             # These words have released their local workers. Fetch only their missing
             # evidence while the independent checker handles the rest of this group.
             lookup = pool.submit(escalate, pending_web) if pending_web else None
-            for phase, pending in rounds.items():
-                delegated = delegate if phase == "修订" else True
-                role = "子代理" if delegated else "独立会话"
-                log(f"第 {group:03} 组派发{role}{phase} {len(pending)} 词")
-                phase_cfg = reviewer_settings if phase == "验收" else settings
-                try:
-                    prompts = {w: task[0] for w, task in pending.items()}
-                    def dispatch():
-                        options = {} if delegated else {"delegate": False}
-                        reply = delegate_prompts(group, phase, phase_cfg, prompts, **options)
-                        write(work / "rolling/calls" / f"{group:03}-{time.time_ns()}.json", reply[1])
-                        return reply
-                    stage = "revision" if phase == "修订" else "check"
-                    answers, info, _ = (limits.call(stage, dispatch, info=lambda r: r[1], retries=2)
-                                        if limits else dispatch())
-                except Exception as exc:
-                    for _, response in pending.values():
-                        response.set_exception(exc)
-                else:
-                    for word, (_, response) in pending.items():
-                        if word in answers:
-                            response.set_result(answers[word])
-                        else:
-                            response.set_exception(ValueError(info.get("reason") or "子代理未交稿"))
+            for phase, tasks in rounds.items():
+                for chunk in portions(tasks, lambda w: (sizes[w], len(tasks[w][0]))):
+                    pending = {w: tasks[w] for w in chunk}
+                    delegated = delegate if phase == "修订" else True
+                    role = "子代理" if delegated else "独立会话"
+                    log(f"第 {group:03} 组派发{role}{phase} {len(pending)} 词")
+                    phase_cfg = reviewer_settings if phase == "验收" else settings
+                    try:
+                        prompts = {w: task[0] for w, task in pending.items()}
+                        def dispatch():
+                            options = {} if delegated else {"delegate": False}
+                            reply = delegate_prompts(group, phase, phase_cfg, prompts, **options)
+                            reply[1]["tasks"] = {w: dict(chars=len(prompt), senses=sizes[w], retry=retries[w])
+                                                 for w, prompt in prompts.items()}
+                            write(work / "rolling/calls" / f"{group:03}-{time.time_ns()}.json", reply[1])
+                            return reply
+                        stage = "revision" if phase == "修订" else "check"
+                        answers, info, _ = (limits.call(stage, dispatch, info=lambda r: r[1], retries=2)
+                                            if limits else dispatch())
+                    except Exception as exc:
+                        for _, response in pending.values():
+                            response.set_exception(exc)
+                    else:
+                        for word, (_, response) in pending.items():
+                            if word in answers:
+                                response.set_result(answers[word])
+                            else:
+                                response.set_exception(ValueError(info.get("reason") or "子代理未交稿"))
             if lookup:
                 try:
                     lookup.result()
@@ -554,10 +575,8 @@ def watch(work, groups, client, parallel, db, index, *, ready=None,
                 # Keep one supplement group moving beside normal work. After
                 # draining the main queue, lend idle workers to separate targets.
                 ready_words = sorted(incoming.keys() - consumed)[:max(0, max_extra - len(consumed))]
-                spare = parallel - len(active)
                 if ready_words and (not pending or not any(i > max(groups) for i in active.values())):
-                    size = 4 if pending else min(4, (len(ready_words) + spare - 1) // spare)
-                    extra = ready_words[:size]
+                    extra = ready_words[:4]
                     extra_id += 1
                     consumed.update(extra)
                     active[pool.submit(process_extras, work, extra_id, {w:list(incoming[w]) for w in extra},
@@ -638,7 +657,6 @@ def main():
     if not 1 <= args.parallel <= 20 or any(not 1 <= len(ws) <= 30 for ws in groups.values()):
         parser.error("每组须为 1–30 词，并发数 1–20")
     cli_slots.configure(work)
-    import usage_report
     usage_report.configure(work, args.max_uncached_tokens)
     workers = []
 

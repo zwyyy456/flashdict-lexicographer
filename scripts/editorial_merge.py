@@ -44,7 +44,7 @@ def _duplicate_idiom(retained, removed):
         return False
     if (block is not group or phrase is not section
             or {lex.get("pos"), other.get("pos")} != {"noun", "verb"}
-            or not block.get("text") or block["text"] != phrase.get("text")
+            or not block.get("text") or phrase_forms(block["text"]) != phrase_forms(phrase.get("text", ""))
             or any(item.get("labels") or item.get("grammar") for item in (lex, other))):
         return False
     for parent, item, _, sense in (retained, removed):

@@ -4,13 +4,9 @@ from contextlib import closing
 from time import time_ns
 
 from export_editorial import connect
-from followup import FIELDS
 from word_v4 import filename, read, write
 
-GUIDE = """按证据裁定实际缺口。区分收义与标频，重要用法可按确证范围收录，未证实的频率和标签不写。缺关键证据且无网页用 need_web，查后仍不足用 unknown。
-保留互补例句。变体 relations 用 [{"type":"variant","text":"…"}]，notes 用 [{"type":"usage","zh":"…"}]。
-词形各槽为 [{"text":"…"}]，英美读音用 [{"ipa":"…","condition":"适用义项"}]。同一来源新增同音同词性时复用新词元号。"""
-GUIDE += "\n" + "；".join(f"{layer} {','.join(sorted(fields))}" for layer, fields in FIELDS.items())
+GUIDE = """按证据区分收义和标频。保留互补例句，不推断限制。词形用 text 对象，读音用 ipa 和 condition，变体用 relations 的 variant。"""
 
 
 def groups(words, cases, limit=3):
@@ -165,27 +161,25 @@ def recover(root, pending, cases, owners, failures, client, db, parallel, replay
     from acceptance import Replay
     rolling.attach_researcher(client)
     candidates = {w for w in pending if w in failures and cases.get(w)}
-    for attempt, limit in enumerate((3, 1, 1), 1):
+    exhausted = set()
+    for attempt, limit in enumerate((4, 3, 2), 1):
         if not candidates or client.blocked or client.limits.blocked:
             return
         # A failed integrity check must not be replaced by a newly generated decision.
-        eligible = [w for w in candidates if not any(s in failures[w] for s in
+        eligible = [w for w in candidates - exhausted if not any(s in failures[w] for s in
                     ("校验失败：来源", "验收记录不符", "来源校验失败", "版本变化", "题面已变化", "请先归档"))]
         # Escalate unresolved editorial issues once. Never recycle a failed
         # integrity check, a blocked CLI, or an unrelated operational error.
         if attempt == 3:
             eligible = [w for w in eligible if any(s in failures[w] for s in
-                        ("证据不足", "独立验收未通过", "回稿校验失败", "查证引用未匹配"))]
+                        ("证据不足", "独立验收未通过", "回稿校验失败", "查证引用未匹配", "专项裁定"))]
         if not eligible:
             return
         hints = {w: failures[w] for w in eligible}
-        if attempt == 3:
-            for word in eligible:
-                hints[word] = ("专项裁定：只查最小争议点。按义项核实，不要混同词形、语域和地域。"
-                               "若争议是收录范围，请查有明确收词依据的当代学习词典或分义语料。"
-                               "若争议在结构，请按原稿层级保留措辞和例句。证据不足继续挂起。\n" + hints[word])
-        if len(eligible) <= parallel:
-            limit = 1
+        for word in eligible:
+            if attempt == 3 or "专项裁定" in hints[word]:
+                hints[word] = "专项裁定，定位根因并换方案。只补查确有缺口的证据，无法确认则挂起。\n" + hints[word]
+                exhausted.add(word)
         jobs = list(groups(eligible, cases, limit))
         number = time_ns()
         progress(attempt, len(eligible))

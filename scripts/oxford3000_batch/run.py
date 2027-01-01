@@ -144,11 +144,15 @@ def progress(message, *, refresh=False):
         "",
         "下表每 30 秒刷新一次，含主编纂、后处理、补编及网页查证。",
         "",
-        "讲解与反选等进度包含按规则无需操作的词。每组每阶段一场 CLI 会话，定稿在本地完成。漏交或失败词按组补跑。",
+        "讲解与反选等进度包含按规则无需操作的词。各阶段按义项数和题面长度分组，本地定稿。只补跑漏交或失败词。",
         "",
         f"更新时间 {now().astimezone().isoformat(timespec='seconds')}",
         "",
     ]
+    quota = cli_slots.snapshot().get("quota_resume_at")
+    if quota:
+        when = datetime.fromtimestamp(quota).astimezone().isoformat(timespec="seconds")
+        lines += [f"共享池暂停派发，{when} 起用一项待办探测额度。", ""]
     if bad:
         lines += ["## 未完成项", ""] + [
             f"- {group_of[word]:03} {word} · {labels[stage]} · {n} 次失败"
@@ -345,11 +349,10 @@ if __name__ == "__main__":
     require_chatgpt("/opt/homebrew/bin/codex", environment())
     os.umask(0o077)
     W.mkdir(parents=True, exist_ok=True)
-    if random_batch:
-        try:
-            cli_slots.configure(W, share_with=options.share_slots_with)
-        except ValueError as exc:
-            parser.error(str(exc))
+    try:
+        cli_slots.configure(W, share_with=options.share_slots_with if random_batch else None)
+    except ValueError as exc:
+        parser.error(str(exc))
     worker = None
     with (W / ".batch.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)

@@ -167,7 +167,13 @@ def phrase_forms(title):
     """Compare alternatives only for matching. Never publish invented headings."""
     key = phrase_key(title)
     slots = [word for word in key.split() if "/" in word]
-    if len(slots) != 1 or not re.fullmatch(r"[A-Za-z]+(?:/[A-Za-z]+)+", slots[0]):
+    if len(slots) > 1:
+        # Keep alternatives in their original slots. Never combine them into
+        # unattested full phrases or reorder the published title.
+        return {" ".join("/".join(sorted(token.split("/")))
+                         if re.fullmatch(r"[A-Za-z]+(?:/[A-Za-z]+)+", token) else token
+                         for token in key.split())}
+    if not slots or not re.fullmatch(r"[A-Za-z]+(?:/[A-Za-z]+)+", slots[0]):
         return {key}
     return {key.replace(slots[0], word) for word in slots[0].split("/")}
 

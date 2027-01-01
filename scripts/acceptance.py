@@ -143,15 +143,17 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
         write(out / "receipts" / filename(word), row)
         return row
 
-    def adjudicate(number, item):
-        word, owner, cases, reason = item
-        rolling.log(f"第 {number} 组独立复查 {word}")
-        result = rolling.process_group(work, number, {word: cases}, {word: owner}, client, db,
-                                       feedback={word: reason})
-        return validate(item, result["failed"].get(word))
+    def adjudicate(number, items):
+        cases = {w: tasks for w, _, tasks, _ in items}
+        owners = {w: owner for w, owner, _, _ in items}
+        reasons = {w: reason for w, _, _, reason in items}
+        rolling.log(f"第 {number} 组独立复查 {list(cases)}")
+        result = rolling.process_group(work, number, cases, owners, client, db, feedback=reasons)
+        return {item[0]: validate(item, result["failed"].get(item[0])) for item in items}
 
     def progress():
         slots = cli_slots.snapshot()
+        active = [w for words_in_call in running.values() for w in words_in_call]
         errors = sorted(w for w, r in finished.items() if r["error"])
         passed = {w for w, r in finished.items() if not r["error"]}
         complete = sum(set(members) <= passed for members in groups.values())
@@ -159,14 +161,14 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
         extra = len(passed) - original
         stamp = datetime.now().astimezone().isoformat(timespec="seconds")
         write(out / "progress.json", dict(slots=slots, groups=complete, passed=original, extra=extra,
-                                         waitingRetry=len(deferred), active=list(running.values()),
+                                         waitingRetry=len(deferred), active=active,
                                          queued=len(difficult), pending=errors, updated=stamp))
         write(work.parent / "acceptance.md", "\n".join([
             f"# {work.parent.name} · 分组验收", "",
             f"逐词验收通过 {original:,} / {len(words):,} 词，整组通过 {complete} / {len(groups)} 组，另有补编通过 {extra} 词。",
             f"Codex 占用 {slots['active']} / {slots['capacity']} 路，其中上游 {slots['regular']} 路"
             f"（含主编纂借用 {slots.get('borrowed', 0)} 路），验收 {slots['final']} 路。",
-            f"等待重试回执 {len(deferred)} 词，独立复查已派发 {len(running)} 词（含等待名额），排队 {len(difficult)} 词。",
+            f"等待重试回执 {len(deferred)} 词，独立复查已派发 {len(active)} 词（含等待名额），排队 {len(difficult)} 词。",
             f"留待整批复查 {len(errors)} 词。", "、".join(errors), "",
             "跨词条依赖、版本和未解决事项由整批验收核对。结案以 production/release/closure.json 为准。", stamp, ""]))
 
@@ -187,8 +189,12 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
                 free = budget(cli_slots.snapshot(), len(running))
                 for _ in range(min(free, parallel - len(running), len(difficult))):
                     serial += 1
-                    item = difficult.popleft()
-                    running[remote.submit(adjudicate, serial, item)] = item[0]
+                    if not difficult:
+                        break
+                    items = [difficult.popleft()]
+                    while difficult and len(items) < 4 and sum(len(x[2]) for x in items) + len(difficult[0][2]) <= 6:
+                        items.append(difficult.popleft())
+                    running[remote.submit(adjudicate, serial, items)] = [x[0] for x in items]
             if now - last_status >= 5:
                 progress()
                 last_status = now
@@ -199,12 +205,15 @@ def watch(work, groups, client, db, parallel=20, *, retry=True):
                 continue
             ready, _ = wait([*checking, *running], timeout=2, return_when=FIRST_COMPLETED)
             for future in ready:
-                word = (running if future in running else checking).pop(future)
+                remote_call = future in running
+                handled = running.pop(future) if remote_call else [checking.pop(future)]
                 try:
-                    finished[word] = future.result()
+                    result = future.result()
+                    finished.update(result if remote_call else {handled[0]: result})
                 except Exception as exc:
-                    finished[word] = dict(error=str(exc)[:300] or type(exc).__name__)
-                    rolling.log(f"{word} 留待整批复查，{str(exc)[:160]}")
+                    for word in handled:
+                        finished[word] = dict(error=str(exc)[:300] or type(exc).__name__)
+                        rolling.log(f"{word} 留待整批复查，{str(exc)[:160]}")
     progress()
     rolling.log("分组验收已移交整批核对")
 
@@ -220,6 +229,7 @@ if __name__ == "__main__":
     with (work / ".acceptance.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         cli_slots.configure(work, 20, final=True)
+        rolling.usage_report.configure(work)
         client = rolling.CodexClient(rolling.Settings(model="gpt-6.2-sol", reasoning_effort="high", timeout_seconds=600))
         client.limits = PhaseLimits(20, log=rolling.log)
         rolling.attach_researcher(client)

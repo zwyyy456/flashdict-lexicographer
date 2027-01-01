@@ -66,6 +66,14 @@ def jobs(args):
 
 
 def run_job(job, args, client):
+    import usage_report
+    stage = "extra" if "batches" in Path(args.work).parts else "main"
+    retry = "retry" if getattr(args, "action", None) == "retry" else None
+    with usage_report.scope({job.word: dict(retry=retry)}, f"{stage}:{job.action}"):
+        return _run_job(job, args, client)
+
+
+def _run_job(job, args, client):
     start = time.monotonic()
     usage = Usage()
     operation = OPERATIONS[job.action]
@@ -211,6 +219,11 @@ def main(argv=None):
             if args.action in ("produce", "finish"):
                 from production import produce
                 return produce(args, settings, run)
+            if args.codex and not args.dry_run and not args.replay:
+                import cli_slots
+                import usage_report
+                cli_slots.configure(args.work)
+                usage_report.configure(args.work)
             return run(args, settings)
     except (OSError, TypeError, ValueError, KeyError) as exc:
         parser.error(str(exc))
