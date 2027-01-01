@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "rope in",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "rope somebody in | rope somebody into something",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be roped in to do something"
+                },
+                {
+                  "text": "be roped into doing something"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "劝说某人参加或帮忙，尤指其不情愿时",
+                "en": "to persuade someone to join an activity or help, especially when they do not want to"
+              },
+              "examples": [
+                {
+                  "en": "We roped him in to paint the fence.",
+                  "zh": "我们拉他来帮忙刷栅栏。"
+                },
+                {
+                  "en": "She was roped into organizing the party.",
+                  "zh": "她被拉去组织聚会。"
+                }
+              ],
+              "explanation": {
+                "en": "Use ‘into’ before a noun or an -ing form, but use ‘in to’ before the base form of a verb.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

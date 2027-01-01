@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "hold over",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "grammar": {
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "pattern": "hold something over",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "postpone"
+                }
+              ],
+              "definition": {
+                "zh": "搁置；推迟处理",
+                "en": "to leave something to be dealt with later"
+              },
+              "examples": [
+                {
+                  "en": "The committee held the question over until Friday.",
+                  "zh": "委员会把这个问题推迟到星期五再处理。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用语。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "延长电影、戏剧等的上演期",
+                "en": "to extend the run of a film, play, concert or other performance beyond the planned period"
+              },
+              "examples": [
+                {
+                  "en": "The theatre held the play over for two more weeks.",
+                  "zh": "剧院将这出戏延演了两周。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "尤见于美式英语，常用被动式 be held over；通常因作品或演出受欢迎而延长上演期。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "hold something over somebody",
+          "senses": [
+            {
+              "definition": {
+                "zh": "以某事要挟或威逼某人",
+                "en": "to use something you know about someone to threaten or control them"
+              },
+              "examples": [
+                {
+                  "en": "He held her past mistake over her to make her obey him.",
+                  "zh": "他拿她过去的错误要挟她，想让她听命于他。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the person uses what they know to make someone do what they want.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

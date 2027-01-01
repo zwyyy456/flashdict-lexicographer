@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "come after",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "come after somebody",
+          "senses": [
+            {
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "definition": {
+                "zh": "追赶；跟在……后面",
+                "en": "to run after or follow someone"
+              },
+              "examples": [
+                {
+                  "en": "The dog came after me down the path.",
+                  "zh": "那只狗沿着小路追着我跑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "come after somebody"
+                }
+              ],
+              "definition": {
+                "zh": "追查；找上（某人）",
+                "en": "to look for someone in order to hurt or punish them, or get something from them"
+              },
+              "examples": [
+                {
+                  "en": "The police came after him for the stolen money.",
+                  "zh": "警方为了追回被盗的钱追查他。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, it means trying to find someone, not simply following them.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

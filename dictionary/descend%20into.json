@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "descend into",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "descend into something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to enter a bad or unpleasant state or condition",
+                "zh": "陷入（混乱等不良状态）"
+              },
+              "examples": [
+                {
+                  "en": "The meeting descended into chaos when the vote was announced.",
+                  "zh": "投票结果公布时，会场陷入一片混乱。"
+                },
+                {
+                  "en": "The debate descended into farce as both speakers refused to answer the questions.",
+                  "zh": "两位发言人都拒绝回答问题，辩论变成了一场闹剧。"
+                },
+                {
+                  "en": "The novel follows a king who descends into madness.",
+                  "zh": "这部小说讲述了一位国王陷入疯狂的故事。"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "descend into chaos",
+                    "descend into farce",
+                    "descend into madness"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "grammar": {
+                "voice": "no_passive"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

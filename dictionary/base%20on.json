@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "base on",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "base something on/upon something",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be based on something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "closely",
+                    "firmly",
+                    "broadly"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "以……为基础或根据",
+                "en": "to use an idea, fact or situation as the starting point for something"
+              },
+              "examples": [
+                {
+                  "en": "The film is based on a true story.",
+                  "zh": "这部电影根据真实故事改编。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing after on is the source or reason for the other thing.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

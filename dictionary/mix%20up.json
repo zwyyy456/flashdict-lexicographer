@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "mix up",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "mix something up",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "muddle"
+                }
+              ],
+              "definition": {
+                "zh": "打乱原来的排列或顺序（常因疏忽）",
+                "en": "to rearrange a set of things so they are no longer in their original order, often accidentally"
+              },
+              "examples": [
+                {
+                  "en": "The labels got mixed up when the boxes fell.",
+                  "zh": "箱子掉落时标签弄乱了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "mix somebody/something up (with somebody/something)",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "confuse"
+                }
+              ],
+              "definition": {
+                "zh": "混淆；误认为",
+                "en": "to wrongly think one person or thing is another"
+              },
+              "examples": [
+                {
+                  "en": "I mixed up the twins until I noticed their different voices.",
+                  "zh": "我之前分不清这对双胞胎，直到注意到他们的声音不同。"
+                }
+              ],
+              "explanation": {
+                "en": "You mix two people or things up when you think one is the other.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "mix somebody ↔ up"
+                }
+              ],
+              "definition": {
+                "zh": "使糊涂",
+                "en": "to make someone confused"
+              },
+              "examples": [
+                {
+                  "en": "The changing instructions mixed me up.",
+                  "zh": "不断变化的指示把我弄糊涂了。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "mix something ↔ up"
+                }
+              ],
+              "definition": {
+                "zh": "混合调制",
+                "en": "to prepare something by combining its ingredients"
+              },
+              "examples": [
+                {
+                  "en": "She mixed up some paint for the door.",
+                  "zh": "她调配了一些漆来刷门。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

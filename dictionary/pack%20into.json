@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "pack into",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "pack somebody/something in/into something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在有限时间内做很多事",
+                "en": "to do many things in a limited time"
+              },
+              "examples": [
+                {
+                  "en": "We packed three museum visits into one afternoon.",
+                  "zh": "我们一个下午就参观了三家博物馆。"
+                }
+              ],
+              "explanation": {
+                "en": "Here you fit activities into a period of time, not into a place.",
+                "priority": "high"
+              }
+            },
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "cram"
+                }
+              ],
+              "definition": {
+                "zh": "把大量人或物塞进有限的空间",
+                "en": "to put many people or things into a limited space"
+              },
+              "examples": [
+                {
+                  "en": "She packed all her clothes into one small suitcase.",
+                  "zh": "她把所有衣服都塞进了一个小行李箱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "pack into something",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "cram"
+                }
+              ],
+              "definition": {
+                "zh": "大批涌入，挤满",
+                "en": "to go into a place in large numbers and fill it"
+              },
+              "examples": [
+                {
+                  "en": "Hundreds of people packed into the hall for the concert.",
+                  "zh": "数百人涌入大厅听音乐会，把大厅挤得满满的。"
+                }
+              ],
+              "explanation": {
+                "en": "The subject is the people entering the place, not someone putting them in.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

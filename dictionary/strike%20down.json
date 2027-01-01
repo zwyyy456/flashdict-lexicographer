@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "strike down",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "grammar": {
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "pattern": "strike somebody down",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使重病；使丧命",
+                "en": "to make someone seriously ill or kill them"
+              },
+              "examples": [
+                {
+                  "en": "The disease struck down several people in the village.",
+                  "zh": "这种疾病使村里好几个人病倒了。"
+                }
+              ],
+              "explanation": {
+                "en": "An illness can strike someone down without anyone physically attacking them.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "把（某人）击倒在地",
+                "en": "to hit someone so hard that they fall to the ground"
+              },
+              "examples": [
+                {
+                  "en": "The attacker struck him down with a heavy blow.",
+                  "zh": "袭击者重重一击，把他打倒在地。"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "pattern": "strike something down",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "裁定（法律或决定等）无效，撤销",
+                "en": "to decide officially that a law or decision is illegal and must no longer apply"
+              },
+              "examples": [
+                {
+                  "en": "The court struck down the new voting law.",
+                  "zh": "法院裁定这项新的投票法无效。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "mistake for",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "mistake somebody/something for somebody/something",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "confuse with",
+                  "lookup": "confuse"
+                }
+              ],
+              "definition": {
+                "zh": "把……错当成；误以为……是",
+                "en": "to wrongly think that someone or something is someone or something else"
+              },
+              "examples": [
+                {
+                  "en": "I mistook the stranger for an old classmate.",
+                  "zh": "我把那个陌生人错认成了一位老同学。"
+                }
+              ],
+              "explanation": {
+                "en": "The object of mistake is the person or thing you misidentify. The object of for is who or what you wrongly believe that person or thing to be.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

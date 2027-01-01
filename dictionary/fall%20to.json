@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "fall to",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "fall to somebody",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "it falls to somebody to do something"
+                }
+              ],
+              "definition": {
+                "zh": "（职责）落在……身上",
+                "en": "if a duty falls to someone, they become responsible for it"
+              },
+              "examples": [
+                {
+                  "en": "It fell to Ben to lock up the building.",
+                  "zh": "锁好大楼的任务落到了本身上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "fall to something",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "fall to doing something"
+                },
+                {
+                  "text": "fall to work"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "开始做",
+                "en": "to begin doing something"
+              },
+              "examples": [
+                {
+                  "en": "They fell to discussing their plans for the summer.",
+                  "zh": "他们开始讨论夏天的计划。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, to is a preposition. It can be followed by an -ing form or a noun referring to an activity, as in fall to work.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

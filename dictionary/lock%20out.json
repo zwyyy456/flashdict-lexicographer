@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "lock out",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "lock somebody/yourself out (of something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "把……锁在门外",
+                "en": "to prevent someone from entering a place by locking the door"
+              },
+              "examples": [
+                {
+                  "en": "I left my keys inside and locked myself out of the apartment.",
+                  "zh": "我把钥匙落在屋里，把自己锁在了公寓门外。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "lock somebody out",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "（雇主）不准工人进入工作场所，直到他们接受有关条件",
+                "en": "(of an employer) to keep workers out of their workplace until they agree to the employer's conditions for ending a dispute"
+              },
+              "examples": [
+                {
+                  "en": "The company locked the workers out during the pay dispute.",
+                  "zh": "在工资纠纷期间，公司不准工人进入工作场所。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "把……排除在外；使不能参与",
+                "en": "to prevent someone from taking part in something"
+              },
+              "examples": [
+                {
+                  "en": "High fees can lock poorer students out of higher education.",
+                  "zh": "高昂的费用可能使较贫困的学生无法接受高等教育。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, it means someone cannot take part, not that a door is locked.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "definition": {
+                "en": "to prevent someone from accessing their account",
+                "zh": "使某人无法访问自己的账户"
+              },
+              "patterns": [
+                {
+                  "text": "lock somebody/yourself out of an account"
+                }
+              ],
+              "examples": [
+                {
+                  "en": "I entered the wrong password several times and locked myself out of my email account.",
+                  "zh": "我连续输错了几次密码，导致自己无法登录邮箱账户。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

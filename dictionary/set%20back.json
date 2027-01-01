@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "set back",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "set something/somebody back",
+          "senses": [
+            {
+              "definition": {
+                "zh": "耽误；延缓进度",
+                "en": "to delay the progress of someone or something"
+              },
+              "examples": [
+                {
+                  "en": "The storm set the work back by two days.",
+                  "zh": "暴风雨使工程延误了两天。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "set somebody back something",
+          "senses": [
+            {
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "使花费（尤指一大笔钱）；使破费",
+                "en": "to cost someone a particular amount of money, often a large amount"
+              },
+              "examples": [
+                {
+                  "en": "The new tyres set me back £300.",
+                  "zh": "新轮胎花了我300英镑。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing or activity that costs money is the subject. Use set + person + back + amount.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "pattern": "set something back (from something)",
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "使与……保持一段距离",
+                "en": "to place something, especially a building, at a distance from something"
+              },
+              "examples": [
+                {
+                  "en": "The school is set back from the main road.",
+                  "zh": "学校与大路隔着一段距离。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

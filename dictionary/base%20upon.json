@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "base upon",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "base something on/upon something",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be based on something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "closely",
+                    "firmly",
+                    "broadly"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "以……为基础或根据",
+                "en": "to use an idea, fact or situation as the starting point for something"
+              },
+              "examples": [
+                {
+                  "en": "The decision was based upon careful research.",
+                  "zh": "这一决定以细致的研究为依据。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing after upon is the source or reason for the other thing.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

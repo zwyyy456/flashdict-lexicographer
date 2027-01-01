@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "point out",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "point somebody/something out (to somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "指给……看",
+                "en": "to show someone which person or thing you mean by pointing at them"
+              },
+              "examples": [
+                {
+                  "en": "Can you point out your brother in the crowd?",
+                  "zh": "你能在这群人中指给我看哪个是你兄弟吗？"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ],
+              "cefr": "B1"
+            }
+          },
+          "pattern": "point out (to somebody) | point something out (to somebody)",
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "point out (to somebody) that…"
+                },
+                {
+                  "text": "+ speech"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "指出；提及以引起注意",
+                "en": "to mention something to give someone information or make them notice it"
+              },
+              "examples": [
+                {
+                  "en": "She pointed out that the door was unlocked.",
+                  "zh": "她指出门没有锁。"
+                },
+                {
+                  "en": "He pointed the error out to me.",
+                  "zh": "他向我指出了那个错误。"
+                }
+              ],
+              "explanation": {
+                "en": "When the object is a pronoun, put it between point and out.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

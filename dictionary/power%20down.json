@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "power down",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "power down | power something down",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "antonym",
+                  "text": "power something up",
+                  "lookup": "power-up"
+                }
+              ],
+              "definition": {
+                "zh": "关机；关闭机器电源",
+                "en": "to turn off a machine, especially a computer, or stop working when its power is turned off"
+              },
+              "examples": [
+                {
+                  "en": "Power down the computer before moving it.",
+                  "zh": "移动电脑前请先关机。"
+                },
+                {
+                  "en": "The system will power down at midnight.",
+                  "zh": "系统将在午夜关闭。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

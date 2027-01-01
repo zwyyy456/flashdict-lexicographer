@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "vest in",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "vest in somebody/something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（权利或财产）依法属于，归属",
+                "en": "to legally belong to someone or something"
+              },
+              "examples": [
+                {
+                  "en": "Ownership of the land vests in the town.",
+                  "zh": "这块土地的所有权依法归镇政府所有。"
+                }
+              ],
+              "explanation": {
+                "en": "The right or property is the subject, and its owner comes after in.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "法律用语，常用于权利或财产的合法归属。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "voice": "often_passive"
+          },
+          "pattern": "vest something in somebody | vest somebody with something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "授予（某人）合法权利或权力",
+                "en": "to give someone a legal right or power"
+              },
+              "examples": [
+                {
+                  "en": "The law vests the power to approve the plan in the board.",
+                  "zh": "法律将批准该计划的权力授予董事会。"
+                }
+              ],
+              "explanation": {
+                "en": "The right or power comes before in, and the person who receives it comes after in.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "使（某人）合法拥有土地或财产",
+                "en": "to make someone the legal owner of land or property"
+              },
+              "examples": [
+                {
+                  "en": "The agreement vested the estate in her children.",
+                  "zh": "协议使她的子女成为这处地产的合法所有者。"
+                }
+              ],
+              "explanation": {
+                "en": "The property comes before in, and its new owner comes after in.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

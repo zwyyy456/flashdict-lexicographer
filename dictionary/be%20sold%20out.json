@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "be sold out",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "sell out | be sold out",
+          "senses": [
+            {
+              "definition": {
+                "zh": "售罄；全部售出",
+                "en": "to have all been sold"
+              },
+              "examples": [
+                {
+                  "en": "Tickets for Saturday are sold out.",
+                  "zh": "周六的票已全部售罄。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "sell out (of something) | be sold out (of something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "卖光某物；某物脱销",
+                "en": "to have sold all the available items of a particular kind"
+              },
+              "examples": [
+                {
+                  "en": "The shop is sold out of milk.",
+                  "zh": "这家店的牛奶卖光了。"
+                }
+              ],
+              "explanation": {
+                "en": "The shop or seller is sold out of the item, not the item itself.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

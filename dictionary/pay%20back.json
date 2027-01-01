@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "pay back",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "pay somebody back (something) | pay something back (to somebody)",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "repay"
+                }
+              ],
+              "definition": {
+                "zh": "偿还（借款或欠款）",
+                "en": "to return money that you owe someone"
+              },
+              "examples": [
+                {
+                  "en": "I will pay you back when I get paid.",
+                  "zh": "我领到工资就还你钱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "pay somebody back (for something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "报复",
+                "en": "to punish someone in return for something wrong or hurtful they have done"
+              },
+              "examples": [
+                {
+                  "en": "She wanted to pay him back for lying to her.",
+                  "zh": "因为他对她撒了谎，她想报复他。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, pay someone back means to hurt them in return, not to return money.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
