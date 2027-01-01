@@ -48,13 +48,16 @@ LEGACY_SEARCH_ORIGINS = (
     ["codex-cli", "gpt-6.2-sol", "high"],
     ["codex-cli", "gpt-6.1-terra", "low"],
     ["antigravity", "Gemini Helium (Low)", "low"],
+    # Independent sources checked in the parent Codex session retain their
+    # own provenance and go through the same query, stamp and verdict checks.
+    ["codex", "web.run", "find"],
 )
 
 FIELDS = {
     "entry": {"type", "variants", "notes", "relations"},
     "lex": {"pos", "inflections", "pronunciations", "relations", "grammar", "labels", "patterns", "notes", "collocations"},
     "sense": {"definition", "examples", "explanation", "grammar", "labels", "notes", "patterns", "collocations", "relations"},
-    "group": {"label", "grammar", "labels", "notes", "patterns", "collocations"},
+    "group": {"label", "grammar", "labels", "notes", "pattern", "patterns", "collocations"},
     "phrase": {"grammar", "labels", "notes", "patterns", "collocations", "text", "variants"},
 }
 
@@ -357,6 +360,36 @@ def adopt(doc, lex, fields, db, original=None):
         append_sense(dest, new)
 
 
+def verify_group_pattern(doc, lex, group, pattern, db):
+    """Only a printed variant or an attested object-slot correction can replace a PV heading."""
+    from mode_b import fixed_phrases, origin, phrasal_frame, phrasal_owner, supplements, values
+    if (doc["type"] != "phrasal_verb" or not nonempty(pattern) or not group.get("pattern")
+            or not group.get("source") or not phrasal_frame(doc["headword"], pattern)):
+        raise ValueError("只允许按原书更正已有短语动词组的句型")
+    fresh = _source_draft(doc, db)
+    for owner in fresh["lexemes"]:
+        if origin(owner) != origin(lex):
+            continue
+        for original in owner.get("senseGroups", []):
+            if (not original.get("source") or origin(original) != origin(group)
+                    or original.get("pattern") != group["pattern"]):
+                continue
+            if pattern in values(original, "variant"):
+                return
+            # A wider object range must not move an object to a different slot.
+            slots = {"somebody", "something", "somebody/something", "something/somebody"}
+            before, after = group["pattern"].split(), pattern.split()
+            if len(before) != len(after) or any(
+                    a != b and not (a in slots and b in slots and set(a.split("/")) <= set(b.split("/")))
+                    for a, b in zip(before, after)):
+                continue
+            for entry, parent, sense in supplements(fresh).values():
+                forms = fixed_phrases(parent, sense) or values(entry, "expression_title")
+                if pattern in forms and phrasal_owner(fresh, owner, entry):
+                    return
+    raise ValueError("句型须为该组的原书变体或同词元朗文原题")
+
+
 def apply_plan(doc, cases, evidence, answer, db):
     if not isinstance(answer, dict) or answer.keys() != cases.keys():
         raise ValueError(f"须逐项裁定 {list(cases)}")
@@ -492,6 +525,10 @@ def apply_plan(doc, cases, evidence, answer, db):
                     continue  # Multiple findings may share one identical correction.
                 if loc in changed or obj.get(field) == value:
                     raise ValueError(f"{layer} {index} {field} 修改冲突或未实改")
+                if layer == "group" and field == "pattern":
+                    if block is not lex or not (local_structural_ok or citation):
+                        raise ValueError("主词句型更正须核对原书来源")
+                    verify_group_pattern(doc, lex, obj, value, db)
                 if field == "examples" and (not isinstance(value, list) or len(value) < len(obj["examples"])):
                     raise ValueError(f"第 {index} 义不得删减原有例句，至少保留 {len(obj['examples'])} 例。"
                                      "相同义的不同句型须分别保留完整释义和例句，可用 group.patterns 区分句型，勿改成空互见")
