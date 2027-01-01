@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "guitar",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡɪˈtɑː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡɪˈtɑːr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on guitar"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "acoustic",
+                "bass",
+                "electric"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + guitar",
+              "items": [
+                "strum",
+                "strum on",
+                "pluck"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "guitar + noun",
+              "items": [
+                "string",
+                "pick",
+                "plectrum"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "吉他：通常有六根弦，用手指或拨片弹奏的乐器",
+            "en": "a musical instrument, usually with six strings, played with the fingers or a pick"
+          },
+          "examples": [
+            {
+              "en": "Maya played a song on her acoustic guitar.",
+              "zh": "玛雅用她的原声吉他弹了一首歌。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

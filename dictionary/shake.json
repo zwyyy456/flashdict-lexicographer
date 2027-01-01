@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shake",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃeɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃeɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "shakes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃeɪks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃeɪks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "shook",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃʊk"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃʊk"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "shaken",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈʃeɪkən"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈʃeɪkən"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "shaking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈʃeɪkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈʃeɪkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "shake down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "shake off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "shake out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "shake up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "object/building/person",
+            "zh": "物品；建筑物；人"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake somebody/something"
+                },
+                {
+                  "text": "shake somebody/something by something"
+                },
+                {
+                  "text": "shake somebody/something + adj."
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "hard",
+                    "roughly",
+                    "vigorously"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "by"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）摇动，抖动",
+                "en": "to move, or make someone or something move, quickly from side to side or up and down"
+              },
+              "examples": [
+                {
+                  "en": "The wind shook the windows all night.",
+                  "zh": "风吹得窗户整夜颤动。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "shake something + adv./prep."
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "摇出；抖掉",
+                "en": "to move something in a particular direction by shaking it"
+              },
+              "examples": [
+                {
+                  "en": "He shook the crumbs out of his picnic blanket.",
+                  "zh": "他把野餐毯上的面包屑抖了下来。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'shake something out of something', you shake the second thing to move the first thing out.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hands",
+            "zh": "手"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake hands"
+                },
+                {
+                  "text": "shake hands with somebody"
+                },
+                {
+                  "text": "shake somebody’s hand"
+                },
+                {
+                  "text": "shake somebody by the hand"
+                },
+                {
+                  "text": "shake hands on something"
+                },
+                {
+                  "text": "shake on something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "firmly",
+                    "vigorously",
+                    "warmly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "shake somebody by the hand"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（与某人）握手",
+                "en": "to hold someone's hand and move it up and down in greeting or agreement"
+              },
+              "examples": [
+                {
+                  "en": "The two neighbors shook hands after settling the argument.",
+                  "zh": "两位邻居解决争执后握了手。"
+                }
+              ],
+              "explanation": {
+                "en": "When people shake on something, they shake hands to show that they agree to it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "your head",
+            "zh": "头"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake your head"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "decisively",
+                    "emphatically",
+                    "firmly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at",
+                    "in"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "摇头（表示否定、悲伤、怀疑等）",
+                "en": "to turn your head from side to side to say no or show sadness, doubt, or another feeling"
+              },
+              "examples": [
+                {
+                  "en": "Mina shook her head when I asked if she knew the answer.",
+                  "zh": "我问米娜是否知道答案时，她摇了摇头。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "your fist",
+            "zh": "拳头"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake your fist (at somebody)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "挥拳（表示愤怒或威胁）",
+                "en": "to move your closed hand in the air to show anger or threaten someone"
+              },
+              "examples": [
+                {
+                  "en": "The angry fan shook her fist at the referee.",
+                  "zh": "愤怒的球迷朝裁判挥舞着拳头。"
+                }
+              ],
+              "explanation": {
+                "en": "Shaking your fist at someone does not mean hitting them.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of body",
+            "zh": "身体"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake with something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "badly",
+                    "furiously",
+                    "terribly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be shaking all over",
+                    "be shaking from head to toe",
+                    "be shaking in your boots"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（身体）发抖，颤抖",
+                "en": "to make small movements you cannot control, for example because you are cold or afraid"
+              },
+              "examples": [
+                {
+                  "en": "After falling into the cold water, Leo was shaking all over.",
+                  "zh": "掉进冷水后，利奥浑身发抖。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of voice",
+            "zh": "声音"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake (with something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（声音）颤抖，发颤",
+                "en": "to have an uneven, trembling sound, often as a result of strong feelings such as fear, distress or anger"
+              },
+              "examples": [
+                {
+                  "en": "Her voice shook as she told the family what had happened.",
+                  "zh": "她告诉家人发生了什么事时，声音发颤。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "shock somebody",
+            "zh": "使震惊"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake somebody"
+                },
+                {
+                  "text": "shake somebody up"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "使非常震惊；使深感不安",
+                "en": "to make someone feel very shocked or upset"
+              },
+              "examples": [
+                {
+                  "en": "The news of the accident shook everyone in the village.",
+                  "zh": "事故的消息让村里所有人都非常震惊。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "belief/idea",
+            "zh": "信念；观点"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "动摇（信念、信心等）",
+                "en": "to make a belief or feeling of confidence less certain"
+              },
+              "examples": [
+                {
+                  "en": "The team's recent losses have shaken their confidence.",
+                  "zh": "球队最近连连失利，信心受到了动摇。"
+                }
+              ],
+              "explanation": {
+                "en": "A belief that is shaken has become less certain, but it may still remain.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "get rid of",
+            "zh": "去除"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake something off"
+                },
+                {
+                  "text": "shake something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "摆脱；去除",
+                "en": "to get rid of something unwanted"
+              },
+              "examples": [
+                {
+                  "en": "I can't seem to shake this cough.",
+                  "zh": "我这咳嗽好像老是好不了。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "shake/rock the foundations of something | shake/rock something to its foundations",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从根本上动摇（某事物）",
+                "en": "to make people question their most basic beliefs about something"
+              },
+              "examples": [
+                {
+                  "en": "The discovery shook the foundations of the old theory.",
+                  "zh": "这一发现从根本上动摇了那个旧理论。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "shake in your boots/shoes",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "非常害怕；战战兢兢",
+                "en": "to be very frightened or nervous"
+              },
+              "examples": [
+                {
+                  "en": "I was shaking in my boots before my first speech.",
+                  "zh": "第一次演讲前，我紧张得要命。"
+                }
+              ],
+              "explanation": {
+                "en": "You can be shaking in your boots without actually shaking or wearing boots.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "shake a leg",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "快点；赶紧动手",
+                "en": "used to tell someone to hurry or start doing something"
+              },
+              "examples": [
+                {
+                  "en": "Shake a leg, or we'll miss the bus!",
+                  "zh": "快点，不然我们就赶不上公交车了！"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，现已略显过时。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a request to hurry, not an instruction to move your leg.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃeɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃeɪk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "movement",
+            "zh": "动作"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shake of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "good",
+                    "vigorous",
+                    "firm"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + shake",
+                  "items": [
+                    "give somebody/​something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with a shake",
+                    "shake of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a shake of your/​the head"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "摇动；抖动",
+                "en": "an act of moving someone or something quickly from side to side or up and down"
+              },
+              "examples": [
+                {
+                  "en": "Dad gave each branch a shake to make the ripe apples fall.",
+                  "zh": "爸爸摇了摇每根树枝，让成熟的苹果掉下来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of body",
+            "zh": "身体"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "number": "plural_only"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（因恐惧、生病或饮酒过量等引起的）身体颤抖，哆嗦",
+                "en": "a condition in which your body keeps shaking because of fear, illness, too much alcohol, or a similar cause"
+              },
+              "examples": [
+                {
+                  "en": "After the frightening ride, I had the shakes for several minutes.",
+                  "zh": "坐完那趟吓人的游乐设施后，我哆嗦了好几分钟。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用复数形式 the shakes，属非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "drink",
+            "zh": "饮料"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "奶昔",
+                "en": "a cold drink made by mixing milk with fruit or chocolate and sometimes ice cream"
+              },
+              "examples": [
+                {
+                  "en": "We shared a chocolate shake at the café.",
+                  "zh": "我们在咖啡馆合喝了一杯巧克力奶昔。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be no great shakes",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "不怎么样；不太出色",
+                "en": "to be not very good, effective, or suitable"
+              },
+              "examples": [
+                {
+                  "en": "The hotel was no great shakes, but it was clean.",
+                  "zh": "那家旅馆不怎么样，不过还算干净。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Something that is no great shakes is not very good, but it is not necessarily terrible.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(give somebody/get) a fair shake; (give somebody/get) a fair go",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（给某人或得到）公平待遇",
+                "en": "to give or receive fair treatment and the same chance as others"
+              },
+              "examples": [
+                {
+                  "en": "She felt she hadn't gotten a fair shake in the job interview.",
+                  "zh": "她觉得自己在求职面试中没有得到公平对待。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "fair shake 是北美英语用法，fair go 是澳大利亚及新西兰英语用法；两者均属非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "If you give someone a fair shake, you treat them fairly; if you get a fair shake, others treat you fairly.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in two shakes | in a couple of shakes",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "马上；很快",
+                "en": "very soon"
+              },
+              "examples": [
+                {
+                  "en": "I'll be ready in two shakes.",
+                  "zh": "我马上就准备好。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "This means very soon, not after exactly two movements.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -91,13 +91,13 @@
                 "number": "usually_singular"
               },
               "definition": {
-                "zh": "（尤指不愉快事件发生的）地点，现场",
+                "zh": "（尤指不愉快事件发生的）现场，地点",
                 "en": "the place where something happens, especially something unpleasant"
               },
               "examples": [
                 {
-                  "en": "Firefighters arrived at the scene within minutes.",
-                  "zh": "消防员几分钟内就赶到了现场。"
+                  "en": "Fire investigators spent several hours at the scene examining the damaged building.",
+                  "zh": "火灾调查人员在现场花了几个小时检查受损建筑。"
                 }
               ]
             }
@@ -150,6 +150,13 @@
                     "scene from"
                   ],
                   "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a change of scene"
+                  ]
                 }
               ],
               "levels": {
@@ -165,13 +172,13 @@
                 "number": "usually_plural"
               },
               "definition": {
-                "zh": "事件；场面；情景",
-                "en": "something people can witness happening, often involving a particular kind of activity or emotion"
+                "zh": "（目睹的）场面，情景",
+                "en": "an event or situation that you see, especially one of a particular kind"
               },
               "examples": [
                 {
-                  "en": "There were joyful scenes outside the hospital when the children came home.",
-                  "zh": "孩子们回家时，医院外一片欢腾。"
+                  "en": "There were scenes of joy as the rescued children met their families.",
+                  "zh": "获救的孩子们与家人相见时，现场一片欢欣。"
                 }
               ],
               "notes": [
@@ -257,15 +264,19 @@
                 "countability": "countable"
               },
               "definition": {
-                "en": "a section of the action in a film, play or book, set in one place or focused on one kind of event",
-                "zh": "（电影、戏剧或书中的）场面，片段"
+                "zh": "（电影、戏剧或书中的）场景，片段",
+                "en": "a part of a film, play or book with one setting or type of action"
               },
               "examples": [
                 {
-                  "en": "The film opens with a scene at a railway station.",
-                  "zh": "影片以火车站的一个场景开场。"
+                  "en": "In the final scene, the sisters meet again at the station.",
+                  "zh": "在最后一个场景中，姐妹俩在车站重逢。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "A scene is part of the story, not just the place where it happens.",
+                "priority": "high"
+              }
             },
             {
               "collocations": [
@@ -336,12 +347,12 @@
               },
               "definition": {
                 "zh": "（戏剧或歌剧的）场",
-                "en": "one of the small sections into which a play or opera is divided"
+                "en": "one of the sections that a play or opera is divided into, typically with the action continuing in one place and time"
               },
               "examples": [
                 {
-                  "en": "The king enters in the second scene of the first act.",
-                  "zh": "国王在第一幕第二场登场。"
+                  "en": "The king first appears in Act Two, Scene Three.",
+                  "zh": "国王在第二幕第三场首次登场。"
                 }
               ]
             }
@@ -406,7 +417,7 @@
                 }
               },
               "grammar": {
-                "number": "singular_only"
+                "number": "usually_singular"
               },
               "labels": {
                 "register": [
@@ -414,13 +425,23 @@
                 ]
               },
               "definition": {
-                "zh": "活动领域；圈子；界",
-                "en": "the people and activities associated with a particular interest or way of life"
+                "zh": "（某种活动的）圈子，领域，界",
+                "en": "the world of people and activities connected by a particular interest, occupation, or lifestyle"
               },
               "examples": [
                 {
-                  "en": "She's become well known on the local jazz scene.",
-                  "zh": "她在当地爵士乐圈已小有名气。"
+                  "en": "Several new bands have joined the local music scene.",
+                  "zh": "当地音乐圈里出现了几支新乐队。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a scene is an area of activity and its people, not a single place.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "另见独立短语 be/come on the scene，该短语也适用于一般的事件或局势。be on the scene 表示已在场或参与某种活动或局势，come on the scene 表示出现并开始参与。如：The plan changed completely when a new investor came on the scene. 一位新投资者加入后，计划完全改变了。"
                 }
               ]
             }
@@ -458,6 +479,7 @@
                   "kind": "group",
                   "slot": "scene + verb",
                   "items": [
+                    "occur",
                     "unfold",
                     "be reminiscent of something"
                   ],
@@ -467,6 +489,7 @@
                   "kind": "group",
                   "slot": "preposition",
                   "items": [
+                    "amid scenes of",
                     "in a/​the scene",
                     "scene from"
                   ],
@@ -485,12 +508,12 @@
               },
               "definition": {
                 "zh": "景象；景色",
-                "en": "a view that you see"
+                "en": "a view that you see, often with people or animals in it"
               },
               "examples": [
                 {
-                  "en": "From the hill we could see a peaceful rural scene.",
-                  "zh": "从山上我们可以看到一片宁静的乡村景色。"
+                  "en": "From the hill, we looked down on a peaceful scene of fields and grazing sheep.",
+                  "zh": "我们从山上俯瞰，只见田野间羊群吃草，一派宁静景象。"
                 }
               ],
               "notes": [
@@ -518,15 +541,23 @@
                 "countability": "countable"
               },
               "definition": {
-                "zh": "描绘某处景象或当地活动、生活的绘画、素描或照片",
+                "zh": "表现某地景象、当地活动或生活的绘画、素描或摄影作品",
                 "en": "a painting, drawing or photograph showing a place and what is happening there"
               },
               "examples": [
                 {
+                  "en": "The gallery displayed her street scenes in black and white.",
+                  "zh": "画廊展出了她的黑白街景摄影作品。"
+                },
+                {
                   "en": "The gallery displayed scenes of village life painted by local artists.",
                   "zh": "画廊展出了当地画家描绘乡村生活的作品。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, a scene is the picture itself, not the place shown in it.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -576,13 +607,13 @@
                 "number": "usually_singular"
               },
               "definition": {
-                "zh": "大吵大闹；尤指当众令人难堪的争吵",
+                "zh": "（尤指当众、有失体面的）争吵，吵闹",
                 "en": "a loud, angry argument, especially an embarrassing one in public"
               },
               "examples": [
                 {
-                  "en": "He made a scene at the restaurant when his meal arrived late.",
-                  "zh": "饭菜上晚了，他在餐厅里大吵大闹。"
+                  "en": "He made a scene in the café when his card was refused.",
+                  "zh": "他的银行卡被拒收后，他在咖啡馆里大吵大闹。"
                 }
               ]
             }
@@ -597,12 +628,12 @@
             {
               "definition": {
                 "zh": "在后台；在幕后",
-                "en": "in areas normally hidden from the audience, such as those backstage at a theatre"
+                "en": "in an area of a theatre or similar place that the public does not usually see"
               },
               "examples": [
                 {
-                  "en": "We went behind the scenes to see the costumes before the show.",
-                  "zh": "演出前，我们到后台看了戏服。"
+                  "en": "We went behind the scenes to see where the actors got ready.",
+                  "zh": "我们去了后台，参观演员们做准备的地方。"
                 }
               ]
             },
@@ -613,12 +644,12 @@
               },
               "examples": [
                 {
-                  "en": "Volunteers worked behind the scenes to keep the festival running smoothly.",
-                  "zh": "志愿者们在幕后辛勤工作，保障节庆活动顺利进行。"
+                  "en": "Both sides worked behind the scenes to reach an agreement.",
+                  "zh": "双方在幕后努力达成协议。"
                 }
               ],
               "explanation": {
-                "en": "Here, the work happens out of public view, not necessarily in a theatre.",
+                "en": "This can describe work that people do not see, even when it is not done in a theatre.",
                 "priority": "high"
               }
             }
@@ -635,13 +666,13 @@
                 ]
               },
               "definition": {
-                "zh": "不是某人喜欢的事；不合某人口味",
-                "en": "not the kind of thing someone likes or enjoys"
+                "zh": "不合某人的口味；不是某人喜欢的事",
+                "en": "not the kind of thing that appeals to someone or that they enjoy"
               },
               "examples": [
                 {
-                  "en": "Camping isn't my scene, so I booked a hotel.",
-                  "zh": "露营不是我喜欢的活动，所以我订了酒店。"
+                  "en": "Camping isn't really my scene; I prefer a proper bed.",
+                  "zh": "露营实在不合我的口味；我更喜欢睡在正经的床上。"
                 }
               ]
             }
@@ -654,30 +685,38 @@
             {
               "definition": {
                 "zh": "为……创造条件；为……铺平道路",
-                "en": "to create conditions in which something can happen or develop"
+                "en": "to create favorable conditions for something to happen or develop"
               },
               "examples": [
                 {
-                  "en": "The new agreement set the scene for closer cooperation.",
-                  "zh": "新协议为更紧密的合作创造了条件。"
+                  "en": "The talks set the scene for an agreement between the two towns.",
+                  "zh": "这些会谈为两座城镇达成协议创造了条件。"
                 }
               ],
               "explanation": {
-                "en": "This means making something possible, not preparing a stage for a play.",
-                "priority": "high"
+                "en": "In this figurative use, the phrase does not refer to preparing a stage for a play. Setting the scene for something makes it easier to happen, but does not mean it will happen.",
+                "priority": "medium"
               }
             },
             {
               "definition": {
-                "zh": "介绍背景；交代情况",
-                "en": "to give the information needed to understand what comes next"
+                "zh": "介绍背景；事先说明情况",
+                "en": "to give background details that help people understand what follows"
               },
               "examples": [
+                {
+                  "en": "Before telling us about the journey, she set the scene by describing the village.",
+                  "zh": "讲述那段旅程之前，她先描述了那个村庄，交代背景。"
+                },
                 {
                   "en": "The speaker set the scene by explaining the history of the dispute.",
                   "zh": "演讲者先介绍了争端的历史背景。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "When you set the scene, you give background information; you do not have to describe a place.",
+                "priority": "high"
+              }
             }
           ]
         },

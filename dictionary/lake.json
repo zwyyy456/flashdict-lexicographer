@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lake",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "leɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "leɪk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a lake"
+            },
+            {
+              "text": "on a lake"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "huge",
+                "large"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + lake",
+              "items": [
+                "cross",
+                "overlook"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "lake + noun",
+              "items": [
+                "shore",
+                "bed",
+                "bottom"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across a/​the lake",
+                "around a/​the lake",
+                "round a/​the lake"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the edge of the lake",
+                "the middle of the lake",
+                "the shores of the lake"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "湖；湖泊",
+            "en": "a large area of water with land all around it"
+          },
+          "examples": [
+            {
+              "en": "We saw a small island in the middle of the lake.",
+              "zh": "我们看到湖中央有一座小岛。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "in the lake指在湖水里；on the lake指在湖面上或湖边；at the lake则把湖视为一个地点。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

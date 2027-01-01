@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "forest",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɒrɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɔːrɪst"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dense",
+                "thick",
+                "impenetrable"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of forest",
+              "items": [
+                "stretch",
+                "tract"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + forest",
+              "items": [
+                "plant",
+                "clear",
+                "cut down"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "forest + verb",
+              "items": [
+                "stretch",
+                "surround"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "forest + noun",
+              "items": [
+                "tree",
+                "floor",
+                "canopy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the forest",
+                "through a/​the forest"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the edge of the forest",
+                "the heart of the forest",
+                "the middle of the forest"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "森林；林区",
+            "en": "a large area of land covered with many trees growing close together"
+          },
+          "examples": [
+            {
+              "en": "We walked through the forest until we reached a lake.",
+              "zh": "我们穿过森林，来到一个湖边。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "forest (of something)"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（密集的细长物体形成的）一丛，一片",
+            "en": "a large number of tall, narrow objects standing close together"
+          },
+          "examples": [
+            {
+              "en": "A forest of masts rose above the boats in the harbor.",
+              "zh": "港口的船只上方，密密麻麻的桅杆高高耸立。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'forest' compares the things to trees growing close together; the things are not necessarily trees.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "not see the forest for the trees",
+          "senses": [
+            {
+              "definition": {
+                "zh": "见树不见林；因过于关注细节而看不到整体或重点",
+                "en": "to miss the main point because you are paying too much attention to small details"
+              },
+              "examples": [
+                {
+                  "en": "Maya couldn't see the forest for the trees: she fixed tiny wording errors but missed the report's main problem.",
+                  "zh": "玛雅见树不见林：她改正了措辞上的小错误，却没发现报告的主要问题。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此形式主要用于北美英语；英式英语常用 not see the wood for the trees。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

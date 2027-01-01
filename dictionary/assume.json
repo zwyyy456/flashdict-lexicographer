@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "assume",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈsjuːm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈsuːm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "assumes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsjuːmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsuːmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "assumed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsjuːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsuːmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "assumed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsjuːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsuːmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "assuming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsjuːmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsuːmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "assume (that)…"
+            },
+            {
+              "text": "it is assumed (that)…"
+            },
+            {
+              "text": "assume something"
+            },
+            {
+              "text": "assume somebody/something to be/have something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "automatically",
+                "naturally",
+                "reasonably"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + assume",
+              "items": [
+                "can",
+                "might",
+                "tend to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "let us assume"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "假定；假设；认为",
+            "en": "to think that something is true without having proof"
+          },
+          "examples": [
+            {
+              "en": "I assumed the shop was open, but the lights were off.",
+              "zh": "我以为商店开着，但灯都熄了。"
+            }
+          ],
+          "explanation": {
+            "en": "What you assume may be true or false.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "assume something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "承担（责任）；就（职）；取得（权力）",
+            "en": "to take or begin to have power, responsibility, or a position"
+          },
+          "examples": [
+            {
+              "en": "Maya assumed responsibility for the team when its manager left.",
+              "zh": "经理离职后，玛雅承担起了管理团队的责任。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "assume something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "呈现，显露（某种特征或外观）",
+            "en": "to begin to have a particular quality or appearance"
+          },
+          "examples": [
+            {
+              "en": "As the sun went down, the clouds assumed a pink color.",
+              "zh": "太阳落山时，云彩呈现出粉红色。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "assume something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "装出；假装具有（某种感情或特质）",
+            "en": "to pretend to have a particular feeling or quality"
+          },
+          "examples": [
+            {
+              "en": "Though she was nervous, she assumed an air of confidence before the interview.",
+              "zh": "虽然很紧张，她在面试前还是装出一副自信的样子。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "以……为前提；预先假定",
+            "en": "to be based on the idea that something else is true"
+          },
+          "examples": [
+            {
+              "en": "The plan assumes that everyone has access to the internet.",
+              "zh": "这个计划以人人都能上网为前提。"
+            }
+          ],
+          "explanation": {
+            "en": "The idea that something assumes may not be stated directly.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "grammar": {
+        "transitivity": "transitive"
+      }
+    }
+  ]
+}

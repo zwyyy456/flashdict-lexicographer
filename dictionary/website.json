@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "website",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈwebsaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈwebsaɪt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a website"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "Internet",
+                "official",
+                "favourite/​favorite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + website",
+              "items": [
+                "search for",
+                "find",
+                "access"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "website + verb",
+              "items": [
+                "contain something",
+                "offer something",
+                "provide something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "website + noun",
+              "items": [
+                "address",
+                "URL",
+                "designer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a/​the website"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a link to a website"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "网站",
+            "en": "a set of internet pages where a person or group shares information"
+          },
+          "examples": [
+            {
+              "en": "The museum's website has a page for each of its current shows.",
+              "zh": "这家博物馆的网站为每个正在举办的展览都设有一个页面。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示信息在网站上，用 on a website，不用 in a website。"
+            }
+          ],
+          "explanation": {
+            "en": "A website can have many web pages, while a web page is one part of a website.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

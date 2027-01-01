@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fitness",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɪtnəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɪtnəs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full",
+                "peak",
+                "low"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of fitness",
+              "items": [
+                "degree",
+                "level"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fitness",
+              "items": [
+                "attain",
+                "maintain",
+                "be back to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "fitness + noun",
+              "items": [
+                "level",
+                "training",
+                "plan"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "health and fitness"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "健康强健；健壮",
+            "en": "the state of being physically healthy and strong"
+          },
+          "examples": [
+            {
+              "en": "Swimming regularly has improved her fitness.",
+              "zh": "经常游泳增强了她的体质。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "fitness for something"
+            },
+            {
+              "text": "fitness to do something"
+            }
+          ],
+          "definition": {
+            "zh": "适合；胜任",
+            "en": "the state of being suitable or good enough for a particular purpose"
+          },
+          "examples": [
+            {
+              "en": "The inspection will check the building's fitness for use as a school.",
+              "zh": "这次检查将确定这栋建筑是否适合用作学校。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, fitness means being suitable for a purpose, which does not have to involve physical health.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "visitor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvɪzɪtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvɪzɪtər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "visitor to something"
+            },
+            {
+              "text": "visitor from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "frequent",
+                "regular",
+                "occasional"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + visitor",
+              "items": [
+                "get",
+                "have",
+                "receive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "visitor + verb",
+              "items": [
+                "come",
+                "flock",
+                "turn up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "visitor + noun",
+              "items": [
+                "bureau",
+                "centre/​center",
+                "attraction"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "encourage visitors to do something",
+                "invite visitors to do something",
+                "give visitors something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "visitor from",
+                "visitor to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "来访者；探望者；参观者；游客",
+            "en": "a person who comes to see a person or place"
+          },
+          "examples": [
+            {
+              "en": "The museum gives each visitor a map at the entrance.",
+              "zh": "博物馆在入口处给每位参观者一张地图。"
+            },
+            {
+              "en": "My grandmother was happy to have a visitor that afternoon.",
+              "zh": "那天下午有人来看望，奶奶很高兴。"
+            }
+          ],
+          "explanation": {
+            "en": "A visitor to a place goes there, while a visitor from a place comes from there.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "visitor (to something)"
+            }
+          ],
+          "definition": {
+            "zh": "（网站的）访客",
+            "en": "a person who looks at a website"
+          },
+          "examples": [
+            {
+              "en": "Visitors to the website can listen to the songs for free.",
+              "zh": "网站访客可以免费听这些歌曲。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

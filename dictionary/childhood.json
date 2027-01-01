@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "childhood",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtʃaɪldhʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtʃaɪldhʊd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in/during (somebody's) childhood"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "carefree",
+                "good",
+                "happy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + childhood",
+              "items": [
+                "have",
+                "spend",
+                "recall"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "childhood + noun",
+              "items": [
+                "days",
+                "years",
+                "event"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during childhood",
+                "from childhood",
+                "in childhood"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "scenes from somebody’s childhood"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "童年；孩童时期",
+            "en": "the time in someone's life when they are a child"
+          },
+          "examples": [
+            {
+              "en": "During her childhood, Maya spent summers on her grandparents' farm.",
+              "zh": "玛雅小时候每年夏天都在祖父母的农场度过。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "日常谈话中，说到自己小时候常用 when I was a child。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a/somebody’s second childhood",
+          "senses": [
+            {
+              "definition": {
+                "zh": "第二童年；成年人行为重新变得像小孩的时期",
+                "en": "a time when an adult starts behaving like a child again"
+              },
+              "examples": [
+                {
+                  "en": "Grandpa says he's enjoying a second childhood, playing with toy trains every afternoon.",
+                  "zh": "爷爷说他正在享受第二个童年，每天下午都玩玩具火车。"
+                }
+              ],
+              "explanation": {
+                "en": "A second childhood describes an adult's behavior; the person does not become a child again.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

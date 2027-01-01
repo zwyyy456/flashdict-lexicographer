@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "payment",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpeɪmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpeɪmənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "payment for something"
+            },
+            {
+              "text": "on payment of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "immediate",
+                "prompt",
+                "late"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + payment",
+              "items": [
+                "make",
+                "authorize",
+                "arrange for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "payment + verb",
+              "items": [
+                "be due"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "payment + noun",
+              "items": [
+                "option",
+                "plan",
+                "schedule"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in payment",
+                "in payment for",
+                "in payment of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a method of payment",
+                "payment in advance",
+                "payment in full"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "付款；支付；收款",
+            "en": "the act of paying money to someone or receiving money that is paid"
+          },
+          "examples": [
+            {
+              "en": "Payment for the course is due before the first class.",
+              "zh": "课程费用须在第一节课前付清。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'payment for something', the thing is what you pay for; in 'payment of an amount', it is the amount you pay.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "payment on something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "annual",
+                "monthly",
+                "etc."
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + payment",
+              "items": [
+                "afford",
+                "keep up",
+                "meet"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in payments",
+                "payment for",
+                "payment from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the balance of payments"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "款项；支付或应付的金额",
+            "en": "an amount of money that is paid or must be paid"
+          },
+          "examples": [
+            {
+              "en": "Their monthly car payments will end in June.",
+              "zh": "他们每月偿还的汽车贷款到六月就还清了。"
+            }
+          ],
+          "explanation": {
+            "en": "A payment on a debt can be just part of the total amount owed.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "payment (for something)"
+            },
+            {
+              "text": "in payment for something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "报答；报偿",
+            "en": "something you receive in return for what you have done, or a way of thanking you for it"
+          },
+          "examples": [
+            {
+              "en": "A smile was all the payment she wanted for her help.",
+              "zh": "她帮了忙，只求得到一个微笑作为回报。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, payment can be a way of showing thanks rather than money.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "on payment of something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "支付某款项后",
+                "en": "after a particular amount of money has been paid"
+              },
+              "examples": [
+                {
+                  "en": "You can collect your tickets on payment of the booking fee.",
+                  "zh": "支付预订费后，您就可以领取票券。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "payment in kind",
+          "senses": [
+            {
+              "definition": {
+                "zh": "以实物或服务代替金钱的支付方式",
+                "en": "a way of paying for something with goods or services instead of money"
+              },
+              "examples": [
+                {
+                  "en": "The farmer offered payment in kind: vegetables in return for repairs to the fence.",
+                  "zh": "农场主提出以实物付酬：用蔬菜换取修理围栏的服务。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'in kind' means using goods or services, not being kind to someone.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

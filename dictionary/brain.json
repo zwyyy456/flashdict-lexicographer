@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "brain",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "breɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "breɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "in head",
+            "zh": "头"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "human",
+                    "left",
+                    "right"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "brain + noun",
+                  "items": [
+                    "cell",
+                    "tissue",
+                    "region"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in the/​your brain",
+                    "on the/​your brain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "blow your brains out"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "脑",
+                "en": "the organ inside the head that controls movement, thought, memory, and feeling"
+              },
+              "examples": [
+                {
+                  "en": "The injury damaged the part of his brain that controls speech.",
+                  "zh": "这次受伤损伤了他脑中控制语言的部位。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "food",
+            "zh": "食物"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "（供食用的）动物脑髓",
+                "en": "the brain of an animal, eaten as food"
+              },
+              "examples": [
+                {
+                  "en": "The restaurant serves sheep's brains with herbs.",
+                  "zh": "这家餐馆供应加香草烹制的羊脑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "intelligence",
+            "zh": "智力"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "fertile",
+                    "fine",
+                    "good"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + brain",
+                  "items": [
+                    "rack",
+                    "pick somebody’s",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "brain + verb",
+                  "items": [
+                    "function",
+                    "tick over",
+                    "work"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "brain + noun",
+                  "items": [
+                    "power",
+                    "drain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "brain behind"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "brains, not brawn",
+                    "etc.",
+                    "have a brain for something"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "countability": "both",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "智力；脑力；逻辑思维能力",
+                "en": "the ability to learn quickly and think clearly and logically"
+              },
+              "examples": [
+                {
+                  "en": "It takes brains to solve a problem like this.",
+                  "zh": "解决这样的问题需要动脑筋。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "intelligent person",
+            "zh": "聪明人"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "聪明人；有智慧的人",
+                "en": "an intelligent person"
+              },
+              "examples": [
+                {
+                  "en": "The company is looking for young brains with fresh ideas.",
+                  "zh": "这家公司正在寻找有新想法的年轻人才。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，通常用复数。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "the brains behind something"
+                },
+                {
+                  "text": "the brains of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "fertile",
+                    "fine",
+                    "good"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + brain",
+                  "items": [
+                    "rack",
+                    "pick somebody’s",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "brain + verb",
+                  "items": [
+                    "function",
+                    "tick over",
+                    "work"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "brain + noun",
+                  "items": [
+                    "power",
+                    "drain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "brain behind"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "brains, not brawn",
+                    "etc.",
+                    "have a brain for something"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（群体中）最聪明的人；策划者",
+                "en": "the cleverest person in a group, or the person who plans and organizes something"
+              },
+              "examples": [
+                {
+                  "en": "Maya was the brains behind the community garden project.",
+                  "zh": "玛雅是社区花园项目的策划者。"
+                }
+              ],
+              "explanation": {
+                "en": "The brains behind something can be one person, even though “brains” has an s.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "固定形式为 the brains，保留词尾 -s；可指一名策划者，如 She is the brains behind the plan."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "beat your brains out",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "绞尽脑汁；反复推敲",
+                "en": "to think very hard about something for a long time"
+              },
+              "examples": [
+                {
+                  "en": "I beat my brains out trying to remember where I had put the key.",
+                  "zh": "我绞尽脑汁，想记起把钥匙放在了哪里。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，尤见于北美英语。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes hard thinking, not hitting your head.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "blow your/somebody’s brains out",
+          "senses": [
+            {
+              "definition": {
+                "zh": "枪击头部自杀；枪击某人头部将其杀死",
+                "en": "to kill yourself or someone else by shooting them in the head"
+              },
+              "examples": [
+                {
+                  "en": "He threatened to blow his own brains out.",
+                  "zh": "他威胁说要开枪打自己的头自杀。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "cudgel your brains",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "冥思苦想；绞尽脑汁",
+                "en": "to think very hard about something"
+              },
+              "examples": [
+                {
+                  "en": "She cudgeled her brains for an answer to the riddle.",
+                  "zh": "她绞尽脑汁地想那个谜语的答案。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "老式的英国英语用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes hard thinking, not hitting your head.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "have something on the brain",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "一直想着某事；对某事过分热衷",
+                "en": "to think about something all the time, especially in an annoying way"
+              },
+              "examples": [
+                {
+                  "en": "Leo has football on the brain and talks about nothing else.",
+                  "zh": "利奥满脑子都是足球，谈的全是这个。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing is in your thoughts, not physically on your brain.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pick somebody’s brains",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "向某人请教；不断向某人提问以求了解",
+                "en": "to ask someone many questions because they know more about a subject than you"
+              },
+              "examples": [
+                {
+                  "en": "Can I pick your brains about growing tomatoes?",
+                  "zh": "我能向你请教一下种番茄的事吗？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "You ask the other person for their knowledge, not the other way round.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "rack your brain(s)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "绞尽脑汁；冥思苦想",
+                "en": "to think very hard or for a long time about something"
+              },
+              "examples": [
+                {
+                  "en": "I racked my brain for her name, but I couldn't remember it.",
+                  "zh": "我绞尽脑汁想她的名字，却怎么也想不起来。"
+                }
+              ],
+              "explanation": {
+                "en": "You can rack your brain without finding an answer.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "brain dead",
+          "senses": [
+            {
+              "definition": {
+                "zh": "脑死亡的",
+                "en": "medically dead because the brain can no longer sustain life and this loss of function is irreversible, even if the heart is still beating"
+              },
+              "examples": [
+                {
+                  "en": "The doctors told the family that the patient was brain dead.",
+                  "zh": "医生告诉家属，病人已经脑死亡。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "脑子不转的；头脑迟钝的",
+                "en": "seeming unable to think or be interesting, especially because of tiredness or a boring life"
+              },
+              "examples": [
+                {
+                  "en": "After answering calls all day, I felt brain dead.",
+                  "zh": "接了一整天电话后，我觉得脑子都不转了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This informal use does not mean that the person's brain has actually stopped working.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "something is not brain surgery",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "used informally to say that something is quite easy to do or understand",
+                "zh": "某事并不难做或理解（非正式）"
+              },
+              "examples": [
+                {
+                  "en": "Changing the password isn't brain surgery; I'll show you how.",
+                  "zh": "修改密码并不难，我教你怎么改。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "breɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "breɪn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "brains",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "breɪnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "breɪnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "brained",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "breɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "breɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "brained",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "breɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "breɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "braining",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbreɪnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbreɪnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "brain somebody/something/yourself"
+            }
+          ],
+          "definition": {
+            "zh": "猛击……的脑袋致死",
+            "en": "to kill a person or animal by hitting them very hard on the head"
+          },
+          "examples": [
+            {
+              "en": "The farmer brained the injured animal to end its suffering.",
+              "zh": "农夫猛击那只受伤动物的头部，将它打死，以结束它的痛苦。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "猛击某人的头部",
+            "en": "to hit someone very hard on the head"
+          },
+          "examples": [
+            {
+              "en": "Be careful with that broom, or you'll brain someone!",
+              "zh": "拿扫帚小心点，不然你会打到别人脑袋的！"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，带幽默语气；不一定致死。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

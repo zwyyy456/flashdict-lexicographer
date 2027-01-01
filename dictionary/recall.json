@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "recall",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈkɔːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈkɔːl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "recalls",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɔːlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɔːlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "recalled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɔːld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɔːld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "recalled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɔːld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɔːld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "recalling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈkɔːlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈkɔːlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "recall something"
+            },
+            {
+              "text": "recall doing something"
+            },
+            {
+              "text": "recall somebody/something doing something"
+            },
+            {
+              "text": "recall that…"
+            },
+            {
+              "text": "recall what, when, etc."
+            },
+            {
+              "text": "recall + speech"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "clearly",
+                "distinctly",
+                "vividly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + recall",
+              "items": [
+                "seem to",
+                "be able to",
+                "can"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "recall how…",
+                "recall seeing, reading, hearing, etc. something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "记起；回想起",
+            "en": "to remember a fact, event, or experience from the past"
+          },
+          "examples": [
+            {
+              "en": "Maya recalled seeing a small key on the kitchen table.",
+              "zh": "玛雅记得曾在厨房桌上看到一把小钥匙。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "较正式，通常不用于进行时。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "recall something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "en": "to make someone think of something else, especially because of a similarity between the two things",
+            "zh": "使想起；勾起；因相似而使人联想到"
+          },
+          "examples": [
+            {
+              "en": "The smell of the bread recalled her grandmother's kitchen.",
+              "zh": "面包的香味让她想起了祖母家的厨房。"
+            },
+            {
+              "en": "The tower's narrow windows recall those of a medieval castle.",
+              "zh": "塔楼狭窄的窗户让人联想到中世纪城堡的窗户。"
+            }
+          ],
+          "explanation": {
+            "en": "The subject makes someone think of the thing named after 'recall'.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "recall somebody"
+            },
+            {
+              "text": "recall somebody to something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "召回（某人）",
+            "en": "to order someone to return to a place or group"
+          },
+          "examples": [
+            {
+              "en": "The government recalled its ambassador from the country.",
+              "zh": "政府从该国召回了大使。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "recall something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "召回；收回（货品等，常因其存在问题）",
+            "en": "to ask people to return something, often because it has a problem"
+          },
+          "examples": [
+            {
+              "en": "The company recalled the toys because their small parts could come loose.",
+              "zh": "这家公司召回了这些玩具，因为其小零件可能脱落。"
+            }
+          ],
+          "explanation": {
+            "en": "Recalling a product is a request to return it; it does not mean the products have already been returned.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "调出，检索（计算机中的信息）",
+            "en": "to bring stored information back onto a computer screen"
+          },
+          "examples": [
+            {
+              "en": "She recalled the saved file to check the address.",
+              "zh": "她调出保存的文件，核对地址。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "投票罢免（公职人员）",
+            "en": "to vote to remove someone from a political position"
+          },
+          "examples": [
+            {
+              "en": "Voters recalled the mayor before the end of her term.",
+              "zh": "选民在市长任期结束前投票将她罢免。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于美国英语。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈriːkɔːl"
+          },
+          {
+            "ipa": "rɪˈkɔːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈriːkɔːl"
+          },
+          {
+            "ipa": "rɪˈkɔːl"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "记忆力；记性",
+            "en": "the ability to remember things learned or experienced in the past"
+          },
+          "examples": [
+            {
+              "en": "His recall of names is excellent, even years after meeting someone.",
+              "zh": "他记人名的能力很强，即使和人见面多年后也能记得。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "en": "a formal instruction or request for someone to come back or for something to be returned, or the act of making such a request, for example when a company asks buyers to return a product that may be faulty",
+            "zh": "召回令；召回，收回；（因商品可能有问题而要求买家退回的）商品召回"
+          },
+          "examples": [
+            {
+              "en": "The company issued a recall for the faulty heaters.",
+              "zh": "公司对有故障的取暖器发布了召回令。"
+            },
+            {
+              "en": "Several product recalls were announced last month.",
+              "zh": "上个月公布了多起产品召回事件。"
+            },
+            {
+              "en": "The officers were subject to recall at short notice.",
+              "zh": "这些军官可能在接到通知后很快被召回。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示人员召回的命令或行动时，用单数或不可数形式。指产品召回事件时可数，可用复数 recalls；泛指产品召回时也可用不可数形式。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "罢免投票；投票罢免",
+            "en": "a vote to remove someone from a political position, or their removal by such a vote"
+          },
+          "examples": [
+            {
+              "en": "The recall of the mayor followed a public vote.",
+              "zh": "经过公众投票，市长被罢免了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于美国英语。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "beyond recall",
+          "senses": [
+            {
+              "definition": {
+                "zh": "无法恢复；无法记起",
+                "en": "impossible to return to an earlier state or bring back to mind"
+              },
+              "examples": [
+                {
+                  "en": "The old painting was damaged beyond recall in the fire.",
+                  "zh": "那幅旧画在火灾中损毁，已无法复原。"
+                },
+                {
+                  "en": "The name of the village was beyond recall.",
+                  "zh": "那个村庄的名字怎么也想不起来了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

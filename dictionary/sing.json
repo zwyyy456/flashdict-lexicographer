@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sing",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪŋ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "sings",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɪŋz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɪŋz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "sang",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sæŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sæŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sung",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sʌŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sʌŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "singing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɪŋɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɪŋɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "sing along"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "sing of"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "sing out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "sing up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "sing to somebody"
+            },
+            {
+              "text": "sing something"
+            },
+            {
+              "text": "sing something to somebody"
+            },
+            {
+              "text": "sing somebody something"
+            },
+            {
+              "text": "sing somebody to sleep"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "loud",
+                "loudly",
+                "lustily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sing",
+              "items": [
+                "be able to",
+                "can"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be sung to the tune of something",
+                "sing at the top of your lungs",
+                "sing at the top of your voice"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "唱；演唱",
+            "en": "to make a song or tune with your voice"
+          },
+          "examples": [
+            {
+              "en": "Maya sang a quiet song to help her baby sleep.",
+              "zh": "玛雅轻轻地唱了首歌，哄宝宝入睡。"
+            }
+          ],
+          "explanation": {
+            "en": "If you sing someone to sleep, your singing makes them fall asleep.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "loud",
+                "loudly",
+                "lustily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sing",
+              "items": [
+                "be able to",
+                "can"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be sung to the tune of something",
+                "sing at the top of your lungs",
+                "sing at the top of your voice"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "鸣叫；啼啭",
+            "en": "to make high musical sounds, as a bird does"
+          },
+          "examples": [
+            {
+              "en": "A bird sang outside my window at dawn.",
+              "zh": "黎明时，一只鸟在我窗外啼叫。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "(+ adv./prep.)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "发出尖细的呼啸声；嗖嗖作响",
+            "en": "to make a high sound like a whistle"
+          },
+          "examples": [
+            {
+              "en": "An arrow sang past his ear and struck the tree.",
+              "zh": "一支箭嗖的一声从他耳边飞过，射中了那棵树。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "招供；交代所知的犯罪情况",
+            "en": "to tell people everything you know about a crime when questioned"
+          },
+          "examples": [
+            {
+              "en": "The police questioned him for hours before he began to sing about the robbery.",
+              "zh": "警方审问了他好几个小时，他才开始交代那起抢劫案的情况。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，尤为警察和罪犯所用。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, sing means to give information about a crime, not to make music.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "it’s not over until the fat lady sings",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不到最后，结果难料",
+                "en": "used to say that a situation may still change before it ends"
+              },
+              "examples": [
+                {
+                  "en": "Our team is losing, but it's not over until the fat lady sings.",
+                  "zh": "我们队现在落后，但不到最后，结果难料。"
+                }
+              ],
+              "explanation": {
+                "en": "The expression does not require a real fat lady to sing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "sing a different tune",
+          "senses": [
+            {
+              "definition": {
+                "zh": "改变观点或态度；改弦易辙",
+                "en": "to change your opinion or attitude about someone or something"
+              },
+              "examples": [
+                {
+                  "en": "He opposed the plan at first, but he sang a different tune after meeting the teachers.",
+                  "zh": "他起初反对这个计划，但见过老师们后就改变了态度。"
+                }
+              ],
+              "explanation": {
+                "en": "Singing a different tune means changing your opinion or attitude; it does not require singing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "sing from the same hymn sheet/book or song sheet",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to express the same views as other people, especially in public, or to work towards the same aims (with hymn sheet or hymn book)",
+                "zh": "表达一致的观点（尤指公开表态时口径一致）；目标一致（用于hymn sheet或hymn book形式）"
+              },
+              "examples": [
+                {
+                  "en": "The ministers sang from the same hymn sheet when reporters asked about the new law.",
+                  "zh": "记者问及新法律时，部长们的公开表态口径一致。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "sing somebody's praises",
+          "senses": [
+            {
+              "definition": {
+                "zh": "盛赞某人；对某人大加赞扬",
+                "en": "to praise someone very highly"
+              },
+              "examples": [
+                {
+                  "en": "The patients sang the nurse's praises for her kindness and care.",
+                  "zh": "病人们对这位护士的善良和细心照料赞不绝口。"
+                }
+              ],
+              "explanation": {
+                "en": "You can sing someone's praises by saying good things about them, without singing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "sing along (with somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "en": "to join in singing with someone or with music you hear",
+                "zh": "跟着别人或音乐一起唱"
+              },
+              "patterns": [
+                {
+                  "text": "sing along to something"
+                }
+              ],
+              "examples": [
+                {
+                  "en": "The children sang along to the music in the car.",
+                  "zh": "孩子们在车里跟着音乐一起唱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "sing out",
+          "senses": [
+            {
+              "definition": {
+                "en": "to sing words or call them out in a loud, clear voice",
+                "zh": "大声清楚地唱出或喊出"
+              },
+              "examples": [
+                {
+                  "en": "She sang out the final line so that everyone in the hall could hear it.",
+                  "zh": "她清楚响亮地唱出最后一句，让大厅里的每个人都能听见。"
+                },
+                {
+                  "en": "“Dinner's ready!” she sang out from the kitchen.",
+                  "zh": "她在厨房里高声喊道：“晚饭好了！”"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "en": "to raise the volume of your singing",
+                "zh": "唱得更大声"
+              },
+              "examples": [
+                {
+                  "en": "Sing out a little more on the last verse, please.",
+                  "zh": "最后一段请再唱响亮一点。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "sing up",
+          "senses": [
+            {
+              "definition": {
+                "en": "to use a louder voice when singing",
+                "zh": "唱得更大声"
+              },
+              "examples": [
+                {
+                  "en": "The music teacher asked the children in the back row to sing up.",
+                  "zh": "音乐老师让后排的孩子们唱得再大声一点。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "sing of something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to tell of or praise someone or something in a song or poem",
+                "zh": "在歌曲或诗歌中讲述、歌咏或赞颂"
+              },
+              "examples": [
+                {
+                  "en": "The old ballad sings of sailors who never returned home.",
+                  "zh": "这首古老的民谣讲述了再也没有回乡的水手的故事。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɪŋ"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "唱歌；演唱",
+            "en": "an act of singing"
+          },
+          "examples": [
+            {
+              "en": "After dinner, we gathered around the piano for a sing.",
+              "zh": "晚饭后，我们聚在钢琴旁唱歌。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "popularity",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌpɒpjuˈlærəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌpɑːpjuˈlærəti"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "popularity with/among somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "enormous",
+                "great"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + popularity",
+              "items": [
+                "achieve",
+                "win",
+                "deserve"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "popularity + verb",
+              "items": [
+                "grow",
+                "soar",
+                "decline"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "popularity + noun",
+              "items": [
+                "contest",
+                "poll",
+                "rating"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "popularity among",
+                "popularity with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a decline in popularity",
+                "a drop in popularity",
+                "an increase in popularity"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "受欢迎；流行；得到广泛支持",
+            "en": "the state of being liked, enjoyed, or supported by many people"
+          },
+          "examples": [
+            {
+              "en": "The show's popularity grew after it became available online.",
+              "zh": "这档节目在网上推出后越来越受欢迎。"
+            },
+            {
+              "en": "The mayor's popularity among young voters has fallen.",
+              "zh": "这位市长在年轻选民中的支持度下降了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

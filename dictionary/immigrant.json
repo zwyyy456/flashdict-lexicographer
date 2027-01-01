@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "immigrant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪmɪɡrənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪmɪɡrənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "immigrant from…"
+            },
+            {
+              "text": "immigrant to…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "illegal",
+                "undocumented",
+                "legal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of immigrants",
+              "items": [
+                "flood",
+                "influx",
+                "tide"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + immigrant",
+              "items": [
+                "accept",
+                "welcome",
+                "attract"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "immigrant + verb",
+              "items": [
+                "arrive",
+                "enter something",
+                "move to something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "immigrant + noun",
+              "items": [
+                "community",
+                "family",
+                "generation"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "immigrant from",
+                "immigrant to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（外来的）移民，移居外国并长期定居的人",
+            "en": "a person who moves from their birth country to live in another country permanently"
+          },
+          "examples": [
+            {
+              "en": "As an immigrant from Brazil, Ana built a new life in Canada.",
+              "zh": "作为一名来自巴西的移民，安娜在加拿大开始了新的生活。"
+            }
+          ],
+          "explanation": {
+            "en": "In ‘immigrant from’, the country is the one the person left; in ‘immigrant to’, it is the one they moved to.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

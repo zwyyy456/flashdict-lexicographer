@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "result",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈzʌlt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈzʌlt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "caused by something",
+            "zh": "由某事引起"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "result of something"
+                },
+                {
+                  "text": "as a result"
+                },
+                {
+                  "text": "as a result of something"
+                },
+                {
+                  "text": "with the result that…"
+                },
+                {
+                  "text": "with… results"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "beneficial",
+                    "encouraging",
+                    "favourable/​favorable"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + result",
+                  "items": [
+                    "deliver",
+                    "have",
+                    "produce"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as a/​the result",
+                    "with a/​the result"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "结果；后果",
+                "en": "something that happens or exists because of something else"
+              },
+              "examples": [
+                {
+                  "en": "The empty shelves were a result of the long delivery delay.",
+                  "zh": "货架空空如也是送货长时间延误造成的。"
+                }
+              ],
+              "explanation": {
+                "en": "'As a result of' is followed by the cause, while 'as a result' points to what happened because of a cause.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示具体结果常作可数名词；without result（没有结果）等用法中为不可数。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of game/election",
+            "zh": "比赛；选举"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "result of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "election",
+                    "electoral",
+                    "poll"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + result",
+                  "items": [
+                    "announce",
+                    "read out",
+                    "influence"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（比赛、选举等的）结果",
+                "en": "the final score or winner of a game, competition, or election"
+              },
+              "examples": [
+                {
+                  "en": "The election result was close: Lee won by just twelve votes.",
+                  "zh": "选举结果很接近：李仅以十二票的优势获胜。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A2"
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "胜利；成功",
+                "en": "a victory or success"
+              },
+              "examples": [
+                {
+                  "en": "After losing three matches, the team finally got a result on Saturday.",
+                  "zh": "连输三场比赛后，这支球队终于在周六取得了胜利。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英国英语，非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a result means a success rather than just the final outcome.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of exam",
+            "zh": "考试"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "encouraging",
+                    "excellent",
+                    "good"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + result",
+                  "items": [
+                    "get",
+                    "have"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "考试成绩；分数",
+                "en": "the mark or grade received in an exam"
+              },
+              "examples": [
+                {
+                  "en": "Maya was pleased with her maths result.",
+                  "zh": "玛雅对自己的数学考试成绩很满意。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英国英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of test/research",
+            "zh": "测试；研究"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "result of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "early",
+                    "initial",
+                    "preliminary"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + result",
+                  "items": [
+                    "await",
+                    "wait for",
+                    "get"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "result + verb",
+                  "items": [
+                    "demonstrate something",
+                    "illustrate something",
+                    "reflect something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "pending the result of",
+                    "result from"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "（科学测试或研究的）结果",
+                "en": "the information obtained from a scientific test or study"
+              },
+              "examples": [
+                {
+                  "en": "The soil test results showed that the field needed more water.",
+                  "zh": "土壤检测结果表明，这块地需要更多水。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of computer search",
+            "zh": "用计算机搜寻"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "（计算机搜索的）结果",
+                "en": "the information found by a computer search"
+              },
+              "examples": [
+                {
+                  "en": "The first search result was a map of the museum.",
+                  "zh": "第一条搜索结果是一张博物馆地图。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "success",
+            "zh": "成功"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "concrete",
+                    "tangible"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + result",
+                  "items": [
+                    "come up with",
+                    "deliver",
+                    "get"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "成果；成效",
+                "en": "things that are successfully achieved"
+              },
+              "examples": [
+                {
+                  "en": "The new cleaning method gave good results on the kitchen floor.",
+                  "zh": "新清洁方法用在厨房地板上效果很好。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义通常用复数 results。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of business",
+            "zh": "企业"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "（企业一定时期内的）财务业绩",
+                "en": "the profit or loss a business makes over a particular period"
+              },
+              "examples": [
+                {
+                  "en": "The company's results for the year showed a small profit.",
+                  "zh": "公司这一年的财务业绩显示略有盈利。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈzʌlt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈzʌlt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "results",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈzʌlts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈzʌlts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "resulted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈzʌltɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈzʌltɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "resulted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈzʌltɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈzʌltɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "resulting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈzʌltɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈzʌltɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "result in something"
+            },
+            {
+              "text": "result in somebody/something doing something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "导致；造成",
+            "en": "to cause something to happen"
+          },
+          "examples": [
+            {
+              "en": "The broken pipe resulted in water entering the basement.",
+              "zh": "水管破裂导致水流进了地下室。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于 result in something 或 result in somebody/something doing something。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'A results in B', A is the cause and B is what happens.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "result from something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（因……而）发生，产生",
+            "en": "to happen or exist because of something else"
+          },
+          "examples": [
+            {
+              "en": "The smell resulted from food left in the fridge too long.",
+              "zh": "这股气味是因为食物在冰箱里放得太久而产生的。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常用于 result from something。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'A results from B', A is what happens and B is the cause.",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "pos": "interjection",
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      },
+      "senses": [
+        {
+          "definition": {
+            "zh": "成功了！",
+            "en": "used to express pleasure after you have just done something successfully"
+          },
+          "examples": [
+            {
+              "en": "Result! I've managed to fix the door.",
+              "zh": "成功了！我终于把门修好了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "pass out",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "pass out",
+          "senses": [
+            {
+              "definition": {
+                "zh": "昏倒；失去知觉",
+                "en": "to become unconscious"
+              },
+              "examples": [
+                {
+                  "en": "He passed out in the heat and fell to the ground.",
+                  "zh": "他在高温下昏倒在地。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern": "pass out (of something)",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "从军校或警校毕业",
+                "en": "to finish training at a military or police college"
+              },
+              "examples": [
+                {
+                  "en": "She passed out of the police college last spring.",
+                  "zh": "她去年春天从警校毕业。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "pass something out"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to give things to the people in a group",
+                "zh": "分发；派发"
+              },
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "Pass out is used with these nouns as the object:",
+                  "items": [
+                    "leaflet"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "en": "The volunteers passed out water bottles at the finish line.",
+                  "zh": "志愿者在终点线处分发瓶装水。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

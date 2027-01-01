@@ -181,6 +181,9 @@
                   "text": "work with somebody"
                 },
                 {
+                  "text": "+ noun"
+                },
+                {
                   "text": "work under somebody"
                 },
                 {
@@ -215,10 +218,11 @@
                   "kind": "group",
                   "slot": "preposition",
                   "items": [
-                    "on",
+                    "as",
                     "at",
-                    "with",
-                    "for"
+                    "for",
+                    "on",
+                    "with"
                   ],
                   "truncated": true
                 }
@@ -236,16 +240,26 @@
               },
               "definition": {
                 "zh": "工作；劳动；干活",
-                "en": "to use physical or mental effort to do something"
+                "en": "to use physical or mental effort to do a task"
               },
               "examples": [
                 {
-                  "en": "We worked all morning on the garden.",
-                  "zh": "我们整个上午都在花园里干活。"
+                  "en": "Mina worked all morning on the garden.",
+                  "zh": "米娜整个上午都在花园里干活。"
                 },
                 {
                   "en": "Mina works from home on Fridays.",
                   "zh": "米娜周五在家办公。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "可直接接工作时段，如 work nights/weekends（上夜班／周末工作）；work under somebody 表示在某人的领导下工作。"
+                },
+                {
+                  "type": "usage",
+                  "zh": "work your socks off 表示拼命干活、非常卖力地工作。如 We worked our socks off to get the shop ready for opening day.（为了让店铺能如期开张，我们拼命干活。）"
                 }
               ]
             },
@@ -308,17 +322,23 @@
                 "transitivity": "intransitive"
               },
               "definition": {
-                "zh": "受雇；从事某种工作",
-                "en": "to have a job"
+                "zh": "有工作；受雇；从事某职业",
+                "en": "to have a job, especially one you are paid for"
               },
               "examples": [
                 {
-                  "en": "Her brother works as a nurse in a hospital.",
-                  "zh": "她哥哥在医院当护士。"
-                },
+                  "en": "Her brother works as a nurse at the local hospital.",
+                  "zh": "她哥哥在当地医院当护士。"
+                }
+              ],
+              "explanation": {
+                "en": "Work for names the person or organization you work for, while work as names your job.",
+                "priority": "high"
+              },
+              "notes": [
                 {
-                  "en": "I work with older people at a care centre.",
-                  "zh": "我在护理中心从事老年人照护工作。"
+                  "type": "usage",
+                  "zh": "work with/among + 人群 还可指从事帮助这类人的工作，如 work with children（从事帮助儿童的工作）。"
                 }
               ]
             }
@@ -361,14 +381,18 @@
               },
               "definition": {
                 "zh": "努力争取；力争实现",
-                "en": "to make an effort to achieve something"
+                "en": "to make an effort to achieve a particular goal"
               },
               "examples": [
                 {
-                  "en": "The groups are working together to protect the river.",
-                  "zh": "这些团体正在共同努力保护这条河。"
+                  "en": "The two groups are working together to protect the river.",
+                  "zh": "两个团体正在共同努力保护这条河。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Working to achieve a goal does not mean you will achieve it.",
+                "priority": "medium"
+              }
             },
             {
               "patterns": [
@@ -383,19 +407,19 @@
                 "transitivity": "transitive"
               },
               "definition": {
-                "zh": "使工作，尤指使卖力工作",
-                "en": "to make yourself or someone else work, especially very hard"
+                "zh": "使工作；尤指使卖力干活",
+                "en": "to make yourself or someone else do work, especially very hard"
               },
               "examples": [
                 {
-                  "en": "The manager worked the team too hard before the opening.",
-                  "zh": "开业前，经理让团队工作得太辛苦了。"
+                  "en": "The manager worked the team hard before the opening.",
+                  "zh": "开业前，经理让团队拼命工作。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "work somebody/yourself into the ground 强调让某人或自己过度工作，往往累得筋疲力尽。"
+                  "zh": "work somebody/yourself into the ground 表示让某人或自己过度工作，往往累得筋疲力尽。"
                 }
               ]
             }
@@ -457,12 +481,12 @@
               },
               "definition": {
                 "zh": "运转；运行",
-                "en": "to function or operate"
+                "en": "to function or operate as a machine, device, or system"
               },
               "examples": [
                 {
-                  "en": "The clock stopped working during the night.",
-                  "zh": "这只钟夜里停了。"
+                  "en": "The old clock still works without a battery.",
+                  "zh": "这只老钟不用电池仍能运转。"
                 }
               ]
             },
@@ -476,13 +500,13 @@
                 "transitivity": "transitive"
               },
               "definition": {
-                "zh": "操作；开动（机器或设备）",
+                "zh": "操作；开动",
                 "en": "to make a machine or device operate"
               },
               "examples": [
                 {
-                  "en": "Can you show me how to work this scanner?",
-                  "zh": "你能教我怎么操作这台扫描仪吗？"
+                  "en": "Can you show me how to work the washing machine?",
+                  "zh": "你能教我怎么操作这台洗衣机吗？"
                 }
               ]
             }
@@ -543,10 +567,14 @@
                 "transitivity": "intransitive"
               },
               "definition": {
-                "zh": "奏效；达到预期效果；（时间、方案等）适合某人",
-                "en": "to have the intended result or effect, or to be suitable for someone"
+                "zh": "奏效；产生预期效果",
+                "en": "to produce the result or effect that is wanted"
               },
               "examples": [
+                {
+                  "en": "The new medicine worked and his fever went down.",
+                  "zh": "新药起了作用，他的烧退了。"
+                },
                 {
                   "en": "The new treatment worked well for her.",
                   "zh": "新疗法对她很有效。"
@@ -559,7 +587,7 @@
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "口语中 works for me 表示时间、安排或方案适合自己，可以接受。如 Friday at ten works for me.（周五十点我方便。）"
+                  "zh": "work like magic 或 work like a charm 表示非常奏效、十分灵验。如 A little soap worked like a charm on the stain.（一点肥皂就把污渍去掉了，效果非常好。）"
                 }
               ]
             },
@@ -579,13 +607,27 @@
                 "transitivity": "intransitive"
               },
               "definition": {
-                "zh": "产生某种影响或作用",
-                "en": "to have a particular effect"
+                "zh": "产生某种作用或影响",
+                "en": "to have a particular effect on someone or something"
               },
               "examples": [
                 {
+                  "en": "Her experience worked in her favour during the interview.",
+                  "zh": "她的经验在面试中对她有利。"
+                },
+                {
                   "en": "The short deadline worked against our team.",
                   "zh": "期限短对我们团队不利。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can work against you without anyone trying to harm you.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义必须接副词或介词补语说明影响的方式或方向，如 work both ways（对双方都有作用／有两方面的影响）、work against somebody（对某人不利）。"
                 }
               ]
             }
@@ -607,17 +649,23 @@
                 "transitivity": "transitive"
               },
               "definition": {
-                "zh": "经营；利用（某物）获益",
-                "en": "to manage or use something to gain a benefit"
+                "zh": "经营；利用以获利；耕种（土地）",
+                "en": "to manage or use something to gain a benefit, or to farm land to grow crops"
               },
               "examples": [
                 {
-                  "en": "The family has worked this land for generations.",
-                  "zh": "这家人世代耕种这片土地。"
+                  "en": "The family has worked this farm for three generations.",
+                  "zh": "这家人经营这座农场已有三代。"
                 },
                 {
-                  "en": "He knows how to work a crowd and win their support.",
-                  "zh": "他知道怎样调动人群并赢得他们的支持。"
+                  "en": "He knows how to work the system to get benefits he doesn't need.",
+                  "zh": "他知道如何钻制度的空子，领取自己并不需要的福利。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "work the system 指熟悉某制度的运作规则并利用它获取个人利益，常带钻空子或不太诚实的意味。"
                 }
               ]
             }
@@ -642,13 +690,13 @@
                 "transitivity": "transitive"
               },
               "definition": {
-                "zh": "加工；使（材料）成形",
-                "en": "to shape or prepare a material by pressing, cutting, or otherwise changing it"
+                "en": "to prepare a material or shape it into the form you need, for example by cutting, sewing, pressing, stretching or hitting it",
+                "zh": "加工材料；使材料成形"
               },
               "examples": [
                 {
                   "en": "She worked the clay into a small bowl.",
-                  "zh": "她把黏土捏成一只小碗。"
+                  "zh": "她把陶土捏成了一个小碗。"
                 }
               ]
             },
@@ -667,13 +715,13 @@
                 "transitivity": "intransitive"
               },
               "definition": {
-                "zh": "用（某种材料）创作或制作",
+                "zh": "用某种材料创作或制作",
                 "en": "to use a particular material to make art or other objects"
               },
               "examples": [
                 {
-                  "en": "The artist works in glass and metal.",
-                  "zh": "这位艺术家用玻璃和金属创作。"
+                  "en": "The artist usually works in wood rather than metal.",
+                  "zh": "这位艺术家通常用木头而不是金属创作。"
                 }
               ]
             }
@@ -695,13 +743,19 @@
                 ]
               },
               "definition": {
-                "zh": "（使身体部位）活动、抽动或颤动",
-                "en": "if a part of the body works, it moves, often repeatedly or sharply; to work a part of the body is to make it move"
+                "en": "(of a part of the face or body) to move or twitch noticeably, often repeatedly or sharply, or to make such a part move",
+                "zh": "（面部或身体部位）活动、抽动或颤动，常反复或突然动作；使身体部位活动"
               },
               "examples": [
                 {
-                  "en": "His jaw worked as he tried to hold back his anger.",
-                  "zh": "他努力压住怒火，下巴不停地抽动。"
+                  "en": "His mouth worked as he tried not to cry.",
+                  "zh": "他努力忍住不哭，嘴唇直颤。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "较正式；及物用法指使某个身体部位活动，不一定是在锻炼。"
                 }
               ]
             }
@@ -732,13 +786,13 @@
                 "transitivity": "both"
               },
               "definition": {
-                "en": "to move or cause something to move gradually to a place or state, or to reach a goal through steady effort",
+                "en": "to move, or make someone or something move, gradually into a place or state, or to reach a goal through steady effort",
                 "zh": "（使）逐渐移动到某处或变成某状态；通过努力逐步达到目标"
               },
               "examples": [
                 {
-                  "en": "The nail worked loose after months of vibration.",
-                  "zh": "经过几个月的震动，钉子渐渐松了。"
+                  "en": "The screw worked loose after months of use.",
+                  "zh": "用了几个月后，螺丝逐渐松了。"
                 },
                 {
                   "en": "She worked her way through the crowd to the exit.",
@@ -753,7 +807,19 @@
                   "zh": "她靠自己的努力从前台接待员逐步升到了酒店经理。"
                 }
               ],
+              "explanation": {
+                "en": "Something can work loose without anyone moving it on purpose.",
+                "priority": "high"
+              },
               "notes": [
+                {
+                  "type": "usage",
+                  "zh": "work your way to/through etc. 表示缓慢、费力地移动，如 work your way through a crowd（费力穿过人群）；也可指靠努力逐步达到目标，如 work your way to the top（努力逐步晋升至最高职位）。"
+                },
+                {
+                  "type": "usage",
+                  "zh": "work yourself into a frenzy/panic/state 等表示因自己的行为使自己逐渐陷入疯狂、恐慌等情绪状态，如 He worked himself into a panic.（他让自己越来越恐慌。）"
+                },
                 {
                   "type": "usage",
                   "zh": "work your way through something 还可指逐步或逐项处理某事。如 I worked my way through the stack of forms.（我一份一份地处理完了那摞表格。）"
@@ -769,13 +835,13 @@
                 "transitivity": "transitive"
               },
               "definition": {
-                "zh": "锻炼，使（肌肉或身体部位）活动",
+                "zh": "锻炼；活动（肌肉或身体部位）",
                 "en": "to use and exercise a muscle or part of the body"
               },
               "examples": [
                 {
                   "en": "This exercise works the muscles in your back.",
-                  "zh": "这项运动能锻炼背部肌肉。"
+                  "zh": "这个动作能锻炼背部肌肉。"
                 }
               ]
             },
@@ -789,28 +855,19 @@
                 ]
               },
               "definition": {
-                "zh": "在（某地区或场所）从事工作",
-                "en": "to travel around an area or work in a type of place as part of your job"
+                "en": "to travel around an area or work in a type of place as part of your job",
+                "zh": "在（某地区或某类场所）从事工作"
               },
               "examples": [
                 {
-                  "en": "The sales representative works the northern counties.",
-                  "zh": "这名销售代表负责北部几个郡的业务。"
+                  "en": "The sales team works the northern part of the state.",
+                  "zh": "销售团队负责在该州北部开展业务。"
                 }
-              ]
-            },
-            {
-              "grammar": {
-                "transitivity": "transitive"
-              },
-              "definition": {
-                "en": "to take coal, oil, or other natural resources out of the ground",
-                "zh": "开采（矿藏、石油等）"
-              },
-              "examples": [
+              ],
+              "notes": [
                 {
-                  "en": "The company worked the coal seam for twenty years.",
-                  "zh": "这家公司开采那条煤层已有二十年。"
+                  "type": "usage",
+                  "zh": "此用法尤见于美式英语。"
                 }
               ]
             },
@@ -819,13 +876,13 @@
                 "transitivity": "intransitive"
               },
               "definition": {
-                "en": "(of the mind or brain) to be active in thinking or dealing with problems",
-                "zh": "（头脑）思考；开动脑筋"
+                "en": "(of the mind or brain) to be busy thinking, for example when looking for a solution",
+                "zh": "（头脑）思考；（脑筋）运转"
               },
               "examples": [
                 {
-                  "en": "My brain wasn't working properly after the long flight.",
-                  "zh": "长途飞行后，我的脑子不太灵光。"
+                  "en": "My brain isn't working yet; I need some coffee.",
+                  "zh": "我的脑子还没转起来，得喝点咖啡。"
                 }
               ]
             },
@@ -843,42 +900,48 @@
               },
               "definition": {
                 "zh": "计算；解（数学题）",
-                "en": "to calculate the answer to a mathematical problem"
+                "en": "to calculate the answer to a maths problem"
               },
               "examples": [
                 {
-                  "en": "The students worked the problem without calculators.",
+                  "en": "The students worked the problem without using a calculator.",
                   "zh": "学生们没有用计算器就解出了这道题。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "senses": [
-            {
-              "definition": {
-                "en": "to wear clothes or accessories in a way that shows a particular fashionable style",
-                "zh": "穿出某种流行风格或时尚造型"
-              },
-              "grammar": {
-                "transitivity": "transitive"
-              },
-              "patterns": [
-                {
-                  "text": "work a trend/look"
-                }
-              ],
-              "examples": [
-                {
-                  "en": "She worked the vintage look with a long skirt and a silk scarf.",
-                  "zh": "她用长裙和丝巾穿出了复古风。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "这种用法尤其见于时尚杂志。"
+                  "zh": "主要用于美式英语，较正式。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to engage the people in a crowd in order to attract their interest or gain their support",
+                "zh": "调动人群的情绪；吸引观众或争取人群支持"
+              },
+              "examples": [
+                {
+                  "en": "The comedian could work even a crowd of tired travellers.",
+                  "zh": "即使面对一群疲惫的旅客，这位喜剧演员也能调动起大家的情绪。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to take minerals or other resources out of the ground, for example by operating a mine",
+                "zh": "开采（地下矿产资源等）；开采矿井或矿层"
+              },
+              "examples": [
+                {
+                  "en": "The company worked several small copper mines near the coast.",
+                  "zh": "这家公司在沿海地区开采了几座小型铜矿。"
                 }
               ]
             }
@@ -897,15 +960,111 @@
                 ]
               },
               "definition": {
-                "zh": "（尤指巧妙地）设法安排妥当",
+                "zh": "巧妙地安排好；设法办成",
                 "en": "to arrange for something to happen, especially in a clever way"
               },
               "examples": [
                 {
-                  "en": "Can we work it so that everyone gets a day off?",
-                  "zh": "我们能否安排一下，让每个人都休息一天？"
+                  "en": "We worked it so that everyone could leave early.",
+                  "zh": "我们设法安排妥当，让每个人都能早点离开。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "work your butt/ass/arse off",
+          "senses": [
+            {
+              "definition": {
+                "en": "to work extremely hard (not polite)",
+                "zh": "拼命工作；卖力干活（不礼貌的说法）"
+              },
+              "examples": [
+                {
+                  "en": "They worked their butts off to finish the repairs in time.",
+                  "zh": "为了按时完成修理，他们拼命干活。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "其中 work your arse off 是英式说法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "work on the principle/assumption/basis etc that",
+          "senses": [
+            {
+              "definition": {
+                "en": "to base your plans, decisions, or actions on a principle or assumption you take to be true",
+                "zh": "以某种原则、假设或前提为依据制订计划、作决定或采取行动"
+              },
+              "examples": [
+                {
+                  "en": "We worked on the basis that each guest would need two towels.",
+                  "zh": "我们按每位客人需要两条毛巾来做安排。"
+                },
+                {
+                  "en": "Our team worked on the assumption that no extra funding would be available.",
+                  "zh": "我们团队以无法获得额外资金为前提开展工作。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "(it) works for me/you etc",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "used in conversation to say that something suits someone or meets their needs",
+                "zh": "（口语）表示某事很适合某人或符合其需要，也用来表示接受提议"
+              },
+              "examples": [
+                {
+                  "en": "“Shall we meet at the station at six?” “Works for me.”",
+                  "zh": "“我们六点在车站碰面好吗？”“我没问题。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "work a trend/look etc",
+          "senses": [
+            {
+              "definition": {
+                "en": "to wear clothes or accessories in a way that shows a particular fashion or style, especially in magazine descriptions",
+                "zh": "（尤见于时尚杂志）借助服装或配饰穿出某种流行风格或时尚造型"
+              },
+              "examples": [
+                {
+                  "en": "Maya worked a vintage look with a velvet dress and long gloves.",
+                  "zh": "玛雅用天鹅绒连衣裙搭配长手套，穿出了复古范儿。"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              }
             }
           ]
         },
@@ -929,42 +1088,6 @@
         },
         {
           "type": "phrase",
-          "text": "work like magic/work like a charm",
-          "senses": [
-            {
-              "definition": {
-                "zh": "非常有效；十分灵验",
-                "en": "to be very effective"
-              },
-              "examples": [
-                {
-                  "en": "A little soap worked like a charm on the stain.",
-                  "zh": "一点肥皂就把污渍去掉了，效果非常好。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "phrase",
-          "text": "work the system",
-          "senses": [
-            {
-              "definition": {
-                "zh": "利用对制度规则的了解为自己谋利（常指钻空子）",
-                "en": "to use your knowledge of a system to gain an advantage, sometimes dishonestly"
-              },
-              "examples": [
-                {
-                  "en": "He knows how to work the system to get benefits he doesn't need.",
-                  "zh": "他知道如何钻制度的空子，领取自己并不需要的福利。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "phrase",
           "text": "work your fingers to the bone",
           "senses": [
             {
@@ -976,24 +1099,6 @@
                 {
                   "en": "She worked her fingers to the bone to support her family.",
                   "zh": "她拼命工作来养家。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "phrase",
-          "text": "work your butt/ass/arse off",
-          "senses": [
-            {
-              "definition": {
-                "zh": "拼命干活（粗俗用语）",
-                "en": "to work extremely hard, in impolite language"
-              },
-              "examples": [
-                {
-                  "en": "We worked our butts off to finish the job.",
-                  "zh": "我们拼了命才完成这项工作。"
                 }
               ]
             }
@@ -1039,24 +1144,6 @@
               ]
             }
           ]
-        },
-        {
-          "type": "phrase",
-          "text": "work on the principle/assumption/basis that ...",
-          "senses": [
-            {
-              "definition": {
-                "en": "to base your plans or actions on a principle or something you believe to be true",
-                "zh": "以某种原则或假设为依据开展工作或作出安排"
-              },
-              "examples": [
-                {
-                  "en": "Our team worked on the assumption that no extra funding would be available.",
-                  "zh": "我们团队以无法获得额外资金为前提开展工作。"
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1095,12 +1182,6 @@
           },
           "senses": [
             {
-              "relations": [
-                {
-                  "type": "synonym",
-                  "text": "employment"
-                }
-              ],
               "patterns": [
                 {
                   "text": "out of work"
@@ -1129,20 +1210,7 @@
                   "items": [
                     "have",
                     "look for",
-                    "find",
-                    "go to",
-                    "start",
-                    "finish"
-                  ],
-                  "truncated": true
-                },
-                {
-                  "kind": "group",
-                  "slot": "work + noun",
-                  "items": [
-                    "day",
-                    "hours",
-                    "week"
+                    "find"
                   ],
                   "truncated": true
                 },
@@ -1150,8 +1218,6 @@
                   "kind": "group",
                   "slot": "preposition",
                   "items": [
-                    "at work",
-                    "in (your) work",
                     "off work"
                   ],
                   "truncated": true
@@ -1160,8 +1226,7 @@
                   "kind": "group",
                   "slot": "phrases",
                   "items": [
-                    "a line of work",
-                    "a place of work"
+                    "a line of work"
                   ]
                 }
               ],
@@ -1178,18 +1243,30 @@
               },
               "definition": {
                 "zh": "工作；职业",
-                "en": "a job or activity that you do, especially to earn money"
+                "en": "a job or activity done regularly, especially to earn money"
               },
               "examples": [
                 {
-                  "en": "After college, she found work in publishing.",
-                  "zh": "大学毕业后，她在出版业找到了工作。"
+                  "en": "After moving to Bristol, she found work in a library.",
+                  "zh": "搬到布里斯托尔后，她在一家图书馆找到了工作。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "common_mistake",
+                  "zh": "表示工作或职业时，work 是不可数名词，不说 a work；要指一个具体职位，可用 a job。"
                 }
               ],
               "explanation": {
-                "en": "In this meaning, work is uncountable, so use a job for one position.",
-                "priority": "medium"
-              }
+                "en": "Out of work means without a job, while off work means away from work for a time.",
+                "priority": "high"
+              },
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "employment"
+                }
+              ]
             },
             {
               "patterns": [
@@ -1205,10 +1282,19 @@
                   "kind": "group",
                   "slot": "verb + work",
                   "items": [
-                    "go to",
-                    "get to",
                     "leave",
-                    "return to"
+                    "start",
+                    "finish"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + to work",
+                  "items": [
+                    "go",
+                    "get",
+                    "return"
                   ],
                   "truncated": true
                 },
@@ -1253,13 +1339,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "工作场所；工作时间",
-                "en": "the place where you do your job, or the time you spend doing it"
+                "en": "your workplace or the hours you spend doing your job",
+                "zh": "工作场所；工作时间"
               },
               "examples": [
                 {
-                  "en": "I'll call you after work.",
-                  "zh": "我下班后给你打电话。"
+                  "en": "I'll call you after work, when I get home.",
+                  "zh": "我下班到家后给你打电话。"
                 },
                 {
                   "en": "He left his glasses at work.",
@@ -1292,6 +1378,9 @@
                   "kind": "group",
                   "slot": "work + verb",
                   "items": [
+                    "go",
+                    "start",
+                    "finish",
                     "involve something",
                     "include something"
                   ],
@@ -1318,13 +1407,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "职责；工作内容",
-                "en": "the duties and activities that are part of a job"
+                "zh": "工作内容；职责",
+                "en": "the duties and activities that are part of your job"
               },
               "examples": [
                 {
-                  "en": "Her work includes checking the safety of the equipment.",
-                  "zh": "她的工作包括检查设备的安全性。"
+                  "en": "His work includes checking the safety of the boats.",
+                  "zh": "他的工作包括检查船只的安全状况。"
                 }
               ]
             },
@@ -1416,8 +1505,8 @@
               },
               "examples": [
                 {
-                  "en": "There's plenty of work to do before the guests arrive.",
-                  "zh": "客人到来之前还有很多事要做。"
+                  "en": "There's still a lot of work to do before the guests arrive.",
+                  "zh": "客人到来之前还有许多活要做。"
                 }
               ]
             },
@@ -1426,13 +1515,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "工作所需的文件或材料",
-                "en": "papers or other materials needed for work"
+                "zh": "工作材料；文件资料",
+                "en": "the papers, books, or other materials needed for a task"
               },
               "examples": [
                 {
-                  "en": "He put his work back in his bag before dinner.",
-                  "zh": "晚饭前他把工作文件放回包里。"
+                  "en": "She spread her work across the kitchen table.",
+                  "zh": "她把工作资料摊在厨房的桌子上。"
                 }
               ]
             }
@@ -1535,17 +1624,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "劳动；做事付出的体力或脑力；为某个目的开展的学习或研究工作",
-                "en": "physical or mental effort used to do or make something, including study or research done for a particular purpose"
+                "zh": "劳动；所花的体力或脑力",
+                "en": "physical or mental effort used to do or make something"
               },
               "examples": [
                 {
-                  "en": "Years of work went into restoring the old bridge.",
-                  "zh": "修复这座老桥花费了多年的劳动。"
-                },
-                {
-                  "en": "Their work on sleep has revealed useful patterns.",
-                  "zh": "他们对睡眠的研究揭示了一些有用的规律。"
+                  "en": "Building the wall took three days of hard work.",
+                  "zh": "砌这堵墙花了三天的辛苦劳动。"
                 }
               ]
             }
@@ -1610,12 +1695,12 @@
               },
               "definition": {
                 "zh": "工作成果；作品",
-                "en": "something produced by work or an activity"
+                "en": "something produced by doing a task or activity"
               },
               "examples": [
                 {
-                  "en": "The students displayed their work in the hall.",
-                  "zh": "学生们在大厅展示了自己的作品。"
+                  "en": "The teacher put the children's work on the wall.",
+                  "zh": "老师把孩子们的作品贴在墙上。"
                 }
               ]
             }
@@ -1705,15 +1790,19 @@
                 "countability": "countable"
               },
               "definition": {
-                "zh": "（书、音乐、绘画等）作品",
-                "en": "a book, piece of music, painting, or other creation"
+                "zh": "著作；艺术作品",
+                "en": "a book, painting, piece of music, or other artistic creation"
               },
               "examples": [
                 {
-                  "en": "The museum owns several works by the painter.",
-                  "zh": "博物馆收藏了这位画家的几件作品。"
+                  "en": "The museum has three works by the same painter.",
+                  "zh": "这家博物馆收藏了同一位画家的三件作品。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "A work can mean one artistic creation, but work meaning a job is uncountable.",
+                "priority": "medium"
+              }
             }
           ]
         },
@@ -1733,13 +1822,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "作为；行动的结果",
-                "en": "the result of an action by someone or something"
+                "zh": "作为；行动结果",
+                "en": "the result of an action by a person or thing"
               },
               "examples": [
                 {
-                  "en": "The broken fence was the work of a fallen tree.",
-                  "zh": "篱笆是被倒下的树砸坏的。"
+                  "en": "The broken window was the work of a careless driver.",
+                  "zh": "那扇窗户是被一个粗心的司机撞碎的。"
                 }
               ]
             }
@@ -1793,8 +1882,14 @@
               },
               "examples": [
                 {
-                  "en": "The bridge works will continue through the summer.",
-                  "zh": "这座桥的施工将持续整个夏天。"
+                  "en": "Road works will close the bridge until Friday.",
+                  "zh": "道路施工将使这座桥封闭至周五。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用复数形式 works。"
                 }
               ]
             }
@@ -1863,18 +1958,18 @@
               },
               "definition": {
                 "zh": "工厂",
-                "en": "a factory or other industrial site used for manufacturing or processing"
+                "en": "a place where goods are made or industrial processes take place"
               },
               "examples": [
                 {
-                  "en": "Her grandfather worked at the steel works.",
-                  "zh": "她祖父曾在钢铁厂工作。"
+                  "en": "Her grandfather worked at the local steel works.",
+                  "zh": "她的祖父曾在当地的钢铁厂工作。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "工厂义用 works，单复数同形。一家工厂可说 a works。"
+                  "zh": "工厂义形式为 works，单复数同形，一家工厂可以说 a works，可搭配单数或复数动词。"
                 }
               ]
             }
@@ -1891,19 +1986,19 @@
                 "number": "plural_only"
               },
               "definition": {
-                "zh": "（机器的）活动部件",
-                "en": "the moving parts of a machine"
+                "zh": "（机器等的）活动部件",
+                "en": "the moving parts inside a machine"
               },
               "examples": [
                 {
                   "en": "Dust had got into the works of the clock.",
-                  "zh": "灰尘进入了钟的活动部件。"
+                  "zh": "灰尘进入了钟表的活动机件。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "活动机件义固定用 the works，带定冠词 the。"
+                  "zh": "用 the works。"
                 }
               ]
             }
@@ -1926,20 +2021,24 @@
               },
               "definition": {
                 "zh": "全部东西；一切",
-                "en": "everything available or imaginable in a situation"
+                "en": "everything that could be included"
               },
               "examples": [
                 {
                   "en": "We ordered pizza with the works: cheese, peppers, mushrooms and olives.",
-                  "zh": "我们点了配料齐全的披萨：奶酪、甜椒、蘑菇和橄榄都有。"
+                  "zh": "我们点了配料齐全的比萨：奶酪、甜椒、蘑菇和橄榄都有。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "固定说法为 the works，也可说 the whole works，常用于列举后强调样样俱全。"
+                  "zh": "固定说法为 the works，也可说 the whole works，属非正式用语，常用于列举时强调样样俱全。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "The works means all the things available or relevant in that situation.",
+                "priority": "medium"
+              }
             }
           ]
         },
@@ -1954,13 +2053,13 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "功",
-                "en": "the energy transferred when a force moves something through a distance"
+                "zh": "功；做功",
+                "en": "the amount of energy transferred by a force acting on an object as it moves; for a constant force, its magnitude multiplied by the displacement in the direction of that force"
               },
               "examples": [
                 {
-                  "en": "In physics, work is done when a force moves an object.",
-                  "zh": "在物理学中，力使物体移动时就做了功。"
+                  "en": "In physics, a constant force does work on an object when the object's displacement has a nonzero component in the direction of the force.",
+                  "zh": "在物理学中，如果物体的位移在恒力方向上的分量不为零，这个力就对物体做了功。"
                 }
               ]
             }
@@ -1973,12 +2072,27 @@
                 "countability": "uncountable"
               },
               "definition": {
-                "zh": "整容手术",
-                "en": "a medical operation to improve someone's appearance"
+                "zh": "研究；学习",
+                "en": "study or research, especially for a particular purpose"
               },
               "examples": [
                 {
-                  "en": "She said she had never had work done on her face.",
+                  "en": "Her work on sleep may help doctors treat patients.",
+                  "zh": "她对睡眠的研究可能有助于医生治疗病人。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "整容手术",
+                "en": "cosmetic surgery carried out to make someone look younger or more attractive"
+              },
+              "examples": [
+                {
+                  "en": "She says she has never had any work done on her face.",
                   "zh": "她说她从未做过面部整容手术。"
                 }
               ]
@@ -1994,14 +2108,18 @@
             {
               "definition": {
                 "zh": "日常工作的一部分；不足为奇",
-                "en": "a normal and unremarkable part of someone's work"
+                "en": "a normal part of your job that is not unusual"
               },
               "examples": [
                 {
-                  "en": "For the rescue team, climbing in bad weather is all in a day's work.",
-                  "zh": "对救援队来说，恶劣天气下攀登是日常工作的一部分。"
+                  "en": "For the firefighters, rescuing the cat was all in a day's work.",
+                  "zh": "对消防员来说，救那只猫只是日常工作的一部分。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "This does not mean the task happens every day.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -2011,13 +2129,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "只工作不休息，人也会变得乏味；工作之余也要娱乐",
-                "en": "you need time to relax as well as time to work"
+                "en": "used to say that people need to relax as well as work",
+                "zh": "只工作不休息，人就会变得乏味；工作之余也需要休息和娱乐"
               },
               "examples": [
                 {
-                  "en": "Come for a walk; all work and no play makes Jack a dull boy.",
-                  "zh": "来散散步吧；光工作不休息，人也会变得乏味。"
+                  "en": "Put those books away and come outside; all work and no play makes Jack a dull boy.",
+                  "zh": "把书放下，到外面来吧；只学习不玩耍，聪明的孩子也变傻。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谚语，后半部分可省略。"
                 }
               ]
             }
@@ -2030,12 +2154,12 @@
             {
               "definition": {
                 "zh": "起作用；产生影响",
-                "en": "having an effect or influence"
+                "en": "having an influence or effect on something"
               },
               "examples": [
                 {
-                  "en": "Several forces are at work in the changing market.",
-                  "zh": "多种力量正在影响不断变化的市场。"
+                  "en": "Several forces were at work in the changing housing market.",
+                  "zh": "多种力量在不断变化的住房市场中发挥着作用。"
                 }
               ],
               "explanation": {
@@ -2050,15 +2174,19 @@
                 }
               ],
               "definition": {
-                "zh": "忙着工作；在做某事",
-                "en": "busy doing a job or activity"
+                "zh": "忙于做某事",
+                "en": "busy doing a task or activity"
               },
               "examples": [
                 {
-                  "en": "The volunteers are at work on the garden.",
-                  "zh": "志愿者们正在花园里忙活。"
+                  "en": "The children were at work on a model of the town.",
+                  "zh": "孩子们正忙着制作城镇模型。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, at work means doing something, and the person does not have to be at their workplace.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -2069,12 +2197,18 @@
             {
               "definition": {
                 "zh": "人闲生是非",
-                "en": "people with nothing to do may start doing wrong"
+                "en": "used to say that people with too little to do may start doing wrong"
               },
               "examples": [
                 {
-                  "en": "He wanted the teenagers to have activities, saying the devil makes work for idle hands.",
-                  "zh": "他希望青少年有事可做，说人闲就容易生是非。"
+                  "en": "Dad found us jobs in the garden, saying the devil makes work for idle hands.",
+                  "zh": "爸爸给我们找了些花园里的活儿，说人闲生是非。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谚语。"
                 }
               ]
             }
@@ -2086,15 +2220,23 @@
           "senses": [
             {
               "definition": {
-                "zh": "（替别人干）令人不快或不光彩的事",
-                "en": "(to do) unpleasant or dishonest things on behalf of someone who wants to avoid doing them"
+                "zh": "别人不愿干而交给某人的脏活或卑鄙的事；替某人干这些事",
+                "en": "unpleasant or dishonest tasks passed to someone by a person unwilling to do them (or to carry out these tasks)"
               },
               "examples": [
+                {
+                  "en": "The boss sent Leo to do his dirty work and tell everyone about the cuts.",
+                  "zh": "老板派利奥去替他做得罪人的事，告诉大家裁员的消息。"
+                },
                 {
                   "en": "She refused to do his dirty work by lying to the customers.",
                   "zh": "她拒绝替他干向顾客撒谎这种不光彩的事。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Dirty work need not involve actual dirt.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -2104,13 +2246,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "开始工作；着手做",
+                "zh": "开始工作；着手做事",
                 "en": "to begin doing a task"
               },
               "examples": [
                 {
-                  "en": "After lunch, we got down to work on the report.",
-                  "zh": "午饭后，我们开始着手写报告。"
+                  "en": "We got down to work as soon as the materials arrived.",
+                  "zh": "材料一到，我们就开始干活。"
                 }
               ]
             }
@@ -2127,13 +2269,23 @@
                 ]
               },
               "definition": {
-                "zh": "给（或告诉）某人一切",
+                "zh": "给某人一切；把一切都告诉某人",
                 "en": "to give or tell someone everything"
               },
               "examples": [
                 {
+                  "en": "I asked about her trip, and she gave me the works, from the flight to the food.",
+                  "zh": "我问起她的旅行，她把一切都告诉了我，从航班到食物无所不谈。"
+                },
+                {
                   "en": "They gave us the works: a tour, a meal and tickets to the show.",
                   "zh": "他们给我们安排了全套：参观、用餐和演出票。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
                 }
               ]
             }
@@ -2145,10 +2297,14 @@
           "senses": [
             {
               "definition": {
-                "zh": "做自己的工作；开始工作",
+                "zh": "做自己的工作；着手工作",
                 "en": "to do or begin doing your work"
               },
               "examples": [
+                {
+                  "en": "The baker set about his work before sunrise.",
+                  "zh": "面包师日出前就开始工作了。"
+                },
                 {
                   "en": "The gardeners went about their work quietly.",
                   "zh": "园丁们安静地干着自己的活。"
@@ -2164,12 +2320,12 @@
             {
               "definition": {
                 "zh": "善行；善举",
-                "en": "kind acts done to help others"
+                "en": "kind actions done to help other people"
               },
               "examples": [
                 {
-                  "en": "The charity is known for its good works in the community.",
-                  "zh": "这家慈善机构以在社区行善而闻名。"
+                  "en": "She is known for her good works in the community.",
+                  "zh": "她因在社区行善而闻名。"
                 }
               ]
             }
@@ -2177,7 +2333,7 @@
         },
         {
           "type": "idiom",
-          "text": "have your work cut out",
+          "text": "have your work cut out (for you)",
           "senses": [
             {
               "labels": {
@@ -2186,17 +2342,23 @@
                 ]
               },
               "definition": {
-                "zh": "面临艰巨任务；要费很大劲",
-                "en": "to have a difficult task ahead"
+                "zh": "面临艰巨任务；做某事会有困难",
+                "en": "to be likely to find a task very difficult"
               },
               "examples": [
                 {
                   "en": "We'll have our work cut out getting the house ready by Friday.",
-                  "zh": "要在周五前把房子准备好，我们得费不少劲。"
+                  "zh": "要在周五之前把房子准备好，我们可有得忙了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。可在 cut out 后加 for 和指同一个人的宾格代词，如 I have my work cut out for me、we have our work cut out for us。"
                 }
               ],
               "explanation": {
-                "en": "This means the difficult work is still ahead, not that it is finished.",
+                "en": "This means the task will be difficult, not that it has already been done.",
                 "priority": "high"
               }
             }
@@ -2208,15 +2370,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "在计划或筹备中",
-                "en": "being planned or prepared"
+                "zh": "在讨论、计划或筹备中",
+                "en": "being discussed, planned, or prepared for the near future"
               },
               "examples": [
                 {
-                  "en": "A new bus route is in the works.",
-                  "zh": "一条新的公交线路正在筹划中。"
+                  "en": "A new bus service is in the works for the village.",
+                  "zh": "村里正在筹划开通一条新的公交线路。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Something in the works is not certain to happen.",
+                "priority": "medium"
+              }
             }
           ]
         },
@@ -2235,13 +2401,19 @@
                 ]
               },
               "definition": {
-                "zh": "受雇做的工作；必须做的事",
-                "en": "a task you are paid to do or must do"
+                "en": "work that you are paid to do or must do",
+                "zh": "受雇做的工作；必须完成的事"
               },
               "examples": [
                 {
-                  "en": "The foreman assigned us a job of work that would take the rest of the day.",
-                  "zh": "工头给我们派了一项活儿，得花掉当天剩下的时间才能完成。"
+                  "en": "The roof needs fixing, and we have a job of work to do.",
+                  "zh": "屋顶需要修理，我们有活儿要干了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语；较老式或正式。"
                 }
               ]
             }
@@ -2249,27 +2421,17 @@
         },
         {
           "type": "idiom",
-          "text": "make hard work of something",
+          "text": "make heavy/hard work of something",
           "senses": [
             {
               "definition": {
-                "zh": "做某事费冤枉力；耗费过多时间或精力",
-                "en": "to spend more time or effort on a task than necessary"
+                "en": "to struggle with a task or spend more time or effort on it than necessary",
+                "zh": "做某事很吃力；在某事上花费过多时间或精力"
               },
               "examples": [
                 {
-                  "en": "I made hard work of assembling the shelf by ignoring the instructions.",
-                  "zh": "我因为没看说明书，组装架子时费了不少冤枉劲。"
-                }
-              ],
-              "explanation": {
-                "en": "This suggests the task takes more effort than it should.",
-                "priority": "medium"
-              },
-              "notes": [
-                {
-                  "type": "usage",
-                  "zh": "也可说 make heavy work of something，表示费力地做某事，常指本来可以做得更轻松。"
+                  "en": "I made hard work of opening the box before I noticed the tab.",
+                  "zh": "打开盒子时我费了半天劲，才注意到上面的拉片。"
                 }
               ]
             }
@@ -2281,13 +2443,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "轻松迅速地完成某事",
-                "en": "to do something quickly and easily"
+                "en": "to do something quickly and with little effort",
+                "zh": "轻松迅速地完成某事"
               },
               "examples": [
                 {
-                  "en": "The volunteers made light work of clearing the hall.",
-                  "zh": "志愿者们轻松迅速地清理完了大厅。"
+                  "en": "The children made light work of the puzzle.",
+                  "zh": "孩子们轻轻松松就完成了拼图。"
                 }
               ]
             }
@@ -2299,13 +2461,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "迅速解决某事；轻松打败某人",
-                "en": "to deal with something or defeat someone quickly"
+                "zh": "迅速解决；轻易击败",
+                "en": "to deal with or defeat someone or something very quickly"
               },
               "examples": [
                 {
-                  "en": "The team made short work of its first opponent.",
-                  "zh": "这支队伍很快就击败了第一个对手。"
+                  "en": "The home team made short work of its opponents.",
+                  "zh": "主队很快就击败了对手。"
                 }
               ]
             }
@@ -2318,12 +2480,18 @@
             {
               "definition": {
                 "zh": "人多好办事",
-                "en": "a task is easier when many people help"
+                "en": "used to say that a task is easier when many people help"
               },
               "examples": [
                 {
-                  "en": "Let's all help wash up; many hands make light work.",
-                  "zh": "大家一起帮忙洗碗吧，人多好办事。"
+                  "en": "Let's all help clear the tables; many hands make light work.",
+                  "zh": "我们大家一起帮忙收拾桌子吧，人多好办事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谚语。"
                 }
               ]
             }
@@ -2343,45 +2511,51 @@
                 ]
               },
               "definition": {
-                "zh": "讨厌、刻薄或不诚实的人",
-                "en": "an unpleasant, unkind, or dishonest person"
+                "en": "an unpleasant, unkind, or dishonest person",
+                "zh": "讨厌、刻薄或不诚实的人；坏家伙"
               },
               "examples": [
                 {
-                  "en": "He cheated his friends and threatened them—a nasty piece of work.",
-                  "zh": "他欺骗并威胁朋友，真是个坏家伙。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "idiom",
-          "text": "nice work!",
-          "senses": [
-            {
-              "labels": {
-                "register": [
-                  "informal"
-                ],
-                "region": [
-                  "especially British English"
-                ]
-              },
-              "definition": {
-                "zh": "干得好！",
-                "en": "used to praise someone for doing something well"
-              },
-              "examples": [
-                {
-                  "en": "You fixed it before anyone noticed. Nice work!",
-                  "zh": "你在大家发现之前就修好了。干得好！"
+                  "en": "He lied to his friends and stole from them; he's a nasty piece of work.",
+                  "zh": "他骗朋友，还偷他们的东西，真是个坏家伙。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "口语中还可说 quick work 来称赞对方做得快。如 You packed every box in ten minutes. That was quick work!（你十分钟就装好了所有箱子。动作真快！）"
+                  "zh": "英式非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "A nasty piece of work is a person, not a task.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "nice work! / quick work!",
+          "senses": [
+            {
+              "definition": {
+                "en": "used to praise the quality of someone's work (nice work!) or how fast they finished it (quick work!)",
+                "zh": "干得好！（nice work!）；干得真快！（quick work!）"
+              },
+              "examples": [
+                {
+                  "en": "Nice work! You found the missing file.",
+                  "zh": "干得好！你找到丢失的文件了。"
+                },
+                {
+                  "en": "Quick work! I only sent you the photos ten minutes ago and you've already edited them all.",
+                  "zh": "干得真快！我十分钟前才把照片发给你，你就全修好了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "两者都用于口语。nice work! 是非正式说法，尤用于英式英语，称赞事情做得好。quick work! 称赞事情做得快。"
                 }
               ]
             }
@@ -2398,13 +2572,19 @@
                 ]
               },
               "definition": {
-                "zh": "能有这种好事就好了（认为别人轻松获利）",
-                "en": "used when you envy someone who seems to gain a lot with little effort"
+                "en": "used to envy someone who seems to gain a lot with little effort",
+                "zh": "能有这样的好事就好了（认为别人轻轻松松就能获利）"
               },
               "examples": [
                 {
-                  "en": "She gets a free holiday for reviewing a hotel? Nice work if you can get it!",
-                  "zh": "她评个酒店就能免费度假？能有这种好事就好了！"
+                  "en": "He gets paid to visit beaches? Nice work if you can get it!",
+                  "zh": "他去海滩游玩还能拿钱？能有这样的好事就好了！"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，常带羡慕或讽刺意味。"
                 }
               ]
             }
@@ -2412,26 +2592,39 @@
         },
         {
           "type": "idiom",
-          "text": "(throw) a spanner in the works",
+          "text": "(throw) a spanner in the works / (throw) a (monkey) wrench in the works",
           "senses": [
             {
               "definition": {
-                "zh": "（造成）干扰或阻碍",
-                "en": "a problem that disrupts a plan or slows down an activity; with throw, to cause such a problem"
+                "en": "a problem that disrupts a plan or delays an activity; with throw, to cause such a problem",
+                "zh": "妨碍计划或活动进行的问题；加 throw 表示制造这种麻烦、打乱计划"
               },
               "examples": [
                 {
-                  "en": "The missing permit threw a spanner in the works.",
-                  "zh": "缺少许可证打乱了计划。"
+                  "en": "The train strike threw a spanner in the works of our trip.",
+                  "zh": "火车罢工打乱了我们的旅行计划。"
+                },
+                {
+                  "en": "The sudden price increase threw a monkey wrench into our plans.",
+                  "zh": "突然涨价打乱了我们的计划。"
+                },
+                {
+                  "en": "The funding cuts threw a wrench in the works.",
+                  "zh": "经费削减阻碍了计划的实施。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语用 a spanner in the works，北美英语用 a wrench in the works 或 a monkey wrench in the works。这三种说法前面都可以加 throw。带 throw 的 wrench、monkey wrench 说法见于美式英语，其中 in 也可换成 into。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression is usually about a problem with a plan, not an actual tool.",
+                "priority": "high"
+              }
             }
-          ],
-          "labels": {
-            "region": [
-              "British English"
-            ]
-          }
+          ]
         },
         {
           "type": "idiom",
@@ -2439,13 +2632,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "太费劲",
-                "en": "needing too much effort"
+                "zh": "太费力；太麻烦",
+                "en": "needing more effort than someone wants to give"
               },
               "examples": [
                 {
-                  "en": "Cooking tonight feels too much like hard work.",
-                  "zh": "今晚做饭感觉太费劲了。"
+                  "en": "Cooking for one seemed too much like hard work, so he made a sandwich.",
+                  "zh": "他觉得一个人做饭太麻烦，就做了个三明治。"
                 }
               ]
             }
@@ -2462,13 +2655,19 @@
                 ]
               },
               "definition": {
-                "zh": "片刻就能做完的事",
+                "zh": "片刻即可完成的事",
                 "en": "something that takes only a very short time to do"
               },
               "examples": [
                 {
-                  "en": "With the right key, opening the box was the work of a moment.",
-                  "zh": "有了正确的钥匙，打开盒子只需片刻。"
+                  "en": "For an expert, opening the lock was the work of a moment.",
+                  "zh": "对专家来说，打开这把锁是转眼间的事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用语。"
                 }
               ]
             }
@@ -2480,41 +2679,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "仍在进行中；尚未完善",
-                "en": "to be unfinished or still being improved"
+                "en": "to be unfinished, still being improved, or not yet as good as it could be",
+                "zh": "仍在进行中或不断完善中；尚未完善"
               },
               "examples": [
                 {
-                  "en": "The website is a work in progress, so some pages may change.",
-                  "zh": "网站仍在建设中，所以有些页面可能会变化。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "phrase",
-          "text": "(throw) a (monkey) wrench in the works",
-          "senses": [
-            {
-              "definition": {
-                "en": "a problem that interferes with a plan or activity; with throw, to cause such a problem",
-                "zh": "（造成）妨碍计划或活动进行的问题"
-              },
-              "examples": [
-                {
-                  "en": "The sudden price increase threw a monkey wrench into our plans.",
-                  "zh": "突然涨价打乱了我们的计划。"
-                },
-                {
-                  "en": "The funding cuts threw a wrench in the works.",
-                  "zh": "经费削减阻碍了计划的实施。"
-                }
-              ],
-              "notes": [
-                {
-                  "type": "usage",
-                  "zh": "带 throw 的这一表达为美式英语，其中 in 也可换成 into。"
+                  "en": "The garden is a work in progress, but the first flowers are growing.",
+                  "zh": "花园还在逐步完善，不过第一批花已经长出来了。"
                 }
               ]
             }

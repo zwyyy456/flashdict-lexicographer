@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "licence",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlaɪsns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlaɪsns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "licence for something"
+            },
+            {
+              "text": "licence to do something"
+            },
+            {
+              "text": "without a licence"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "valid",
+                "full",
+                "special"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + licence/​license",
+              "items": [
+                "have",
+                "hold",
+                "buy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "licence/​license + verb",
+              "items": [
+                "expire",
+                "run out"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "licence/​license + noun",
+              "items": [
+                "fee",
+                "holder",
+                "number"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the licence",
+                "under a/​the licence",
+                "under licence"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the holder of a licence"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "许可证；执照",
+            "en": "an official document giving permission to do, own, or use something"
+          },
+          "examples": [
+            {
+              "en": "Maya applied for a licence to run a taxi.",
+              "zh": "玛雅申请了出租车运营许可证。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语名词通常写作 licence，动词写作 license；美式英语名词和动词通常均写作 license。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "licence (to do something)"
+            },
+            {
+              "text": "a licence to do something"
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（行动、言论的）自由；放任，放纵；（做错事的）借口",
+            "en": "freedom to act or speak as one wishes, or a reason to feel free to do something wrong"
+          },
+          "examples": [
+            {
+              "en": "Freedom of speech is not a licence to threaten others.",
+              "zh": "言论自由并不意味着可以随意威胁他人。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, licence means freedom to act, not an official document.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "性放纵；淫乱",
+            "en": "freedom to behave in ways considered sexually immoral"
+          },
+          "examples": [
+            {
+              "en": "The writer described the city as a place of sexual licence.",
+              "zh": "这位作家把这座城市描绘成一个性放纵的地方。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（生产、销售或使用产品的）许可协议",
+            "en": "an agreement allowing someone to make, sell, or use a company's product"
+          },
+          "examples": [
+            {
+              "en": "The school bought a licence allowing fifty students to use the software.",
+              "zh": "学校购买了一份许可协议，允许五十名学生使用该软件。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "artistic/poetic licence",
+          "senses": [
+            {
+              "definition": {
+                "zh": "艺术创作自由；诗的破格",
+                "en": "the freedom of an artist or writer to change facts for a better artistic effect"
+              },
+              "examples": [
+                {
+                  "en": "The painter used artistic licence to move the mountains closer to the town.",
+                  "zh": "画家发挥了艺术创作自由，把群山画得离小镇更近了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a licence to print money",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "一本万利的生意；轻松大赚的机会",
+                "en": "a business that makes a lot of money with little effort, often used to show disapproval"
+              },
+              "examples": [
+                {
+                  "en": "With no other car park nearby, the business was a licence to print money.",
+                  "zh": "附近没有其他停车场，这家停车场简直是棵摇钱树。"
+                }
+              ],
+              "explanation": {
+                "en": "This means making money easily, not making actual banknotes.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "under licence",
+          "senses": [
+            {
+              "definition": {
+                "zh": "获得生产许可",
+                "en": "made with permission from a company or organization"
+              },
+              "examples": [
+                {
+                  "en": "The toys are made under licence by a local company.",
+                  "zh": "这些玩具由一家本地公司获许可生产。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

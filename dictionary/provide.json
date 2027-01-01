@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "provide",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəˈvaɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəˈvaɪd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "provides",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈvaɪdz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈvaɪdz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "provided",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈvaɪdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈvaɪdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "provided",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈvaɪdɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈvaɪdɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "providing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈvaɪdɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈvaɪdɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "provide against"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "provide for"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "provide something"
+            },
+            {
+              "text": "provide something for somebody"
+            },
+            {
+              "text": "provide somebody with something"
+            },
+            {
+              "text": "provide something to somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "kindly",
+                "free",
+                "free of charge"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + provide",
+              "items": [
+                "be able to",
+                "can",
+                "aim to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "提供；供应；给予；产生或带来有益的结果（如机会）",
+            "en": "to supply something, make it available to someone, or bring about a useful result"
+          },
+          "examples": [
+            {
+              "en": "The community centre provides free meals for older people.",
+              "zh": "社区中心为老年人提供免费餐食。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'provide someone with something', 'with' introduces what is provided, not the person it is for.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "也可用事物作主语表示产生机会、条件等，如 The project provides opportunities for young artists.（该项目为年轻艺术家带来机会。）不要把 provide somebody with something 中的 with 省略。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "provide that…"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "（正式）规定某事将会或必须发生",
+            "en": "to state officially that something will or must happen"
+          },
+          "examples": [
+            {
+              "en": "The rules provide that all visitors must sign in.",
+              "zh": "规章规定所有来访者都必须登记。"
+            }
+          ],
+          "explanation": {
+            "en": "'Provide that' introduces an official rule; 'provided that' can mean 'only if'.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ask",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɑːsk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "æsk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "asks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɑːsks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "æsks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "asked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɑːskt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "æskt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "asked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɑːskt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "æskt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "asking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːskɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈæskɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "ask after"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "ask around"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "ask back"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "ask for"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "ask out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "question",
+            "zh": "问题"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask about somebody/something"
+                },
+                {
+                  "text": "ask something"
+                },
+                {
+                  "text": "+ speech"
+                },
+                {
+                  "text": "ask somebody + speech"
+                },
+                {
+                  "text": "ask somebody something"
+                },
+                {
+                  "text": "ask somebody about something"
+                },
+                {
+                  "text": "ask where, what, etc…"
+                },
+                {
+                  "text": "ask somebody where, what, etc…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "gently",
+                    "quietly",
+                    "softly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + ask",
+                  "items": [
+                    "want to",
+                    "dare (to)",
+                    "forget to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "get asked something",
+                    "if you don’t mind me asking",
+                    "if you don’t mind my asking"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "问；询问",
+                "en": "to say or write a question to get an answer or information"
+              },
+              "examples": [
+                {
+                  "en": "Maya asked the driver where the bus stopped.",
+                  "zh": "玛雅问司机公交车在哪儿停。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "ask yourself + 疑问词或 if/whether 从句可表示自问、认真审视某事，如 Ask yourself whether you really need another car.（认真想想自己是否真的还需要一辆车。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "request",
+            "zh": "请求"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask somebody to do something"
+                },
+                {
+                  "text": "ask whether, what, etc…"
+                },
+                {
+                  "text": "ask somebody whether, what, etc…"
+                },
+                {
+                  "text": "ask that…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "specifically"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "请求；要求（某人做某事或某事发生）",
+                "en": "to make a request for someone to take an action or for a particular thing to happen"
+              },
+              "examples": [
+                {
+                  "en": "The nurse asked me to wait outside.",
+                  "zh": "护士让我在外面等候。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'ask someone to do something', you want that person to do it.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "ask for something"
+                },
+                {
+                  "text": "ask something"
+                },
+                {
+                  "text": "ask somebody for something"
+                },
+                {
+                  "text": "ask something of somebody"
+                },
+                {
+                  "text": "ask somebody something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "specifically"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "请求给予；征求",
+                "en": "to make a request for something you want from another person, such as help or advice"
+              },
+              "examples": [
+                {
+                  "en": "I asked my neighbor for some advice about the garden.",
+                  "zh": "我向邻居请教了一些打理花园的建议。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "permission",
+            "zh": "准许"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask to do something"
+                },
+                {
+                  "text": "ask if, whether, etc…"
+                },
+                {
+                  "text": "ask somebody if, whether, etc…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "specifically"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "请求允许；请求准许",
+                "en": "to request permission to do something"
+              },
+              "examples": [
+                {
+                  "en": "Lena asked if she could leave the meeting early.",
+                  "zh": "莉娜问她是否可以提前离开会议。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'ask to do something', you want permission to do it yourself.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "invite",
+            "zh": "邀请"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask somebody + adv./prep."
+                },
+                {
+                  "text": "ask somebody"
+                },
+                {
+                  "text": "ask somebody to do something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "邀请",
+                "en": "to invite someone to come somewhere or do something"
+              },
+              "examples": [
+                {
+                  "en": "We asked our new neighbors over for dinner.",
+                  "zh": "我们邀请新邻居来家里吃晚饭。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "money",
+            "zh": "钱"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask something (for something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "要价；索价",
+                "en": "to say how much money you want for something you are selling"
+              },
+              "examples": [
+                {
+                  "en": "She is asking fifty pounds for the old desk.",
+                  "zh": "那张旧书桌她要价五十英镑。"
+                }
+              ],
+              "explanation": {
+                "en": "The price someone asks may be different from the final price.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "expect/demand",
+            "zh": "期望；要求"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ask something"
+                },
+                {
+                  "text": "ask something of somebody"
+                },
+                {
+                  "text": "ask something to do something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "期望；要求",
+                "en": "to expect or demand something from someone"
+              },
+              "examples": [
+                {
+                  "en": "The job asks a lot of its workers.",
+                  "zh": "这份工作对员工要求很高。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "ask for it",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "自找苦吃；罪有应得",
+                "en": "to act in such a way that you deserve the unpleasant things that happen to you"
+              },
+              "examples": [
+                {
+                  "en": "He kept teasing his brother, so when his brother got angry, he'd asked for it.",
+                  "zh": "他一直取笑弟弟，所以弟弟生气也是他自找的。"
+                }
+              ],
+              "explanation": {
+                "en": "The person did not have to actually ask for the bad thing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be asking for trouble | be asking for it",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "要自找麻烦；要自讨苦吃",
+                "en": "to behave in a way that is very likely to cause trouble"
+              },
+              "examples": [
+                {
+                  "en": "You're asking for trouble if you leave your bike unlocked here.",
+                  "zh": "你把自行车不上锁就放在这里，是自找麻烦。"
+                }
+              ],
+              "explanation": {
+                "en": "The person does not have to want the trouble to happen.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "don’t ask",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "别问了；说来难堪（或难以解释）",
+                "en": "used to say you do not want to answer because explaining would be difficult or embarrassing"
+              },
+              "examples": [
+                {
+                  "en": "‘Why is there flour on the ceiling?’ ‘Don't ask.’",
+                  "zh": "“天花板上怎么有面粉？”“别问了。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "don’t ask me",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "别问我（表示不知道答案，常带恼怒）",
+                "en": "used to say you do not know the answer, often with annoyance at being asked"
+              },
+              "examples": [
+                {
+                  "en": "‘Where did they put the keys?’ ‘Don't ask me. I wasn't even here.’",
+                  "zh": "“他们把钥匙放哪儿了？”“别问我，我当时根本不在这儿。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "for the asking",
+          "senses": [
+            {
+              "definition": {
+                "zh": "只要开口索取就能得到",
+                "en": "available very easily to anyone who asks for it"
+              },
+              "examples": [
+                {
+                  "en": "Extra blankets are available for the asking at the front desk.",
+                  "zh": "只要向前台提出要求，就能拿到额外的毯子。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "I ask you",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "真是；这还了得（表示震惊、气愤或厌恶）",
+                "en": "used to express shock, anger, or strong dislike about someone or something"
+              },
+              "examples": [
+                {
+                  "en": "He took the last cake and then complained about the food. I ask you!",
+                  "zh": "他拿走了最后一块蛋糕，接着还抱怨食物不好。真是的！"
+                }
+              ],
+              "explanation": {
+                "en": "You say this to express a feeling, not to get an answer.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "if you ask me",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "依我看；我认为",
+                "en": "used to give or emphasize your personal opinion"
+              },
+              "examples": [
+                {
+                  "en": "If you ask me, the room would look better with lighter walls.",
+                  "zh": "依我看，房间的墙颜色浅一点会更好看。"
+                }
+              ],
+              "explanation": {
+                "en": "You can say this even when nobody has asked for your opinion.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "I/you can't/couldn't ask for a better something",
+          "senses": [
+            {
+              "definition": {
+                "en": "used when you are so pleased with something or with your situation that you cannot imagine anything better",
+                "zh": "（表示对所拥有的事物或现状非常满意）再好不过了；别无所求"
+              },
+              "examples": [
+                {
+                  "en": "I love my work and I live near my family. I couldn't ask for more.",
+                  "zh": "我喜欢自己的工作，住得又离家人很近。我别无所求了。"
+                },
+                {
+                  "en": "You couldn't ask for a better guide than Rosa. She knows every trail on the island.",
+                  "zh": "罗莎是再好不过的向导了。岛上的每条小路她都熟悉。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɑːsk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "æsk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a big, huge, tough, etc. ask",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "难以做到的事；棘手的事",
+                "en": "something that is difficult to achieve or deal with"
+              },
+              "examples": [
+                {
+                  "en": "Finishing the bridge before winter is a big ask.",
+                  "zh": "要在冬天之前建完这座桥可不容易。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "definition": {
+            "en": "(informal) the act of making a request",
+            "zh": "（非正式）提出请求这一行为"
+          },
+          "examples": [
+            {
+              "en": "I explained how the charity would use the money, and then Sam made the ask.",
+              "zh": "我说明了慈善机构会如何使用这笔钱，随后萨姆开口请求捐款。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "(informal, chiefly British) something that someone wants you to do or provide",
+            "zh": "（非正式，主要用于英式英语）请求或要求别人做的事或提供的东西"
+          },
+          "examples": [
+            {
+              "en": "Their only ask was that we close the gate behind us.",
+              "zh": "他们唯一的要求是让我们随手关上大门。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

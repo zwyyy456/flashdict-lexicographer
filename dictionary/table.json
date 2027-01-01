@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "table",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈteɪbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈteɪbl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "furniture",
+            "zh": "家具"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "at a/the table"
+                },
+                {
+                  "text": "around/round a/the table"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "high",
+                    "huge"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + table",
+                  "items": [
+                    "be seated around",
+                    "be seated at",
+                    "be seated round"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "table + verb",
+                  "items": [
+                    "be piled with something",
+                    "be strewn with something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "table + noun",
+                  "items": [
+                    "decorations",
+                    "edge",
+                    "leg"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "across the table",
+                    "around the table",
+                    "round the table"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the centre/​center of the table",
+                    "the middle of the table",
+                    "the edge of the table"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "en": "furniture with a flat surface resting on legs, also a place for diners in a restaurant",
+                "zh": "桌子；台子；几；（餐馆的）餐桌，桌位"
+              },
+              "examples": [
+                {
+                  "en": "She put the vase in the middle of the table.",
+                  "zh": "她把花瓶放在桌子中央。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "book/reserve a table 指在餐馆预订桌位，如 a table for four（四人桌）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "people",
+            "zh": "人"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（就餐、玩牌等的）一桌人",
+                "en": "the people sitting together at a table for a meal or game"
+              },
+              "examples": [
+                {
+                  "en": "The whole table laughed at his story.",
+                  "zh": "同桌的人听了他的故事都笑了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "list of facts/numbers",
+            "zh": "细目表；数字表"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in a/the table"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "statistical",
+                    "league",
+                    "multiplication"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + table",
+                  "items": [
+                    "compile",
+                    "consult",
+                    "see"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "table + verb",
+                  "items": [
+                    "show something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the table"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the bottom of the table",
+                    "the top of the table"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "表；一览表",
+                "en": "a way of presenting information such as figures or facts, normally by placing it in rows and columns"
+              },
+              "examples": [
+                {
+                  "en": "The table shows how much rain fell each month.",
+                  "zh": "这张表显示了每个月的降雨量。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in a/the table"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "league"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + table",
+                  "items": [
+                    "compile",
+                    "consult",
+                    "see"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "table + verb",
+                  "items": [
+                    "show something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the table"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the bottom of the table",
+                    "the top of the table"
+                  ]
+                }
+              ],
+              "definition": {
+                "zh": "（竞赛等的）排名榜；积分表",
+                "en": "a list showing the positions of teams or others in a competition"
+              },
+              "examples": [
+                {
+                  "en": "Only two points separate the teams at the bottom of the table.",
+                  "zh": "积分榜末尾的几支球队仅相差两分。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "mathematics",
+            "zh": "数学"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "乘法表",
+                "en": "a list showing the results of multiplying a number by other numbers in order"
+              },
+              "examples": [
+                {
+                  "en": "Mina used a table to check that seven times eight is fifty-six.",
+                  "zh": "米娜用乘法表核对了七乘八等于五十六。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "bring something to the party/table",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为讨论、项目等作出有益贡献",
+                "en": "to contribute something useful to a discussion, project, or similar activity"
+              },
+              "examples": [
+                {
+                  "en": "Each designer brings different skills to the table.",
+                  "zh": "每位设计师都为项目贡献了不同的技能。"
+                }
+              ],
+              "explanation": {
+                "en": "What you bring can be an idea or a skill, rather than a physical object.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "come to the table",
+          "senses": [
+            {
+              "definition": {
+                "zh": "加入正式协商；来到谈判桌前",
+                "en": "to join formal talks about a problem or agreement"
+              },
+              "examples": [
+                {
+                  "en": "Both sides agreed to come to the table next week.",
+                  "zh": "双方同意下周坐下来谈判。"
+                }
+              ],
+              "explanation": {
+                "en": "Joining the talks does not necessarily mean reaching an agreement.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "drink somebody under the table",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（拼酒量）喝得比某人多而醉得较轻；喝倒某人",
+                "en": "to consume a greater quantity of alcohol than another person while remaining less drunk"
+              },
+              "examples": [
+                {
+                  "en": "She drank him under the table at the wedding.",
+                  "zh": "婚礼上她把他喝倒了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "lay/put your cards on the table",
+          "senses": [
+            {
+              "definition": {
+                "zh": "摊牌；坦诚地说出自己的计划或想法",
+                "en": "to tell someone honestly what your plans or ideas are"
+              },
+              "examples": [
+                {
+                  "en": "Let's put our cards on the table and say what we each want.",
+                  "zh": "我们摊开来说，讲讲各自想要什么吧。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "off the table",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（正式讨论中的话题）不予讨论，不得上会",
+                "en": "not open or allowed for discussion in formal talks"
+              },
+              "examples": [
+                {
+                  "en": "The sale of the school was off the table at the meeting.",
+                  "zh": "出售学校一事不在这次会议的讨论范围内。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "on the table",
+          "senses": [
+            {
+              "definition": {
+                "zh": "已提出供考虑或讨论",
+                "en": "offered for people to consider or discuss"
+              },
+              "examples": [
+                {
+                  "en": "There are three possible plans on the table.",
+                  "zh": "目前有三个可供讨论的方案。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "暂时搁置，留待日后讨论或考虑",
+                "en": "left for discussion or consideration at a later date"
+              },
+              "examples": [
+                {
+                  "en": "The budget proposal is on the table until the next meeting.",
+                  "zh": "预算提案暂时搁置，到下次会议再讨论。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This meaning is different from the sense of 'on the table' that means available for discussion.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "turn the tables (on somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "扭转局面；转弱为强",
+                "en": "to change a situation so that you gain an advantage over someone previously stronger"
+              },
+              "examples": [
+                {
+                  "en": "After losing the first game, she turned the tables on her rival.",
+                  "zh": "输掉第一局后，她扭转局势，反过来占了对手的上风。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wait at table",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "伺候进餐；端饭上菜",
+                "en": "to serve food to people at a meal, especially a formal one"
+              },
+              "examples": [
+                {
+                  "en": "Two staff members waited at table during the dinner.",
+                  "zh": "晚宴期间有两名工作人员负责上菜。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'wait' means serve people, rather than stay until something happens.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wait tables",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "（在餐馆）当服务员，端盘子",
+                "en": "to serve food to customers as a job in a restaurant"
+              },
+              "examples": [
+                {
+                  "en": "He waited tables at a small restaurant during college.",
+                  "zh": "他上大学时在一家小餐馆当服务员。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'wait' means serve people, rather than stay until something happens.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "under the table",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（钱）私下非法支付的；以私下非法支付的方式",
+                "en": "used when money is paid secretly and illegally"
+              },
+              "examples": [
+                {
+                  "en": "The workers were paid under the table in cash.",
+                  "zh": "这些工人的工资是私下非法以现金支付的。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The payment does not have to happen under an actual table.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈteɪbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈteɪbl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tables",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪblz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪblz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "tabled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪbld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪbld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "tabled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪbld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪbld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "tabling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪblɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪblɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "table something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "（正式）提出，把……列入议事日程",
+            "en": "to formally present a proposal or question for discussion"
+          },
+          "examples": [
+            {
+              "en": "A member tabled a proposal to extend the library's hours.",
+              "zh": "一名成员正式提出了延长图书馆开放时间的提案。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语用法。"
+            }
+          ],
+          "explanation": {
+            "en": "In North American English, the verb can instead mean to delay discussion of a proposal.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "table something"
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "搁置（主意、提案等），留待日后讨论",
+            "en": "to postpone discussion of a matter until another time"
+          },
+          "examples": [
+            {
+              "en": "The committee tabled the proposal until more information was available.",
+              "zh": "委员会搁置了这项提案，等有更多信息后再讨论。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "北美英语用法。"
+            }
+          ],
+          "explanation": {
+            "en": "In British English, the verb can instead mean to formally present a proposal for discussion.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

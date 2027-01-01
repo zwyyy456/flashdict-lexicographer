@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "involved",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈvɒlvd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈvɑːlvd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "involved in something"
+            },
+            {
+              "text": "involved with something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "closely",
+                "deeply",
+                "heavily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in",
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "参与其中的；作为组成部分的；与之有关的",
+            "en": "taking part in something, forming part of it, or connected with it"
+          },
+          "examples": [
+            {
+              "en": "Several local groups were involved in planning the festival.",
+              "zh": "几个当地团体参与了节日活动的策划。"
+            },
+            {
+              "en": "We didn't realize how much work was involved in moving the shop.",
+              "zh": "我们没想到搬迁店铺需要做这么多工作。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常不置于名词前；可说 involved in 或 involved with，不说 involved into。"
+            }
+          ],
+          "explanation": {
+            "en": "When work is involved in something, the work is needed as part of it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "involved (with something/somebody)"
+            },
+            {
+              "text": "involved in something/somebody"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "投入大量时间或精力的；高度关注的",
+            "en": "giving a lot of time or attention to someone or something"
+          },
+          "examples": [
+            {
+              "en": "She became so involved in her painting that she forgot to eat.",
+              "zh": "她画画太投入了，连吃饭都忘了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常不置于名词前。"
+            }
+          ],
+          "explanation": {
+            "en": "Being involved in something can mean giving it a lot of attention, rather than just taking part.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "involved with somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "deeply",
+                "heavily",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "与某人关系密切的；与某人有亲密关系的",
+            "en": "having a close personal relationship with someone, sometimes a romantic one"
+          },
+          "examples": [
+            {
+              "en": "They became romantically involved after working together for a year.",
+              "zh": "他们共事一年后发展成了恋人。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常不置于名词前，常与 with 连用。"
+            }
+          ],
+          "explanation": {
+            "en": "Being involved with someone can mean having a romantic relationship, but it does not always mean that.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "复杂难懂的",
+            "en": "having many parts and being difficult to understand"
+          },
+          "examples": [
+            {
+              "en": "The rules of the game seemed too involved for the young children.",
+              "zh": "这游戏的规则对年幼的孩子来说似乎太复杂了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

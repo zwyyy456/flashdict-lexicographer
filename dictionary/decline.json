@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "decline",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈklaɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈklaɪn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "declines",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈklaɪnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklaɪnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "declined",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈklaɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklaɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "declined",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈklaɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklaɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "declining",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈklaɪnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklaɪnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "decline by something"
+            },
+            {
+              "text": "decline in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "drastically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "from",
+                "to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "decline in importance, numbers, size, etc."
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          },
+          "definition": {
+            "zh": "减少；下降；衰退；（质量）逐渐变差",
+            "en": "to become smaller, fewer, weaker or less important, or gradually become worse in quality"
+          },
+          "examples": [
+            {
+              "en": "The number of birds in the valley has declined steadily.",
+              "zh": "山谷里的鸟类数量一直在下降。"
+            },
+            {
+              "en": "Her health declined after the operation.",
+              "zh": "手术后，她的健康状况恶化了。"
+            }
+          ],
+          "explanation": {
+            "en": "Decline by gives the amount of the fall, while decline to gives the final level.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "decline something"
+            },
+            {
+              "text": "decline to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "politely",
+                "respectfully"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "谢绝；婉言拒绝",
+            "en": "to say politely that you will not accept or do something"
+          },
+          "examples": [
+            {
+              "en": "Maya thanked us but declined our invitation to dinner.",
+              "zh": "玛雅向我们道了谢，但婉拒了我们的晚餐邀请。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "较正式；后可接名词或动词不定式。"
+            }
+          ],
+          "explanation": {
+            "en": "Decline to do something means that you say you will not do it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "decline (something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（名词、形容词或代词）变格；列出……的词形变化",
+            "en": "(of a noun, adjective or pronoun) to change form for grammatical case, number or similar features, or to show these different forms of such a word"
+          },
+          "examples": [
+            {
+              "en": "In Latin, nouns decline to show their role in a sentence.",
+              "zh": "在拉丁语中，名词通过变格来表示它们在句子中的作用。"
+            },
+            {
+              "en": "The teacher asked us to decline the Latin noun for “girl”.",
+              "zh": "老师让我们列出拉丁语中表示“女孩”的名词的词形变化。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "语法术语。用于名词、形容词或代词；词形可随其句法作用、单复数等而变化。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "somebody's declining years",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "the later years of a person's life",
+                "zh": "某人的晚年；暮年"
+              },
+              "examples": [
+                {
+                  "en": "He spent his declining years in a quiet seaside village.",
+                  "zh": "他在一个安静的海边村庄度过晚年。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈklaɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈklaɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "both",
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "decline in something"
+            },
+            {
+              "text": "decline of something"
+            },
+            {
+              "text": "in decline"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "catastrophic",
+                "considerable",
+                "dramatic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + decline",
+              "items": [
+                "experience",
+                "fall into",
+                "go into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "decline + verb",
+              "items": [
+                "occur",
+                "begin"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in decline",
+                "on the decline",
+                "decline in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the decline and fall of something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（数量、价值、质量等持续的）减少，下降，衰退",
+            "en": "a continuing fall in the number, value, quality, or importance of something"
+          },
+          "examples": [
+            {
+              "en": "The town has seen a steady decline in local shops over the past ten years.",
+              "zh": "过去十年里，镇上的本地商店数量持续减少。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

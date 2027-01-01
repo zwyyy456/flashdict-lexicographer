@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "legal",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈliːɡl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈliːɡl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "法律的；与法律有关的",
+            "en": "connected with the law"
+          },
+          "examples": [
+            {
+              "en": "Maya asked a lawyer for legal advice before signing the contract.",
+              "zh": "玛雅在签合同前向律师征求了法律意见。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义只用于名词前。"
+            },
+            {
+              "type": "usage",
+              "zh": "legal action/proceedings 法律诉讼；take legal action against somebody 对某人提起诉讼。如 The tenants took legal action against their landlord.（租客对房东提起了诉讼。）"
+            }
+          ],
+          "explanation": {
+            "en": "Here, legal means connected with the law; it does not say whether something is allowed by law.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "legal for somebody"
+            },
+            {
+              "text": "legal to do"
+            },
+            {
+              "text": "it is legal (for somebody) to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "perfectly"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "合法的；法律允许或要求的",
+            "en": "allowed or required by law"
+          },
+          "examples": [
+            {
+              "en": "Fishing is legal here if you have a permit.",
+              "zh": "在这里，只要有许可证，钓鱼就是合法的。"
+            },
+            {
+              "en": "Employers have a legal duty to pay their workers on time.",
+              "zh": "雇主有按时向员工支付工资的法律义务。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

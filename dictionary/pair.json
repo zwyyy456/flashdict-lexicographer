@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pair",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "peə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "per"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "two things the same",
+            "zh": "相同的两样东西"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "pair (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "matching",
+                    "identical",
+                    "clean"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the pair",
+                    "in pairs",
+                    "pair of"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "one of a pair"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一双；一对（同类且尤指一起使用或穿戴的东西）",
+                "en": "two things of the same kind, especially ones used or worn together"
+              },
+              "examples": [
+                {
+                  "en": "I bought a pair of socks with little yellow stars on them.",
+                  "zh": "我买了一双印着黄色小星星的袜子。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "two parts joined",
+            "zh": "连接的两部分"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "pair (of something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一条、一把、一副等（由两个相连部分组成的物品）",
+                "en": "one object made of two parts joined together"
+              },
+              "examples": [
+                {
+                  "en": "Can I borrow your pair of scissors to cut this paper?",
+                  "zh": "我能借你的剪刀裁一下这张纸吗？"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a pair is one object, not two separate objects.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "two people",
+            "zh": "两个人"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "happy",
+                    "odd"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + pair",
+                  "items": [
+                    "match",
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the pair"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "两个人；一对搭档（一起做事或有特定关系的人）",
+                "en": "two people who do something together or have a particular connection"
+              },
+              "examples": [
+                {
+                  "en": "The pair have worked together on the farm for years.",
+                  "zh": "这两个人在农场一起干活已经好多年了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谈及夫妻或恋人时通常用 couple，而不用 pair。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "two animals/birds",
+            "zh": "两个动物；两只鸟"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "breeding",
+                    "mating",
+                    "nesting"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "pair + verb",
+                  "items": [
+                    "breed",
+                    "mate"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "pair of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "一对（共同繁殖的同类动物或鸟）",
+                "en": "two animals or birds of the same kind that produce young together"
+              },
+              "examples": [
+                {
+                  "en": "A pair of swans raised their young on the lake.",
+                  "zh": "一对天鹅在湖上养育幼鸟。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "two horses",
+            "zh": "两匹马"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一对拉车的马",
+                "en": "two horses that pull a carriage together"
+              },
+              "examples": [
+                {
+                  "en": "A pair of white horses pulled the carriage through the village.",
+                  "zh": "两匹白马拉着马车穿过村庄。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in pairs",
+          "senses": [
+            {
+              "definition": {
+                "zh": "成对地；两人一组地",
+                "en": "in groups of two people or things"
+              },
+              "examples": [
+                {
+                  "en": "The children sat in pairs to practise the conversation.",
+                  "zh": "孩子们两人一组坐着练习对话。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "I’ve only got one pair of hands",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "我只有一双手（表示太忙，不能再做更多事情）",
+                "en": "used to say you are too busy to do any more"
+              },
+              "examples": [
+                {
+                  "en": "You'll have to wait for dinner; I've only got one pair of hands!",
+                  "zh": "你们得等一会儿才能吃饭；我只有一双手，忙不过来！"
+                }
+              ],
+              "explanation": {
+                "en": "This is a way to say you cannot do more work, not a comment about your hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a pair of hands",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "人手；能做或正在做某项工作的人",
+                "en": "a person who can do, or is doing, a job"
+              },
+              "examples": [
+                {
+                  "en": "We need an extra pair of hands to pack all these boxes.",
+                  "zh": "我们需要多一个人手来打包这么多箱子。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a pair of hands means a person, not just their hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a safe pair of hands",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "靠得住的办事人",
+                "en": "a person you can trust to do a job well"
+              },
+              "examples": [
+                {
+                  "en": "Maya is a safe pair of hands when it comes to managing the shop.",
+                  "zh": "说到管理店铺，玛雅是个靠得住的人。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, safe means you can trust the person to do the job well, not that they are free from danger.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the pair of you/them",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "(British English, spoken) both of you or both of them, often said in annoyance",
+                "zh": "（英式英语口语，常含恼怒语气）你们两个；他们两个"
+              },
+              "examples": [
+                {
+                  "en": "The pair of you have made enough noise for one evening!",
+                  "zh": "你们俩今晚已经吵得够厉害了！"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "peə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "per"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "pairs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "peəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "perz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "paired",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "peəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "perd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "paired",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "peəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "perd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "pairing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpeərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈperɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "pair off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "pair up"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "make groups of two",
+            "zh": "配对"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be paired with somebody/something"
+                },
+                {
+                  "text": "be paired (together)"
+                },
+                {
+                  "text": "pair with somebody/something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "结成一对；使配对；把……分成两人或两个一组",
+                "en": "to form groups of two or arrange people or things in such groups"
+              },
+              "examples": [
+                {
+                  "en": "Each new worker was paired with someone more experienced.",
+                  "zh": "每位新员工都与一位经验更丰富的员工搭档。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "及物用法常见于被动语态，如 be paired with。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of animals/birds",
+            "zh": "兽；鸟"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（动物或鸟）配对繁殖",
+                "en": "to come together with another animal in order to produce young"
+              },
+              "examples": [
+                {
+                  "en": "These birds usually pair in early spring.",
+                  "zh": "这些鸟通常在早春配对繁殖。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "专业用语。也可说 pair up，指动物结对以繁殖。"
+                }
+              ],
+              "explanation": {
+                "en": "The animals come together to produce young, but they may not have produced any yet.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

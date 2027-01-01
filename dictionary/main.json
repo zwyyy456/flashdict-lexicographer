@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "main",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "meɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "meɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "主要的；最重要的；最大的",
+            "en": "largest or most important among things of the same kind"
+          },
+          "examples": [
+            {
+              "en": "The main entrance is on the east side of the building.",
+              "zh": "大楼的正门在东侧。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "main 作形容词时只用于名词前。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "with an eye for/on/to the main chance",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "瞅准机会为自己谋利",
+                "en": "hoping to use a situation to gain an advantage for yourself"
+              },
+              "examples": [
+                {
+                  "en": "With an eye on the main chance, he backed the candidate most likely to give him a job.",
+                  "zh": "他打着为自己谋利的算盘，支持了最有可能给他工作机会的候选人。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语，通常含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "The main chance is an opportunity for personal gain, not necessarily the biggest opportunity.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "meɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "meɪn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gas",
+                "water",
+                "broken"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + main",
+              "items": [
+                "lay",
+                "replace",
+                "repair"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "main + verb",
+              "items": [
+                "serve something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "a large pipe carrying water or gas, or a large cable carrying electricity, to a building",
+            "zh": "（通往建筑物的）水或煤气主管道；输电干线"
+          },
+          "examples": [
+            {
+              "en": "Workers repaired the broken water main outside our building.",
+              "zh": "工人修好了我们楼外破损的供水主管道。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "mains + noun",
+              "items": [
+                "electricity",
+                "gas",
+                "water"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at the mains",
+                "on the mains"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "connected to the mains"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（建筑物的）污水总管道",
+            "en": "a large pipe carrying waste water and sewage away from a building"
+          },
+          "examples": [
+            {
+              "en": "The new homes are connected to a sewage main under the street.",
+              "zh": "这些新住宅接入了街道下面的污水总管道。"
+            }
+          ],
+          "explanation": {
+            "en": "A sewage main carries waste away from a building, while a water main brings water to it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "at the mains"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "mains + noun",
+              "items": [
+                "electricity",
+                "gas",
+                "water"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at the mains",
+                "on the mains"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "connected to the mains"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "plural_only"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "en": "the source or system that supplies a building with water, gas, or electricity, or carries waste water away; also a wall connection from which electrical equipment gets power",
+            "zh": "水源、煤气源或电源；供水、供气、供电或排污系统；（电器接电的）墙上电源插座"
+          },
+          "examples": [
+            {
+              "en": "Turn off the water at the mains before repairing the pipe.",
+              "zh": "修水管前先从总阀门关掉水源。"
+            },
+            {
+              "en": "The house is connected to the mains for water and electricity.",
+              "zh": "这栋房子接通了自来水和市电。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语，通常用 the mains。"
+            }
+          ],
+          "explanation": {
+            "en": "The mains can refer to the supply system as a whole, rather than one pipe or cable.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in the main",
+          "senses": [
+            {
+              "definition": {
+                "zh": "大体上；基本上",
+                "en": "used to say that something is true in most cases"
+              },
+              "examples": [
+                {
+                  "en": "The repairs are, in the main, finished, though a few windows still need work.",
+                  "zh": "修缮工作基本完成了，不过还有几扇窗户需要处理。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

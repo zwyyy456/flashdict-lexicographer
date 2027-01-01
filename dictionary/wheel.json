@@ -1,0 +1,834 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "wheel",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "wiːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "wiːl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "on/in vehicles",
+            "zh": "车辆"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "on wheels"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bicycle",
+                    "car",
+                    "etc."
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "wheel + verb",
+                  "items": [
+                    "change",
+                    "replace"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "wheel + verb",
+                  "items": [
+                    "go around",
+                    "go round",
+                    "spin"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "wheel + noun",
+                  "items": [
+                    "arch",
+                    "base",
+                    "bearings"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on wheels",
+                    "under the wheels"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "车轮；轮子",
+                "en": "a round object under a vehicle that turns as it moves"
+              },
+              "examples": [
+                {
+                  "en": "The front wheel of my bicycle hit a stone.",
+                  "zh": "我的自行车前轮撞到了一块石头。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "behind the wheel"
+                },
+                {
+                  "text": "at the wheel"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + wheel",
+                  "items": [
+                    "grip",
+                    "hold",
+                    "turn"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "wheel + noun",
+                  "items": [
+                    "lock"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at the wheel",
+                    "behind the wheel"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "keep your hands on the steering wheel",
+                    "put your hands on the steering wheel",
+                    "take your hands off the steering wheel"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "方向盘；舵轮",
+                "en": "a round object that a driver or sailor turns to control direction"
+              },
+              "examples": [
+                {
+                  "en": "She turned the wheel to avoid the fallen branch.",
+                  "zh": "她转动方向盘，避开了落下的树枝。"
+                }
+              ],
+              "explanation": {
+                "en": "Being behind the wheel or at the wheel can mean being in control of a vehicle.",
+                "priority": "high"
+              }
+            },
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "汽车",
+                "en": "a car"
+              },
+              "examples": [
+                {
+                  "en": "Nice wheels! When did you buy the car?",
+                  "zh": "车不错啊！你什么时候买的？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，通常用复数 wheels。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, wheels means the whole car, not just its wheels.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in machine",
+            "zh": "机器"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "机轮",
+                "en": "a flat, round part that turns inside a machine"
+              },
+              "examples": [
+                {
+                  "en": "A small wheel inside the clock had stopped turning.",
+                  "zh": "钟里的一个小机轮停止了转动。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "organization/system",
+            "zh": "组织；系统"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "the wheels of something"
+                }
+              ],
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "（庞大复杂的机构或系统的）运转机制、运作方式",
+                "en": "the complex parts and processes of an organization or system"
+              },
+              "examples": [
+                {
+                  "en": "The wheels of government turn slowly when several offices must agree.",
+                  "zh": "当需要多个部门达成一致时，政府机构运转缓慢。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用复数 wheels，比喻机构或系统的运作。set the wheels in motion / set the wheels turning 指使某个过程开始运转。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, wheels refers to how an organization or system works, not to actual wheels.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "-wheeled (compound adjective ending)",
+            "zh": "-wheeled（复合形容词词尾）"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "有……个轮子的；有某种轮子的",
+                "en": "having the stated number or kind of wheels"
+              },
+              "examples": [
+                {
+                  "en": "They used a four-wheeled cart to carry the boxes.",
+                  "zh": "他们用一辆四轮手推车搬运箱子。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于构成复合形容词，如 four-wheeled。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "-wheeler",
+            "zh": "有…轮子的车"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "有……个轮子的车",
+                "en": "a vehicle with the stated number of wheels"
+              },
+              "examples": [
+                {
+                  "en": "The child rode a three-wheeler around the garden.",
+                  "zh": "那个孩子骑着三轮车在花园里转。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "-wheeler 用于构成表示车辆的名词，如 two-wheeler、three-wheeler。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "patterns": [
+                {
+                  "text": "the wheel of fortune/life/time"
+                }
+              ],
+              "definition": {
+                "en": "the way events change or recur over time",
+                "zh": "命运、人生或时间的轮转；变化或循环"
+              },
+              "examples": [
+                {
+                  "en": "No one knows where the wheel of fortune will take them next.",
+                  "zh": "没人知道命运之轮接下来会把自己带到哪里。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "asleep at the wheel | asleep on the job",
+          "senses": [
+            {
+              "definition": {
+                "zh": "因漫不经心而未尽职责",
+                "en": "not paying enough attention to the work or duty one is responsible for"
+              },
+              "examples": [
+                {
+                  "en": "The safety team was asleep at the wheel and missed several clear warnings.",
+                  "zh": "安全团队工作疏忽，漏掉了好几个明显的警告。"
+                }
+              ],
+              "explanation": {
+                "en": "In this figurative use, the person is not necessarily asleep.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a cog in the machine/wheel",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "大机构中的小职员；无足轻重的成员",
+                "en": "a person with a small role in a large organization"
+              },
+              "examples": [
+                {
+                  "en": "She felt like a cog in the machine, with no say in company decisions.",
+                  "zh": "她觉得自己只是公司机器上的一颗小齿轮，对公司的决策没有发言权。"
+                }
+              ],
+              "explanation": {
+                "en": "This suggests that the person has little power in the organization.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "oil the wheels",
+          "senses": [
+            {
+              "definition": {
+                "zh": "促进事情顺利进行；起润滑作用",
+                "en": "to help something happen smoothly, especially in business or politics"
+              },
+              "examples": [
+                {
+                  "en": "A meeting between the two managers helped oil the wheels of the agreement.",
+                  "zh": "两位经理的会面促成了协议的顺利达成。"
+                }
+              ],
+              "explanation": {
+                "en": "The phrase is about helping a process, not putting oil on real wheels.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可说 grease the wheels。oil the wheels 用于英式英语。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "put your shoulder to the wheel",
+          "senses": [
+            {
+              "definition": {
+                "zh": "着手大干；全力以赴",
+                "en": "to begin working very hard on a particular task"
+              },
+              "examples": [
+                {
+                  "en": "With the opening day near, everyone put their shoulder to the wheel.",
+                  "zh": "开业日临近，大家都开始全力以赴地工作。"
+                }
+              ],
+              "explanation": {
+                "en": "The phrase is about making an effort, not pushing a real wheel.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put a spoke in somebody’s wheel",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "阻挠某人实施计划；破坏某人的计划",
+                "en": "to stop someone from carrying out their plans"
+              },
+              "examples": [
+                {
+                  "en": "The last-minute rule change put a spoke in their wheel.",
+                  "zh": "最后一刻的规则变动打乱了他们的计划。"
+                }
+              ],
+              "explanation": {
+                "en": "The person whose wheel is mentioned is the one whose plans are stopped.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "reinvent the wheel",
+          "senses": [
+            {
+              "definition": {
+                "en": "to waste time developing a solution again when a good one is already available",
+                "zh": "重复发明；浪费时间重新创造已有的好东西"
+              },
+              "examples": [
+                {
+                  "en": "We can use an existing form instead of reinventing the wheel.",
+                  "zh": "我们可以使用现成的表格，不必重复造轮子。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about repeating work that has already been done, not necessarily about a real wheel.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wheels within wheels",
+          "senses": [
+            {
+              "definition": {
+                "zh": "错综复杂；盘根错节",
+                "en": "a situation made hard to understand by complex or secret processes and decisions"
+              },
+              "examples": [
+                {
+                  "en": "There were wheels within wheels behind the committee's sudden decision.",
+                  "zh": "委员会突然作出的决定背后有着错综复杂的内情。"
+                }
+              ],
+              "explanation": {
+                "en": "The wheels are not real; they stand for complicated processes or decisions.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the wheels come off something",
+          "senses": [
+            {
+              "definition": {
+                "en": "used when something that has been going well suddenly begins to fail",
+                "zh": "原本顺利的事情突然受挫；突然掉链子"
+              },
+              "examples": [
+                {
+                  "en": "The wheels came off our expansion plan when the funding was withdrawn.",
+                  "zh": "资金被撤回后，我们的扩张计划突然受挫。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "a/the big wheel",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "an influential or important person (informal)",
+                "zh": "（非正式）大人物；要人"
+              },
+              "examples": [
+                {
+                  "en": "Her uncle is a big wheel in the publishing industry.",
+                  "zh": "她叔叔是出版界的一位大人物。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "wiːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "wiːl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "wheels",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "wiːlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "wiːlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "wheeled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "wiːld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "wiːld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "wheeled",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "wiːld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "wiːld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "wheeling",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwiːlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwiːlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "wheel out"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "move something/somebody with wheels",
+            "zh": "用轮子移动"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "wheel something (+ adv./prep.)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "推；拉（有轮子的东西）",
+                "en": "to push or pull something that has wheels"
+              },
+              "examples": [
+                {
+                  "en": "He wheeled the empty cart back to the shop.",
+                  "zh": "他把空推车推回了商店。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常带表示去向的副词或介词短语，如 wheel the cart outside。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "wheel somebody/something (+ adv./prep.)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "用有轮子的工具推送或拉动",
+                "en": "to move someone or something on or in a vehicle with wheels"
+              },
+              "examples": [
+                {
+                  "en": "A nurse wheeled the patient into the room in a wheelchair.",
+                  "zh": "一名护士用轮椅把病人推入房间。"
+                }
+              ],
+              "explanation": {
+                "en": "The word after wheel can be the person or thing being moved, rather than the vehicle carrying them.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常带表示去向的副词或介词短语，如 wheel the patient into the room。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "move in circle",
+            "zh": "旋转"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "(+ adv./prep.)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "转圈；盘旋",
+                "en": "to move or fly around in a circle"
+              },
+              "examples": [
+                {
+                  "en": "The birds wheeled above the lake before landing.",
+                  "zh": "鸟儿在湖面上空盘旋后落了下来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "turn quickly",
+            "zh": "快速转向"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "(+ adv./prep.)"
+                },
+                {
+                  "text": "wheel somebody/something (+ adv./prep.)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）迅速转身；（使）猛然转向",
+                "en": "to turn quickly to face the opposite way, or make someone or something do this"
+              },
+              "examples": [
+                {
+                  "en": "She wheeled around when she heard her name.",
+                  "zh": "听到有人叫她的名字，她猛地转过身来。"
+                },
+                {
+                  "en": "He wheeled his horse around and rode back to the gate.",
+                  "zh": "他猛地调转马头，骑回大门。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, wheel means turn to face another way, rather than move in a circle.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "wheel and deal",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在商界或政界周旋交易，常使用不正当手段",
+                "en": "to make many complicated, often dishonest deals in business or politics"
+              },
+              "examples": [
+                {
+                  "en": "He spent years wheeling and dealing to win building contracts.",
+                  "zh": "他多年来一直玩弄手段，以争取建筑合同。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常含贬义。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

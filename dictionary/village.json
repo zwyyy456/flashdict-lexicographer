@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "village",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvɪlɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvɪlɪdʒ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a/the village"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "little"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "village + noun",
+              "items": [
+                "community",
+                "life",
+                "church"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the village",
+                "outside a/​the village"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the centre/​center of the village",
+                "the middle of the village",
+                "the edge of the village"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "村庄；村镇",
+            "en": "a small group of homes and other buildings in the countryside"
+          },
+          "examples": [
+            {
+              "en": "Her grandparents live in a small village near the mountains.",
+              "zh": "她的祖父母住在群山附近的一个小村庄里。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "全体村民",
+            "en": "all the people who live in a particular village"
+          },
+          "examples": [
+            {
+              "en": "The whole village gathered to welcome the new doctor.",
+              "zh": "全村人聚在一起欢迎新来的医生。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用作 the village，尤见于英式英语。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mention",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmenʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmenʃn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "mentions",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmenʃnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmenʃnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "mentioned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmenʃnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmenʃnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "mentioned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmenʃnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmenʃnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "mentioning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmenʃənɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmenʃənɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "mention something/somebody"
+            },
+            {
+              "text": "mention something/somebody to somebody"
+            },
+            {
+              "text": "mention where, why, etc…"
+            },
+            {
+              "text": "mention that…"
+            },
+            {
+              "text": "mention doing something"
+            },
+            {
+              "text": "mention something/somebody in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "already",
+                "earlier",
+                "just"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mention",
+              "items": [
+                "not bother to",
+                "fail to",
+                "forget to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as",
+                "in",
+                "in connection with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "avoid mentioning somebody/​something",
+                "be worth mentioning something",
+                "mentioned above"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "提到；说起；写到",
+            "en": "to speak or write about someone or something, often without giving much detail"
+          },
+          "examples": [
+            {
+              "en": "Maya mentioned your new job at dinner, but she didn't say where it was.",
+              "zh": "玛雅吃晚饭时提到了你的新工作，但她没说是在哪里。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "common_mistake",
+              "zh": "mention 后直接接宾语，不说 mention about something。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "mention something/somebody (as something/somebody)"
+            }
+          ],
+          "definition": {
+            "en": "to suggest someone or something as a good option, especially for a role or job",
+            "zh": "提及，推荐（值得考虑的人或事物，尤指职位的可能人选）"
+          },
+          "examples": [
+            {
+              "en": "Several teachers mentioned Rosa as a possible leader for the school trip.",
+              "zh": "有几位老师提到罗莎，说她可能适合担任学校旅行的领队。"
+            }
+          ],
+          "explanation": {
+            "en": "The person is suggested as a possibility, but is not necessarily chosen for the job.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "don’t mention it",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "不客气；不用谢",
+                "en": "used as a polite reply when someone thanks you"
+              },
+              "examples": [
+                {
+                  "en": "“Thanks for carrying that box.” “Don't mention it.”",
+                  "zh": "“谢谢你帮我搬那个箱子。”“不客气。”"
+                }
+              ],
+              "explanation": {
+                "en": "This is a reply to thanks, not a request to stay silent.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not to mention",
+          "senses": [
+            {
+              "definition": {
+                "zh": "更不用说；且不说",
+                "en": "used to add another point that makes what you have said even stronger"
+              },
+              "examples": [
+                {
+                  "en": "The room is too small for a desk, not to mention a bed.",
+                  "zh": "这间屋子小得连张书桌都放不下，更不用说放床了。"
+                }
+              ],
+              "explanation": {
+                "en": "This adds another point; it does not mean that the point will be left unsaid.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmenʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmenʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both",
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at the mention of something/somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "passing",
+                "special"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + mention",
+              "items": [
+                "deserve",
+                "merit",
+                "rate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at the mention of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "提及；说起；写上一笔",
+            "en": "an act of speaking or writing about someone or something"
+          },
+          "examples": [
+            {
+              "en": "At the mention of the beach, the children ran to get their bags.",
+              "zh": "一提到海滩，孩子们就跑去拿他们的包。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "提名表扬",
+            "en": "an act of naming someone or something to give them praise"
+          },
+          "examples": [
+            {
+              "en": "The judges gave a special mention to Lee for her painting of the river.",
+              "zh": "评委因李画的那幅河景画而特别表扬了她。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

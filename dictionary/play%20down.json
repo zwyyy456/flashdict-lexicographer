@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "play down",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "play something down",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "antonym",
+                  "text": "play something up",
+                  "lookup": "play-up"
+                }
+              ],
+              "definition": {
+                "en": "to try to make people think something matters less than it actually does",
+                "zh": "淡化，轻描淡写（某事的重要性）"
+              },
+              "examples": [
+                {
+                  "en": "The company played down the risks of the new system.",
+                  "zh": "公司淡化了新系统的风险。"
+                }
+              ],
+              "explanation": {
+                "en": "Playing something down changes how important it sounds, not how important it really is.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "名词宾语可放在 down 前或后，如 play the risks down 或 play down the risks。代词宾语要放在中间，如 play it down。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

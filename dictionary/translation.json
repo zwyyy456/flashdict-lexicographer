@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "translation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "trænzˈleɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "trænzˈleɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "translation from something into something"
+            },
+            {
+              "text": "translation from something"
+            },
+            {
+              "text": "translation into something"
+            },
+            {
+              "text": "translation of something (into something)"
+            },
+            {
+              "text": "in translation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "correct",
+                "exact"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + translation",
+              "items": [
+                "do",
+                "make",
+                "produce"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "translation + verb",
+              "items": [
+                "read"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "translation + noun",
+              "items": [
+                "process",
+                "service",
+                "work"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in translation",
+                "translation from",
+                "translation into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "lose something in"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "翻译；把书面或口头内容转换成另一种语言",
+            "en": "the act of expressing written or spoken words in a different language"
+          },
+          "examples": [
+            {
+              "en": "The translation of the interview from Spanish into English took two days.",
+              "zh": "将这段采访从西班牙语译成英语花了两天。"
+            }
+          ],
+          "explanation": {
+            "en": "'From' introduces the original language, and 'into' introduces the new language.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "translation of something"
+            },
+            {
+              "text": "in translation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "correct",
+                "exact"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + translation",
+              "items": [
+                "do",
+                "make",
+                "produce"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "translation + verb",
+              "items": [
+                "read"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "translation + noun",
+              "items": [
+                "process",
+                "service",
+                "work"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in translation",
+                "translation from",
+                "translation into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "lose something in"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "译文；译本",
+            "en": "a text or word expressed in a different language from the original"
+          },
+          "examples": [
+            {
+              "en": "Maya bought a new English translation of the novel.",
+              "zh": "玛雅买了这部小说的一个新英译本。"
+            }
+          ],
+          "explanation": {
+            "en": "This meaning refers to the words produced, rather than the act of translating them.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "translation (of something) into something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "translation of ideas into action",
+                "translation of theory into practice"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "转化；转变为另一种形式",
+            "en": "the process of putting something into a different form, such as making an idea real"
+          },
+          "examples": [
+            {
+              "en": "The translation of their research into a working device took two years.",
+              "zh": "将他们的研究成果转化为一台能运转的设备花了两年。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'into' names the new form, rather than a new language.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

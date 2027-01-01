@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shock",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃɑːk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "surprise",
+            "zh": "震惊"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in shock"
+                },
+                {
+                  "text": "shock of something"
+                },
+                {
+                  "text": "shock of doing something"
+                },
+                {
+                  "text": "shock for somebody/something"
+                },
+                {
+                  "text": "shock to somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "awful",
+                    "big",
+                    "considerable"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + shock",
+                  "items": [
+                    "come as",
+                    "feel",
+                    "get"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "shock + noun",
+                  "items": [
+                    "tactics",
+                    "value",
+                    "jock"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in shock",
+                    "with a shock",
+                    "shock at"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a bit of a shock",
+                    "quite a shock",
+                    "something of a shock"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "震惊；令人震惊的事",
+                "en": "a strong feeling of surprise, especially at something unpleasant, or the event causing it"
+              },
+              "examples": [
+                {
+                  "en": "The news that the school would close came as a shock to the village.",
+                  "zh": "学校即将关闭的消息令村里的人震惊。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "shock tactics 指为了达到某种目的而故意使人震惊的手段，如 The campaign used shock tactics to draw attention to pollution.（这场宣传活动用震撼人心的手段引起人们对污染的关注。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "medical",
+            "zh": "医学上"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in shock"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "severe",
+                    "mild"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + shock",
+                  "items": [
+                    "be in",
+                    "be suffering from",
+                    "suffer"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "en": "a dangerous medical condition in which a person becomes very weak and the heart and lungs cannot work normally, often after serious injury or blood loss",
+                "zh": "休克（常在严重受伤或失血后出现，伴有极度虚弱和心肺功能异常的危险医学状态）"
+              },
+              "examples": [
+                {
+                  "en": "The injured driver went into shock and needed urgent medical care.",
+                  "zh": "受伤的司机陷入休克，需要紧急救治。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'in shock' means a medical condition, not just a strong feeling of surprise.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "violent shaking",
+            "zh": "剧烈震动"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "剧烈震动；剧烈震荡",
+                "en": "a violent shaking movement caused by an explosion, earthquake, or similar event"
+              },
+              "examples": [
+                {
+                  "en": "The shock of the explosion broke windows across the street.",
+                  "zh": "爆炸的震动震碎了街对面的窗户。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "from electricity",
+            "zh": "电"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "massive",
+                    "severe",
+                    "mild"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + shock",
+                  "items": [
+                    "get",
+                    "receive",
+                    "give somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "shock + noun",
+                  "items": [
+                    "therapy"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "电击；触电",
+                "en": "a sudden flow of electricity through the body that causes pain and may kill"
+              },
+              "examples": [
+                {
+                  "en": "She got a shock when she touched the damaged wire.",
+                  "zh": "她碰到破损的电线时触了电。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of hair",
+            "zh": "头发"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shock of hair"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "一头浓密的头发",
+                "en": "a thick mass of hair on someone's head"
+              },
+              "examples": [
+                {
+                  "en": "The little boy had a shock of red hair that stood up in every direction.",
+                  "zh": "那个小男孩有一头浓密的红发，朝各个方向竖着。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "countable usually plural"
+                ]
+              },
+              "definition": {
+                "zh": "减震器",
+                "en": "a part of a vehicle that reduces shaking when it travels over rough ground"
+              },
+              "examples": [
+                {
+                  "en": "The car bounced over every bump because its shocks were worn out.",
+                  "zh": "汽车每经过一个颠簸处都会上下弹跳，因为减震器已经磨损了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用复数 shocks。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "冲击；震荡",
+                "en": "a sudden unexpected change that threatens a group's economy, way of life, or traditions"
+              },
+              "examples": [
+                {
+                  "en": "The sudden rise in fuel prices was a shock to the island's economy.",
+                  "zh": "燃油价格骤涨给岛上的经济带来了冲击。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "尤用于新闻报道。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "shock horror",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "好恐怖哦；真叫人震惊啊",
+                "en": "used to pretend that something not very serious or surprising is shocking"
+              },
+              "examples": [
+                {
+                  "en": "Shock horror! Dad has finally bought a new pair of shoes.",
+                  "zh": "真叫人震惊啊！爸爸终于买了双新鞋。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用语，常带幽默意味。"
+                }
+              ],
+              "explanation": {
+                "en": "The speaker is pretending to be shocked, rather than expressing real shock.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃɑːk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "shocks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "shocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "shocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "shocking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈʃɒkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈʃɑːkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "surprise and upset",
+            "zh": "震惊"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shock somebody"
+                },
+                {
+                  "text": "shock somebody that…"
+                },
+                {
+                  "text": "shock somebody to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "deeply",
+                    "really",
+                    "easily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "into"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "使震惊；使惊愕",
+                "en": "to surprise and upset someone, especially with unexpected bad news or events"
+              },
+              "examples": [
+                {
+                  "en": "The sudden death of their teacher shocked the whole class.",
+                  "zh": "老师突然去世，全班都感到震惊。"
+                }
+              ],
+              "explanation": {
+                "en": "To shock someone into doing something means that the shock makes them do it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "offend/disgust",
+            "zh": "使气愤／厌恶"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shock somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "deeply",
+                    "really",
+                    "easily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "into"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "使气愤；使惊恐",
+                "en": "to make someone feel offended or horrified by what is said or done"
+              },
+              "examples": [
+                {
+                  "en": "His cruel jokes about the patients shocked the other nurses.",
+                  "zh": "他拿病人开残忍的玩笑，让其他护士感到愤慨。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "令人震惊的；出人意料的",
+            "en": "very surprising and unexpected"
+          },
+          "examples": [
+            {
+              "en": "The final began with the shock return of a player who had been injured.",
+              "zh": "决赛开始时，一名此前受伤的球员出人意料地回归了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "只用于名词前，尤用于新闻报道。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

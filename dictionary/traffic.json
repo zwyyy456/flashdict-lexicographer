@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "traffic",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtræfɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtræfɪk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in traffic"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bad",
+                "bumper-to-bumper",
+                "busy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of traffic",
+              "items": [
+                "stream"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + traffic",
+              "items": [
+                "generate",
+                "increase",
+                "cut"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + verb",
+              "items": [
+                "build up",
+                "thicken",
+                "grow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + noun",
+              "items": [
+                "accident",
+                "fatality",
+                "hazard"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the volume of traffic"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "路上行驶的车辆；交通",
+            "en": "the vehicles on a road at a particular time"
+          },
+          "examples": [
+            {
+              "en": "We sat in heavy traffic on the way to the airport.",
+              "zh": "去机场的路上，我们遇上堵车，困了很久。"
+            }
+          ],
+          "explanation": {
+            "en": "Traffic can move freely; the word does not itself mean a traffic jam.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "heavy",
+                "air",
+                "rail",
+                "marine"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "… of traffic",
+              "items": [
+                "stream"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + traffic",
+              "items": [
+                "generate",
+                "increase",
+                "cut"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + verb",
+              "items": [
+                "build up",
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the volume of traffic"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（船只、列车、飞机等沿特定路线的）航行，行驶，飞行",
+            "en": "the movement of ships, trains, aircraft, or other vehicles along a route"
+          },
+          "examples": [
+            {
+              "en": "Air traffic over the island stopped during the storm.",
+              "zh": "暴风雨期间，岛屿上空的飞机航行暂停了。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "passenger",
+                "freight",
+                "commuter"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "… of traffic",
+              "items": [
+                "stream"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + traffic",
+              "items": [
+                "generate",
+                "increase",
+                "cut"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + verb",
+              "items": [
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the volume of traffic"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "客运；货运；人流；货流",
+            "en": "the movement of people or goods from one place to another"
+          },
+          "examples": [
+            {
+              "en": "Freight traffic between the port and the capital has increased.",
+              "zh": "港口与首都之间的货运量增加了。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "radio",
+                "telephone",
+                "data"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + traffic",
+              "items": [
+                "boost",
+                "build",
+                "generate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + verb",
+              "items": [
+                "flow",
+                "grow",
+                "increase"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "traffic + noun",
+              "items": [
+                "pattern",
+                "load",
+                "capacity"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "the flow or volume of data, messages or signals sent electronically via a communications system, or the number of people using or visiting a website",
+            "zh": "（电子通信系统中的）信息流、通信量；（网站的）访问流量"
+          },
+          "examples": [
+            {
+              "en": "The online sale caused a sudden rise in traffic to the website.",
+              "zh": "这次网上促销使网站流量突然上升。"
+            },
+            {
+              "en": "The system processes thousands of messages even when network traffic is heavy.",
+              "zh": "即使网络通信量很大，这个系统也能处理数千条消息。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "traffic (in something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "illegal",
+                "arms",
+                "drug"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "traffic in something"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "非法交易；非法买卖",
+            "en": "the illegal buying and selling of things"
+          },
+          "examples": [
+            {
+              "en": "Police are investigating the traffic in stolen paintings.",
+              "zh": "警方正在调查被盗画作的非法交易。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtræfɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtræfɪk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "traffics",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtræfɪks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtræfɪks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "trafficked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtræfɪkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtræfɪkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "trafficked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtræfɪkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtræfɪkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "trafficking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtræfɪkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtræfɪkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "traffic (in) somebody"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "非法贩运（人口），尤指迫使其从事报酬低廉、条件恶劣的工作",
+            "en": "to move people illegally, especially to make them work in bad conditions for little or no pay"
+          },
+          "examples": [
+            {
+              "en": "Several workers had been trafficked across the border and forced to work on farms.",
+              "zh": "几名工人被非法贩运过境，并被迫在农场干活。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义常用于被动语态，也可用 traffic in somebody。"
+            }
+          ],
+          "explanation": {
+            "en": "A person who is trafficked is moved by others, rather than being the person doing the moving.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "traffic (in) something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "非法买卖；做非法交易",
+            "en": "to buy and sell things illegally"
+          },
+          "examples": [
+            {
+              "en": "The group trafficked in rare birds taken from the forest.",
+              "zh": "这个团伙非法买卖从森林中捕获的珍稀鸟类。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "traffic (in) something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "attitude": [
+              "disapproving"
+            ]
+          },
+          "definition": {
+            "zh": "散播、助长（有害的想法或行为）",
+            "en": "to spread or encourage a harmful idea or kind of behaviour"
+          },
+          "examples": [
+            {
+              "en": "The speaker trafficked in harmful myths about immigrants.",
+              "zh": "这名演讲者散播关于移民的有害谬论。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "含贬义，常用于 traffic in something。"
+            }
+          ],
+          "explanation": {
+            "en": "To traffic in an idea means to spread or encourage it, not to buy or sell it.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    }
+  ]
+}

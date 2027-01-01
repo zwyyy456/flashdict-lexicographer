@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "employee",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪmˈplɔɪiː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪmˈplɔɪiː"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "paid",
+                "salaried",
+                "full-time"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + employee",
+              "items": [
+                "employ",
+                "have",
+                "hire"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "employee + verb",
+              "items": [
+                "join something",
+                "participate in something",
+                "work"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "employee + noun",
+              "items": [
+                "benefits",
+                "status",
+                "relations"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "雇员；受雇工作并领取报酬的人",
+            "en": "a person who is paid to work for someone else"
+          },
+          "examples": [
+            {
+              "en": "The company gives its employees paid time off for medical appointments.",
+              "zh": "公司允许雇员带薪休假去看病。"
+            }
+          ],
+          "explanation": {
+            "en": "An employee works for an employer; an employer hires people to work for them.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

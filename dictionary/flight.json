@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "flight",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "flaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "flaɪt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "journey by air",
+            "zh": "空中航行"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "flight (from A) (to B)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "round-trip",
+                    "inbound",
+                    "return"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "catch",
+                    "take",
+                    "travel on"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "flight + verb",
+                  "items": [
+                    "be bound for something",
+                    "leave",
+                    "take off"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "flight + noun",
+                  "items": [
+                    "number",
+                    "schedule",
+                    "operations"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "aboard a/​the flight",
+                    "on a/​the flight",
+                    "on board a/​the flight"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（尤指乘飞机的）空中航行，航程",
+                "en": "a journey through the air, especially in a plane"
+              },
+              "examples": [
+                {
+                  "en": "The flight across the mountains was surprisingly smooth.",
+                  "zh": "飞越群山的航程出奇地平稳。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "plane",
+            "zh": "飞机"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "flight (to A) (from B)"
+                },
+                {
+                  "text": "flight to A"
+                },
+                {
+                  "text": "flight for A"
+                },
+                {
+                  "text": "flight out of B"
+                },
+                {
+                  "text": "flight between A and B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "round-trip",
+                    "inbound",
+                    "return"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "catch",
+                    "take",
+                    "travel on"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "flight + verb",
+                  "items": [
+                    "be bound for something",
+                    "leave",
+                    "take off"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "flight + noun",
+                  "items": [
+                    "number",
+                    "schedule",
+                    "operations"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "aboard a/​the flight",
+                    "on a/​the flight",
+                    "on board a/​the flight"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "航班飞机；班机",
+                "en": "a plane making a particular journey"
+              },
+              "examples": [
+                {
+                  "en": "Our flight to Lisbon is waiting at the gate.",
+                  "zh": "我们飞往里斯本的班机正在登机口等候。"
+                }
+              ],
+              "explanation": {
+                "en": "A flight for a place is going to that place, not leaving it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "flying",
+            "zh": "飞"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in flight"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "soaring",
+                    "sustained",
+                    "low-level"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "be capable of",
+                    "achieve",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "during flight",
+                    "in flight"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the line of flight"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "飞行；飞翔",
+                "en": "the act of flying through the air"
+              },
+              "examples": [
+                {
+                  "en": "The young bird is not yet capable of flight.",
+                  "zh": "这只幼鸟还不会飞。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "movement of object",
+            "zh": "物体的运动"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "soaring",
+                    "sustained",
+                    "low-level"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "be capable of",
+                    "achieve",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "during flight",
+                    "in flight"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the line of flight"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（物体的）飞行，飞行方向",
+                "en": "the movement or direction of an object traveling through the air"
+              },
+              "examples": [
+                {
+                  "en": "A strong wind changed the flight of the arrow.",
+                  "zh": "一阵大风改变了箭的飞行方向。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of steps",
+            "zh": "台阶"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "long",
+                    "short",
+                    "narrow"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "climb",
+                    "climb up",
+                    "go up"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "flight + verb",
+                  "items": [
+                    "lead…",
+                    "go down something",
+                    "go up something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "down a/​the flight",
+                    "up a/​the flight"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a flight of stairs",
+                    "a flight of steps"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一段楼梯；一段阶梯",
+                "en": "a series of steps between two floors or levels"
+              },
+              "examples": [
+                {
+                  "en": "A short flight of steps leads down to the garden.",
+                  "zh": "一小段台阶通往下面的花园。"
+                }
+              ],
+              "explanation": {
+                "en": "A staircase can have more than one flight of steps.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "running away",
+            "zh": "逃走"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "flight (of somebody) (from somebody/something)"
+                },
+                {
+                  "text": "in flight from something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "headlong",
+                    "urban",
+                    "white"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + flight",
+                  "items": [
+                    "put (somebody/​something) to",
+                    "take"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in flight",
+                    "flight from",
+                    "flight into"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "uncountable",
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（从危险或困境中的）逃避，躲避",
+                "en": "the act of running away from danger or a difficult situation"
+              },
+              "examples": [
+                {
+                  "en": "During their flight from the fighting, the families left most of their belongings behind.",
+                  "zh": "这些家庭为躲避战火逃离时，留下了大部分财物。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, flight means escape and does not tell us how people travel.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of fancy/imagination",
+            "zh": "幻想；想象"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "flight of fancy/imagination"
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "异想天开；奇思怪想",
+                "en": "an imaginative idea or statement that is not practical or sensible"
+              },
+              "examples": [
+                {
+                  "en": "His plan to build a city under the sea was a flight of fancy.",
+                  "zh": "他想在海底建一座城市的计划不过是异想天开。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "group of birds/aircraft",
+            "zh": "鸟群；机群"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（一起飞行的）鸟群；机群",
+                "en": "a group of birds or aircraft flying together"
+              },
+              "examples": [
+                {
+                  "en": "A flight of geese passed over the lake.",
+                  "zh": "一群大雁飞过湖面。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in the first/top flight",
+          "senses": [
+            {
+              "definition": {
+                "zh": "名列前茅；属于最优秀之列",
+                "en": "among the best in a particular group"
+              },
+              "examples": [
+                {
+                  "en": "Her latest novel puts her in the top flight of modern writers.",
+                  "zh": "她的最新小说使她跻身当代一流作家之列。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put somebody to flight",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "迫使某人逃窜",
+                "en": "to force someone to run away"
+              },
+              "examples": [
+                {
+                  "en": "The soldiers put the attackers to flight.",
+                  "zh": "士兵们把袭击者打得落荒而逃。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "旧式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The person after 'put' is the one who is forced to run away.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "take flight",
+          "senses": [
+            {
+              "definition": {
+                "zh": "逃走",
+                "en": "to run away"
+              },
+              "examples": [
+                {
+                  "en": "When the guards appeared, the thieves took flight.",
+                  "zh": "警卫一出现，窃贼们就逃走了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'take flight' means to run away rather than to begin flying.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "flaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "flaɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "flights",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "flaɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "flaɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "flighted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈflaɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈflaɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "flighted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈflaɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈflaɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "flighting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈflaɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈflaɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "restrictions": [
+          "usually passive"
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "flight something"
+            }
+          ],
+          "definition": {
+            "zh": "熟练地踢、击或掷（球），使其在空中飞行",
+            "en": "to kick, hit, or throw a ball skillfully through the air"
+          },
+          "examples": [
+            {
+              "en": "She flighted the ball over the defenders to her teammate.",
+              "zh": "她巧妙地把球踢过防守队员的头顶，传给了队友。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语体育用语，通常用于被动语态。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      }
+    }
+  ]
+}

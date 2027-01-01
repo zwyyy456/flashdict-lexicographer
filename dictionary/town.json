@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "town",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "taʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "taʊn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a town"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + town",
+              "items": [
+                "build",
+                "found",
+                "live in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "town + verb",
+              "items": [
+                "flourish",
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "town + noun",
+              "items": [
+                "centre",
+                "hall",
+                "square"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in town",
+                "out of town",
+                "outside (the) town"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the centre/​center of (the) town",
+                "the middle of (the) town",
+                "the edge of (the) town"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "镇；市镇；集镇",
+            "en": "a place with homes, shops and workplaces, larger than a village but smaller than a city"
+          },
+          "examples": [
+            {
+              "en": "The town grew around a railway station.",
+              "zh": "这座城镇是围绕一个火车站发展起来的。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "（某一城镇的）全体居民",
+            "en": "all the people who live in a particular town"
+          },
+          "examples": [
+            {
+              "en": "The whole town celebrated when the local team won.",
+              "zh": "当地球队获胜时，全镇居民都欢庆起来。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "in town"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + town",
+              "items": [
+                "go into",
+                "hit"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in town"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "（城镇的）商业区，闹市区",
+            "en": "the part of a town where most shops and businesses are"
+          },
+          "examples": [
+            {
+              "en": "I'm going into town to buy a new coat.",
+              "zh": "我要去镇上的商业区买一件新外套。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'in town' means in the shopping and business area, not just anywhere in the town.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "in town"
+            },
+            {
+              "text": "out of town"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + town",
+              "items": [
+                "build",
+                "found",
+                "live in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "town + verb",
+              "items": [
+                "flourish",
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "town + noun",
+              "items": [
+                "centre",
+                "hall",
+                "square"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in town",
+                "out of town",
+                "outside (the) town"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the centre/​center of (the) town",
+                "the middle of (the) town",
+                "the edge of (the) town"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "（生活、工作或刚提到的）城镇",
+            "en": "the town or city where someone lives or works, or one just mentioned"
+          },
+          "examples": [
+            {
+              "en": "I'll be out of town for work until Friday.",
+              "zh": "我要到外地工作，周五才回来。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义尤用于北美英语。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'out of town' means away from the whole town or city, not just its centre.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + town",
+              "items": [
+                "build",
+                "found",
+                "live in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "town + verb",
+              "items": [
+                "flourish",
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "town + noun",
+              "items": [
+                "centre",
+                "hall",
+                "square"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in town",
+                "out of town",
+                "outside (the) town"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the centre/​center of (the) town",
+                "the middle of (the) town",
+                "the edge of (the) town"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "城市生活；城镇生活（与乡村生活相对）",
+            "en": "life in towns and cities, rather than life in the countryside"
+          },
+          "examples": [
+            {
+              "en": "After years on a farm, she found town life exciting.",
+              "zh": "在农场生活多年后，她觉得城市生活很有意思。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "American English"
+            ]
+          },
+          "definition": {
+            "zh": "小乡镇；集镇（由教堂、商店等周围的几户人家形成）",
+            "en": "a small group of houses around a church, shops or other buildings"
+          },
+          "examples": [
+            {
+              "en": "The little town had a church, a shop and only a few houses.",
+              "zh": "这个小乡镇有一座教堂、一家商店和几户人家。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于美式英语。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "go to town (on something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（尤指花大钱）大干一番",
+                "en": "to do something with great energy or enthusiasm, especially by spending a lot of money"
+              },
+              "examples": [
+                {
+                  "en": "They went to town on the wedding, hiring a band and filling the hall with flowers.",
+                  "zh": "他们在婚礼上大操大办，请了乐队，还把大厅布置得鲜花满屋。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'go to town' describes how you do something, not where you go.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the man about town",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "社交界活跃人物；经常出入时尚社交场所的男子",
+                "en": "a man who often goes to fashionable parties, clubs and theatres"
+              },
+              "examples": [
+                {
+                  "en": "In his youth, he was a man about town, seen at every fashionable party.",
+                  "zh": "年轻时，他是社交界的活跃人物，出入各种时尚聚会。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此表达较过时。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the only game in town",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "同类中最重要的事物；唯一的选择",
+                "en": "the most important thing of its kind, or the only choice available"
+              },
+              "examples": [
+                {
+                  "en": "For many families here, the village school is the only game in town.",
+                  "zh": "对这里许多家庭来说，这所乡村学校是唯一的选择。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "This can describe the most important thing of its kind, even when others exist.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(out) on the town",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（尤指夜间）外出到餐馆、俱乐部等娱乐场所玩乐",
+                "en": "visiting restaurants, clubs or theatres for fun, especially at night"
+              },
+              "examples": [
+                {
+                  "en": "We spent a night on the town after our exams.",
+                  "zh": "考试结束后，我们晚上出去吃喝玩乐了一番。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "paint the town (red)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "出入各娱乐场所，尽情玩乐",
+                "en": "to enjoy yourself by going to several bars, clubs or other places"
+              },
+              "examples": [
+                {
+                  "en": "After the play closed, the actors painted the town red together.",
+                  "zh": "演出结束后，演员们一起去各处尽情玩乐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "town and gown",
+          "senses": [
+            {
+              "definition": {
+                "en": "the local residents and the university students and staff of a town, seen as separate groups whose relations are often difficult",
+                "zh": "大学城的当地居民与大学师生（被视为两个群体，双方关系常不融洽）"
+              },
+              "examples": [
+                {
+                  "en": "The festival helped ease tensions between town and gown.",
+                  "zh": "这个节日有助于缓解当地居民与大学师生之间的紧张关系。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

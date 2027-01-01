@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "convinced",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kənˈvɪnst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kənˈvɪnst"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "convinced of something"
+            },
+            {
+              "text": "convinced by somebody/something"
+            },
+            {
+              "text": "convinced (that)…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "feel"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "absolutely",
+                "completely",
+                "fully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "确信的；深信的",
+            "en": "completely sure that something is true or right"
+          },
+          "examples": [
+            {
+              "en": "After checking the records, Mia was convinced that the painting was real.",
+              "zh": "查阅记录后，米娅确信这幅画是真迹。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "不用于名词前；常接 of、by 或 that 从句。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'convinced by something', it is what makes you sure; in 'convinced of something', it is what you are sure about.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "有坚定宗教信仰或政治信念的",
+            "en": "having very strong religious or political beliefs"
+          },
+          "examples": [
+            {
+              "en": "A convinced socialist, he spent his life working for social change.",
+              "zh": "作为一名信念坚定的社会主义者，他毕生致力于推动社会变革。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于名词前。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

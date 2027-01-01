@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "aspect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæspekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæspekt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "aspect of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "central",
+                "crucial",
+                "essential"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + aspect",
+              "items": [
+                "have",
+                "take on",
+                "address"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from the… aspect",
+                "aspect to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "all aspects of something",
+                "every aspect of something",
+                "in every aspect (of something)"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "方面；层面",
+            "en": "one part or feature of a situation, idea, or problem, considered separately"
+          },
+          "examples": [
+            {
+              "en": "The course covers the practical aspects of starting a business.",
+              "zh": "这门课程涵盖创业的各个实际方面。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + aspect",
+              "items": [
+                "have",
+                "take on"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "样子；外观；外表",
+            "en": "the way a place, situation, or person looks"
+          },
+          "examples": [
+            {
+              "en": "In the evening light, the old town had a peaceful aspect.",
+              "zh": "在暮色中，这座古镇呈现出一派宁静的景象。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义较正式，常用于描写。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "朝向；方位；朝某方向的一面",
+            "en": "the direction a building, window, or piece of land faces, or a side facing that direction"
+          },
+          "examples": [
+            {
+              "en": "The garden has a southern aspect and gets plenty of sun.",
+              "zh": "花园朝南，阳光充足。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义较正式。"
+            }
+          ],
+          "explanation": {
+            "en": "A southern aspect means that something faces south, not that it is in the south.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（动词的）体，表示动作是否完成、持续或重复等",
+            "en": "a verb form that shows whether an action is complete, continuing, repeated, or happens once"
+          },
+          "examples": [
+            {
+              "en": "In “She is reading,” the verb has progressive aspect.",
+              "zh": "在“She is reading”中，动词采用进行体。"
+            }
+          ],
+          "explanation": {
+            "en": "Aspect shows how an action develops over time, while tense shows when it happens.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

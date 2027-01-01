@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "passenger",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpæsɪndʒə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpæsɪndʒər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "business-class",
+                "coach",
+                "economy-class"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + passenger",
+              "items": [
+                "carry",
+                "fly",
+                "transport"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "passenger + verb",
+              "items": [
+                "wait",
+                "be aboard (something)",
+                "fly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "passenger + noun",
+              "items": [
+                "cabin",
+                "compartment",
+                "door"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "passenger for",
+                "passenger in",
+                "passenger on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "乘客；旅客",
+            "en": "a person travelling in a vehicle who is not driving or working on it"
+          },
+          "examples": [
+            {
+              "en": "The passengers on the ferry watched the lights disappear behind them.",
+              "zh": "渡轮上的乘客看着身后的灯光渐渐消失。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "informal"
+            ],
+            "attitude": [
+              "disapproving"
+            ],
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "（团队中）不出力的人，闲散人员",
+            "en": "a member of a group who does less work than the others"
+          },
+          "examples": [
+            {
+              "en": "If you want to stay on the team, you can't be a passenger.",
+              "zh": "如果你想留在团队里，就不能光吃闲饭。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，含贬义，尤用于英国英语。"
+            }
+          ],
+          "explanation": {
+            "en": "A passenger in a group may do some work, but less than the other members.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "virus",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvaɪrəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvaɪrəs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "deadly",
+                "killer",
+                "lethal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + virus",
+              "items": [
+                "be infected with",
+                "catch",
+                "contract"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "virus + verb",
+              "items": [
+                "infect somebody/​something",
+                "attack somebody/​something",
+                "kill somebody/​something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "virus + noun",
+              "items": [
+                "infection",
+                "vaccine",
+                "transmission"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "病毒：一种只能在活细胞内复制、可能导致疾病的微小感染因子",
+            "en": "a tiny infectious agent that can make copies of itself only inside living cells and may cause disease"
+          },
+          "examples": [
+            {
+              "en": "The virus entered the tomato plants through damaged leaves.",
+              "zh": "病毒通过受损的叶片侵入了番茄植株。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + virus",
+              "items": [
+                "catch",
+                "have",
+                "get"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "病毒性疾病；病毒病",
+            "en": "an illness caused by a virus"
+          },
+          "examples": [
+            {
+              "en": "Mia caught a virus and stayed home with a fever for three days.",
+              "zh": "米娅患了病毒病，发烧在家待了三天。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义为非正式用法。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, virus means the illness itself, not what causes it.",
+            "priority": "medium"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "computer",
+                "email"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + virus",
+              "items": [
+                "be infected with",
+                "create",
+                "develop"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "virus + verb",
+              "items": [
+                "attack something",
+                "destroy something",
+                "spread"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "virus + noun",
+              "items": [
+                "threat",
+                "warning",
+                "protection"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "计算机病毒：能感染程序或文件并自我复制、可能损坏数据或干扰计算机运行的恶意代码",
+            "en": "harmful computer code that can copy itself by infecting programs or files and may damage data or disrupt a computer"
+          },
+          "examples": [
+            {
+              "en": "A virus in the program destroyed several files on her computer.",
+              "zh": "程序中的病毒破坏了她电脑上的几个文件。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "短信病毒：不受控制地向许多人的手机发送大量骚扰短信的程序",
+            "en": "a program that sends many unwanted messages to people's phones without control"
+          },
+          "examples": [
+            {
+              "en": "A virus on his phone sent hundreds of unwanted messages to other people's phones.",
+              "zh": "他手机上的短信病毒向其他人的手机发送了数百条骚扰短信。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

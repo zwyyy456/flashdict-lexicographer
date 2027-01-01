@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "drunk",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "drunk on something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "drunk driver",
+                "drunk driving"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "喝醉的；醉酒的",
+            "en": "unable to think or speak clearly because of drinking too much alcohol"
+          },
+          "examples": [
+            {
+              "en": "He was too drunk to remember where he had left his keys.",
+              "zh": "他醉得太厉害，记不起把钥匙落在哪儿了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "drunk with something"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "因某种情绪或处境而陶醉的、忘乎所以的或昏昏沉沉的",
+            "en": "greatly affected by a feeling or situation, often with excitement"
+          },
+          "examples": [
+            {
+              "en": "Drunk with success, she began to think she could never fail.",
+              "zh": "她沉醉于成功之中，开始觉得自己永远不会失败。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, drunk describes the effect of a strong feeling or situation, not alcohol.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示因某种感情而兴奋得忘乎所以时，也可用 drunk on，如 drunk on power（沉醉于权力）。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "blind drunk",
+          "senses": [
+            {
+              "definition": {
+                "zh": "酩酊大醉的；烂醉的",
+                "en": "extremely drunk from alcohol"
+              },
+              "examples": [
+                {
+                  "en": "He was blind drunk and couldn't find his way home.",
+                  "zh": "他喝得酩酊大醉，找不到回家的路了。"
+                }
+              ],
+              "explanation": {
+                "en": "Blind here emphasizes how drunk someone is; it does not mean they cannot see.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "drunk and disorderly",
+          "senses": [
+            {
+              "definition": {
+                "zh": "酒后在公共场所吵闹或滋事的",
+                "en": "behaving noisily or violently in public because of being drunk"
+              },
+              "examples": [
+                {
+                  "en": "A night of shouting in the town square led to a charge of being drunk and disorderly.",
+                  "zh": "在镇广场上吵闹了一夜，结果有人被控酒后滋事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "法律用语；being drunk and disorderly 也可指酒后滋事这一罪行。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(as) drunk as a lord | (as) drunk as a skunk",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "烂醉如泥的",
+                "en": "very drunk from alcohol"
+              },
+              "examples": [
+                {
+                  "en": "By midnight, he was as drunk as a lord and could hardly stand.",
+                  "zh": "到半夜时，他已经烂醉如泥，几乎站不住了。"
+                },
+                {
+                  "en": "She came home drunk as a skunk and fell asleep on the sofa.",
+                  "zh": "她回家时烂醉如泥，倒在沙发上就睡着了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "两者均属非正式用语；(as) drunk as a lord 是较老式的英式说法，(as) drunk as a skunk 是北美英语说法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "roaring drunk",
+          "senses": [
+            {
+              "definition": {
+                "zh": "醉得大吵大闹的",
+                "en": "extremely drunk and making a lot of noise"
+              },
+              "examples": [
+                {
+                  "en": "The guests were roaring drunk, singing loudly in the garden.",
+                  "zh": "客人们喝得大醉，在花园里高声唱歌。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "表示喝醉时，drunk 通常不用在名词前；名词前常用 drunken。"
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "醉汉；酒鬼；经常喝醉的人",
+            "en": "a person who is drunk or often drinks too much alcohol"
+          },
+          "examples": [
+            {
+              "en": "A drunk was sleeping on a bench outside the bar.",
+              "zh": "一个醉汉睡在酒吧外的长椅上。"
+            }
+          ],
+          "explanation": {
+            "en": "A drunk can be someone who often drinks too much, even when they are not drunk at that moment.",
+            "priority": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "drʌŋk"
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "definition": {
+            "zh": "drink 的过去分词",
+            "en": "the past participle of the verb drink"
+          },
+          "examples": [
+            {
+              "en": "Maya had drunk all the water before the walk ended.",
+              "zh": "散步结束前，玛雅已经把水全喝完了。"
+            }
+          ],
+          "explanation": {
+            "en": "As a form of the verb drink, drunk can refer to any liquid, not just alcohol.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

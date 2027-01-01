@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "clothes",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kləʊðz"
+          },
+          {
+            "ipa": "kləʊz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kləʊðz"
+          },
+          {
+            "ipa": "kləʊz"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "beautiful",
+                "elegant",
+                "fancy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of clothes",
+              "items": [
+                "set",
+                "suit"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + clothes",
+              "items": [
+                "pull on",
+                "put (back) on",
+                "remove"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "clothes + noun",
+              "items": [
+                "shop",
+                "store",
+                "designer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in clothes"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a change of clothes"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "衣服；服装",
+            "en": "things people wear on their bodies, such as shirts, trousers and dresses"
+          },
+          "examples": [
+            {
+              "en": "Mia packed some warm clothes for the mountain trip.",
+              "zh": "米娅为登山旅行打包了一些保暖衣服。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "clothes 是复数名词，后接复数动词；表示一件衣服可用 a piece of clothing 或 an item of clothing。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the emperor's new clothes/the emperor has no clothes",
+          "senses": [
+            {
+              "definition": {
+                "zh": "皇帝的新装；原来皇帝没穿衣服",
+                "en": "used when people realize they were wrong to think someone or something was very good or important"
+              },
+              "examples": [
+                {
+                  "en": "When the expensive system failed its first test, everyone saw the emperor had no clothes.",
+                  "zh": "那套昂贵的系统在第一次测试中就失败了，大家这才恍然大悟，原来皇帝没穿衣服。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about seeing that someone or something is less impressive than people thought, not about real clothes.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

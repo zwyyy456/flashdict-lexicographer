@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "join",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒɔɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒɔɪn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "joins",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɔɪnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɔɪnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "joined",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɔɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɔɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "joined",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dʒɔɪnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dʒɔɪnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "joining",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒɔɪnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒɔɪnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "join in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "join up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "connect",
+            "zh": "连接"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join A to/onto B"
+                },
+                {
+                  "text": "join A and B"
+                },
+                {
+                  "text": "join A and B together"
+                },
+                {
+                  "text": "join (A and B) (up)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "连接；接合",
+                "en": "to fix or connect two or more things together"
+              },
+              "examples": [
+                {
+                  "en": "A short pipe joins the pump to the tank.",
+                  "zh": "一根短管将泵与储罐连接起来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "become one",
+            "zh": "合二为一"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join something"
+                },
+                {
+                  "text": "join together"
+                },
+                {
+                  "text": "join with somebody/something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "结合；联合；汇合",
+                "en": "to come together with something or someone to form one thing or group"
+              },
+              "examples": [
+                {
+                  "en": "The two rivers join just outside the town.",
+                  "zh": "两条河在城外不远处汇合。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "club/company",
+            "zh": "俱乐部；公司"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "formally",
+                    "officially",
+                    "voluntarily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + join",
+                  "items": [
+                    "want to",
+                    "wish to",
+                    "flock to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "an invitation to join something"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "加入，成为（组织等的）一员",
+                "en": "to become a member of a group, organization, or company"
+              },
+              "examples": [
+                {
+                  "en": "Maya joined the local football team last year.",
+                  "zh": "玛雅去年加入了当地足球队。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "do something with somebody else",
+            "zh": "参与"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join somebody"
+                },
+                {
+                  "text": "join somebody for something"
+                },
+                {
+                  "text": "join somebody + adv./prep"
+                },
+                {
+                  "text": "join something"
+                },
+                {
+                  "text": "join somebody in doing something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "together",
+                    "eagerly",
+                    "gladly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + join",
+                  "items": [
+                    "wish to",
+                    "invite somebody to",
+                    "be allowed to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "in",
+                    "with"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "come and join somebody",
+                    "an invitation to join somebody/​something"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "参与（他人的活动）；与（某人）一道去",
+                "en": "to take part in what others are doing or go somewhere with them"
+              },
+              "examples": [
+                {
+                  "en": "We joined our neighbors for lunch in the garden.",
+                  "zh": "我们和邻居一起在花园里吃了午饭。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'join someone in doing something', both people take part in the activity.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示前往某处与某人会合或陪伴某人时，直接用 join somebody，不加 with；表示和某人共同做事时，可用 join (with) somebody in doing something。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "train/plane",
+            "zh": "火车；飞机"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "登上（火车、飞机等）",
+                "en": "to get on a train, plane, or other vehicle"
+              },
+              "examples": [
+                {
+                  "en": "Passengers can join the train at York.",
+                  "zh": "乘客可以在约克站上这趟火车。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义主要用于英国英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "road/path/line",
+            "zh": "道路；小径；行列"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "join something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "上（路）；加入（行列）",
+                "en": "to start traveling along a road or move into a line of people"
+              },
+              "examples": [
+                {
+                  "en": "We joined the main road just outside the village.",
+                  "zh": "我们在村外不远处上了大路。"
+                },
+                {
+                  "en": "Ella joined the queue outside the bakery.",
+                  "zh": "埃拉排到了面包店外的队伍中。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "if you can’t beat them, join them",
+          "senses": [
+            {
+              "definition": {
+                "en": "a saying suggesting that when your rivals are too successful for you to win against them, cooperating with them may be to your advantage",
+                "zh": "打不赢就加入对方"
+              },
+              "examples": [
+                {
+                  "en": "Our little shop couldn't compete with the big store, so we opened a stall inside it. If you can't beat them, join them.",
+                  "zh": "我们的小店竞争不过那家大商店，于是就在里面开了个摊位。打不过就加入吧。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'beat' means defeat or do better than someone, not hit them.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "join battle (with somebody)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "开始（与某人）交战",
+                "en": "to begin fighting someone"
+              },
+              "examples": [
+                {
+                  "en": "The two armies joined battle at dawn.",
+                  "zh": "两支军队在黎明时开始交战。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The person you join battle with is the person you fight against.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "join the club",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "used to tell someone that you have the same problem or are in a similar unpleasant situation",
+                "zh": "彼此彼此；我也有同样的烦恼或不好的处境"
+              },
+              "examples": [
+                {
+                  "en": "“I missed the last bus.” “Join the club. I'm walking home too.”",
+                  "zh": "“我没赶上末班车。”“彼此彼此，我也得走回家了。”"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This says you have the same problem; it is not an invitation to a real club.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "join/combine forces (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（与某人）联合；合作",
+                "en": "to work with others to achieve a shared aim"
+              },
+              "examples": [
+                {
+                  "en": "The two schools joined forces to raise money for a new library.",
+                  "zh": "两所学校联合起来，为建一座新图书馆筹款。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "join hands (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（与某人）拉手；携手",
+                "en": "to hold another person's hand"
+              },
+              "examples": [
+                {
+                  "en": "The children joined hands and walked across the field.",
+                  "zh": "孩子们手拉着手走过田野。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "携手合作；联合",
+                "en": "to work together with others on something"
+              },
+              "examples": [
+                {
+                  "en": "Local groups joined hands to clean up the beach.",
+                  "zh": "当地团体携手清理海滩。"
+                }
+              ],
+              "explanation": {
+                "en": "People can join hands in this sense without actually holding hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "be joined in marriage/holy matrimony",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "to become husband and wife or married partners",
+                "zh": "结为夫妻；结婚"
+              },
+              "examples": [
+                {
+                  "en": "The couple were joined in holy matrimony before their families.",
+                  "zh": "这对新人在双方家人的见证下结为夫妻。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "be joined at the hip",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to be so close to each other that you spend almost all your time together, often said with disapproval",
+                "zh": "亲密得形影不离（常含不赞成意味）"
+              },
+              "examples": [
+                {
+                  "en": "Ever since the trip, Max and Leo have been joined at the hip.",
+                  "zh": "自从那次旅行后，马克斯和利奥一直形影不离。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒɔɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒɔɪn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "connection",
+            "zh": "连接"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "连接处；接合点",
+                "en": "the place where two things are fixed together"
+              },
+              "examples": [
+                {
+                  "en": "Paint had begun to crack at the join between the two boards.",
+                  "zh": "两块板的接合处，油漆已经开始开裂。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

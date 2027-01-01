@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "term",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tɜːm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tɜːrm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "term for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "specific",
+                "blanket",
+                "broad"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + term",
+              "items": [
+                "use",
+                "be couched in",
+                "define"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "term + verb",
+              "items": [
+                "connote something",
+                "denote something",
+                "describe something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "term for",
+                "term of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "in glowing terms",
+                "in no uncertain terms",
+                "in simple terms"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "词语；术语；措辞",
+            "en": "a word or phrase used as a name, especially in a particular subject or type of language"
+          },
+          "examples": [
+            {
+              "en": "The teacher explained the medical term in words we could understand.",
+              "zh": "老师用我们能听懂的话解释了这个医学术语。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "在 in general/broad/practical/financial/simple/real/absolute/relative terms 等结构中，用复数 terms 表示从某个角度来看或以某种方式说明。In practical terms, the change means less time spent waiting.（从实际效果看，这项改变意味着等待时间缩短。）Could you explain the rule in simple terms?（你能用简单易懂的话解释这条规则吗？）"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "during term"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "college",
+                "school",
+                "university"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "term + noun",
+              "items": [
+                "paper"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during (the) term",
+                "in the term"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the beginning of (the) term",
+                "the end of (the) term"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "学期",
+            "en": "one of the periods when classes are held during a school or university year"
+          },
+          "examples": [
+            {
+              "en": "Our class will visit the museum near the end of term.",
+              "zh": "我们班将在学期快结束时参观博物馆。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "尤用于英国，英国学校一年通常分三个学期。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "term as something"
+            },
+            {
+              "text": "term of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "long",
+                "short",
+                "full"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + term",
+              "items": [
+                "serve",
+                "seek",
+                "win"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "term + verb",
+              "items": [
+                "run",
+                "expire",
+                "run out"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at term"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "in the long term",
+                "in the medium term",
+                "in the near term"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "期限；任期；刑期",
+            "en": "a fixed or limited period during which something lasts or someone does something"
+          },
+          "examples": [
+            {
+              "en": "The mayor's term of office ends next spring.",
+              "zh": "市长的任期明年春天结束。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full",
+                "natural"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + term",
+              "items": [
+                "reach"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at term"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "到期；期满",
+            "en": "the end of a particular period, especially the time something is expected to last"
+          },
+          "examples": [
+            {
+              "en": "Her pregnancy reached full term in early June.",
+              "zh": "她的妊娠在六月初达到足月。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语，常用单数。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, term means the end of a period, rather than the whole period.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（数列、方程等的）项",
+            "en": "one of the separate parts of a series or an equation"
+          },
+          "examples": [
+            {
+              "en": "In the equation x + 3 = 7, the left side has two terms.",
+              "zh": "在方程 x + 3 = 7 中，左边有两项。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "（协议、合同等的）条款，条件",
+            "en": "the conditions of an agreement or arrangement"
+          },
+          "examples": [
+            {
+              "en": "The terms of the contract allow either side to cancel it with a month's notice.",
+              "zh": "合同条款允许任何一方提前一个月通知后解除合同。"
+            },
+            {
+              "en": "The store offers easy payment terms for the washing machine.",
+              "zh": "这家商店为洗衣机提供宽松的付款条件。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用复数形式 terms。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "（与某人的）关系",
+            "en": "the kind of relationship someone has with another person"
+          },
+          "examples": [
+            {
+              "en": "Maya is still on friendly terms with her former boss.",
+              "zh": "玛雅仍与前老板保持着友好的关系。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用复数形式，常见于 on good、bad 或 friendly terms with somebody。"
+            }
+          ],
+          "explanation": {
+            "en": "Being on friendly terms with someone does not necessarily mean you are close friends.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in the long/short/medium term",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从长期／短期／中期来看；在长期／短期／中期内",
+                "en": "viewing a situation over a long, short or intermediate period of time, often looking ahead"
+              },
+              "examples": [
+                {
+                  "en": "The new equipment costs more now, but it should save money in the long term.",
+                  "zh": "新设备现在花费较高，但从长期来看应该能省钱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "in terms of something",
+          "senses": [
+            {
+              "definition": {
+                "en": "considering, describing or measuring something with reference to a particular aspect",
+                "zh": "就……而言；从……方面来看；按照……衡量或说明"
+              },
+              "examples": [
+                {
+                  "en": "In terms of cost, repairing the old car makes more sense.",
+                  "zh": "从成本方面来看，修理旧车更划算。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "come to terms with something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to gradually accept a painful or upsetting situation",
+                "zh": "逐渐接受（痛苦或令人难过的现实）"
+              },
+              "examples": [
+                {
+                  "en": "It took her months to come to terms with the loss of her home.",
+                  "zh": "她花了几个月才逐渐接受失去家园的现实。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "terms of reference",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "the agreed subjects or scope of work for a person or group to consider in a formal task",
+                "zh": "（正式）议事、调查或研究的范围；职责范围"
+              },
+              "examples": [
+                {
+                  "en": "The committee's terms of reference include public transport but exclude road repairs.",
+                  "zh": "委员会的职责范围包括公共交通，但不包括道路维修。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tɜːm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tɜːrm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "terms",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tɜːmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tɜːrmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "termed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tɜːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tɜːrmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "termed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tɜːmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tɜːrmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "terming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtɜːmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtɜːrmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "grammar": {
+        "voice": "often_passive"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "term somebody/something + adj."
+            },
+            {
+              "text": "term somebody/something + noun"
+            },
+            {
+              "text": "term somebody/something as something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "aptly",
+                "accurately",
+                "broadly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "把……称为；把……叫作",
+            "en": "to use a particular word or name to describe someone or something"
+          },
+          "examples": [
+            {
+              "en": "The report termed the damage minor, although several houses needed repairs.",
+              "zh": "报告将损坏称为轻微，尽管有好几栋房屋需要修缮。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语，常用于被动语态。"
+            }
+          ],
+          "explanation": {
+            "en": "Term can introduce a description or an opinion, not only a name.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "labels": {
+        "register": [
+          "formal"
+        ]
+      }
+    }
+  ]
+}

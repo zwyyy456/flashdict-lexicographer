@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "feedback",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfiːdbæk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfiːdbæk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "feedback on something"
+            },
+            {
+              "text": "feedback about something"
+            },
+            {
+              "text": "feedback from somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "constructive",
+                "favourable/​favorable",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + feedback",
+              "items": [
+                "give somebody",
+                "provide (somebody with)",
+                "send"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "feedback about",
+                "feedback on",
+                "feedback from"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "反馈意见；关于某事或某人工作质量与效果的信息",
+            "en": "comments or information about the quality or usefulness of something or someone's work"
+          },
+          "examples": [
+            {
+              "en": "The teacher gave me feedback on my essay before I handed it in.",
+              "zh": "我交作文前，老师给了我一些反馈意见。"
+            }
+          ],
+          "explanation": {
+            "en": "Use 'from' to say who gives the feedback, and 'on' to say who or what it is about.",
+            "priority": "high"
+          }
+        },
+        {
+          "definition": {
+            "zh": "（电器的）反馈噪音",
+            "en": "an unpleasant noise caused when a signal goes back into an electronic sound system"
+          },
+          "examples": [
+            {
+              "en": "When Mira moved the microphone too close to the speaker, loud feedback filled the room.",
+              "zh": "米拉把麦克风移得离扬声器太近时，房间里响起了刺耳的反馈噪音。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "the process of feeding part of a system’s output back into its input to influence how the system works, or the signal sent back in this way",
+            "zh": "反馈（将系统的部分输出送回输入端，从而影响系统运行的过程）；反馈信号"
+          },
+          "examples": [
+            {
+              "en": "The circuit uses negative feedback to keep the output voltage steady.",
+              "zh": "这个电路利用负反馈来稳定输出电压。"
+            },
+            {
+              "en": "The controller uses feedback from a sensor to adjust the speed of the motor.",
+              "zh": "控制器根据传感器传回的反馈信号调节电机转速。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

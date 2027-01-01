@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pub",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pʌb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pʌb"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a pub"
+            },
+            {
+              "text": "at a pub"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "excellent",
+                "good",
+                "favourite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + pub",
+              "items": [
+                "go down",
+                "go down to",
+                "go round to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "pub + noun",
+              "items": [
+                "food",
+                "lunch",
+                "meal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the pub",
+                "in a/​the pub"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "酒馆，酒吧：供人聚会、饮酒或喝其他饮料的场所，通常也供应食物",
+            "en": "a place where people meet for drinks, including alcohol, and often food"
+          },
+          "examples": [
+            {
+              "en": "We met at the local pub for a drink and a meal.",
+              "zh": "我们在当地的酒馆见面，喝了点东西，还吃了顿饭。"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "pub 和 public house 均为英式英语；pub 是常用说法。"
+        }
+      ],
+      "labels": {
+        "region": [
+          "both British English"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "laughter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɑːftə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlæftər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "laughter from somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "hearty",
+                "helpless",
+                "hysterical"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of laughter",
+              "items": [
+                "bark",
+                "hoot",
+                "howl"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + laughter",
+              "items": [
+                "burst into",
+                "dissolve into",
+                "explode with"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "笑；笑声",
+            "en": "the act of laughing or the sound made when someone laughs"
+          },
+          "examples": [
+            {
+              "en": "Her sudden laughter startled the cat.",
+              "zh": "她突然笑出声来，吓了猫一跳。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "split your sides (laughing/with laughter)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（因某人或某事）笑破肚皮，笑得前仰后合",
+                "en": "to laugh very hard at someone or something"
+              },
+              "examples": [
+                {
+                  "en": "We nearly split our sides laughing at his story.",
+                  "zh": "听了他的故事，我们差点笑破肚皮。"
+                }
+              ],
+              "explanation": {
+                "en": "This means laughing very hard, not that your body actually splits open.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

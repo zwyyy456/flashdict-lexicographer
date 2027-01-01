@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "explore",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈsplɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈsplɔːr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "explores",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsplɔːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsplɔːrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "explored",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsplɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsplɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "explored",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsplɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsplɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "exploring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsplɔːrɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsplɔːrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "explore something"
+            },
+            {
+              "text": "explore something for something"
+            },
+            {
+              "text": "explore for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + explore",
+              "items": [
+                "be keen to",
+                "want to",
+                "wish to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "勘查；考察；探索（地区）",
+            "en": "to travel around an area to learn about it"
+          },
+          "examples": [
+            {
+              "en": "We spent the afternoon exploring the island on foot.",
+              "zh": "我们花了一个下午徒步考察这座岛。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'explore a place for something', the thing after 'for' is what you hope to find.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "explore something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extensively",
+                "briefly",
+                "fully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + explore",
+              "items": [
+                "need to",
+                "be keen to",
+                "want to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "探究；探讨；研究",
+            "en": "to examine a subject or possibility carefully to learn more about it"
+          },
+          "examples": [
+            {
+              "en": "The study explores how sleep affects children's memory.",
+              "zh": "这项研究探讨睡眠如何影响儿童的记忆力。"
+            }
+          ],
+          "explanation": {
+            "en": "Exploring an option does not mean you have decided to choose it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "explore something (with something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "（用手或身体其他部位）触摸探查",
+            "en": "to learn about something by touching it with your fingers or another part of your body"
+          },
+          "examples": [
+            {
+              "en": "The baby explored the soft fabric with her fingers.",
+              "zh": "宝宝用手指摸索那块柔软的布料。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

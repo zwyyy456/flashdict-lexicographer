@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dictionary",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdɪkʃənri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdɪkʃəneri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "dictionaries"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a dictionary"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "comprehensive",
+                "unabridged"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dictionary",
+              "items": [
+                "check",
+                "consult",
+                "look something up in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "dictionary + noun",
+              "items": [
+                "definition",
+                "entry"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the dictionary"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "词典；字典：按字母顺序排列词语并解释其意义或提供外语对应词的书籍或电子资源",
+            "en": "a book or electronic resource listing words in alphabetical order with meanings or translations"
+          },
+          "examples": [
+            {
+              "en": "I checked the dictionary to find the Spanish word for “bridge”.",
+              "zh": "我查了词典，想找出“桥”对应的西班牙语词。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "comprehensive",
+                "unabridged"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + dictionary",
+              "items": [
+                "check",
+                "consult",
+                "look something up in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "dictionary + noun",
+              "items": [
+                "definition",
+                "entry"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the dictionary"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "专业词典：解释某一学科所用词语的书",
+            "en": "a book explaining the words used in a particular subject"
+          },
+          "examples": [
+            {
+              "en": "The law dictionary helped me understand the term in the contract.",
+              "zh": "这本法律词典帮我理解了合同中的那个术语。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "电子词表：以电子形式储存的一组词，例如供拼写检查程序使用",
+            "en": "a list of words stored electronically, for example for a spellchecker to use"
+          },
+          "examples": [
+            {
+              "en": "I added my surname to the spellchecker's dictionary so it would stop marking it as wrong.",
+              "zh": "我把自己的姓氏添加到了拼写检查器的词表中，这样它就不会再把它标成错误了。"
+            }
+          ],
+          "explanation": {
+            "en": "This kind of dictionary can be a list of words without their meanings.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

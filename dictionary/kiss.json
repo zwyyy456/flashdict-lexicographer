@@ -169,6 +169,10 @@
           },
           "examples": [
             {
+              "en": "Maya kissed her son on the cheek before he left for school.",
+              "zh": "儿子去上学前，玛雅亲了亲他的脸颊。"
+            },
+            {
               "en": "They kissed before he left.",
               "zh": "他离开前两人吻别了。"
             },
@@ -194,27 +198,41 @@
           },
           "definition": {
             "zh": "轻拂；轻触",
-            "en": "to touch or move gently over something"
+            "en": "to move against or touch something very gently"
           },
           "examples": [
+            {
+              "en": "The morning sun kissed the tops of the hills.",
+              "zh": "晨光轻抚着山顶。"
+            },
             {
               "en": "The breeze kissed her face.",
               "zh": "微风轻拂她的脸。"
             }
-          ]
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "文学用法。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, nothing kisses with lips; the word describes a very gentle touch.",
+            "priority": "high"
+          }
         },
         {
           "grammar": {
             "transitivity": "transitive"
           },
           "definition": {
-            "zh": "吻（某物）以示敬意",
-            "en": "to touch something with your lips as a sign of respect"
+            "zh": "吻，亲吻（以示敬意）",
+            "en": "to touch something with your lips to show respect"
           },
           "examples": [
             {
-              "en": "He kissed the holy book with respect.",
-              "zh": "他怀着敬意亲吻了圣书。"
+              "en": "She kissed the holy book before putting it back.",
+              "zh": "她吻了一下圣书，然后把它放回原处。"
             }
           ]
         }
@@ -226,21 +244,25 @@
           "senses": [
             {
               "definition": {
-                "zh": "公开披露曾与名人发生的性关系，通常为了牟利",
-                "en": "to reveal intimate details of a former sexual relationship with a celebrity to the public, often in return for payment"
+                "zh": "（通常为获利）向公众透露自己过去与名人发生性关系的私密细节",
+                "en": "to make the private facts of one's former sexual involvement with a celebrity known to the public, typically for financial gain"
               },
               "examples": [
                 {
-                  "en": "She refused to kiss and tell after dating the actor.",
-                  "zh": "她与那名演员交往后拒绝公开谈论他们的私情。"
+                  "en": "The actor trusted her not to kiss and tell, but she sold a newspaper details of their nights together.",
+                  "zh": "那位演员相信她不会公开他们的私情，但她却把两人共度夜晚的细节卖给了一家报纸。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, 'kiss' refers to a sexual relationship, not just a kiss.",
+                "priority": "high"
+              }
             }
           ]
         },
         {
           "type": "idiom",
-          "text": "kiss somebody’s arse",
+          "text": "kiss somebody’s arse | kiss somebody’s ass | kiss ass",
           "senses": [
             {
               "labels": {
@@ -252,28 +274,27 @@
                 ]
               },
               "definition": {
-                "zh": "谄媚巴结某人",
-                "en": "to be overly nice to someone in order to gain an advantage"
+                "zh": "谄媚巴结；拍马屁",
+                "en": "to be overly nice to someone in order to get help or an advantage"
               },
               "examples": [
                 {
-                  "en": "He's always kissing the boss's ass to get promoted.",
-                  "zh": "他总是拍老板马屁以求升职。"
+                  "en": "He's always kissing the boss's ass in the hope of getting a better job.",
+                  "zh": "他总是拍老板的马屁，希望能得到更好的职位。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "英式英语用 kiss somebody’s arse，美式英语用 kiss somebody’s ass 或 kiss ass。均为粗俗、冒犯性的说法，带有贬义。"
+                  "zh": "粗俗俚语，有冒犯性，含贬义；kiss somebody’s arse 用于英式英语，kiss somebody’s ass 和 kiss ass 用于北美英语。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "This means trying to please someone for an advantage, not actually kissing them.",
+                "priority": "high"
+              }
             }
-          ],
-          "labels": {
-            "region": [
-              "British English"
-            ]
-          }
+          ]
         },
         {
           "type": "idiom",
@@ -286,15 +307,25 @@
                 ]
               },
               "definition": {
-                "zh": "亲一亲伤处以安慰某人，尤指哄孩子不痛",
-                "en": "to kiss a place that hurts in an attempt to comfort someone, especially a child"
+                "zh": "亲一亲使伤处不再疼痛",
+                "en": "to kiss an injury to make the pain go away"
               },
               "examples": [
                 {
-                  "en": "Dad kissed her scraped knee better.",
-                  "zh": "爸爸亲了亲她擦伤的膝盖，哄她不痛。"
+                  "en": "“I'll kiss your knee better,” Dad said to the crying child.",
+                  "zh": "“爸爸亲亲你的膝盖，就不痛了。”爸爸对哭泣的孩子说。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，常用于对孩子说话。"
+                }
+              ],
+              "explanation": {
+                "en": "The kiss is meant to help the pain, but it may not make it go away.",
+                "priority": "medium"
+              }
             }
           ]
         },
@@ -309,15 +340,29 @@
                 ]
               },
               "definition": {
-                "zh": "承认将失去某物或机会",
-                "en": "to accept that you will lose something or an opportunity"
+                "zh": "接受失去某物或失去做某事的机会",
+                "en": "to accept that you will lose something or the chance to do something"
               },
               "examples": [
+                {
+                  "en": "When the car broke down, we knew we could kiss our weekend at the beach goodbye.",
+                  "zh": "车抛锚时，我们就知道这个周末去海边的计划泡汤了。"
+                },
                 {
                   "en": "If we miss this train, we can kiss our tickets goodbye.",
                   "zh": "如果错过这趟火车，我们的票就算白费了。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing you 'kiss goodbye' is what you expect to lose, not something you actually kiss.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -335,21 +380,25 @@
                 ]
               },
               "definition": {
-                "zh": "去你的",
-                "en": "an insulting expression showing that you have no respect for someone"
+                "zh": "去你的（表示蔑视）",
+                "en": "used to insult someone and show that you have no respect for them"
               },
               "examples": [
                 {
-                  "en": "He shouted, ‘Kiss my ass!’ and left.",
-                  "zh": "他喊了句‘去你的！’就走了。"
+                  "en": "He said, “Kiss my ass!” and walked out of the room.",
+                  "zh": "他说了句“去你的！”，然后走出了房间。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "美式英语粗俗用语。"
+                  "zh": "美式英语，非正式、粗俗用语，具冒犯性。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "This is an insult, not a request for a kiss.",
+                "priority": "high"
+              }
             }
           ]
         }
@@ -439,10 +488,14 @@
             }
           },
           "definition": {
-            "zh": "吻；接吻",
-            "en": "an act of kissing"
+            "zh": "吻；亲吻",
+            "en": "an act of touching someone or something with your lips"
           },
           "examples": [
+            {
+              "en": "She gave her grandmother a kiss before getting on the train.",
+              "zh": "上火车前，她亲了一下祖母。"
+            },
             {
               "en": "He gave her a kiss on the cheek.",
               "zh": "他在她脸颊上亲了一下。"
@@ -462,15 +515,29 @@
                 ]
               },
               "definition": {
-                "zh": "使计划或活动破灭、注定失败的事物（有时表面看来有利）",
-                "en": "something that ruins a plan or activity or makes it certain to fail, even if it appears beneficial"
+                "zh": "使计划、活动等失败或注定失败的事物（有时起初看似有利）",
+                "en": "something that ruins a plan or activity or makes its failure inevitable, sometimes after seeming likely to help it"
               },
               "examples": [
+                {
+                  "en": "The famous singer's support seemed helpful, but his later arrest was the kiss of death for her campaign.",
+                  "zh": "那位著名歌手的支持看似有利，但他后来被捕，彻底毁了她的竞选活动。"
+                },
                 {
                   "en": "That endorsement was the kiss of death for her campaign.",
                   "zh": "那项支持对她的竞选看似有利，实则导致了失败。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，尤用于幽默语境。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes something that causes failure, not an actual kiss or death.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -486,14 +553,24 @@
               },
               "definition": {
                 "zh": "口对口人工呼吸",
-                "en": "a rescue technique in which you place your mouth over the mouth of someone who has stopped breathing and blow air in to help them breathe again"
+                "en": "a way of trying to restore breathing by blowing air from your own mouth directly into the mouth of a person who is no longer breathing"
               },
               "examples": [
                 {
-                  "en": "The lifeguard gave him the kiss of life.",
-                  "zh": "救生员对他进行了口对口人工呼吸。"
+                  "en": "The swimmer had stopped breathing, so a lifeguard gave him the kiss of life.",
+                  "zh": "那名游泳者停止了呼吸，于是一名救生员对他进行了口对口人工呼吸。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a way to help someone breathe, not a kiss to show affection.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -508,15 +585,25 @@
                 ]
               },
               "definition": {
-                "zh": "突然或偷偷地吻一下",
+                "zh": "突然吻一下；偷吻",
                 "en": "to kiss someone suddenly or secretly"
               },
               "examples": [
                 {
-                  "en": "He stole a kiss from her before the guests arrived.",
-                  "zh": "客人到来前，他偷偷吻了她一下。"
+                  "en": "He stole a kiss from her as the guests went into the next room.",
+                  "zh": "客人们走进隔壁房间时，他偷偷吻了她一下。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The person who steals the kiss is the one who gives it.",
+                "priority": "high"
+              }
             }
           ]
         }

@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lend",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "lend"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "lend"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "lends",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lendz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lendz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lent",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lent"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lent"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lent",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lent"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lent"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "lending",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈlendɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈlendɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "lend itself to"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "lend something"
+            },
+            {
+              "text": "lend something to somebody"
+            },
+            {
+              "text": "lend out something"
+            },
+            {
+              "text": "lend out something to somebody"
+            },
+            {
+              "text": "lend somebody something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "kindly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + lend",
+              "items": [
+                "be prepared to",
+                "be ready to",
+                "be willing to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "借给；借出",
+            "en": "to let someone use something of yours that they must return later"
+          },
+          "examples": [
+            {
+              "en": "Maya lent me her umbrella, and I returned it the next day.",
+              "zh": "玛雅把伞借给了我，我第二天就还给了她。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'lend someone something', the person is the one who receives it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "lend something"
+            },
+            {
+              "text": "lend somebody something"
+            },
+            {
+              "text": "lend something to somebody"
+            },
+            {
+              "text": "lend (to somebody)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "kindly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + lend",
+              "items": [
+                "be prepared to",
+                "be ready to",
+                "be willing to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "贷出；贷款给",
+            "en": "to provide money that must be paid back over time with interest"
+          },
+          "examples": [
+            {
+              "en": "The bank lent them money to open a bakery.",
+              "zh": "银行贷款给他们开面包店。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "lend something (to somebody/something)"
+            },
+            {
+              "text": "lend somebody/something sth"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "给……增添（某种特质）",
+            "en": "to give someone or something a particular quality"
+          },
+          "examples": [
+            {
+              "en": "The old wooden floor lends warmth to the room.",
+              "zh": "古旧的木地板给房间增添了温馨的感觉。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义较正式。"
+            }
+          ],
+          "explanation": {
+            "en": "The quality is added to someone or something; it is not something that must be returned.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "lend something (to somebody/something)"
+            },
+            {
+              "text": "lend somebody/something sth"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "给予；提供（帮助、支持等）",
+            "en": "to give help, support, or something similar"
+          },
+          "examples": [
+            {
+              "en": "Several local businesses lent their support to the food drive.",
+              "zh": "几家当地企业为这次食品募捐活动提供了支持。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "give/lend a helping hand",
+          "senses": [
+            {
+              "definition": {
+                "zh": "帮助；伸出援助之手",
+                "en": "to help someone"
+              },
+              "examples": [
+                {
+                  "en": "When the family lost their home, neighbors gave a helping hand.",
+                  "zh": "那家人失去家园后，邻居们伸出了援手。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "lend colour to something",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "使显得真实；使显得可能",
+                "en": "to make an idea or claim seem true or likely"
+              },
+              "examples": [
+                {
+                  "en": "The broken window lent colour to his story about a break-in.",
+                  "zh": "那扇破窗使他所说的有人闯入听起来更可信了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英式英语，较正式。"
+                }
+              ],
+              "explanation": {
+                "en": "The idea or claim seems more likely to be true, but it may still be false.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "lend an ear (to somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "耐心而友善地倾听",
+                "en": "to listen to someone patiently and kindly"
+              },
+              "examples": [
+                {
+                  "en": "When I was worried about work, Rosa lent an ear.",
+                  "zh": "我为工作发愁时，罗莎耐心地听我倾诉。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "lend (somebody) a (helping) hand (with something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "帮忙；搭把手",
+                "en": "to help someone do something"
+              },
+              "examples": [
+                {
+                  "en": "Can you lend me a hand with these boxes?",
+                  "zh": "你能帮我搬一下这些箱子吗？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于非正式场合。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "lend your name to something",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "公开表示支持",
+                "en": "to let people know publicly that you support something"
+              },
+              "examples": [
+                {
+                  "en": "The actor lent her name to a campaign for cleaner rivers.",
+                  "zh": "这位演员公开支持一项改善河流清洁状况的活动。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义较正式。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "某地以自己的名字命名；成为某地名称的来源",
+                "en": "to have a place named after you"
+              },
+              "examples": [
+                {
+                  "en": "The explorer lent her name to the island.",
+                  "zh": "这座岛以那位探险家的名字命名。"
+                }
+              ],
+              "explanation": {
+                "en": "The place gets its name from the person, not the other way around.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "lend support, weight, credence, etc. to something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为……提供依据，使其更可信",
+                "en": "to make something seem more likely to be true or real"
+              },
+              "examples": [
+                {
+                  "en": "The test results lend weight to the idea that the water is unsafe.",
+                  "zh": "检测结果使水不安全这一说法更有依据。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can seem more likely to be true without being proved true.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "lend 表示借出；borrow 表示借入。"
+        }
+      ]
+    }
+  ]
+}

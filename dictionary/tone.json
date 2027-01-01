@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "tone",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "təʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "təʊn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "of voice",
+            "zh": "腔调"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "low",
+                    "hushed"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + tone",
+                  "items": [
+                    "adopt",
+                    "speak in",
+                    "strike"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "tone + verb",
+                  "items": [
+                    "change",
+                    "soften",
+                    "convey something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the tone",
+                    "in tones of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a tone of voice"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "语气；口吻",
+                "en": "the sound of someone's voice that shows a feeling or attitude"
+              },
+              "examples": [
+                {
+                  "en": "In a gentle tone, Maya asked the frightened child what had happened.",
+                  "zh": "玛雅用温柔的语气问受惊的孩子发生了什么。"
+                }
+              ],
+              "explanation": {
+                "en": "A person's tone can show a different attitude from the meaning of their words.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "character/atmosphere",
+            "zh": "特征；气氛"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in tone"
+                },
+                {
+                  "text": "raise the tone (of something)"
+                },
+                {
+                  "text": "lower the tone (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "dominant",
+                    "general",
+                    "overall"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + tone",
+                  "items": [
+                    "establish",
+                    "set",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in tone"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a change in tone",
+                    "a change of tone"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "基调；风格；气氛",
+                "en": "the general character, attitude, or feeling of a piece of writing or an event"
+              },
+              "examples": [
+                {
+                  "en": "The first speaker set a hopeful tone for the meeting.",
+                  "zh": "第一位发言人为会议定下了充满希望的基调。"
+                },
+                {
+                  "en": "The new art gallery has raised the tone of the neighbourhood.",
+                  "zh": "新开的美术馆提升了这个街区的格调。"
+                },
+                {
+                  "en": "A few crude jokes lowered the tone of the evening.",
+                  "zh": "几个粗俗的笑话拉低了整场晚会的格调。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "raise/lower the tone 指提升或降低某处或某活动的格调。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of sound",
+            "zh": "声音"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "low",
+                    "hushed"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + tone",
+                  "items": [
+                    "adopt",
+                    "speak in",
+                    "strike"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "tone + verb",
+                  "items": [
+                    "change",
+                    "soften",
+                    "convey something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the tone",
+                    "in tones of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a tone of voice"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "en": "the distinctive way a voice, a musical instrument or a piece of electronic equipment sounds",
+                "zh": "（人声、乐器或电子设备等的）音质；音色"
+              },
+              "examples": [
+                {
+                  "en": "The old violin has a warm, clear tone.",
+                  "zh": "这把旧小提琴的音色温暖而清亮。"
+                },
+                {
+                  "en": "Even when the two singers sing the same note, their voices differ in tone.",
+                  "zh": "即使两位歌手唱的是同一个音，他们的音色也有差别。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "colour",
+            "zh": "颜色"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "light",
+                    "muted",
+                    "neutral"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + tone",
+                  "items": [
+                    "match"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "色调；色彩的深浅或鲜艳程度",
+                "en": "a particular shade of a colour, which may differ in lightness, darkness or brightness from other shades"
+              },
+              "examples": [
+                {
+                  "en": "The walls are painted in a soft tone of blue.",
+                  "zh": "墙壁漆成了一种柔和的蓝色。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "skin tone 指肤色、皮肤的色调。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of muscles/skin",
+            "zh": "肌肉；皮肤"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（肌肉的）结实度；（皮肤的）紧致度",
+                "en": "how firm and strong muscles or skin are"
+              },
+              "examples": [
+                {
+                  "en": "Regular swimming helped her improve her muscle tone.",
+                  "zh": "经常游泳帮助她增强了肌肉的结实度。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on phone",
+            "zh": "电话"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "dial",
+                    "dialling",
+                    "engaged"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + tone",
+                  "items": [
+                    "get"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "tone + verb",
+                  "items": [
+                    "sound"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "（电话线路上的）声音信号",
+                "en": "a sound heard on a phone line"
+              },
+              "examples": [
+                {
+                  "en": "I heard the engaged tone when I called the office.",
+                  "zh": "我给办公室打电话时听到了占线音。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义为英国英语用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in music",
+            "zh": "音乐"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "全音",
+                "en": "the distance in pitch between two notes such as C and D"
+              },
+              "examples": [
+                {
+                  "en": "Play the second note one tone higher than the first.",
+                  "zh": "第二个音要比第一个音高一个全音。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义为英国英语用法；美国英语通常称为 whole step。"
+                }
+              ],
+              "explanation": {
+                "en": "A tone is the distance between two notes, not a single note.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "phonetics",
+            "zh": "语音学"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（说话时音节的）音调",
+                "en": "how high or low a syllable sounds in speech"
+              },
+              "examples": [
+                {
+                  "en": "Her voice had a rising tone on the last syllable of the question.",
+                  "zh": "她说这个问题时，最后一个音节用了升调。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "（汉语等语言中用于区别意义的）声调",
+                "en": "a pattern of high and low sound on a syllable that can change its meaning"
+              },
+              "examples": [
+                {
+                  "en": "In Mandarin, changing the tone of a syllable can produce a different word.",
+                  "zh": "在普通话中，改变一个音节的声调可能会产生另一个词。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "distinction",
+                  "zh": "此义指能区别词义的声调；前一义指说话时音节的高低。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "-toned in compound adjectives",
+            "zh": "-toned（构成复合形容词）"
+          },
+          "senses": [
+            {
+              "definition": {
+                "en": "used as -toned at the end of a compound adjective to describe the pitch or quality of a sound or the shade of a colour",
+                "zh": "（-toned，用于复合形容词末尾）有……音调、音色或色调的"
+              },
+              "examples": [
+                {
+                  "en": "A deep-toned bell rang across the valley.",
+                  "zh": "一口音色低沉的钟响彻山谷。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "-toned 用于构成形容词，如 deep-toned。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（电子设备发出的）提示音",
+                "en": "a sound made by electronic equipment, often as a signal"
+              },
+              "examples": [
+                {
+                  "en": "The microwave gave a short tone when the food was ready.",
+                  "zh": "食物热好后，微波炉发出了一声短促的提示音。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "təʊn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "təʊn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tones",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "təʊnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "təʊnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "toned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "təʊnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "təʊnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "toned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "təʊnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "təʊnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "toning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtəʊnɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtəʊnɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "tone down"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "muscles/skin",
+            "zh": "肌肉；皮肤"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "tone something (up)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "使（肌肉等）更结实；使（皮肤等）更紧致",
+                "en": "to make muscles or skin firmer and stronger"
+              },
+              "examples": [
+                {
+                  "en": "These exercises help tone the muscles in your legs.",
+                  "zh": "这些锻炼有助于使腿部肌肉更加结实。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "colour",
+            "zh": "颜色"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "tone (in) (with something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "（颜色）与……协调，相配",
+                "en": "to have a colour that looks good with another colour"
+              },
+              "examples": [
+                {
+                  "en": "The curtains tone in with the pale green walls.",
+                  "zh": "窗帘与淡绿色的墙壁颜色协调。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义为英国英语用法，常用于 tone in with。"
+                }
+              ],
+              "explanation": {
+                "en": "Colours can tone in with each other without being the same colour.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

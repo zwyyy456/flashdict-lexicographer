@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "sailing",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈseɪlɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈseɪlɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dinghy"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + sailing",
+              "items": [
+                "go"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "sailing + noun",
+              "items": [
+                "club",
+                "school",
+                "regatta"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "帆船运动；乘帆船航行",
+            "en": "the activity or sport of travelling in a boat with sails"
+          },
+          "examples": [
+            {
+              "en": "We go sailing on the lake every summer.",
+              "zh": "我们每年夏天都去湖上乘帆船航行。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（船舶从某港口开出的）航班",
+            "en": "one of the regular times when a ship leaves a port"
+          },
+          "examples": [
+            {
+              "en": "The morning sailing to the island was cancelled because of fog.",
+              "zh": "由于大雾，早上开往该岛的航班取消了。"
+            }
+          ],
+          "explanation": {
+            "en": "A sailing can be a ship's departure even if the ship has no sails.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be plain sailing | be clear/smooth sailing",
+          "senses": [
+            {
+              "definition": {
+                "zh": "顺利；一帆风顺",
+                "en": "to be easy and without problems"
+              },
+              "examples": [
+                {
+                  "en": "Once we got permission, the rest of the project was plain sailing.",
+                  "zh": "获得许可后，项目的其余部分就一帆风顺了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

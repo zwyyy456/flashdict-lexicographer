@@ -122,12 +122,6 @@
                   "text": "raise something up"
                 }
               ],
-              "relations": [
-                {
-                  "type": "antonym",
-                  "text": "lower"
-                }
-              ],
               "levels": {
                 "oxford": {
                   "cefr": "A2",
@@ -137,10 +131,14 @@
                 }
               },
               "definition": {
-                "zh": "举起；抬高",
+                "zh": "举起；提起；提升",
                 "en": "to lift or move something to a higher position"
               },
               "examples": [
+                {
+                  "en": "She raised the lamp above the map.",
+                  "zh": "她把灯举到地图上方。"
+                },
                 {
                   "en": "She raised her hand to ask a question.",
                   "zh": "她举手提问。"
@@ -150,10 +148,12 @@
                   "zh": "他从书页上抬起目光。"
                 }
               ],
-              "explanation": {
-                "en": "Use raise with an object: raise prices. With rise, the thing that goes up is the subject: prices rise.",
-                "priority": "medium"
-              }
+              "relations": [
+                {
+                  "type": "antonym",
+                  "text": "lower"
+                }
+              ]
             },
             {
               "patterns": [
@@ -162,12 +162,6 @@
                 },
                 {
                   "text": "raise somebody/something"
-                }
-              ],
-              "relations": [
-                {
-                  "type": "antonym",
-                  "text": "lower"
                 }
               ],
               "levels": {
@@ -179,17 +173,23 @@
                 }
               },
               "definition": {
-                "zh": "使直立；使站起或坐起",
-                "en": "to move someone or something into an upright position"
+                "zh": "使直立；使坐起；使站起",
+                "en": "to move someone or something into a sitting, standing, or upright position"
               },
               "examples": [
                 {
-                  "en": "He raised himself into a sitting position.",
-                  "zh": "他撑起身子坐了起来。"
+                  "en": "He raised himself into a sitting position on the bed.",
+                  "zh": "他撑起身子，坐在床上。"
                 },
                 {
                   "en": "The guard raised the barrier to let us through.",
                   "zh": "警卫升起栏杆让我们通过。"
+                }
+              ],
+              "relations": [
+                {
+                  "type": "antonym",
+                  "text": "lower"
                 }
               ]
             }
@@ -220,9 +220,13 @@
               },
               "definition": {
                 "zh": "增加；提高（数量、水平或标准）",
-                "en": "to increase the amount, level, or standard of something"
+                "en": "to increase the amount, number, level, or standard of something"
               },
               "examples": [
+                {
+                  "en": "The company raised its prices in April.",
+                  "zh": "这家公司四月份提高了价格。"
+                },
                 {
                   "en": "The school hopes to raise standards in science.",
                   "zh": "学校希望提高科学课的水平。"
@@ -230,6 +234,16 @@
                 {
                   "en": "The campaign raised awareness of water shortages.",
                   "zh": "这场活动提高了人们对水资源短缺的认识。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'raise something to a number', the number is the new level, not the amount added.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "raise your voice 指提高嗓门或高声说话，常因生气。"
                 }
               ]
             }
@@ -257,12 +271,12 @@
               },
               "definition": {
                 "zh": "筹集；征集；召集；组建",
-                "en": "to collect money or bring people together for a purpose"
+                "en": "to collect money or bring people together for a particular purpose"
               },
               "examples": [
                 {
-                  "en": "The concert raised money for a new library.",
-                  "zh": "音乐会为新图书馆筹集了资金。"
+                  "en": "The students raised enough money to repair the playground.",
+                  "zh": "学生们筹到了足够的钱来修缮操场。"
                 },
                 {
                   "en": "The king raised an army to defend the city.",
@@ -284,12 +298,6 @@
                   "text": "raise something"
                 }
               ],
-              "relations": [
-                {
-                  "type": "synonym",
-                  "text": "broach"
-                }
-              ],
               "levels": {
                 "oxford": {
                   "cefr": "B2",
@@ -299,13 +307,23 @@
                 }
               },
               "definition": {
-                "zh": "提出；提及（问题或话题）",
-                "en": "to mention a subject or question for people to consider or deal with"
+                "zh": "提出；提起",
+                "en": "to mention a subject or question for someone to discuss or deal with"
               },
               "examples": [
                 {
-                  "en": "Mina raised the issue of parking at the meeting.",
-                  "zh": "米娜在会上提出了停车问题。"
+                  "en": "Mina raised the issue of staff safety at the meeting.",
+                  "zh": "米娜在会上提出了员工安全问题。"
+                }
+              ],
+              "explanation": {
+                "en": "Raising a question means bringing it up, not necessarily answering it.",
+                "priority": "medium"
+              },
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "broach"
                 }
               ]
             }
@@ -324,13 +342,13 @@
                 }
               ],
               "definition": {
-                "zh": "引起，激起（感情或反应）",
-                "en": "to cause a feeling or reaction"
+                "zh": "引起；激起（感情或反应）",
+                "en": "to cause a particular feeling or reaction"
               },
               "examples": [
                 {
-                  "en": "The missing records raised doubts about the report.",
-                  "zh": "缺失的记录使人们对这份报告产生了怀疑。"
+                  "en": "His sudden departure raised doubts about the project.",
+                  "zh": "他的突然离开引发了人们对这个项目的疑虑。"
                 }
               ]
             },
@@ -341,13 +359,13 @@
                 }
               ],
               "definition": {
-                "zh": "使产生；使出现",
+                "zh": "使发生；使出现",
                 "en": "to make something happen or appear"
               },
               "examples": [
                 {
                   "en": "The passing truck raised a cloud of dust.",
-                  "zh": "驶过的卡车扬起一团尘土。"
+                  "zh": "驶过的卡车扬起了一片尘土。"
                 }
               ]
             }
@@ -383,12 +401,12 @@
               },
               "definition": {
                 "zh": "抚养；养育（孩子或幼兽）",
-                "en": "to provide the care a child or young animal needs while growing up, until they become independent"
+                "en": "to bring up children or young animals, providing the care they need to become independent"
               },
               "examples": [
                 {
-                  "en": "Her grandparents raised her in a small town.",
-                  "zh": "她的祖父母在一个小镇上把她抚养长大。"
+                  "en": "Her grandparents raised her after her parents died.",
+                  "zh": "父母去世后，她由祖父母抚养长大。"
                 }
               ]
             }
@@ -412,13 +430,13 @@
                 }
               },
               "definition": {
-                "zh": "饲养；养殖；种植",
-                "en": "to keep or breed farm animals, or to grow crops"
+                "zh": "饲养；养殖；繁育；种植",
+                "en": "to keep, rear, or breed farm animals, or to grow crops"
               },
               "examples": [
                 {
-                  "en": "They raise sheep and grow wheat on the farm.",
-                  "zh": "他们在农场里养羊、种小麦。"
+                  "en": "The family raises sheep and grows wheat.",
+                  "zh": "这户人家养羊，也种小麦。"
                 }
               ]
             }
@@ -437,15 +455,19 @@
                 }
               ],
               "definition": {
-                "zh": "解除，终止（限制）",
-                "en": "to end a limit or restriction"
+                "zh": "解除；终止（限制）",
+                "en": "to end a limit or restriction on someone or something"
               },
               "examples": [
                 {
-                  "en": "The government raised the ban on fishing in the area.",
-                  "zh": "政府解除了该地区的捕鱼禁令。"
+                  "en": "The city raised the ban on using outdoor fires.",
+                  "zh": "市政府解除了户外用火禁令。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, raising a restriction means ending it, not making it stronger.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -467,15 +489,19 @@
                 }
               },
               "definition": {
-                "zh": "通过无线电或电话与……取得联系并通话",
+                "zh": "（通过无线电或电话）与……取得联系并通话",
                 "en": "to contact and speak to someone by radio or phone"
               },
               "examples": [
                 {
-                  "en": "The crew finally raised the harbour office by radio.",
-                  "zh": "船员终于通过无线电与港务处取得了联系。"
+                  "en": "The boat finally raised the coast guard by radio.",
+                  "zh": "那艘船终于通过无线电联系上了海岸警卫队。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Raising someone by radio or phone means you succeed in contacting them.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -491,20 +517,20 @@
                   "text": "raise somebody (from something)"
                 }
               ],
-              "relations": [
-                {
-                  "type": "synonym",
-                  "text": "resurrect"
-                }
-              ],
               "definition": {
                 "zh": "使复活；使起死回生",
                 "en": "to bring a dead person back to life"
               },
               "examples": [
                 {
-                  "en": "In the story, a healer raises the king from the dead.",
-                  "zh": "故事中，一位医者使国王起死回生。"
+                  "en": "In the story, the healer raises a child from the dead.",
+                  "zh": "在这个故事中，医者让一个孩子起死回生。"
+                }
+              ],
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "resurrect"
                 }
               ]
             }
@@ -523,15 +549,19 @@
                 }
               ],
               "definition": {
-                "zh": "（纸牌游戏中）在对手的基础上加注",
+                "zh": "（纸牌游戏中）在……的基础上加注",
                 "en": "to bet more money than another player in a card game"
               },
               "examples": [
                 {
-                  "en": "I raised her another ten dollars.",
-                  "zh": "我在她的赌注上又加了十美元。"
+                  "en": "I'll raise you five dollars.",
+                  "zh": "我在你的基础上加注五美元。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "The amount after the player is the extra money added to their bet.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -548,13 +578,13 @@
                 }
               ],
               "definition": {
-                "en": "to take a specified power of a number; for a positive whole-number exponent n, this means using the number as a factor n times",
-                "zh": "求一个数的指定次幂；指数为正整数 n 时，即把该数作为 n 个相同的因数相乘"
+                "zh": "求一个数的指定次幂；指数为正整数 n 时，即把该数作为 n 个相同的因数相乘",
+                "en": "to calculate a specified power of a number; if the exponent is a positive whole number n, the number is used as a factor n times"
               },
               "examples": [
                 {
-                  "en": "Four raised to the power of two is sixteen.",
-                  "zh": "四的二次方是十六。"
+                  "en": "Raise three to the power of two to get nine.",
+                  "zh": "三的二次方等于九。"
                 }
               ]
             }
@@ -578,13 +608,13 @@
                 ]
               },
               "definition": {
-                "zh": "建造；修建",
+                "zh": "建造；建立",
                 "en": "to build something"
               },
               "examples": [
                 {
-                  "en": "The villagers raised a stone wall around the garden.",
-                  "zh": "村民们在花园周围修建了一道石墙。"
+                  "en": "Neighbors helped raise a new barn after the storm.",
+                  "zh": "暴风雨过后，邻居们帮忙建了一座新谷仓。"
                 }
               ]
             }
@@ -603,13 +633,13 @@
                 }
               ],
               "definition": {
-                "zh": "开具；拟出（文件）",
-                "en": "to prepare or issue a formal document, for example a petition or an invoice"
+                "zh": "拟出；开具（正式文件）",
+                "en": "to prepare or issue a formal document, such as a bill, invoice or petition"
               },
               "examples": [
                 {
-                  "en": "The supplier raised an invoice for the repairs.",
-                  "zh": "供应商为维修服务开具了发票。"
+                  "en": "The office raised an invoice for the repair work.",
+                  "zh": "办公室为这项维修工作开具了一张发票。"
                 }
               ]
             }
@@ -627,13 +657,19 @@
                 ]
               },
               "definition": {
-                "zh": "叫醒（难以醒来的人）",
+                "zh": "叫醒（难以叫醒的人）",
                 "en": "to wake someone who is difficult to wake"
               },
               "examples": [
                 {
-                  "en": "They knocked repeatedly but could not raise him.",
-                  "zh": "他们反复敲门，却没能把他叫醒。"
+                  "en": "They knocked for several minutes before they could raise him.",
+                  "zh": "他们敲了好几分钟的门才把他叫醒。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于文学语体。"
                 }
               ]
             }
@@ -652,8 +688,8 @@
               },
               "examples": [
                 {
-                  "en": "His dismissive reply raised her hackles.",
-                  "zh": "他轻慢的回答激怒了她。"
+                  "en": "His rude comment raised her hackles.",
+                  "zh": "他那句无礼的话激怒了她。"
                 }
               ]
             }
@@ -671,37 +707,28 @@
               },
               "definition": {
                 "zh": "一点忙也不帮",
-                "en": "to do nothing to help"
+                "en": "to do nothing to help someone"
               },
               "examples": [
                 {
-                  "en": "He didn't raise a finger to help us clean up.",
-                  "zh": "他一点也没帮我们打扫。"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "idiom",
-          "text": "not raise/lift a finger/hand (to do something)",
-          "senses": [
-            {
-              "labels": {
-                "register": [
-                  "informal"
-                ]
-              },
-              "definition": {
-                "zh": "一点忙也不帮",
-                "en": "to do nothing to help"
-              },
-              "examples": [
+                  "en": "He didn't lift a finger to help us clean up.",
+                  "zh": "他一点也没帮我们收拾。"
+                },
                 {
-                  "en": "They wouldn't lift a hand to help their neighbours.",
-                  "zh": "他们一点也不肯帮邻居的忙。"
+                  "en": "She didn't raise a hand to help her brother move.",
+                  "zh": "她一点也没帮弟弟搬家。"
                 }
-              ]
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This means doing nothing to help, not literally keeping a finger or hand still.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -711,10 +738,14 @@
           "senses": [
             {
               "definition": {
-                "zh": "提高要求；增加风险或投入",
-                "en": "to increase demands, risks, or what is offered in a situation"
+                "zh": "提高要求；增加风险或投入；提高出价等",
+                "en": "to increase demands, risks, the stakes, or the level of what is offered in a situation"
               },
               "examples": [
+                {
+                  "en": "The workers raised the ante by asking for a shorter working week.",
+                  "zh": "工人们提高了要求，提出要缩短每周工作时间。"
+                },
                 {
                   "en": "The company raised the ante with a much higher offer.",
                   "zh": "这家公司大幅提高了报价，使竞争升级。"
@@ -728,20 +759,20 @@
           "text": "raise the bar",
           "senses": [
             {
+              "definition": {
+                "zh": "提高标准",
+                "en": "to set a new, higher standard of quality or performance"
+              },
+              "examples": [
+                {
+                  "en": "Their excellent service raised the bar for other hotels.",
+                  "zh": "他们出色的服务提高了其他酒店的标准。"
+                }
+              ],
               "relations": [
                 {
                   "type": "antonym",
                   "text": "lower"
-                }
-              ],
-              "definition": {
-                "zh": "提高标准",
-                "en": "to set a higher standard of quality or performance"
-              },
-              "examples": [
-                {
-                  "en": "Her performance raised the bar for the whole team.",
-                  "zh": "她的表现提高了全队的标准。"
                 }
               ]
             }
@@ -761,8 +792,14 @@
               },
               "examples": [
                 {
-                  "en": "Dad raised his eyebrows at the price.",
-                  "zh": "爸爸听到价格后惊讶地扬起了眉毛。"
+                  "en": "Dad raised his eyebrows when I said I wanted to quit.",
+                  "zh": "我说想退出时，爸爸惊讶地扬起了眉毛。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "这里标注的“常用被动语态”可见于 Eyebrows were raised at the price（这个价格让人们颇感意外）这样的说法。要说某人扬起眉毛，可用主动式，如 She raised her eyebrows。"
                 }
               ]
             }
@@ -774,15 +811,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "举杯（向某人祝酒）",
-                "en": "to hold up your glass and drink to wish someone happiness or success"
+                "zh": "举杯祝酒",
+                "en": "to hold up your glass before drinking to wish someone well"
               },
               "examples": [
                 {
-                  "en": "Let's raise our glasses to the happy couple.",
-                  "zh": "让我们举杯祝福这对幸福的新人。"
+                  "en": "We raised our glasses to the new couple.",
+                  "zh": "我们举杯祝福这对新人。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "The person after 'to' is the person you are wishing well.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -797,12 +838,12 @@
               },
               "examples": [
                 {
-                  "en": "He has never raised a hand against his children.",
+                  "en": "He had never raised a hand against his children.",
                   "zh": "他从未动手打过自己的孩子。"
                 }
               ],
               "explanation": {
-                "en": "This means hitting or threatening someone, not simply lifting your hand.",
+                "en": "This means hitting or threatening to hit someone, not simply lifting your hand. It can refer to a threat even if no one is actually hit.",
                 "priority": "high"
               }
             }
@@ -819,23 +860,50 @@
                 ]
               },
               "definition": {
-                "zh": "愤怒抗议；大吵大闹",
-                "en": "to complain angrily or behave in a wild and noisy way"
+                "en": "to complain or protest very angrily about something, sometimes causing trouble for others",
+                "zh": "愤怒地抱怨或抗议，有时会给别人惹麻烦"
               },
               "examples": [
                 {
-                  "en": "Residents raised hell over the closure of the clinic.",
-                  "zh": "居民对诊所关闭一事愤怒抗议。"
-                },
-                {
-                  "en": "The children were raising hell upstairs.",
-                  "zh": "孩子们在楼上闹得不可开交。"
+                  "en": "Residents raised hell when the council closed the park.",
+                  "zh": "议会关闭公园时，居民们愤怒抗议。"
                 }
               ],
               "notes": [
                 {
                   "type": "usage",
-                  "zh": "表示吵闹、胡闹而扰人时，也可说 raise Cain；这种喧闹用法尤见于美式英语。"
+                  "zh": "非正式用法。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "region": [
+                  "especially American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "放肆喧闹；胡闹",
+                "en": "to behave wildly and noisily in a way that upsets others"
+              },
+              "examples": [
+                {
+                  "en": "The guests raised hell all night, keeping the neighbors awake.",
+                  "zh": "客人们整夜胡闹，吵得邻居无法入睡。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，也可说 raise Cain。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "raise hell/Cain"
                 }
               ]
             }
@@ -847,15 +915,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "（使）大声欢呼、喧闹等；闹翻天",
-                "en": "to make a great deal of noise, or cause other people to do so, for example when cheering or celebrating"
+                "zh": "（使）大声欢呼、喧闹等；闹翻天（尤指在屋内）",
+                "en": "to make a great deal of noise or cause others to do so, especially inside a building, for example by cheering or celebrating"
               },
               "examples": [
                 {
                   "en": "The crowd raised the roof when the band came on stage.",
-                  "zh": "乐队登台时，观众欢呼声震天。"
+                  "zh": "乐队登台时，观众的欢呼声几乎掀翻了屋顶。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "This does not mean that the roof actually moves.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -870,6 +942,10 @@
               },
               "examples": [
                 {
+                  "en": "After several rejections, she lowered her sights and applied for a smaller apartment.",
+                  "zh": "被拒绝几次后，她降低了要求，申请了一套较小的公寓。"
+                },
+                {
                   "en": "After her early success, she raised her sights and aimed for a national title.",
                   "zh": "初获成功后，她提高了目标，力争获得全国冠军。"
                 }
@@ -883,15 +959,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "使某人振奋；使某人鼓起勇气",
-                "en": "to make someone feel more cheerful or brave"
+                "zh": "使振奋；使鼓起勇气",
+                "en": "to make someone feel happier or braver"
               },
               "examples": [
                 {
-                  "en": "A visit from his friends raised his spirits.",
-                  "zh": "朋友们的探访让他振作起来。"
+                  "en": "The message from home raised his spirits.",
+                  "zh": "家里传来的消息让他振作起来。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, 'spirits' means someone's feelings, not ghosts.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -906,10 +986,18 @@
               },
               "examples": [
                 {
+                  "en": "Her calm reply lowered the temperature of the debate.",
+                  "zh": "她平静的回答缓和了辩论的气氛。"
+                },
+                {
                   "en": "Her sharp remarks raised the temperature of the debate.",
                   "zh": "她尖锐的言辞使辩论的气氛更加激烈。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, 'temperature' is about the mood of a situation, not how hot or cold it is.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -919,10 +1007,14 @@
           "senses": [
             {
               "definition": {
-                "zh": "（在不开心时）勉强笑一笑；使勉强露出笑容",
-                "en": "to smile despite being unhappy, or to get someone who is unhappy to smile"
+                "zh": "勉强露出笑容；使不开心的人露出笑容",
+                "en": "to manage to smile despite feeling unhappy, or to make an unhappy person smile"
               },
               "examples": [
+                {
+                  "en": "Though exhausted and worried, she raised a smile for the children.",
+                  "zh": "尽管又累又担心，她还是对孩子们挤出了一个笑容。"
+                },
                 {
                   "en": "Even his favourite joke couldn't raise a smile from her.",
                   "zh": "连他最喜欢的笑话也没能让她勉强露出笑容。"
@@ -937,19 +1029,37 @@
           "senses": [
             {
               "definition": {
-                "zh": "令人惊讶或侧目",
-                "en": "to surprise people or make them disapprove"
+                "zh": "令人惊讶；引人侧目",
+                "en": "to surprise people or cause them to question or disapprove of something"
               },
               "examples": [
                 {
-                  "en": "The minister's sudden departure raised eyebrows.",
-                  "zh": "部长突然离职令人侧目。"
+                  "en": "The mayor's sudden change of plans raised eyebrows.",
+                  "zh": "市长突然改变计划，引起了人们的惊疑。"
                 }
               ],
               "explanation": {
-                "en": "Here the words describe other people's reactions, not the movement of your own eyebrows.",
+                "en": "People do not have to move their eyebrows for something to raise eyebrows.",
                 "priority": "high"
               }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "raise its (ugly) head",
+          "senses": [
+            {
+              "definition": {
+                "en": "if a problem or difficulty raises its (ugly) head, it comes up, often again, and needs to be dealt with",
+                "zh": "（问题或困难）冒出来（常指再次出现），需要处理"
+              },
+              "examples": [
+                {
+                  "en": "Just as we were ready to sign the lease, the issue of parking raised its ugly head again.",
+                  "zh": "就在我们准备签租约时，停车这个麻烦又冒了出来。"
+                }
+              ]
             }
           ]
         },
@@ -1016,24 +1126,12 @@
               ]
             }
           ]
-        },
+        }
+      ],
+      "notes": [
         {
-          "type": "phrase",
-          "text": "raise its (ugly) head",
-          "senses": [
-            {
-              "definition": {
-                "en": "used when a problem or difficulty appears, often again, and needs to be dealt with",
-                "zh": "（问题或困难）出现（常指再次出现），需要加以处理"
-              },
-              "examples": [
-                {
-                  "en": "The old funding problem raised its ugly head again during the meeting.",
-                  "zh": "以前的资金问题在会上又冒了出来。"
-                }
-              ]
-            }
-          ]
+          "type": "usage",
+          "zh": "raise 后通常要接宾语；表示人或物自身上升用 rise。"
         }
       ]
     },
@@ -1067,12 +1165,12 @@
           ],
           "definition": {
             "zh": "加薪；工资增长",
-            "en": "an increase in your pay"
+            "en": "an increase in the money you are paid for your work"
           },
           "examples": [
             {
-              "en": "She got a raise after her first year at the company.",
-              "zh": "她在公司工作满一年后获得了加薪。"
+              "en": "After a successful year, she asked her manager for a raise.",
+              "zh": "过去一年工作表现出色，她便向经理提出加薪。"
             }
           ],
           "grammar": {
@@ -1085,6 +1183,12 @@
           "frequencyBand": 1
         }
       },
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "主要用于北美英语；英式英语通常用 rise。"
+        }
+      ],
       "labels": {
         "region": [
           "North American English"

@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "pour",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pɔːr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "pours",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pɔːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pɔːrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "poured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "poured",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "pɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "pouring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpɔːrɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈpɔːrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "pour into"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "pour out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "pour something + adv./prep."
+            },
+            {
+              "text": "pour something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "quickly",
+                "gradually"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "倒出；倾倒（液体或其他物质）",
+            "en": "to make liquid or another substance flow from a container in a steady stream"
+          },
+          "examples": [
+            {
+              "en": "She poured the rice into a large bowl.",
+              "zh": "她把米倒进一个大碗里。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "pour something"
+            },
+            {
+              "text": "pour somebody something"
+            },
+            {
+              "text": "pour something for somebody"
+            },
+            {
+              "text": "pour something out"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "quickly",
+                "gradually"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from",
+                "into",
+                "on"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "斟，倒（饮料）",
+            "en": "to serve a drink by letting it flow into a cup or glass"
+          },
+          "examples": [
+            {
+              "en": "Dad poured me a glass of orange juice.",
+              "zh": "爸爸给我倒了一杯橙汁。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'pour someone a drink,' the person receives the drink.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "pour down"
+            },
+            {
+              "text": "pour with rain"
+            },
+            {
+              "text": "pour (down) rain"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（雨）倾盆而下；下大雨",
+            "en": "to rain very heavily"
+          },
+          "examples": [
+            {
+              "en": "It poured all afternoon, so we stayed indoors.",
+              "zh": "整个下午大雨倾盆，所以我们待在室内。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "en": "to stream out or into a place in large amounts, as liquid, smoke or light does",
+            "zh": "（液体、烟雾等）大量涌流；（光线）倾泻"
+          },
+          "examples": [
+            {
+              "en": "Smoke poured from the kitchen window.",
+              "zh": "浓烟从厨房窗户涌出。"
+            },
+            {
+              "en": "Sunlight poured through the open curtains.",
+              "zh": "阳光透过拉开的窗帘倾泻而入。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the subject is what flows, rather than the person making it flow.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "大量涌入或涌出；不断涌现",
+            "en": "to arrive at or leave a place continuously in large numbers"
+          },
+          "examples": [
+            {
+              "en": "Fans poured out of the stadium after the match.",
+              "zh": "比赛结束后，球迷们从体育场蜂拥而出。"
+            }
+          ],
+          "explanation": {
+            "en": "The words after 'pour' show the direction in which people or things move.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "it never rains but it pours",
+          "senses": [
+            {
+              "definition": {
+                "zh": "祸不单行",
+                "en": "used to say that one bad event is soon followed by others"
+              },
+              "examples": [
+                {
+                  "en": "First my phone broke, then I lost my keys. It never rains but it pours.",
+                  "zh": "先是手机坏了，接着又丢了钥匙，真是祸不单行。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此形式为英式英语；北美英语常说 when it rains, it pours，含义相同。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "pour/throw cold water on something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "对……泼冷水；批评",
+                "en": "to criticize an idea or give reasons for not supporting it"
+              },
+              "examples": [
+                {
+                  "en": "I suggested a trip, but Tom poured cold water on the idea.",
+                  "zh": "我提议去旅行，可汤姆却给这个主意泼了冷水。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可说 pour cold water over something。常指批评某个想法或计划，使人对此失去热情。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pour oil on troubled water(s)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "调解争端；平息纠纷",
+                "en": "to try to calm people and end an argument"
+              },
+              "examples": [
+                {
+                  "en": "Nina poured oil on troubled waters by asking both sides to listen.",
+                  "zh": "尼娜请双方互相听取意见，以此平息争端。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes an attempt to calm an argument, whether or not it succeeds.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pour out/open your heart to somebody",
+          "senses": [
+            {
+              "definition": {
+                "zh": "向某人敞开心扉；倾诉衷肠",
+                "en": "to tell someone all about your problems and feelings"
+              },
+              "examples": [
+                {
+                  "en": "After dinner, Leo poured his heart out to his sister.",
+                  "zh": "晚饭后，利奥向姐姐倾诉了自己的心事。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pour/heap scorn on somebody/something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "对……嗤之以鼻；鄙夷地谈论",
+                "en": "to speak about someone or something as if they deserve no respect"
+              },
+              "examples": [
+                {
+                  "en": "The newspaper poured scorn on the mayor's latest plan.",
+                  "zh": "这家报纸对市长的最新计划嗤之以鼻。"
+                }
+              ],
+              "explanation": {
+                "en": "Scorn shows strong disrespect, not just disagreement.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "pour it on",
+          "senses": [
+            {
+              "definition": {
+                "en": "to exaggerate what you say or do to win someone's approval or sympathy",
+                "zh": "（为获得好感或同情而）竭力表现；极力渲染"
+              },
+              "examples": [
+                {
+                  "en": "Ben really poured it on, telling everyone how lonely he had been.",
+                  "zh": "本极力渲染，逢人便说自己有多孤独。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "region": [
+                  "American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "全力以赴（尤指为赢得比赛）",
+                "en": "to try very hard, especially to win a game"
+              },
+              "examples": [
+                {
+                  "en": "Our team poured it on in the final minutes and won.",
+                  "zh": "我们队在最后几分钟全力拼搏，赢得了比赛。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "美国英语，非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "pour on the charm",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使出浑身魅力（以讨人喜欢）",
+                "en": "to act very nicely and politely to make someone like you"
+              },
+              "examples": [
+                {
+                  "en": "Mia poured on the charm when she met her new boss.",
+                  "zh": "米娅见到新老板时，使出浑身魅力讨他喜欢。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

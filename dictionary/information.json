@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "information",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪnfəˈmeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪnfərˈmeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "information about somebody/something"
+            },
+            {
+              "text": "information on somebody/something"
+            },
+            {
+              "text": "for the information of somebody"
+            },
+            {
+              "text": "according to somebody's information"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "correct",
+                "precise"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of information",
+              "items": [
+                "item",
+                "piece",
+                "bit"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + information",
+              "items": [
+                "contain",
+                "have",
+                "retain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "information + verb",
+              "items": [
+                "pertain to something",
+                "relate to something",
+                "lead to something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "information + noun",
+              "items": [
+                "provider",
+                "service",
+                "booth"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "according to information",
+                "for somebody’s information",
+                "information about"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "access to information",
+                "the exchange of information",
+                "the flow of information"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "信息；消息；资料；情报",
+            "en": "facts or details about a person, thing, or situation"
+          },
+          "examples": [
+            {
+              "en": "The guide gave us useful information about the local buses.",
+              "zh": "导游给我们提供了有关当地公交车的实用信息。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "电话号码查询台",
+            "en": "a phone service that gives people phone numbers"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "北美英语，非正式用法。"
+            }
+          ],
+          "examples": [
+            {
+              "en": "She called information to get the number of a nearby hotel.",
+              "zh": "她拨打电话号码查询台，查询附近一家酒店的号码。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（计算机上的）数据，信息",
+            "en": "data that a computer stores, uses, or sends"
+          },
+          "examples": [
+            {
+              "en": "The app stores your information on your phone.",
+              "zh": "这个应用将你的数据存储在手机上。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（特定排列或顺序所代表的）信息",
+            "en": "meaning carried by the order or arrangement of things"
+          },
+          "examples": [
+            {
+              "en": "The order of the bases in DNA carries genetic information.",
+              "zh": "DNA 中碱基的排列顺序承载着遗传信息。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "for your information",
+          "senses": [
+            {
+              "definition": {
+                "zh": "供你知悉；供你参考；（文件）仅供参考",
+                "en": "used when sharing information that may be useful to someone, often on a document they can read without taking action"
+              },
+              "examples": [
+                {
+                  "en": "For your information: the meeting notes are attached; no reply is needed.",
+                  "zh": "仅供参考：会议记录见附件，无需回复。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "for somebody's information 表示供某人知悉或参考；for your information 可缩写为 FYI 或 fyi。for information only 常用于文件，表示仅供知悉、无须处理。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "需要提醒你的是；不妨告诉你",
+                "en": "used to tell someone that they are wrong about a fact"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，常带不悦或顶撞的语气。"
+                }
+              ],
+              "examples": [
+                {
+                  "en": "For your information, I paid for my own ticket.",
+                  "zh": "不妨告诉你，我的票是自己买的。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a mine of information/data (about/on somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（关于某一主题的）信息源泉，知识宝库",
+                "en": "a person, book, or other source with much knowledge about a subject"
+              },
+              "examples": [
+                {
+                  "en": "My grandfather is a mine of information about the history of our town.",
+                  "zh": "我祖父对我们镇的历史了如指掌。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a 'mine' is a rich source of information, not a place where people dig.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "too much information!",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken",
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "a reaction to an awkward or unpleasant personal disclosure, asking the speaker to stop",
+                "zh": "打住，别说了！这也太私密了！（表示不愿再听令人尴尬或不适的细节）"
+              },
+              "examples": [
+                {
+                  "en": "You can stop there — too much information!",
+                  "zh": "打住吧，这些细节我可不想听！"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "information 是不可数名词；表示一条信息可用 a piece of information。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "try",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "traɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "traɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tries",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "traɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "traɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "tried",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "traɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "traɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "tried",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "traɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "traɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "trying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtraɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtraɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "try for"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "try on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "try out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "try out for"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "try to do something"
+            },
+            {
+              "text": "try your best/hardest (to do something)"
+            },
+            {
+              "text": "try doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "desperately",
+                "frantically",
+                "furiously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + try",
+              "items": [
+                "decide to",
+                "dare (somebody) to",
+                "bother to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be just trying to do something",
+                "be only trying to do something",
+                "give up trying"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "试图；努力做或取得某事",
+            "en": "to make an effort to do or get something"
+          },
+          "examples": [
+            {
+              "en": "Maya tried to lift the box, but it was too heavy.",
+              "zh": "玛雅试着搬起箱子，但箱子太重了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "distinction",
+              "zh": "try to do 表示设法做某事；try doing 通常表示做某事看看效果如何。"
+            },
+            {
+              "type": "usage",
+              "zh": "非正式英语中也常说 try and do something，意为设法做某事，如 I'll try and help。"
+            }
+          ],
+          "explanation": {
+            "en": "Trying to do something does not tell you whether you succeed.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "try something"
+            },
+            {
+              "text": "try something on somebody/something"
+            },
+            {
+              "text": "try doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "desperately",
+                "frantically",
+                "furiously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + try",
+              "items": [
+                "decide to",
+                "dare (somebody) to",
+                "bother to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be just trying to do something",
+                "be only trying to do something",
+                "give up trying"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "试用；尝试，以了解是否合适、有效或令人喜欢",
+            "en": "to use or do something to see if it is suitable, effective, or enjoyable"
+          },
+          "examples": [
+            {
+              "en": "Try adding some lemon juice to the soup.",
+              "zh": "试着往汤里加点柠檬汁。"
+            }
+          ],
+          "explanation": {
+            "en": "When you try doing something, you do it to see what happens.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "try + 食物或饮料表示尝一尝，看是否喜欢，如 Try this soup（尝尝这个汤）。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "try somebody (for something)"
+            },
+            {
+              "text": "try something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "审理；审判",
+            "en": "to examine a case in court and decide whether someone is guilty"
+          },
+          "examples": [
+            {
+              "en": "The two men were tried for stealing cars.",
+              "zh": "这两名男子因偷车而受审。"
+            }
+          ],
+          "explanation": {
+            "en": "Being tried does not mean that a person is guilty.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "去（某处）找；向（某人）打听",
+            "en": "to go to or contact a person or place when looking for someone or something"
+          },
+          "examples": [
+            {
+              "en": "If the library doesn't have the book, try the shop across the street.",
+              "zh": "如果图书馆没有这本书，就去街对面的书店找找。"
+            }
+          ],
+          "explanation": {
+            "en": "The person or place after 'try' is who you ask or where you look.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "试着打开（门、窗等），看看是否锁着",
+            "en": "to attempt to open a door or window to see if it is locked"
+          },
+          "examples": [
+            {
+              "en": "She tried the back door, but it was locked.",
+              "zh": "她试着推了推后门，但门锁着。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "do/try your damnedest (to do something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "竭尽全力",
+                "en": "to try as hard as you can to do something"
+              },
+              "examples": [
+                {
+                  "en": "I did my damnedest to finish the report on time.",
+                  "zh": "我竭尽全力按时完成报告。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "do/try your level best (to do something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "尽自己最大的努力",
+                "en": "to do everything you reasonably can to achieve something"
+              },
+              "examples": [
+                {
+                  "en": "We'll do our level best to find you a seat.",
+                  "zh": "我们会尽最大努力帮你找个座位。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not for want/lack of trying",
+          "senses": [
+            {
+              "definition": {
+                "zh": "并非不够努力；已经尽力了",
+                "en": "used to say that someone tried very hard but did not succeed"
+              },
+              "examples": [
+                {
+                  "en": "I haven't found a job, but it's not for lack of trying.",
+                  "zh": "我还没找到工作，但并不是因为我不够努力。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "these things are sent to try us",
+          "senses": [
+            {
+              "definition": {
+                "zh": "这些都是对我们的考验（表示应接受无法改变的不愉快处境）",
+                "en": "used to accept an unpleasant situation that cannot be changed"
+              },
+              "examples": [
+                {
+                  "en": "The train is late again, but these things are sent to try us.",
+                  "zh": "火车又晚点了，不过这也是对我们的考验，还是接受吧。"
+                }
+              ],
+              "explanation": {
+                "en": "This does not have to mean that someone has actually sent the problem.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "tried and tested/trusted (British English) | tried and true (North American English)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "经过考验的；可靠的",
+                "en": "used or depended on successfully before and known to work well"
+              },
+              "examples": [
+                {
+                  "en": "We followed a tried and tested recipe for the cake.",
+                  "zh": "我们照着一个经过验证的食谱做了蛋糕。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "try/do your damnedest (to do something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "竭尽全力",
+                "en": "to try as hard as you can to do something"
+              },
+              "examples": [
+                {
+                  "en": "She tried her damnedest to keep the shop open.",
+                  "zh": "她竭尽全力维持店铺营业。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "try your hand (at something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "初试身手；首次尝试某种活动",
+                "en": "to do an activity for the first time"
+              },
+              "examples": [
+                {
+                  "en": "This weekend I'm going to try my hand at making bread.",
+                  "zh": "这个周末我打算初次尝试做面包。"
+                }
+              ],
+              "explanation": {
+                "en": "The activity does not have to involve using your hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "try it on (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "对某人无礼；耍弄或欺骗某人",
+                "en": "to behave badly toward someone or try to get something from them, knowing they may get angry"
+              },
+              "examples": [
+                {
+                  "en": "He tried it on with the new teacher by claiming he had no homework.",
+                  "zh": "他想蒙骗新来的老师，声称自己没有家庭作业。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式非正式用语，含贬义。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "试图勾引某人；试图与某人发生性关系",
+                "en": "to make sexual advances toward someone"
+              },
+              "examples": [
+                {
+                  "en": "He tried it on with her at the party, but she wasn't interested.",
+                  "zh": "他在聚会上试图勾引她，但她没有兴趣。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式非正式用语。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ],
+            "attitude": [
+              "disapproving"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "try your luck (at something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "碰运气",
+                "en": "to do something involving risk or chance in the hope of succeeding"
+              },
+              "examples": [
+                {
+                  "en": "We tried our luck at fishing, although the weather was poor.",
+                  "zh": "虽然天气不好，我们还是去钓鱼碰碰运气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "try somebody’s patience",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使某人不耐烦；考验某人的耐心",
+                "en": "to make someone feel impatient"
+              },
+              "examples": [
+                {
+                  "en": "His constant questions were beginning to try her patience.",
+                  "zh": "他问个不停，开始让她有些不耐烦了。"
+                }
+              ],
+              "explanation": {
+                "en": "Someone can try your patience without meaning to.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "traɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "traɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "tries"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "try at doing something"
+            },
+            {
+              "text": "try at something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "nice",
+                "another"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + try",
+              "items": [
+                "have",
+                "give something",
+                "be worth"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "try at"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "尝试；努力",
+            "en": "an effort to do or achieve something"
+          },
+          "examples": [
+            {
+              "en": "I couldn't open the jar on my first try.",
+              "zh": "我第一次尝试没能打开这个罐子。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "number": "usually_singular"
+          },
+          "definition": {
+            "zh": "试用；尝试，以了解是否合适或令人喜欢",
+            "en": "a test of something to see if it is suitable or enjoyable"
+          },
+          "examples": [
+            {
+              "en": "I gave the new recipe a try and liked the result.",
+              "zh": "我试了试那个新食谱，对做出来的菜很满意。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "dazzling",
+                "excellent",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + try",
+              "items": [
+                "get",
+                "go over for",
+                "score"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "try against",
+                "try by",
+                "try from"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（橄榄球中的）持球触地得分；达阵",
+            "en": "a score in rugby made by touching the ball down behind the other team's goal line"
+          },
+          "examples": [
+            {
+              "en": "She scored a try just before the end of the match.",
+              "zh": "她在比赛即将结束时达阵得分。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

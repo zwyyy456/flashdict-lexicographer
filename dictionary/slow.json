@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "slow",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sləʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sləʊ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "not fast",
+            "zh": "速度低"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "prove",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "slow and steady"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "缓慢的；迟缓的；耗时的",
+                "en": "moving, happening, or doing something without much speed"
+              },
+              "examples": [
+                {
+                  "en": "The slow growth of the trees surprised the new gardener.",
+                  "zh": "树木生长缓慢，让新来的园丁感到意外。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "慢速的；不适合快速行驶的",
+                "en": "not moving fast, or not allowing people to travel fast"
+              },
+              "examples": [
+                {
+                  "en": "We took the slow road through the mountains.",
+                  "zh": "我们走了那条车速上不去的山路。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "with delay",
+            "zh": "拖延"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "slow to do something"
+                },
+                {
+                  "text": "slow in doing something"
+                },
+                {
+                  "text": "slow doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "迟迟不做的；不愿立即做的",
+                "en": "not doing something as soon as one could or should"
+              },
+              "examples": [
+                {
+                  "en": "The company was slow to answer the customers' complaints.",
+                  "zh": "这家公司迟迟没有回应顾客的投诉。"
+                }
+              ],
+              "explanation": {
+                "en": "Slow to do something focuses on when the action happens, rather than how long it takes.",
+                "priority": "high"
+              },
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义作表语，不置于名词前。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not clever",
+            "zh": "不聪明"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1"
+                }
+              },
+              "definition": {
+                "zh": "理解慢的；学习迟钝的",
+                "en": "not quick to learn or understand things"
+              },
+              "examples": [
+                {
+                  "en": "I was slow at maths when I was a child.",
+                  "zh": "我小时候学数学比较慢。"
+                }
+              ],
+              "explanation": {
+                "en": "Calling a person slow can sound unkind.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not busy",
+            "zh": "不忙碌"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "冷清的；不忙碌的；没什么事发生的",
+                "en": "not busy, with few customers or little happening"
+              },
+              "examples": [
+                {
+                  "en": "It was a slow afternoon at the café, so we cleaned the shelves.",
+                  "zh": "咖啡馆那天下午很冷清，所以我们把架子擦了擦。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "watch/clock",
+            "zh": "表；钟"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              },
+              "definition": {
+                "zh": "（钟表）慢的",
+                "en": "showing a time earlier than the correct time"
+              },
+              "examples": [
+                {
+                  "en": "My watch is five minutes slow, so I need to reset it.",
+                  "zh": "我的手表慢了五分钟，得重新调一下。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in photography",
+            "zh": "摄影"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（胶片）感光慢的",
+                "en": "used about film that does not react easily to light"
+              },
+              "examples": [
+                {
+                  "en": "She used slow film to photograph the beach in bright sunlight.",
+                  "zh": "她用低感光度胶片拍摄阳光明媚的海滩。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be quick/slow on the uptake",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "领悟得快／慢",
+                "en": "to understand something quickly or slowly"
+              },
+              "examples": [
+                {
+                  "en": "I was slow on the uptake and didn't get the joke at first.",
+                  "zh": "我反应有点慢，一开始没听懂那个笑话。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "do a slow burn",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "North American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "慢慢生起气来",
+                "en": "to become angry little by little"
+              },
+              "examples": [
+                {
+                  "en": "Dad did a slow burn as he listened to the unfair accusations.",
+                  "zh": "爸爸听着那些不公正的指责，怒火慢慢升了起来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, burn refers to anger, not fire.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "quick/slow off the mark",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（对情况）反应敏捷／迟缓",
+                "en": "quick or slow to react to a situation"
+              },
+              "examples": [
+                {
+                  "en": "The shop was slow off the mark when demand for the new toy grew.",
+                  "zh": "那款新玩具的需求增加时，这家商店反应迟了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "a slow oven",
+          "senses": [
+            {
+              "definition": {
+                "zh": "低温烤箱",
+                "en": "an oven set to a low temperature"
+              },
+              "examples": [
+                {
+                  "en": "Leave the tomatoes in a slow oven for several hours.",
+                  "zh": "把番茄放在低温烤箱里烤几个小时。"
+                }
+              ],
+              "explanation": {
+                "en": "A slow oven has a low temperature; it is not an oven that takes a long time to heat up.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sləʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sləʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "slows",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sləʊz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sləʊz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "slowed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sləʊd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sləʊd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "slowed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sləʊd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sləʊd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "slowing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsləʊɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsləʊɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "slow down"
+            },
+            {
+              "text": "slow up"
+            },
+            {
+              "text": "slow somebody/something"
+            },
+            {
+              "text": "slow somebody/something down/up"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "markedly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + slow",
+              "items": [
+                "begin to",
+                "try to",
+                "be expected to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "slow to a crawl",
+                "slow to a snail’s pace",
+                "slow to a walk"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "（使）放慢；（使）减缓",
+            "en": "to become less fast or active, or make someone or something do so"
+          },
+          "examples": [
+            {
+              "en": "The driver slowed down as the road became icy.",
+              "zh": "路面开始结冰，司机便放慢了车速。"
+            },
+            {
+              "en": "A lack of workers slowed the building project.",
+              "zh": "人手不足拖慢了建筑工程的进度。"
+            }
+          ],
+          "explanation": {
+            "en": "Without an object, slow means to become less fast; with an object, it means to make someone or something less fast.",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sləʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sləʊ"
+          }
+        ]
+      },
+      "pos": "adverb",
+      "senses": [
+        {
+          "definition": {
+            "zh": "缓慢地；慢速地",
+            "en": "at a low speed"
+          },
+          "examples": [
+            {
+              "en": "Drive slow near the school entrance.",
+              "zh": "靠近学校入口时请慢行。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "作副词时，slow 常用于非正式语言和路标；slowly 更常用。比较级可用 slower 或 more slowly。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "go slow (on something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（对某事）热情减退",
+                "en": "to become less eager to achieve something"
+              },
+              "examples": [
+                {
+                  "en": "The council has gone slow on its plan to build a new library.",
+                  "zh": "市议会对建设新图书馆的计划热情减退了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, go slow on something describes a loss of eagerness, not slow physical movement.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

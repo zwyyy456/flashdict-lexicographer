@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "scan",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "skæn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "skæn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "scans",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skænz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skænz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "scanned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skænd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skænd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "scanned",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "skænd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "skænd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "scanning",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈskænɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈskænɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "scan in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "scan into"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "scan something for something"
+            },
+            {
+              "text": "scan something"
+            },
+            {
+              "text": "scan through something (for something)"
+            },
+            {
+              "text": "scan for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "anxiously",
+                "frantically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "across",
+                "around"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "浏览；粗略地读",
+            "en": "to read something quickly without paying close attention to every part"
+          },
+          "examples": [
+            {
+              "en": "Maya scanned the menu for a dish without meat.",
+              "zh": "玛雅浏览菜单，寻找不含肉的菜。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "scan something for something"
+            },
+            {
+              "text": "scan something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "anxiously",
+                "frantically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "across",
+                "around"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "仔细察看；审视",
+            "en": "to look over something carefully, often quickly and in search of a particular person or thing"
+          },
+          "examples": [
+            {
+              "en": "He scanned the crowd for his daughter's red coat.",
+              "zh": "他仔细察看人群，寻找女儿穿的红外套。"
+            }
+          ],
+          "explanation": {
+            "en": "Scanning a place means looking over it carefully, while scanning a text means reading it quickly.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "scan something"
+            },
+            {
+              "text": "scan something into something"
+            },
+            {
+              "text": "scan in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "automatically",
+                "digitally",
+                "electronically"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "扫描（图片或文件，以存入计算机）",
+            "en": "to use a scanner to make a digital copy of a picture or document"
+          },
+          "examples": [
+            {
+              "en": "Please scan the signed form and save it on the computer.",
+              "zh": "请把签好字的表格扫描后存到电脑里。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "scan something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "用仪器扫描（物体或身体部位）",
+            "en": "to use a special machine to produce an image of an object or part of the body"
+          },
+          "examples": [
+            {
+              "en": "The doctor scanned her knee to see what was causing the pain.",
+              "zh": "医生扫描了她的膝盖，查看疼痛的原因。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "scan something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "扫过；扫掠（某一区域）",
+            "en": "to move across an area, as a beam of light does"
+          },
+          "examples": [
+            {
+              "en": "A narrow beam of light scanned the dark water.",
+              "zh": "一束窄窄的光扫过黑暗的水面。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "scan (something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "扫描（程序或文件以查找病毒）",
+            "en": "to check a computer program or document for a virus"
+          },
+          "examples": [
+            {
+              "en": "The software scans each file for viruses before opening it.",
+              "zh": "软件会在打开每个文件前扫描其中是否有病毒。"
+            }
+          ],
+          "explanation": {
+            "en": "Scanning for viruses means checking for them, not necessarily removing them.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "符合诗歌格律",
+            "en": "to have the regular pattern of beats required in poetry"
+          },
+          "examples": [
+            {
+              "en": "The last line does not scan unless you leave out a word.",
+              "zh": "最后一行得去掉一个词才符合格律。"
+            }
+          ],
+          "explanation": {
+            "en": "Whether a line scans depends on its pattern of beats, not on whether it rhymes.",
+            "priority": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "skæn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "skæn"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "body",
+                "whole-body",
+                "bone"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + scan",
+              "items": [
+                "get",
+                "have",
+                "obtain"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "scan + verb",
+              "items": [
+                "confirm something",
+                "indicate something",
+                "reveal something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "scan + noun",
+              "items": [
+                "data",
+                "results"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "scan of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（医疗）扫描检查",
+            "en": "a medical test that uses a machine to make a picture of the inside of the body"
+          },
+          "examples": [
+            {
+              "en": "A scan of his chest showed that his lungs were healthy.",
+              "zh": "胸部扫描检查显示他的肺很健康。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "cursory",
+                "quick"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "scan of"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "浏览；快速查阅",
+            "en": "a quick reading of something written or printed, usually to find something"
+          },
+          "examples": [
+            {
+              "en": "A quick scan of the notice showed that the meeting had moved to Friday.",
+              "zh": "快速看了一眼通知后，发现会议改到了周五。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

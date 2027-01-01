@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "quotation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kwəʊˈteɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kwəʊˈteɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "quotation from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "famous",
+                "memorable",
+                "direct"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + quotation",
+              "items": [
+                "take",
+                "attribute",
+                "cite"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "quotation + verb",
+              "items": [
+                "come from something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "quotation + noun",
+              "items": [
+                "marks"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "quotation from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          },
+          "definition": {
+            "zh": "引语；引文：从书籍、演讲等中摘取并重复的有趣或有用的话",
+            "en": "words taken from a book, speech, or other source and repeated because they are interesting or useful"
+          },
+          "examples": [
+            {
+              "en": "She opened her talk with a quotation from a children's book.",
+              "zh": "她以一段儿童读物中的引文作为演讲的开场。"
+            }
+          ],
+          "explanation": {
+            "en": "A quotation repeats the original words, rather than just their meaning.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "引用；引述：重复别人写过或说过的话的行为",
+            "en": "the act of repeating useful or interesting words that someone else has written or said"
+          },
+          "examples": [
+            {
+              "en": "The direct quotation of the witness's words helped establish what she meant.",
+              "zh": "直接引用证人的原话有助于确定她的意思。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "written",
+                "free",
+                "detailed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + quotation",
+              "items": [
+                "give (somebody)",
+                "provide (somebody with)",
+                "supply (somebody with)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "quotation for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "register": [
+              "rather formal"
+            ]
+          },
+          "definition": {
+            "zh": "报价；估价：说明某项工作需要多少费用的报价单或报价说明",
+            "en": "a statement saying how much a particular piece of work will cost"
+          },
+          "examples": [
+            {
+              "en": "We asked three builders for quotations for repairing the roof.",
+              "zh": "我们请了三位建筑工人对屋顶维修工程报价。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（货物或股票的）行情；市价；牌价",
+            "en": "a statement showing the current price of goods or shares"
+          },
+          "examples": [
+            {
+              "en": "The latest quotation for copper appeared on the trading screen.",
+              "zh": "铜的最新行情显示在交易屏幕上。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

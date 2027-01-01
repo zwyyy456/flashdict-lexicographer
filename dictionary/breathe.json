@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "breathe",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "briːð"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "briːð"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "breathes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "briːðz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "briːðz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "breathed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "briːðd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "briːðd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "breathed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "briːðd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "briːðd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "breathing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbriːðɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbriːðɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "breathe in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "breathe out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "air/breath",
+            "zh": "空气；呼吸"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "breathe something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "fast",
+                    "quickly",
+                    "rapidly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + breathe",
+                  "items": [
+                    "can",
+                    "can barely",
+                    "can hardly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "through"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "呼吸；吸入并呼出（空气）",
+                "en": "to take air into your lungs and then send it out again"
+              },
+              "examples": [
+                {
+                  "en": "The child was breathing slowly in her sleep.",
+                  "zh": "孩子睡着时呼吸缓慢。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "breathe something (+ adv./prep.)"
+                },
+                {
+                  "text": "breathe on somebody/something"
+                },
+                {
+                  "text": "breathe something over somebody"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "呼出，吐出（气味、声音、空气、烟等）",
+                "en": "to send air, smoke, a smell, or a sound out of your mouth"
+              },
+              "examples": [
+                {
+                  "en": "He breathed smoke out through the open window.",
+                  "zh": "他朝敞开的窗外吐出烟雾。"
+                }
+              ],
+              "explanation": {
+                "en": "To breathe smoke in is to take it into your lungs; to breathe it out is to send it out of your mouth.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "say quietly",
+            "zh": "低声说"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "+ speech"
+                },
+                {
+                  "text": "breathe something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "huskily",
+                    "quietly",
+                    "softly"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "低声说",
+                "en": "to say something very quietly"
+              },
+              "examples": [
+                {
+                  "en": "“I'm here,” she breathed into his ear.",
+                  "zh": "“我在这儿。”她在他耳边轻声说道。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of wine",
+            "zh": "酒"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（葡萄酒开瓶后）通气飘香",
+                "en": "to be left open to the air before being drunk, as wine"
+              },
+              "examples": [
+                {
+                  "en": "Let the red wine breathe for a while before dinner.",
+                  "zh": "晚饭前让红葡萄酒醒一会儿。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of cloth/skin",
+            "zh": "布料；皮肤"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（布料、皮肤等）透气",
+                "en": "to let air pass through or reach it, as cloth or skin"
+              },
+              "examples": [
+                {
+                  "en": "These cotton shoes let your feet breathe in hot weather.",
+                  "zh": "这双棉布鞋在热天能让你的脚透气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "feeling/quality",
+            "zh": "感觉；品质"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "breathe something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "充满，散发（某种感情或品质）",
+                "en": "to be full of a particular feeling or quality"
+              },
+              "examples": [
+                {
+                  "en": "Every page of her book breathes hope.",
+                  "zh": "她的书字里行间都洋溢着希望。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "breathe (easily/freely) again",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（不愉快或可怕的事结束后）重新放下心来",
+                "en": "to be able to relax once a difficult or worrying experience is over"
+              },
+              "examples": [
+                {
+                  "en": "We could breathe freely again when the storm finally passed.",
+                  "zh": "暴风雨终于过去，我们又能放下心来了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常说 breathe a sigh of relief，表示担忧或恐惧解除，松了一口气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "breathe down somebody’s neck",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "紧盯着某人做事，使其紧张或心烦",
+                "en": "to watch someone so closely that they feel nervous or annoyed"
+              },
+              "examples": [
+                {
+                  "en": "I can't work with my boss breathing down my neck all day.",
+                  "zh": "老板整天紧盯着我，我没法工作。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The person breathing down someone's neck is the one watching, not the one being watched.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "breathe/rest/sleep easy",
+          "senses": [
+            {
+              "definition": {
+                "zh": "放宽心；不再担忧",
+                "en": "to relax and stop worrying"
+              },
+              "examples": [
+                {
+                  "en": "You can breathe easy: all your files are safe.",
+                  "zh": "你可以放心了：你的文件都很安全。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "breathe your last",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "咽下最后一口气；去世",
+                "en": "to die"
+              },
+              "examples": [
+                {
+                  "en": "The old sailor breathed his last at home, surrounded by family.",
+                  "zh": "老水手在家人的陪伴下，在家中咽下了最后一口气。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "breathe (new) life into something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "给……注入（新的）活力；使……有起色",
+                "en": "to give something fresh energy or make it more interesting, for example by introducing new ideas"
+              },
+              "examples": [
+                {
+                  "en": "The new team breathed life into the town's quiet arts festival.",
+                  "zh": "新团队为小镇冷清的艺术节注入了活力。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing does not need to be alive; 'life' here means new energy and interest.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "live and breathe something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "热衷于；一心扑在……上",
+                "en": "to be very enthusiastic about something"
+              },
+              "examples": [
+                {
+                  "en": "Maya lives and breathes jazz, even on her days off.",
+                  "zh": "玛雅对爵士乐十分痴迷，即使休息日也不例外。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "not breathe a word",
+          "senses": [
+            {
+              "definition": {
+                "zh": "守口如瓶；不向任何人透露",
+                "en": "to tell no one at all about something secret"
+              },
+              "examples": [
+                {
+                  "en": "Don't breathe a word about the surprise party to Leo.",
+                  "zh": "别向利奥透露惊喜派对的半点消息。"
+                }
+              ],
+              "explanation": {
+                "en": "You can still talk about other things; you must keep the particular secret.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "breathe fire",
+          "senses": [
+            {
+              "definition": {
+                "zh": "大发雷霆；怒气冲冲地说话行事",
+                "en": "to speak and behave in a very angry way"
+              },
+              "examples": [
+                {
+                  "en": "The coach was breathing fire after the team missed the bus.",
+                  "zh": "球队错过大巴后，教练大发雷霆。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, there is no real fire; the phrase describes someone's anger.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

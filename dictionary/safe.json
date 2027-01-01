@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "safe",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪf"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "protected",
+            "zh": "受保护"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "safe from somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "better safe than sorry",
+                    "play it safe",
+                    "play safe"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              },
+              "definition": {
+                "zh": "安全的；不受伤害、损失等威胁的",
+                "en": "protected from danger, harm, or loss"
+              },
+              "examples": [
+                {
+                  "en": "The children felt safe from the storm inside the shelter.",
+                  "zh": "孩子们在避难所里觉得很安全，不会受到暴风雨的威胁。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'safe from something', the words after 'from' name the danger, not the protection.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "without physical danger",
+            "zh": "对身体无害"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "safe to do something"
+                },
+                {
+                  "text": "safe for somebody/something"
+                },
+                {
+                  "text": "safe for somebody to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "better safe than sorry",
+                    "play it safe",
+                    "play safe"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "不会造成身体伤害的；安全的",
+                "en": "not likely to cause physical harm"
+              },
+              "examples": [
+                {
+                  "en": "The water is safe to drink after it has been boiled.",
+                  "zh": "这水煮沸后就可以安全饮用了。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'safe to do', the subject can be the thing the action is done to, rather than the person doing it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not harmed/lost",
+            "zh": "没有受伤／丢失"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "better safe than sorry",
+                    "play it safe",
+                    "play safe"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "未受伤害的；未受损或未丢失的",
+                "en": "not harmed, damaged, or lost"
+              },
+              "examples": [
+                {
+                  "en": "The missing dog was found safe and well.",
+                  "zh": "那只走失的狗被找到了，安然无恙。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "place",
+            "zh": "地方"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "better safe than sorry",
+                    "play it safe",
+                    "play safe"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "安全的；不大可能发生危险或丢失东西的",
+                "en": "where a person or thing is unlikely to be harmed or lost"
+              },
+              "examples": [
+                {
+                  "en": "Leave the spare key in a safe place until I get back.",
+                  "zh": "把备用钥匙放在安全的地方，等我回来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "without risk",
+            "zh": "无风险"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "safe to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "seem"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "better safe than sorry",
+                    "play it safe",
+                    "play safe"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "风险小的；不大可能出错或冒犯人的",
+                "en": "involving little risk and unlikely to be wrong or upset anyone"
+              },
+              "examples": [
+                {
+                  "en": "The weather seemed a safe subject to discuss at dinner.",
+                  "zh": "吃饭时谈天气似乎是个不容易引起争议的话题。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'safe' can describe a choice with little risk of problems, even when physical harm is not involved.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "person",
+            "zh": "人"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "usually before noun"
+                ]
+              },
+              "definition": {
+                "zh": "谨慎的；做事小心的",
+                "en": "careful when doing an activity"
+              },
+              "examples": [
+                {
+                  "en": "She's a safe driver who always checks her mirrors.",
+                  "zh": "她开车很谨慎，总会查看后视镜。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "law",
+            "zh": "法律"
+          },
+          "senses": [
+            {
+              "definition": {
+                "en": "based on strong enough evidence to be accepted as correct",
+                "zh": "（法律用语）有充分证据支持的"
+              },
+              "examples": [
+                {
+                  "en": "The court decided that the conviction was safe because the evidence was strong.",
+                  "zh": "法院认定证据充分，足以支持该定罪。"
+                }
+              ],
+              "explanation": {
+                "en": "In law, a safe decision has enough evidence to support it, rather than being protected from danger.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "approving",
+            "zh": "赞同；满意"
+          },
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "很好的；不错的",
+                "en": "used by young people to say they like or approve of someone or something"
+              },
+              "examples": [
+                {
+                  "en": "That new track is safe!",
+                  "zh": "那首新歌真棒！"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国非正式用语，多见于年轻人。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'safe' expresses approval rather than saying that someone or something is free from danger.",
+                "priority": "high"
+              }
+            },
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "used to accept an offer (especially by young people), or to say that something is fine and there is no problem",
+                "zh": "可以；好啊（尤为年轻人用来接受提议）；挺好；没问题"
+              },
+              "examples": [
+                {
+                  "en": "“Want a lift home?” “Safe, thanks!”",
+                  "zh": "“要我开车送你回家吗？”“好啊，谢谢！”"
+                },
+                {
+                  "en": "“Sorry I’m a bit late.” “Safe, mate.”",
+                  "zh": "“抱歉我来晚了一点。”“没事，哥们儿。”"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式非正式口语，接受提议的用法常见于年轻人。也可用于表示事情没问题。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "better safe than sorry",
+          "senses": [
+            {
+              "definition": {
+                "zh": "宁可事先谨慎，也不要事后后悔",
+                "en": "it is better to be extra careful than to risk a bad result"
+              },
+              "examples": [
+                {
+                  "en": "I'll take an umbrella, even if it doesn't rain. Better safe than sorry.",
+                  "zh": "即使不下雨，我也要带把伞。小心总比后悔好。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a good/safe/sure bet",
+          "senses": [
+            {
+              "definition": {
+                "zh": "很可能发生或成功的事；很可能合适的选择",
+                "en": "something likely to happen, succeed, or be suitable"
+              },
+              "examples": [
+                {
+                  "en": "For a birthday gift, a book by her favourite writer is a safe bet.",
+                  "zh": "作为生日礼物，选一本她最喜欢的作家写的书应该不会错。"
+                }
+              ],
+              "explanation": {
+                "en": "You can call something a safe bet without talking about a real bet.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in safe hands | in the safe hands of somebody",
+          "senses": [
+            {
+              "definition": {
+                "zh": "受到可靠的人妥善照顾",
+                "en": "being looked after well by someone you can trust"
+              },
+              "examples": [
+                {
+                  "en": "The baby is in safe hands with her grandmother.",
+                  "zh": "宝宝由奶奶照顾，我们很放心。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "on the safe side",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为稳妥起见；以防万一",
+                "en": "being especially careful to avoid a possible problem"
+              },
+              "examples": [
+                {
+                  "en": "I made an extra copy of the file, just to be on the safe side.",
+                  "zh": "为保险起见，我把文件多复制了一份。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "play (it) safe",
+          "senses": [
+            {
+              "definition": {
+                "zh": "谨慎行事；避免冒险",
+                "en": "to act carefully and avoid taking risks"
+              },
+              "examples": [
+                {
+                  "en": "We played it safe and stayed indoors during the storm.",
+                  "zh": "为安全起见，暴风雨期间我们待在室内。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(as) safe as houses",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "非常安全的",
+                "en": "very safe"
+              },
+              "examples": [
+                {
+                  "en": "Your documents are as safe as houses in this locked drawer.",
+                  "zh": "你的文件放在这个上锁的抽屉里非常安全。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英国英语。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can be 'as safe as houses' without being a house.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "safe in the knowledge that",
+          "senses": [
+            {
+              "definition": {
+                "zh": "确信……而感到放心",
+                "en": "feeling confident because you know something is true or will happen"
+              },
+              "examples": [
+                {
+                  "en": "She left for work safe in the knowledge that her cat had plenty of food.",
+                  "zh": "她知道猫有充足的食物，便放心地去上班了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a safe pair of hands",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "办事可靠的人",
+                "en": "a person you can trust to do a job well"
+              },
+              "examples": [
+                {
+                  "en": "We need a safe pair of hands to manage the project while Lee is away.",
+                  "zh": "李不在的时候，我们需要一个办事可靠的人来管理这个项目。"
+                }
+              ],
+              "explanation": {
+                "en": "A safe pair of hands is one reliable person, not two people or just their hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪf"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bank",
+                "hotel",
+                "office"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + safe",
+              "items": [
+                "open",
+                "close",
+                "lock"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "保险箱；保险柜",
+            "en": "a strong metal box or cupboard with a special lock for keeping valuable things"
+          },
+          "examples": [
+            {
+              "en": "The shop owner locked the day's cash in the safe.",
+              "zh": "店主把当天的现金锁进了保险柜。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      }
+    },
+    {
+      "pos": "interjection",
+      "labels": {
+        "region": [
+          "British English"
+        ],
+        "register": [
+          "informal"
+        ]
+      },
+      "senses": [
+        {
+          "definition": {
+            "zh": "嗨；喂",
+            "en": "used by young people to greet someone"
+          },
+          "examples": [
+            {
+              "en": "Safe, Maya! I haven't seen you in ages.",
+              "zh": "嗨，玛雅！好久没见你了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国非正式用语，多见于年轻人。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

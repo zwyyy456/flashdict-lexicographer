@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cottage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkɒtɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkɑːtɪdʒ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a cottage"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "humble",
+                "little",
+                "simple"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cottage",
+              "items": [
+                "have",
+                "own",
+                "live in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cottage + noun",
+              "items": [
+                "home",
+                "garden",
+                "industry"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the cottage"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "小屋；（尤指）乡村小屋",
+            "en": "a small house, especially one in the country"
+          },
+          "examples": [
+            {
+              "en": "They live in a stone cottage near the village.",
+              "zh": "他们住在村子附近的一座石头小屋里。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "prediction",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪˈdɪkʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪˈdɪkʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "prediction about/on something"
+            },
+            {
+              "text": "prediction that…"
+            },
+            {
+              "text": "prediction of something"
+            },
+            {
+              "text": "prediction for somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "correct",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + prediction",
+              "items": [
+                "make",
+                "give",
+                "offer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "prediction + verb",
+              "items": [
+                "prove something",
+                "turn out to be something",
+                "be borne out"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "amid predictions",
+                "contrary to a/​the prediction",
+                "despite a/​the prediction"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "预测；预言；预测的行为",
+            "en": "a statement about what you think will happen, or the act of making one"
+          },
+          "examples": [
+            {
+              "en": "Maya's prediction that the river would flood came true.",
+              "zh": "玛雅关于河水会泛滥的预测应验了。"
+            },
+            {
+              "en": "Prediction of the storm's path became easier with better weather data.",
+              "zh": "有了更准确的气象数据，预测风暴路径变得容易了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

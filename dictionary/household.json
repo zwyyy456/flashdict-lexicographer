@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "household",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhaʊshəʊld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhaʊshəʊld"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "average",
+                "domestic",
+                "private"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + household",
+              "items": [
+                "maintain",
+                "manage",
+                "run"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "household + noun",
+              "items": [
+                "appliance",
+                "contents",
+                "furniture"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the head of the household"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "一家人；一户（同住一处的所有人）",
+            "en": "all the people who live together in one house or flat"
+          },
+          "examples": [
+            {
+              "en": "Everyone in the household takes turns cooking dinner.",
+              "zh": "家里的每个人都轮流做晚饭。"
+            }
+          ],
+          "explanation": {
+            "en": "The people in a household do not have to be related to each other.",
+            "priority": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "senses": [
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "家庭的；家用的；家务的",
+            "en": "relating to looking after a home and the people living in it"
+          },
+          "examples": [
+            {
+              "en": "Keep household cleaning products away from young children.",
+              "zh": "把家用清洁产品放在小孩子够不着的地方。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "只用于名词前。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "be a household name/word",
+          "senses": [
+            {
+              "definition": {
+                "en": "to be known by almost everyone",
+                "zh": "家喻户晓；广为人知"
+              },
+              "examples": [
+                {
+                  "en": "The singer became a household name after the show.",
+                  "zh": "参加那档节目后，这位歌手成了家喻户晓的人物。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

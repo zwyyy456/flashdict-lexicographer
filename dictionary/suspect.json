@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "suspect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səˈspekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səˈspekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "suspects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈspekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈspekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "suspected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈspektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈspektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "suspected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈspektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈspektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "suspecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səˈspektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səˈspektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "suspect something"
+            },
+            {
+              "text": "suspect (that)…"
+            },
+            {
+              "text": "it is suspected that…"
+            },
+            {
+              "text": "suspect somebody/something to be/have something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "strongly",
+                "rather",
+                "rightly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + suspect",
+              "items": [
+                "begin to",
+                "have reason to",
+                "have reasons to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be widely suspected"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "猜想；觉得（尤指坏事可能属实或发生）",
+            "en": "to think something is probably true or likely to happen, especially something bad, without proof"
+          },
+          "examples": [
+            {
+              "en": "I suspect the storm will delay our flight.",
+              "zh": "我觉得暴风雨可能会使我们的航班延误。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "suspect somebody/something of something"
+            },
+            {
+              "text": "suspect somebody/something of doing something"
+            },
+            {
+              "text": "suspect somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "rightly",
+                "wrongly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "have grounds for suspecting somebody/​something",
+                "have grounds to suspect somebody/​something",
+                "have reason to suspect somebody/​something"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "怀疑（某人有罪或做了错事）",
+            "en": "to think someone may have done something wrong, without proof"
+          },
+          "examples": [
+            {
+              "en": "The police suspected him of stealing the painting.",
+              "zh": "警方怀疑他偷了那幅画。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'suspect someone of doing something', the person after 'suspect' is the one who may have done it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "suspect something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "怀疑……有问题；不信任",
+            "en": "to feel that something may be wrong, dishonest or illegal, without proof"
+          },
+          "examples": [
+            {
+              "en": "I suspect the numbers in this report; they seem too perfect.",
+              "zh": "我觉得这份报告中的数字有问题，它们看起来太完美了。"
+            }
+          ],
+          "explanation": {
+            "en": "When you suspect a piece of information, you think it may be wrong, not that it is probably true.",
+            "priority": "high"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "表示猜想或怀疑时，suspect 通常不用进行式。"
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsʌspekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsʌspekt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "chief",
+                "key",
+                "main"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + suspect",
+              "items": [
+                "have",
+                "identify (somebody as)",
+                "name (somebody as)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "suspect for",
+                "suspect in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "嫌疑人；可疑对象",
+            "en": "a person thought to have committed a crime or done something wrong"
+          },
+          "examples": [
+            {
+              "en": "Police questioned a suspect after the shop was robbed.",
+              "zh": "商店遭抢劫后，警方盘问了一名嫌疑人。"
+            }
+          ],
+          "explanation": {
+            "en": "A suspect is not necessarily guilty of a crime.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the usual suspects",
+          "senses": [
+            {
+              "definition": {
+                "zh": "惯常做某事的人；通常在某事之列的人",
+                "en": "the people you normally expect to take part in or be involved in something"
+              },
+              "examples": [
+                {
+                  "en": "The usual suspects stayed late to clean up after the party.",
+                  "zh": "聚会后，留下来打扫的还是那几个老面孔。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可指通常涉及或需要用到的事物。"
+                }
+              ],
+              "explanation": {
+                "en": "The usual suspects can be involved in any kind of activity, not just a crime.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsʌspekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsʌspekt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "possibly false or dishonest, and therefore difficult to trust",
+            "zh": "不可信的；靠不住的；可能不诚实的"
+          },
+          "examples": [
+            {
+              "en": "The study's results are suspect because the sample was so small.",
+              "zh": "这项研究的样本太小，因此其结果不可靠。"
+            },
+            {
+              "en": "His business practices seemed suspect to the auditors.",
+              "zh": "审计人员觉得他的经营手法可能有欺骗性。"
+            }
+          ],
+          "explanation": {
+            "en": "Suspect expresses doubt about truth or honesty, without proving that something is false or dishonest.",
+            "priority": "medium"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "look",
+                "seem"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "可疑的；可能有危险或违法的",
+            "en": "thought to be possibly dangerous or illegal"
+          },
+          "examples": [
+            {
+              "en": "The station was closed after a suspect package was found.",
+              "zh": "发现可疑包裹后，车站关闭了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "指可能含炸弹、违禁品或危险物品时，只用于名词前，如 a suspect package。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "有问题的；可能运转不佳的",
+            "en": "likely to have problems or not work well"
+          },
+          "examples": [
+            {
+              "en": "The team's defence looked suspect whenever their rivals attacked.",
+              "zh": "每当对手进攻，这支球队的防守就显得不太稳固。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

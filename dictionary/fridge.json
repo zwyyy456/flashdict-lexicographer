@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fridge",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "frɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "frɪdʒ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the fridge"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "domestic",
+                "walk-in",
+                "empty"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fridge",
+              "items": [
+                "raid",
+                "fill",
+                "stock"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "fridge + noun",
+              "items": [
+                "door",
+                "magnet"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in the fridge"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "冰箱；冷藏食物和饮料的电器",
+            "en": "an electrical appliance that keeps food and drinks cold so they stay fresh"
+          },
+          "examples": [
+            {
+              "en": "Put the milk back in the fridge so it stays fresh.",
+              "zh": "把牛奶放回冰箱，这样才能保持新鲜。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "especially British English"
+        ]
+      }
+    }
+  ]
+}

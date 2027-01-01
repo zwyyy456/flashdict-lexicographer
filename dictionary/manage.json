@@ -1,0 +1,689 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "manage",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmænɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmænɪdʒ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "manages",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmænɪdʒɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmænɪdʒɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "managed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmænɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmænɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "managed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmænɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmænɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "managing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmænɪdʒɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmænɪdʒɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "business/team",
+            "zh": "公司；队伍"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "effectively",
+                    "efficiently",
+                    "properly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be difficult to",
+                    "be easy to",
+                    "learn (how) to"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "管理，负责（企业、团队、组织等）",
+                "en": "to be in charge of a business, team, organization, or similar thing"
+              },
+              "examples": [
+                {
+                  "en": "Maya manages a team of ten nurses.",
+                  "zh": "玛雅管理着一支由十名护士组成的团队。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "do something difficult",
+            "zh": "做难做的事"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "perfectly well",
+                    "very well"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be able to",
+                    "can",
+                    "have to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on",
+                    "without"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "manage on your own"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "设法做成，勉力完成（尤指困难的事）",
+                "en": "to succeed in doing something, especially when it is difficult"
+              },
+              "examples": [
+                {
+                  "en": "After several attempts, I managed to open the heavy door.",
+                  "zh": "试了好几次后，我终于设法打开了那扇沉重的门。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示设法做成某事时，用 manage to do something，不用 manage doing something。"
+                }
+              ],
+              "explanation": {
+                "en": "If you managed to do something, you succeeded, rather than just tried.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "manage something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "成功取得；设法达到；勉力做出",
+                "en": "to succeed in achieving, obtaining or producing something"
+              },
+              "examples": [
+                {
+                  "en": "Though she felt sad, Lena managed a smile for the children.",
+                  "zh": "尽管心里难过，莉娜还是对孩子们挤出了一个微笑。"
+                }
+              ],
+              "explanation": {
+                "en": "If you manage a smile, you succeed in smiling, rather than control a smile.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "deal with problems",
+            "zh": "处理问题"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage with/without somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "perfectly well",
+                    "very well"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be able to",
+                    "can",
+                    "have to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on",
+                    "without"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "manage on your own"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "应付，处理（问题或困难局面）",
+                "en": "to deal successfully with problems or a difficult situation"
+              },
+              "examples": [
+                {
+                  "en": "I can manage without a car while mine is being repaired.",
+                  "zh": "我的车在维修期间，没有车我也能应付。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "口语中也可表示不需要帮助就能做成某事，可单独用或带宾语：I can manage, thanks.（谢谢，我自己能行。）Can you manage that suitcase?（那个行李箱你自己拿得动吗？）此外，can manage 加宾语还可指体力或健康状况足以应付某事，如 She can manage the stairs now.（她现在能上下楼梯了。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "money/time/information",
+            "zh": "金钱；时间；信息"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage on something"
+                },
+                {
+                  "text": "manage with something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "perfectly well",
+                    "very well"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be able to",
+                    "can",
+                    "have to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on",
+                    "without"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "manage on your own"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（靠有限的钱、支持、睡眠等）勉强维持生活",
+                "en": "to live or get by with very little money, support, sleep, or something similar"
+              },
+              "examples": [
+                {
+                  "en": "After losing her job, she managed on a small income from sewing.",
+                  "zh": "失业后，她靠做缝纫活挣的一点收入勉强维持生活。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'manage on something', the thing after 'on' is what you use to get by.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "manage something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "nicely",
+                    "perfectly well",
+                    "very well"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be able to",
+                    "can",
+                    "have to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on",
+                    "without"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "manage on your own"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "合理使用，妥善安排（金钱、时间、信息等）",
+                "en": "to use or arrange money, time, information, or similar things sensibly"
+              },
+              "examples": [
+                {
+                  "en": "He manages his time carefully when he has several projects.",
+                  "zh": "同时有几个项目时，他会仔细安排自己的时间。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "manage something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "（在某个时间）有空做，能安排",
+                "en": "to be able to do something at a particular time"
+              },
+              "examples": [
+                {
+                  "en": "Can you manage a meeting at three on Thursday?",
+                  "zh": "你星期四三点能安排开会吗？"
+                }
+              ],
+              "explanation": {
+                "en": "If you can manage a meeting at a certain time, you can fit it into your schedule; you are not necessarily in charge of it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "control",
+            "zh": "控制"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "effectively",
+                    "efficiently",
+                    "properly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + manage",
+                  "items": [
+                    "be difficult to",
+                    "be easy to",
+                    "learn (how) to"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "控制住；应付（人或事物）",
+                "en": "to keep a person or thing under control or be able to deal with them"
+              },
+              "examples": [
+                {
+                  "en": "The dog was too strong for the child to manage.",
+                  "zh": "那条狗力气太大，孩子控制不住。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "land",
+            "zh": "土地"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "manage something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "合理管理和使用（土地）",
+                "en": "to control the use of land so that it is used sensibly"
+              },
+              "examples": [
+                {
+                  "en": "The farmers manage the fields carefully to protect the soil.",
+                  "zh": "农民们精心管理田地，以保护土壤。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "使保持整洁；打理好",
+                "en": "to succeed in keeping something neat and tidy"
+              },
+              "examples": [
+                {
+                  "en": "She manages her long hair by tying it back each morning.",
+                  "zh": "她每天早上把长发束在脑后，打理得整整齐齐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义尤用于英国英语。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "竟然搞得，居然做出（引起麻烦的事；幽默用法）",
+                "en": "to do something that causes problems, used in a humorous way"
+              },
+              "examples": [
+                {
+                  "en": "I managed to lock my keys in the car again.",
+                  "zh": "我居然又把钥匙锁在车里了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用 manage to do something，带有幽默或自嘲的语气。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'manage to' can describe an unwanted result.",
+                "priority": "high"
+              }
+            },
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to be able to eat or drink something, especially when unsure if you can have any more",
+                "zh": "能吃下；能喝下（尤指是否还能再吃或喝）"
+              },
+              "examples": [
+                {
+                  "en": "I think I can manage one more spoonful of soup.",
+                  "zh": "我想我还能再喝一勺汤。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

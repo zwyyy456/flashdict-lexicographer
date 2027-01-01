@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shop",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃɒp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃɑːp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "where you buy something",
+            "zh": "买东西的地方"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in a shop"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "corner",
+                    "local",
+                    "village"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of shops",
+                  "items": [
+                    "parade",
+                    "row",
+                    "chain"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + shop",
+                  "items": [
+                    "have",
+                    "keep",
+                    "own"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "shop + verb",
+                  "items": [
+                    "sell something",
+                    "offer something",
+                    "specialize in something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "shop + noun",
+                  "items": [
+                    "assistant",
+                    "manager",
+                    "manageress"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "around a/​the shop",
+                    "round a/​the shop",
+                    "at a/​the shop"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "商店；店铺",
+                "en": "a building or part of one where goods or services are sold"
+              },
+              "examples": [
+                {
+                  "en": "There is a small pet shop beside the station.",
+                  "zh": "车站旁边有一家小宠物店。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "尤用于英式英语；美式英语中常用 store。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for making/repairing things",
+            "zh": "制造／修理东西"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "工场；作坊；车间",
+                "en": "a place where things are made or repaired, especially part of a factory"
+              },
+              "examples": [
+                {
+                  "en": "The damaged engine was sent to the repair shop.",
+                  "zh": "损坏的发动机被送到了修理车间。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "shopping",
+            "zh": "购物"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "购物；采买，尤指采购日常用品",
+                "en": "an occasion of buying things, especially food and other household items"
+              },
+              "examples": [
+                {
+                  "en": "I do a big shop every Friday for the week ahead.",
+                  "zh": "我每周五都会大采购一次，买好下一周需要的东西。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法，通常用单数。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "school subject",
+            "zh": "学校科目"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "工艺课",
+                "en": "a school subject in which students use tools and machines to make things"
+              },
+              "examples": [
+                {
+                  "en": "In shop, we made a small metal box.",
+                  "zh": "在工艺课上，我们做了一个小金属盒。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语，不可数。该科目也称 shop class 或 industrial arts。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "room for tools",
+            "zh": "放工具的房间"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "家庭工具间；家庭工作间",
+                "en": "a room at home where tools are kept and used for building or repairs"
+              },
+              "examples": [
+                {
+                  "en": "Maya went into her shop to fix the broken chair.",
+                  "zh": "玛雅走进家里的工具间，去修那把坏椅子。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语。此义也可用 workshop。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "all over the shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "到处；各处",
+                "en": "in or to many different places"
+              },
+              "examples": [
+                {
+                  "en": "We looked all over the shop for a quiet place to sit.",
+                  "zh": "我们到处找安静的地方坐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The places do not have to be shops.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "凌乱；杂乱无章",
+                "en": "untidy or badly organized"
+              },
+              "examples": [
+                {
+                  "en": "His notes were all over the shop, so he could not find the right page.",
+                  "zh": "他的笔记乱七八糟，找不到要找的那一页。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "a bull in a china shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "笨拙莽撞的人；冒失鬼",
+                "en": "someone who acts roughly or carelessly where care and skill are needed"
+              },
+              "examples": [
+                {
+                  "en": "He was a bull in a china shop during the delicate talks, upsetting both sides.",
+                  "zh": "在需要谨慎的谈判中，他表现得十分莽撞，把双方都惹恼了。"
+                }
+              ],
+              "explanation": {
+                "en": "This can describe how someone deals with people, not just how they move.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "close its doors | close shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "停业；歇业；关闭",
+                "en": "to stop doing business"
+              },
+              "examples": [
+                {
+                  "en": "The family bakery closed shop after thirty years in business.",
+                  "zh": "这家家庭面包店经营了三十年后停业了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "mind the shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "临时代管；帮忙照看",
+                "en": "to take charge of something for a short time while someone is away"
+              },
+              "examples": [
+                {
+                  "en": "Can you mind the shop while I go to the bank?",
+                  "zh": "我去一趟银行，你能帮我照看一下店吗？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语；美式英语常用 mind the store。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing you take care of does not have to be a shop.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "set up shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "开业；开张",
+                "en": "to start a business"
+              },
+              "examples": [
+                {
+                  "en": "After years of baking at home, she set up shop in the town centre.",
+                  "zh": "在家烘焙多年后，她在镇中心开了一家店。"
+                }
+              ],
+              "explanation": {
+                "en": "The business does not have to be a shop.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "shut up shop",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "停业；关张；打烊",
+                "en": "to close a business permanently or stop work for the day"
+              },
+              "examples": [
+                {
+                  "en": "We shut up shop at six and went home.",
+                  "zh": "我们六点打烊，然后回家了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。也说 close up shop，可指暂时停止营业或永久停业。"
+                }
+              ],
+              "explanation": {
+                "en": "The context tells you whether the business closes for the day or forever.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "talk shop",
+          "senses": [
+            {
+              "definition": {
+                "zh": "谈论本行工作；三句话不离本行",
+                "en": "to discuss work with coworkers, especially when others present are not interested"
+              },
+              "examples": [
+                {
+                  "en": "The teachers talked shop all through dinner, leaving their guests out of the conversation.",
+                  "zh": "老师们整个晚饭时间都在谈论工作，让客人们插不上话。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常含不赞许意味。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃɒp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃɑːp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "shops",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒps"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "shopped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "shopped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃɒpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃɑːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "shopping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈʃɒpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈʃɑːpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "shop around"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "buy",
+            "zh": "购买"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shop for something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "在商店购物；去商店买东西",
+                "en": "to buy things in shops"
+              },
+              "examples": [
+                {
+                  "en": "We shop at the market for fresh vegetables.",
+                  "zh": "我们在市场买新鲜蔬菜。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "选购，尤指网上选购",
+                "en": "to choose and buy things, especially from an online store or collection"
+              },
+              "examples": [
+                {
+                  "en": "You can shop the new collection on our website.",
+                  "zh": "你可以在我们的网站上选购新系列商品。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'shop a collection', the collection is what you choose from, not necessarily what you buy in full.",
+                "priority": "high"
+              }
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "逛商店",
+                "en": "to spend time visiting shops and looking for things to buy"
+              },
+              "examples": [
+                {
+                  "en": "On Saturday, we shopped for hours without buying anything.",
+                  "zh": "星期六，我们逛了好几个小时的商店，什么也没买。"
+                }
+              ],
+              "explanation": {
+                "en": "You can shop without buying anything.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "tell police about somebody",
+            "zh": "向警察告发"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "shop somebody (to somebody)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "告发，尤指向警方告发",
+                "en": "to give information about someone who has committed a crime, especially to the police"
+              },
+              "examples": [
+                {
+                  "en": "She shopped the thief to the police after seeing the stolen goods.",
+                  "zh": "看到赃物后，她向警方告发了那个小偷。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "You shop the person who committed the crime to the police or another authority.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

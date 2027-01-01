@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "marketing",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɑːkɪtɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɑːrkɪtɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "marketing of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "clever",
+                "effective",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + marketing",
+              "items": [
+                "do",
+                "improve"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "marketing + noun",
+              "items": [
+                "campaign",
+                "exercise",
+                "strategy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in marketing",
+                "through marketing",
+                "with marketing"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "sales and marketing"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "市场营销",
+            "en": "the work of attracting customers for products or services, including decisions about prices, advertising and ways to sell them"
+          },
+          "examples": [
+            {
+              "en": "The company changed its marketing to reach younger customers.",
+              "zh": "公司改变了营销方式，以吸引更年轻的顾客。"
+            }
+          ],
+          "explanation": {
+            "en": "Marketing is broader than advertising; advertising is one part of marketing.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

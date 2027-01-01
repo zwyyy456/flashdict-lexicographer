@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "flu",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fluː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fluː"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mild",
+                "bad",
+                "gastric"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of flu",
+              "items": [
+                "bout",
+                "case",
+                "dose"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + flu",
+              "items": [
+                "be in bed with",
+                "have",
+                "suffer from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "flu + noun",
+              "items": [
+                "bug",
+                "virus",
+                "epidemic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a bout with the flu"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "流行性感冒；流感",
+            "en": "an infectious respiratory illness caused by influenza viruses, often with fever, aching muscles, and weakness"
+          },
+          "examples": [
+            {
+              "en": "Maya had the flu and was too weak to get out of bed for three days.",
+              "zh": "玛雅得了流感，虚弱得连续三天都起不了床。"
+            }
+          ],
+          "explanation": {
+            "en": "Flu is a different illness from the common cold.",
+            "priority": "medium"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "美式英语通常说 have the flu，英式英语还常说 have flu；两种形式都能表示患流感。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

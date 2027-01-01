@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "proud",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "praʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "praʊd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "pleased",
+            "zh": "满意"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "proud of somebody/something/yourself"
+                },
+                {
+                  "text": "proud of somebody/something/yourself for doing something"
+                },
+                {
+                  "text": "proud to be/do something"
+                },
+                {
+                  "text": "proud (that)…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "look"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "have every reason to be proud",
+                    "have every right to be proud"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "自豪的；为自己拥有、做过或与自己有关的事物感到骄傲的",
+                "en": "pleased about something you have, have done, or are connected with"
+              },
+              "examples": [
+                {
+                  "en": "Mina was proud of her son for helping the new student.",
+                  "zh": "米娜为儿子帮助新同学而感到自豪。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'proud of someone for doing something', that person is the one who does it.",
+                "priority": "high"
+              }
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "position": "only_before_noun"
+              },
+              "definition": {
+                "zh": "令人自豪的；引以为荣的",
+                "en": "causing someone to feel proud"
+              },
+              "examples": [
+                {
+                  "en": "It was a proud moment for the village when its school won the prize.",
+                  "zh": "村里的学校获奖时，全村人都感到自豪。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义只用于名词前。"
+                }
+              ],
+              "explanation": {
+                "en": "A proud moment makes people feel proud; the moment itself does not have feelings.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "feeling too important",
+            "zh": "自负"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "傲慢的；自视高人一等的",
+                "en": "thinking you are better and more important than other people"
+              },
+              "examples": [
+                {
+                  "en": "He was too proud to listen to anyone he considered less important.",
+                  "zh": "他很傲慢，认为地位不如自己的人说什么都不肯听。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义含贬义。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "having self-respect",
+            "zh": "自尊的"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "look"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "have every reason to be proud",
+                    "have every right to be proud"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "自尊的；自重的",
+                "en": "respecting yourself and not wanting to lose other people's respect"
+              },
+              "examples": [
+                {
+                  "en": "She was proud and found it hard to ask anyone for money.",
+                  "zh": "她自尊心很强，觉得很难开口向别人要钱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "beautiful/tall",
+            "zh": "秀丽；颀长"
+          },
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "秀丽挺拔的；壮观的",
+                "en": "tall, beautiful, and impressive"
+              },
+              "examples": [
+                {
+                  "en": "Proud towers rose above the old city walls.",
+                  "zh": "高大壮丽的塔楼耸立在古城墙之上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用语。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "(as) proud/pleased as Punch",
+          "senses": [
+            {
+              "definition": {
+                "zh": "非常自豪；得意扬扬；非常高兴",
+                "en": "very proud or pleased"
+              },
+              "examples": [
+                {
+                  "en": "He was as proud as Punch when his painting was hung in the hall.",
+                  "zh": "他的画挂在大厅里时，他得意极了。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "inflections": {
+        "comparative": [
+          {
+            "text": "prouder"
+          }
+        ],
+        "superlative": [
+          {
+            "text": "proudest"
+          }
+        ]
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "praʊd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "praʊd"
+          }
+        ]
+      },
+      "pos": "adverb",
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "do somebody proud",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "盛情款待某人；隆重礼遇某人",
+                "en": "to treat someone very well with plenty of good food or entertainment"
+              },
+              "examples": [
+                {
+                  "en": "Our hosts did us proud with a wonderful dinner and live music.",
+                  "zh": "主人以丰盛的晚餐和现场音乐盛情款待了我们。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，旧时用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "do yourself/somebody proud",
+          "senses": [
+            {
+              "definition": {
+                "zh": "做得出色，使自己或他人感到自豪",
+                "en": "to do something well enough to make yourself or someone else proud"
+              },
+              "examples": [
+                {
+                  "en": "The young players did their town proud in the final.",
+                  "zh": "年轻选手们在决赛中表现出色，为家乡争了光。"
+                }
+              ],
+              "explanation": {
+                "en": "The person after 'do' is the one made proud, and can be different from the person who does well.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

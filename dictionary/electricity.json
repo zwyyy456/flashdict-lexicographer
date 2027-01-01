@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "electricity",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪˌlekˈtrɪsəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪˌlekˈtrɪsəti"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high-voltage",
+                "low-voltage",
+                "mains"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + electricity",
+              "items": [
+                "create",
+                "generate",
+                "make"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "electricity + verb",
+              "items": [
+                "flow",
+                "run",
+                "surge through something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "electricity + noun",
+              "items": [
+                "bill",
+                "charges",
+                "costs"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "电；电能",
+            "en": "energy produced by electric charges, often carried through wires to provide light or heat or power machines"
+          },
+          "examples": [
+            {
+              "en": "The village uses the river to generate electricity.",
+              "zh": "这个村庄利用河水发电。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "强烈的感情；激动；兴奋",
+            "en": "a strong feeling of excitement or emotion"
+          },
+          "examples": [
+            {
+              "en": "There was electricity in the crowd as the band walked on stage.",
+              "zh": "乐队走上舞台时，人群中充满了激动的气氛。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, electricity means a strong feeling, not electrical power.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

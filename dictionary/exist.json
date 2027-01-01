@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "exist",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪɡˈzɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪɡˈzɪst"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "exists",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪɡˈzɪsts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪɡˈzɪsts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "existed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪɡˈzɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪɡˈzɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "existed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪɡˈzɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪɡˈzɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "existing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪɡˈzɪstɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪɡˈzɪstɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "exist to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "actually",
+                "really",
+                "already"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + exist",
+              "items": [
+                "be known to",
+                "appear to",
+                "be believed to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "存在；实际上有",
+            "en": "to be real or present in a place or situation"
+          },
+          "examples": [
+            {
+              "en": "A small library still exists in the village.",
+              "zh": "村里仍然有一家小图书馆。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示存在时通常不用进行时；表示艰难维生时可以用进行时。"
+            }
+          ],
+          "explanation": {
+            "en": "When something exists to do something, that is its purpose.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "exist (on something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "生活；生存，尤指艰难维生",
+            "en": "to stay alive, especially with very little money or food"
+          },
+          "examples": [
+            {
+              "en": "After losing his job, he existed on one meal a day.",
+              "zh": "失业后，他靠每天一顿饭勉强度日。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

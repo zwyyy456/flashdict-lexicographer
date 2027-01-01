@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "aware",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈweə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈwer"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "aware of something"
+            },
+            {
+              "text": "aware that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "become"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "acutely",
+                "intensely",
+                "keenly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "zh": "知道；意识到；察觉到",
+            "en": "knowing or realizing something, or noticing it through your senses"
+          },
+          "examples": [
+            {
+              "en": "I wasn't aware that the library closed early on Fridays.",
+              "zh": "我不知道图书馆周五提前关门。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义不用在名词前；常用 aware of something 或 aware that…。例如 She became aware of a faint smell. 她察觉到一股淡淡的气味。"
+            }
+          ],
+          "explanation": {
+            "en": "Being aware of something does not necessarily mean you fully understand it.",
+            "priority": "medium"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "very",
+                "increasingly",
+                "environmentally"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "对……有兴趣和了解并认为其重要的；有……意识的",
+            "en": "interested in and knowing about an issue, and believing it is important"
+          },
+          "examples": [
+            {
+              "en": "The children are becoming more environmentally aware and want to reduce waste at school.",
+              "zh": "孩子们的环保意识越来越强，想要减少学校里的浪费。"
+            }
+          ],
+          "explanation": {
+            "en": "Being aware of an issue does not necessarily mean taking action about it.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "so/as far as I am aware",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "used to say what you believe to be true based on the information you have",
+                "zh": "就我所知；据我了解（可能并不知道全部情况）"
+              },
+              "examples": [
+                {
+                  "en": "The printer still needs a new cartridge, so far as I am aware.",
+                  "zh": "据我所知，那台打印机还需要一个新墨盒。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

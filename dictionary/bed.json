@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "bed",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bed"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bed"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "furniture",
+            "zh": "家具"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "on the bed"
+                },
+                {
+                  "text": "in bed"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "single",
+                    "double",
+                    "king-size"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + bed",
+                  "items": [
+                    "make",
+                    "make up",
+                    "strip"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "bed + noun",
+                  "items": [
+                    "clothes",
+                    "linen",
+                    "sheet"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in bed",
+                    "out of bed"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "bed and breakfast",
+                    "the edge of the bed",
+                    "the foot of the bed"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "床",
+                "en": "a piece of furniture for sleeping on"
+              },
+              "examples": [
+                {
+                  "en": "The children jumped onto the bed to hear a story.",
+                  "zh": "孩子们跳上床听故事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "on the bed 通常指在床上但没有盖被子；in bed 通常指躺在床上、盖着被子。in the bed 可特指在某张床上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of river/lake/sea",
+            "zh": "河；湖；海"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "河床；湖底；海底",
+                "en": "the ground at the bottom of a river, lake, or sea"
+              },
+              "examples": [
+                {
+                  "en": "We could see stones on the bed of the clear river.",
+                  "zh": "我们能看到清澈的河底有石头。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for flowers/vegetables",
+            "zh": "花卉；蔬菜"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "bed of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "noun + bed",
+                  "items": [
+                    "flower",
+                    "rose",
+                    "strawberry"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "bed of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "花坛；苗圃；菜畦",
+                "en": "an area of ground prepared for growing plants"
+              },
+              "examples": [
+                {
+                  "en": "Dad planted beans in a bed behind the house.",
+                  "zh": "爸爸在屋后的一块菜畦里种了豆子。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "bottom layer",
+            "zh": "底层"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "bed of something"
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "底层；垫层",
+                "en": "a layer of material that other things are placed on"
+              },
+              "examples": [
+                {
+                  "en": "She served the fish on a bed of rice.",
+                  "zh": "她把鱼放在铺好的米饭上端了出来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "geology",
+            "zh": "地质学"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "地层；岩层",
+                "en": "a layer of rock, clay, or similar material in the ground"
+              },
+              "examples": [
+                {
+                  "en": "The workers found a bed of clay beneath the soil.",
+                  "zh": "工人们在泥土下面发现了一层黏土。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（某物生长的）水底区域；河边地带",
+                "en": "an area at a river's edge or under water where particular things grow"
+              },
+              "examples": [
+                {
+                  "en": "Small fish hid in the reed beds along the river.",
+                  "zh": "小鱼藏在沿河的芦苇丛中。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "(not) a bed of roses",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（并非）轻松愉快的境况",
+                "en": "a situation that is, or is not, easy and pleasant"
+              },
+              "examples": [
+                {
+                  "en": "Running a small shop is not a bed of roses.",
+                  "zh": "经营一家小店并不轻松。"
+                }
+              ],
+              "explanation": {
+                "en": "If something is not a bed of roses, it has difficulties, but it is not necessarily unpleasant all the time.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "die in your bed",
+          "senses": [
+            {
+              "definition": {
+                "zh": "寿终正寝；正常死亡",
+                "en": "to die from old age or illness rather than violence or an accident"
+              },
+              "examples": [
+                {
+                  "en": "After years of dangerous work, he hoped to die in his bed.",
+                  "zh": "做了多年危险的工作后，他希望自己能寿终正寝。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes how someone dies, not necessarily where they die.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "get out of bed on the wrong side",
+          "senses": [
+            {
+              "definition": {
+                "zh": "无缘无故地一早起来就整天心情不好",
+                "en": "to be in a bad mood all day for no clear reason"
+              },
+              "examples": [
+                {
+                  "en": "I must have got out of bed on the wrong side; everything has annoyed me today.",
+                  "zh": "我今天一定是一起床就心情不好，什么事都让我烦。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语表达；也说 get up on the wrong side of the bed。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes a bad mood without saying how someone actually got out of bed.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "go to bed with somebody",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "与某人上床；与某人发生性关系",
+                "en": "to have sex with someone"
+              },
+              "examples": [
+                {
+                  "en": "She told him she wasn't ready to go to bed with him.",
+                  "zh": "她告诉他，她还没准备好和他上床。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "In this use, it means having sex, not just sleeping in the same bed.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in bed",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在性行为方面；在床上",
+                "en": "used when talking about sexual activity"
+              },
+              "examples": [
+                {
+                  "en": "They talked openly about what they liked in bed.",
+                  "zh": "他们坦诚地谈论了各自在性方面的喜好。"
+                }
+              ],
+              "explanation": {
+                "en": "In this use, 'in bed' refers to sex, rather than simply being in a bed.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "take to your bed",
+          "senses": [
+            {
+              "definition": {
+                "zh": "卧病在床",
+                "en": "to go to bed and stay there because you are ill"
+              },
+              "examples": [
+                {
+                  "en": "After catching the flu, he took to his bed for three days.",
+                  "zh": "他得了流感，卧床休息了三天。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wet the/your bed",
+          "senses": [
+            {
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "definition": {
+                "zh": "尿床",
+                "en": "to pass urine in bed by accident"
+              },
+              "examples": [
+                {
+                  "en": "The little boy was embarrassed because he had wet the bed.",
+                  "zh": "小男孩因为尿了床而感到难为情。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "you’ve made your bed and you must lie in/on it",
+          "senses": [
+            {
+              "definition": {
+                "zh": "自己做的事，后果自己承担",
+                "en": "you must accept the results of your own actions, even if they are bad"
+              },
+              "examples": [
+                {
+                  "en": "You ignored their advice and lost the money; you've made your bed and you must lie in it.",
+                  "zh": "你不听他们的劝告，赔了钱；这是你自己做的事，后果得自己承担。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bed"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bed"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "beds",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bedz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bedz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "bedded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbedɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbedɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "bedded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbedɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbedɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "bedding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbedɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbedɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "bed down"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "bed something (in something)"
+            }
+          ],
+          "definition": {
+            "zh": "把……固定在；将……嵌入",
+            "en": "to fix something firmly in another material so it cannot easily move"
+          },
+          "examples": [
+            {
+              "en": "The builder bedded the stones in wet cement.",
+              "zh": "建筑工人把石块嵌在湿水泥里固定住。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "bed somebody"
+            }
+          ],
+          "labels": {
+            "time": [
+              "old-fashioned"
+            ]
+          },
+          "definition": {
+            "zh": "与……上床；与……发生性关系",
+            "en": "to have sex with someone"
+          },
+          "examples": [
+            {
+              "en": "In the old novel, the prince boasts that he has bedded a princess.",
+              "zh": "在那部老小说里，王子吹嘘自己和一位公主上过床。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "旧式用法。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "spider",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈspaɪdə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈspaɪdər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "huge",
+                "large"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "spider + verb",
+              "items": [
+                "make a web",
+                "spin a web",
+                "weave a web"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "spider + noun",
+              "items": [
+                "silk",
+                "web"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a spider’s web"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "蜘蛛",
+            "en": "a small creature with eight legs, often making webs to catch insects"
+          },
+          "examples": [
+            {
+              "en": "A spider was spinning a web between two branches.",
+              "zh": "一只蜘蛛正在两根树枝之间织网。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "网络蜘蛛，爬虫程序",
+            "en": "a computer program that searches websites and collects information for a search engine"
+          },
+          "examples": [
+            {
+              "en": "The search engine's spider found the new page overnight.",
+              "zh": "搜索引擎的爬虫程序一夜之间就找到了这个新网页。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

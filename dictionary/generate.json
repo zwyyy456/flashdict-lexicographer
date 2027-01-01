@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "generate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdʒenəreɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdʒenəreɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "generates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒenəreɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒenəreɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "generated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "generated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "generating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdʒenəreɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "generate something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "产生（能量）；发（电）",
+            "en": "to produce energy, especially electricity"
+          },
+          "examples": [
+            {
+              "en": "The solar panels on our roof generate electricity even on cloudy days.",
+              "zh": "即使在阴天，我们屋顶的太阳能电池板也能发电。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "generate something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quickly",
+                "automatically",
+                "spontaneously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + generate",
+              "items": [
+                "help (to)",
+                "be used to",
+                "be expected to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "产生；创造；引起",
+            "en": "to produce or cause something, such as money, ideas, or interest"
+          },
+          "examples": [
+            {
+              "en": "The summer festival generated enough income to repair the village hall.",
+              "zh": "夏日节庆活动带来的收入足以修缮村礼堂。"
+            }
+          ],
+          "explanation": {
+            "en": "The result can be unplanned as well as intended.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "generate something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（通过数学或逻辑运算）生成（数据）",
+            "en": "to produce data from other data using a mathematical or logical process"
+          },
+          "examples": [
+            {
+              "en": "The program generates a list of random numbers from a starting value.",
+              "zh": "这个程序根据一个初始值生成一列随机数。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

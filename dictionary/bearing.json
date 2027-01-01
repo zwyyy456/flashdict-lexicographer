@@ -64,14 +64,22 @@
           },
           "definition": {
             "zh": "关系；影响",
-            "en": "a connection with or effect on something"
+            "en": "a connection with or an effect on something"
           },
           "examples": [
+            {
+              "en": "The witness's age has no bearing on whether her account is true.",
+              "zh": "证人的年龄与她的陈述是否属实没有关系。"
+            },
             {
               "en": "The delay has no bearing on the final price.",
               "zh": "这次延误不会影响最终价格。"
             }
-          ]
+          ],
+          "explanation": {
+            "en": "If something has no bearing on a question, it is not relevant to that question.",
+            "priority": "high"
+          }
         },
         {
           "grammar": {
@@ -79,12 +87,12 @@
           },
           "definition": {
             "zh": "姿态；举止；风度",
-            "en": "the way someone stands, moves or behaves"
+            "en": "the way someone stands, moves, or behaves"
           },
           "examples": [
             {
-              "en": "Her confident bearing impressed the panel.",
-              "zh": "她自信的举止给评审团留下了深刻印象。"
+              "en": "His confident bearing put the audience at ease.",
+              "zh": "他自信的举止让观众放松了下来。"
             }
           ]
         },
@@ -125,27 +133,36 @@
           },
           "definition": {
             "zh": "方位；方位角",
-            "en": "the direction of one point from another, expressed as an angle using a compass"
+            "en": "a direction or angle measured from a fixed point with a compass"
           },
           "examples": [
             {
-              "en": "The crew took a bearing on the lighthouse.",
-              "zh": "船员测定了灯塔的方位。"
+              "en": "We took a bearing on the lighthouse before setting sail.",
+              "zh": "出航前，我们用罗盘测定了灯塔的方位。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "technical"
+            ]
+          }
         },
         {
           "grammar": {
             "number": "plural_only"
           },
           "definition": {
-            "zh": "方位感；对所处位置的认识",
-            "en": "knowledge of where you are in relation to things around you"
+            "zh": "方位感；对自己所处位置的了解",
+            "en": "knowledge of where you are in relation to the things around you"
           },
           "examples": [
             {
-              "en": "From the hill I could get my bearings.",
-              "zh": "从山上我能辨明自己的方位。"
+              "en": "I stopped at the corner to get my bearings.",
+              "zh": "我在街角停下来辨认方位。"
+            },
+            {
+              "en": "Without a map, we soon lost our bearings among the narrow streets.",
+              "zh": "没有地图，我们很快就在一条条狭窄的街道间迷失了方向。"
             }
           ]
         },
@@ -159,15 +176,20 @@
             "countability": "countable"
           },
           "definition": {
-            "zh": "轴承；支座",
-            "en": "a component in a machine that holds a moving part in place while allowing it to move or turn"
+            "zh": "（机器的）轴承；支座",
+            "en": "a component that holds a machine’s moving parts in position while allowing them to move, especially to rotate"
           },
           "examples": [
             {
-              "en": "A worn bearing made the wheel noisy.",
-              "zh": "磨损的轴承使轮子发出噪声。"
+              "en": "A worn bearing was making the motor noisy.",
+              "zh": "一个磨损的轴承使电动机发出噪声。"
             }
-          ]
+          ],
+          "labels": {
+            "register": [
+              "technical"
+            ]
+          }
         }
       ],
       "expressions": [
@@ -177,15 +199,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "不知所措；失去方向",
-                "en": "to become unsure what to do next"
+                "zh": "不知所措；不知下一步该做什么",
+                "en": "to become confused about what to do next"
               },
               "examples": [
                 {
-                  "en": "After losing his job, he lost his bearings for a while.",
-                  "zh": "失业后，他有一段时间不知所措。"
+                  "en": "After leaving the army, he lost his bearings for a while.",
+                  "zh": "退伍后，他有一段时间不知该何去何从。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, losing your bearings means becoming unsure what to do, not losing your way in a place.",
+                "priority": "high"
+              }
             }
           ]
         },
@@ -195,15 +221,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "找到方向；弄清接下来该做什么",
-                "en": "to become confident about what to do next"
+                "zh": "找到方向；弄清下一步该做什么",
+                "en": "to become confident that you know what to do next"
               },
               "examples": [
                 {
-                  "en": "The first week helped me find my bearings in the new job.",
-                  "zh": "第一周帮助我在新工作中找到了方向。"
+                  "en": "The training helped me find my bearings in my new role.",
+                  "zh": "培训帮助我弄清了新岗位上该怎么做。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Here, finding your bearings means learning how to deal with a situation, not finding your place on a map.",
+                "priority": "high"
+              }
             }
           ]
         }

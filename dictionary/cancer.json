@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cancer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkænsə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkænsər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "cancer of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "breast",
+                "cervical",
+                "colon"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cancer",
+              "items": [
+                "have",
+                "suffer from",
+                "contract"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cancer + verb",
+              "items": [
+                "spread",
+                "occur",
+                "recur"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cancer + noun",
+              "items": [
+                "cell",
+                "patient",
+                "sufferer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a battle against cancer",
+                "a struggle against cancer",
+                "cancer of the cervix"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "癌症；癌，癌性肿瘤",
+            "en": "a serious disease in which abnormal cells grow and destroy healthy cells, or such a growth"
+          },
+          "examples": [
+            {
+              "en": "After her father was treated for lung cancer, Maya joined a support group.",
+              "zh": "父亲接受肺癌治疗后，玛雅加入了一个互助小组。"
+            },
+            {
+              "en": "The doctor removed two small skin cancers from his arm.",
+              "zh": "医生从他的手臂上切除了两个小的皮肤癌肿瘤。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "迅速蔓延的邪恶事物；社会毒瘤",
+            "en": "an evil or dangerous thing that spreads quickly and harms many people"
+          },
+          "examples": [
+            {
+              "en": "The writer called corruption a cancer spreading through the country's public institutions.",
+              "zh": "这位作家称腐败是正在该国公共机构中蔓延的毒瘤。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于文学性表达。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, cancer describes a harmful thing that spreads, not a disease in the body.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

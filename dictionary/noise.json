@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "noise",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "nɔɪz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "nɔɪz"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "above the noise"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "deafening",
+                "loud",
+                "awful"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + noise",
+              "items": [
+                "create",
+                "emit",
+                "generate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "noise + verb",
+              "items": [
+                "come from something",
+                "become louder",
+                "get louder"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "noise + noun",
+              "items": [
+                "level",
+                "pollution",
+                "reduction"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "above the noise",
+                "over the noise",
+                "noise from"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "声音；响声；噪声",
+            "en": "a sound, especially one that is loud, unpleasant, or frightening"
+          },
+          "examples": [
+            {
+              "en": "A strange noise came from the empty room.",
+              "zh": "空房间里传来一阵奇怪的声响。"
+            }
+          ],
+          "explanation": {
+            "en": "A noise does not have to be loud or unpleasant.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "噪声；电子干扰信号",
+            "en": "unwanted electrical signals that can affect a signal being sent or received"
+          },
+          "examples": [
+            {
+              "en": "Electrical noise made the radio signal hard to hear.",
+              "zh": "电子干扰使收音机信号难以听清。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "干扰信息；使有用信息难以辨识的无关内容",
+            "en": "unwanted information that makes useful or important information harder to notice"
+          },
+          "examples": [
+            {
+              "en": "The report contained so much noise that its main point was easy to miss.",
+              "zh": "这份报告里有太多无关信息，很容易让人忽略要点。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, noise is information, not a sound you can hear.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "垃圾信息；妨碍计算机有效运行的无用信息",
+            "en": "unwanted information that can prevent a computer from working effectively"
+          },
+          "examples": [
+            {
+              "en": "The program removes noise before the computer processes the data.",
+              "zh": "计算机处理数据前，程序会先清除无用信息。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a big noise/shot/name",
+          "senses": [
+            {
+              "definition": {
+                "zh": "要人；大人物；知名人士",
+                "en": "an important or well-known person"
+              },
+              "examples": [
+                {
+                  "en": "Her uncle is a big noise in the film industry.",
+                  "zh": "她叔叔是电影界的大人物。"
+                }
+              ],
+              "explanation": {
+                "en": "A big noise is a person, not a sound.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "make a noise (about something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "大声抱怨；大声诉苦",
+                "en": "to complain loudly about something"
+              },
+              "examples": [
+                {
+                  "en": "The customers made a noise about the long wait.",
+                  "zh": "顾客们因为等了太久而大声抱怨。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "为引人注意而反复谈论某事（含贬义）",
+                "en": "to talk a lot about something to make people notice it"
+              },
+              "examples": [
+                {
+                  "en": "He made a lot of noise about his small part in the project.",
+                  "zh": "他在项目中只出了点力，却到处大肆宣扬。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, making a noise is about drawing attention to something, not necessarily complaining.",
+                "priority": "medium"
+              },
+              "patterns": [
+                {
+                  "text": "make a (lot of) noise about something"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            "make a (lot of) noise about something"
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "make noises (about something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "放出可能做某事的风声；间接表示打算做某事",
+                "en": "to talk indirectly about something that you might do"
+              },
+              "examples": [
+                {
+                  "en": "Maya has been making noises about moving to the coast.",
+                  "zh": "玛娅一直在放风说可能会搬到海边去。"
+                }
+              ],
+              "explanation": {
+                "en": "This suggests a possible plan, not a firm promise to act.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "抱怨；埋怨",
+                "en": "to complain about something"
+              },
+              "examples": [
+                {
+                  "en": "The staff are making noises about the new working hours.",
+                  "zh": "员工们对新的工作时间颇有怨言。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "make soothing, encouraging, reassuring, etc. noises",
+          "senses": [
+            {
+              "definition": {
+                "zh": "说安慰、鼓励、使人放心等的话；间接表达某种态度，有时言不由衷",
+                "en": "to say things that offer comfort or encouragement or indirectly express a particular attitude, sometimes without sincerely meaning what you say"
+              },
+              "examples": [
+                {
+                  "en": "The manager made reassuring noises, but nobody knew if the jobs were safe.",
+                  "zh": "经理说了些让人安心的话，但没人知道工作是否真的保得住。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语中可用 make optimistic noises about something 表示间接表达对某事的乐观看法；make (all) the right noises (about something) 指说别人希望或期待听到的话（未必真心赞同）。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

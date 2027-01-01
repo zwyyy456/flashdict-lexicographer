@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "banana",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bəˈnɑːnə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bəˈnænə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "ripe",
+                "overripe",
+                "green"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of bananas",
+              "items": [
+                "bunch"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + banana",
+              "items": [
+                "eat",
+                "have",
+                "pick"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "banana + noun",
+              "items": [
+                "peel",
+                "skin",
+                "plant"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "香蕉",
+            "en": "a long curved fruit with a thick yellow skin and soft flesh inside"
+          },
+          "examples": [
+            {
+              "en": "She peeled a banana and added it to her breakfast.",
+              "zh": "她剥了一根香蕉，把它加进早餐里。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "go bananas",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "slang"
+                ]
+              },
+              "definition": {
+                "en": "to become very angry or excited, or to behave in a crazy or silly way",
+                "zh": "大发脾气；极度兴奋；发疯；犯傻"
+              },
+              "examples": [
+                {
+                  "en": "The children went bananas when they saw the giant cake.",
+                  "zh": "孩子们看到那个大蛋糕时兴奋得手舞足蹈。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "俚语。"
+                }
+              ],
+              "explanation": {
+                "en": "You can go bananas because you are very excited, as well as because you are angry.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "software",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɒftweə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɔːftwer"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "computer",
+                "PC",
+                "application"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of software",
+              "items": [
+                "piece"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + software",
+              "items": [
+                "run",
+                "use",
+                "create"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "software + verb",
+              "items": [
+                "run"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "software + noun",
+              "items": [
+                "application",
+                "applications",
+                "package"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "软件：供计算机执行特定任务的程序",
+            "en": "the programs a computer uses to do particular tasks"
+          },
+          "examples": [
+            {
+              "en": "We installed new software to keep track of library books.",
+              "zh": "我们安装了新软件，用来管理图书馆的藏书。"
+            }
+          ],
+          "explanation": {
+            "en": "Software is different from hardware, the physical parts of a computer.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "software 是不可数名词；表示一款软件可说 a piece of software。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "airline",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈeəlaɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈerlaɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "countable + singular or plural verb"
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + airline",
+              "items": [
+                "operate",
+                "run",
+                "fly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "airline + verb",
+              "items": [
+                "fly",
+                "operate"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "airline + noun",
+              "items": [
+                "business",
+                "company",
+                "industry"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "航空公司",
+            "en": "a company that runs regular flights for passengers and goods"
+          },
+          "examples": [
+            {
+              "en": "The airline now flies from our city to three island towns.",
+              "zh": "这家航空公司现在开通了从我们城市飞往三个岛上城镇的航班。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

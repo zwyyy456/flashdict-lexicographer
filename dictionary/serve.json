@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "serve",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɜːv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɜːrv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "serves",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɜːvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɜːrvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "served",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɜːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɜːrvd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "served",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sɜːvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "sɜːrvd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "serving",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsɜːvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsɜːrvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "serve out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "serve up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "food/drink",
+            "zh": "食物；饮料"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve (something)"
+                },
+                {
+                  "text": "serve something with something"
+                },
+                {
+                  "text": "serve something to somebody"
+                },
+                {
+                  "text": "serve somebody with something"
+                },
+                {
+                  "text": "serve somebody something"
+                },
+                {
+                  "text": "serve something + adj."
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "immediately"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + serve",
+                  "items": [
+                    "be ready to"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "dinner is served",
+                    "serve something chilled",
+                    "serve something cold"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（给人）提供、端上（食物或饮料）",
+                "en": "to give someone food or drink, especially during a meal"
+              },
+              "examples": [
+                {
+                  "en": "The waiter served us soup before the main course.",
+                  "zh": "服务员在上主菜之前给我们端上了汤。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'serve food with something', 'with' introduces another food; in 'serve a person with something', it introduces the food given to that person.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "serve somebody/something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "（食物）足够（若干人食用）",
+                "en": "to provide enough food for a particular number of people"
+              },
+              "examples": [
+                {
+                  "en": "This cake serves eight people.",
+                  "zh": "这个蛋糕够八个人吃。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "customers",
+            "zh": "顾客"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve (somebody)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "接待、服务（商店里的顾客）",
+                "en": "to help a customer or sell them something in a shop"
+              },
+              "examples": [
+                {
+                  "en": "The shop assistant was serving another customer when I arrived.",
+                  "zh": "我到的时候，店员正在接待另一位顾客。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be useful",
+            "zh": "有用"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve something/somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "merely",
+                    "only",
+                    "simply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "对……有用；满足……的需要",
+                "en": "to be useful to someone or help achieve a particular purpose"
+              },
+              "examples": [
+                {
+                  "en": "The new rules serve the interests of local families.",
+                  "zh": "这些新规定符合当地家庭的利益。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "provide something",
+            "zh": "提供"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve somebody/something"
+                },
+                {
+                  "text": "serve somebody/something with something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "为（某地或某群体）提供产品或服务",
+                "en": "to provide a product or service to an area or group"
+              },
+              "examples": [
+                {
+                  "en": "The health centre serves several small villages.",
+                  "zh": "这家医疗中心为附近几个小村庄提供服务。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "work",
+            "zh": "工作"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve as something"
+                },
+                {
+                  "text": "serve under/with somebody"
+                },
+                {
+                  "text": "serve + adv./prep."
+                },
+                {
+                  "text": "serve somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "faithfully",
+                    "loyally",
+                    "well"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + serve",
+                  "items": [
+                    "continue to"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as",
+                    "in",
+                    "on"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（为某人、组织、国家等）工作、尽职责；任职（一段时间）",
+                "en": "to work or carry out duties for a person, organization, or country"
+              },
+              "examples": [
+                {
+                  "en": "She served on the town council for ten years.",
+                  "zh": "她在镇议会任职十年。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be suitable",
+            "zh": "适合"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve (as something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "可用作，可当作（尤指没有别的选择时）",
+                "en": "to be suitable for a use, especially when nothing else is available"
+              },
+              "examples": [
+                {
+                  "en": "An old box served as a table in his small room.",
+                  "zh": "在他的小房间里，一个旧箱子被当作桌子使用。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "have particular result",
+            "zh": "产生某种结果"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve as something"
+                },
+                {
+                  "text": "serve to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "merely",
+                    "only",
+                    "simply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "产生特定效果或结果",
+                "en": "to have a particular effect or result"
+              },
+              "examples": [
+                {
+                  "en": "His angry reply served only to make the argument worse.",
+                  "zh": "他愤怒的回答只让争吵变得更激烈。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'serve only to do something', the result is not necessarily intended.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "time in prison",
+            "zh": "监禁时间"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "服（刑）；坐（牢）",
+                "en": "to spend a period of time in prison as a punishment"
+              },
+              "examples": [
+                {
+                  "en": "He served three years in prison for theft.",
+                  "zh": "他因盗窃服刑三年。"
+                }
+              ],
+              "explanation": {
+                "en": "Serving time in prison does not by itself mean finishing the whole sentence.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "official document",
+            "zh": "正式文件"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve something (on somebody)"
+                },
+                {
+                  "text": "serve somebody with something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on",
+                    "with"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "送达（法律文件）；向（某人）送交法律文件",
+                "en": "to officially give someone a legal document, especially an order to appear in court"
+              },
+              "examples": [
+                {
+                  "en": "The court officer served her with a summons.",
+                  "zh": "法院人员向她送达了传票。"
+                }
+              ],
+              "explanation": {
+                "en": "You serve a document on a person, or serve a person with a document.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "法律用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "serve something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（网球、排球等比赛中）发球",
+                "en": "to start play by throwing a ball up and hitting it"
+              },
+              "examples": [
+                {
+                  "en": "Maya served the ball over the net to begin the game.",
+                  "zh": "玛雅把球发过网，比赛开始了。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "do/pull/serve double duty (as something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "同时承担两种职责；兼有两种用途",
+                "en": "to do two jobs or have two uses at the same time"
+              },
+              "examples": [
+                {
+                  "en": "The sofa serves double duty as a guest bed.",
+                  "zh": "这张沙发也可用作客床。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "first come, first served",
+          "senses": [
+            {
+              "definition": {
+                "zh": "先到先得；按先后顺序接待或供应",
+                "en": "people are served or given things in the order they arrive"
+              },
+              "examples": [
+                {
+                  "en": "Tickets are first come, first served, so get there early.",
+                  "zh": "门票先到先得，所以要早点到。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "if (my) memory serves me well, correctly, etc.",
+          "senses": [
+            {
+              "definition": {
+                "zh": "如果我没记错的话",
+                "en": "used to say that you think you remember something correctly"
+              },
+              "examples": [
+                {
+                  "en": "If my memory serves me correctly, the museum closes at five.",
+                  "zh": "如果我没记错的话，博物馆五点关门。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "it serves somebody right (for doing something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "某人活该；某人咎由自取",
+                "en": "used to say someone deserves something unpleasant because of their own actions"
+              },
+              "examples": [
+                {
+                  "en": "It serves him right that nobody trusts him after all those lies.",
+                  "zh": "他说了那么多谎，现在没人信他也是活该。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "serve your/its turn",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "在某方面或某段时间里派上用场；满足需要",
+                "en": "to be useful for a particular purpose or period of time"
+              },
+              "examples": [
+                {
+                  "en": "This old phone will serve my turn until I can buy a new one.",
+                  "zh": "这部旧手机暂时够我用，等我能买新手机再换。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "serve two masters",
+          "senses": [
+            {
+              "definition": {
+                "zh": "同时效忠或支持两个不同的主张或阵营",
+                "en": "to support two different groups or sets of beliefs at the same time"
+              },
+              "examples": [
+                {
+                  "en": "He tried to serve two masters by supporting both sides in the dispute.",
+                  "zh": "他试图在争端中同时支持双方，两边都不得罪。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "serve an apprenticeship",
+          "senses": [
+            {
+              "definition": {
+                "zh": "当学徒；跟随有经验的人学习工作或技能",
+                "en": "to learn a job or skill by working for an experienced person for a period of time"
+              },
+              "examples": [
+                {
+                  "en": "He served an apprenticeship with a local carpenter.",
+                  "zh": "他跟着当地一位木匠当过学徒。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sɜːv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "sɜːrv"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "（网球、排球等比赛中的）发球",
+            "en": "the action of starting play by hitting the ball to an opponent"
+          },
+          "examples": [
+            {
+              "en": "Her powerful serve gave her an early advantage in the match.",
+              "zh": "她有力的发球让她在比赛中早早占据了优势。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

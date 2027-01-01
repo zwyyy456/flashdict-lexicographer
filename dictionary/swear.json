@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "swear",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "sweə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "swer"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "swears",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "sweəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "swerz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "swore",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "swɔː(r)"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "swɔːr"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "sworn",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "swɔːn"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "swɔːrn"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "swearing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsweərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈswerɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "swear by"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "swear in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "swear into"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "swear off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "swear to"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "swear at somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "loudly",
+                "quietly",
+                "silently"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + swear",
+              "items": [
+                "hear somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "说脏话；咒骂",
+            "en": "to use rude or offensive words, often because you are angry"
+          },
+          "examples": [
+            {
+              "en": "He swore at the printer when it stopped working again.",
+              "zh": "打印机又出故障时，他冲着它骂了起来。"
+            }
+          ],
+          "explanation": {
+            "en": "With 'swear at', the person or thing after 'at' is the target of the rude words.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "swear something"
+            },
+            {
+              "text": "swear (that)…"
+            },
+            {
+              "text": "swear to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "solemnly",
+                "on oath",
+                "under oath"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + swear",
+              "items": [
+                "be prepared to",
+                "make somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "on",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive",
+            "voice": "no_passive"
+          },
+          "definition": {
+            "zh": "郑重承诺；发誓要",
+            "en": "to make a serious promise that you will do something"
+          },
+          "examples": [
+            {
+              "en": "Maya swore she would never leave her friend without help.",
+              "zh": "玛雅发誓绝不会对朋友见死不救。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "swear (that)…"
+            },
+            {
+              "text": "swear to somebody/on something (that)…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "solemnly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + swear",
+              "items": [
+                "be prepared to",
+                "make somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on",
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "发誓说；肯定地说",
+            "en": "to say very firmly that something you are saying is true"
+          },
+          "examples": [
+            {
+              "en": "I swear I left the keys on this table.",
+              "zh": "我发誓我把钥匙放在这张桌子上了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常用于非正式口语，也可单独说 I swear! 表示强调自己说的是真话。could have sworn 常表示原本确信某事，却发现或怀疑自己记错了。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the speaker says something is true rather than promising to do something.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "swear on something"
+            },
+            {
+              "text": "swear that…"
+            },
+            {
+              "text": "swear to do something"
+            },
+            {
+              "text": "swear something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "solemnly",
+                "on oath",
+                "under oath"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + swear",
+              "items": [
+                "be prepared to",
+                "make somebody"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on",
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be sworn into office",
+                "swear an oath",
+                "swear allegiance"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "宣誓；起誓",
+            "en": "to make a public or official promise, especially in court"
+          },
+          "examples": [
+            {
+              "en": "Before answering questions in court, she swore to tell the truth.",
+              "zh": "在法庭上回答问题之前，她宣誓要说实话。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "swear somebody to secrecy/silence"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "swear somebody to secrecy",
+                "swear somebody to silence"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使发誓保密",
+            "en": "to make someone promise not to tell anyone a secret"
+          },
+          "examples": [
+            {
+              "en": "Lena swore me to secrecy before telling me about the surprise party.",
+              "zh": "莉娜先让我发誓保密，才告诉我惊喜派对的事。"
+            }
+          ],
+          "explanation": {
+            "en": "The person after 'swear' is the one who promises to keep the secret.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "swear blind",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "一口咬定",
+                "en": "to say very firmly that something is true"
+              },
+              "examples": [
+                {
+                  "en": "He swore blind that he had never seen the letter.",
+                  "zh": "他一口咬定自己从没见过那封信。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'blind' describes how firmly someone speaks, not their ability to see.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "swear like a trooper",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "满口脏话；经常破口大骂",
+                "en": "to use very rude or offensive words often"
+              },
+              "examples": [
+                {
+                  "en": "My grandfather complained that the new driver swore like a trooper.",
+                  "zh": "我祖父抱怨说，新来的司机满口脏话。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，现已过时。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

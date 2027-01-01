@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "division",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈvɪʒn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈvɪʒn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "into separate parts",
+            "zh": "分成若干部分"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "division of something"
+                },
+                {
+                  "text": "division (of something) between A and B"
+                },
+                {
+                  "text": "division (of something) among somebody"
+                },
+                {
+                  "text": "division of something into something"
+                },
+                {
+                  "text": "division into something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "clear",
+                    "simple",
+                    "complex"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "division among",
+                    "division between",
+                    "division into"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the division of labour/​labor",
+                    "the division of wealth"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "分开；分割；分配；分出的部分",
+                "en": "the act or result of separating or sharing something into parts"
+              },
+              "examples": [
+                {
+                  "en": "The division of the prize money among the three winners was agreed in advance.",
+                  "zh": "三名获奖者之间如何分配奖金，事先已商定。"
+                },
+                {
+                  "en": "The book has three main divisions, each covering a different period.",
+                  "zh": "这本书分为三个主要部分，每部分讲述一个不同时期。"
+                }
+              ],
+              "explanation": {
+                "en": "A division among people gives them parts, while a division into parts names the parts something is separated into.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "mathematics",
+            "zh": "数学"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "division by something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "long"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "do"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "division by"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "除法",
+                "en": "the process of dividing one number by another"
+              },
+              "examples": [
+                {
+                  "en": "We learned division by using twelve apples and three baskets.",
+                  "zh": "我们用十二个苹果和三个篮子学习了除法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "disagreement/difference",
+            "zh": "不一致；差异"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "division (in something) (over something)"
+                },
+                {
+                  "text": "division within something"
+                },
+                {
+                  "text": "division between A and B"
+                },
+                {
+                  "text": "division among somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bitter",
+                    "deep",
+                    "great"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "cause",
+                    "create",
+                    "provoke"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "division among",
+                    "division between",
+                    "division within"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "分歧；不和；差异",
+                "en": "a difference or disagreement, especially among people in a society or group"
+              },
+              "examples": [
+                {
+                  "en": "The new policy exposed a deep division within the party.",
+                  "zh": "新政策暴露了党内严重的分歧。"
+                }
+              ],
+              "explanation": {
+                "en": "A division between people can mean that they disagree, even if they are not physically separated.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "part of organization",
+            "zh": "部门"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "regional",
+                    "international",
+                    "multinational"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "command",
+                    "head",
+                    "lead"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "division + noun",
+                  "items": [
+                    "chief",
+                    "commander",
+                    "director"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in the… division"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "（机构的）部门",
+                "en": "a large, important part of an organization that has its own work"
+              },
+              "examples": [
+                {
+                  "en": "She leads the company's European sales division.",
+                  "zh": "她负责公司的欧洲销售部门。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "行政区",
+                "en": "an area of a city, county, or country used for local government"
+              },
+              "examples": [
+                {
+                  "en": "Each division of the county has its own local office.",
+                  "zh": "这个县的每个行政区都有自己的办事处。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "first",
+                    "high",
+                    "junior"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "clinch",
+                    "win",
+                    "dominate"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "division + noun",
+                  "items": [
+                    "championship",
+                    "crown",
+                    "title"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in the… division"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "（体育比赛中的）级别，分区",
+                "en": "a group of teams or players who compete against one another in a sport"
+              },
+              "examples": [
+                {
+                  "en": "After winning the lower division, the team moved up to the top division.",
+                  "zh": "球队赢得低级别联赛冠军后，升入了最高级别联赛。"
+                }
+              ],
+              "explanation": {
+                "en": "Divisions in a sport do not have to represent different levels of play.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "part of army",
+            "zh": "军队编制"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "infantry",
+                    "armoured"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "command",
+                    "lead"
+                  ]
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "（军队的）师",
+                "en": "a large army unit made up of several smaller units"
+              },
+              "examples": [
+                {
+                  "en": "The division moved south with its three brigades.",
+                  "zh": "该师率领所属的三个旅向南转移。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "border",
+            "zh": "边界"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "division (between A and B)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "clear"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "division between"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "分界线",
+                "en": "a line that separates one area or part from another"
+              },
+              "examples": [
+                {
+                  "en": "A painted line marks the division between the two lanes.",
+                  "zh": "一条漆线标出了两条车道之间的分界线。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in parliament",
+            "zh": "议会"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + division",
+                  "items": [
+                    "force"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "division + noun",
+                  "items": [
+                    "lobby"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（英国议会的）分组表决",
+                "en": "a vote in the British parliament in which members separate into groups for and against"
+              },
+              "examples": [
+                {
+                  "en": "During the division, members walked into separate rooms to vote for or against the plan.",
+                  "zh": "分组表决时，议员们走进不同的房间，对该计划投赞成票或反对票。"
+                }
+              ],
+              "explanation": {
+                "en": "In the British parliament, a division is a way to vote, not just a disagreement.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

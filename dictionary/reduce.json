@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "reduce",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈdjuːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈduːs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "reduces",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈdjuːsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈduːsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "reduced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈdjuːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈduːst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "reduced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈdjuːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈduːst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "reducing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "rɪˈdjuːsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "rɪˈduːsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "reduce to"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "reduce to doing"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "reduce something"
+            },
+            {
+              "text": "reduce something by something"
+            },
+            {
+              "text": "reduce something from something to something"
+            },
+            {
+              "text": "reduce something to something"
+            },
+            {
+              "text": "reduce in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "dramatically",
+                "drastically"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + reduce",
+              "items": [
+                "aim to",
+                "attempt to",
+                "seek to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by",
+                "in",
+                "from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an attempt to reduce something",
+                "an effort to reduce something",
+                "measures to reduce something"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使尺寸、数量、价格等）减少，缩小，降低",
+            "en": "to make something smaller or less in size, amount, price, etc., or to become smaller or less"
+          },
+          "examples": [
+            {
+              "en": "The shop reduced the price of the coat by 20 percent.",
+              "zh": "商店把这件外套的价格降低了百分之二十。"
+            },
+            {
+              "en": "The swelling reduced in size overnight.",
+              "zh": "一夜之间，肿胀消退了一些。"
+            }
+          ],
+          "explanation": {
+            "en": "‘By’ shows how much something decreases, while ‘to’ shows the new amount.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "reduce (something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（通过煮沸使液体）蒸发，浓缩",
+            "en": "to boil a liquid so that there is less of it, or become less in this way"
+          },
+          "examples": [
+            {
+              "en": "Let the sauce reduce slowly until it is thick.",
+              "zh": "让酱汁慢慢收浓，直到变稠。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "节食减肥",
+            "en": "to become thinner by eating less or choosing different foods"
+          },
+          "examples": [
+            {
+              "en": "She tried to reduce by eating smaller meals.",
+              "zh": "她试着通过减少每餐的食量来减肥。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，尤见于北美英语。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "reduce something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使还原；使获得电子或失去氧",
+            "en": "to add electrons to a substance or remove oxygen from it"
+          },
+          "examples": [
+            {
+              "en": "In the furnace, carbon monoxide reduces iron oxide to iron.",
+              "zh": "在炉内，一氧化碳将氧化铁还原成铁。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "reduced circumstances",
+          "senses": [
+            {
+              "definition": {
+                "zh": "境况不济；经济状况不如从前",
+                "en": "a state of having less money than before"
+              },
+              "examples": [
+                {
+                  "en": "After the business failed, the family lived in reduced circumstances.",
+                  "zh": "生意失败后，这家人的生活变得拮据起来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "live in reduced circumstances 是表示比过去贫困的委婉说法；be in reduced circumstances 属较旧式用法。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

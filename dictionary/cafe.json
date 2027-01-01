@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cafe",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkæfeɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kæˈfeɪ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at a cafe"
+            },
+            {
+              "text": "in a cafe"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "pavement",
+                "sidewalk",
+                "transport"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cafe",
+              "items": [
+                "eat at",
+                "frequent",
+                "go to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cafe + verb",
+              "items": [
+                "serve something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the cafe"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "咖啡馆；小餐馆（供应饮料和便餐）",
+            "en": "a place where you can buy drinks and simple meals"
+          },
+          "examples": [
+            {
+              "en": "We stopped at a café for coffee and sandwiches.",
+              "zh": "我们在一家咖啡馆停下来，喝了咖啡，吃了三明治。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "在英国和美国，咖啡馆通常不供应酒类。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "South African English"
+            ]
+          },
+          "definition": {
+            "zh": "便利店（出售糖果、报纸、食品等，通常比其他商店关门晚）",
+            "en": "a small shop selling sweets, newspapers and food, usually open later than other shops"
+          },
+          "examples": [
+            {
+              "en": "After the other shops had closed, we bought milk at the local café.",
+              "zh": "其他商店都关门后，我们在附近的便利店买了牛奶。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于南非英语。"
+            }
+          ],
+          "explanation": {
+            "en": "In South African English, a café can be a shop rather than a place that serves drinks and meals.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "也可拼作 café。"
+        }
+      ]
+    }
+  ]
+}

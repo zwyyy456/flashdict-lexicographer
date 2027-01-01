@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "communicate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmjuːnɪkeɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmjuːnɪkeɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "communicates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "communicated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "communicated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "communicating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmjuːnɪkeɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "exchange information",
+            "zh": "交流信息"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "communicate with somebody/something"
+                },
+                {
+                  "text": "communicate something"
+                },
+                {
+                  "text": "communicate something to somebody"
+                },
+                {
+                  "text": "communicate how/what, etc…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "clearly",
+                    "effectively",
+                    "successfully"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "by",
+                    "through",
+                    "to"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "交流、传达信息、想法或感受等",
+                "en": "to share or exchange information, ideas, or feelings with others"
+              },
+              "examples": [
+                {
+                  "en": "The divers communicated with each other using hand signals.",
+                  "zh": "潜水员用手势互相交流。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'communicate something to someone', the person after 'to' receives what is communicated.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in a relationship",
+            "zh": "人际关系"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "communicate with somebody"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "沟通：能够谈论和理解彼此的想法、感受等，从而维持良好关系",
+                "en": "to talk about and understand each other's thoughts and feelings, allowing a good relationship"
+              },
+              "examples": [
+                {
+                  "en": "The couple learned to communicate instead of hiding their feelings from each other.",
+                  "zh": "这对夫妻学会了沟通，不再对彼此隐瞒自己的感受。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "disease",
+            "zh": "疾病"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "communicate something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "传染，传播（疾病）",
+                "en": "to pass a disease from one person or animal to another"
+              },
+              "examples": [
+                {
+                  "en": "The disease can be communicated from infected birds to people.",
+                  "zh": "这种疾病可由受感染的鸟传染给人。"
+                }
+              ],
+              "explanation": {
+                "en": "To communicate a disease is to pass it on, not to tell someone about it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of two rooms",
+            "zh": "两个房间"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（房间或建筑物的不同部分）直接相通，相连",
+                "en": "to be linked directly so that people can pass between rooms or parts of a building"
+              },
+              "examples": [
+                {
+                  "en": "The two bedrooms communicate through a small door.",
+                  "zh": "两个卧室通过一扇小门相通。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "summer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsʌmə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsʌmər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the summer"
+            },
+            {
+              "text": "in summer"
+            },
+            {
+              "text": "during the summer"
+            },
+            {
+              "text": "over the summer"
+            },
+            {
+              "text": "throughout the summer"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "last",
+                "this past",
+                "the following"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "summer + noun",
+              "items": [
+                "heat",
+                "temperature",
+                "weather"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "夏天；夏季",
+            "en": "the warmest season of the year, between spring and autumn"
+          },
+          "examples": [
+            {
+              "en": "The children swim in the lake every summer.",
+              "zh": "孩子们每年夏天都在湖里游泳。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示在夏季可用 in summer 或 in the summer；this/last/next/that summer 直接作时间状语时，不加 in。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "one swallow doesn’t make a summer",
+          "senses": [
+            {
+              "definition": {
+                "zh": "一燕不成夏；不能仅凭一点好迹象就断定情况良好或会好转",
+                "en": "one good sign is not enough to show that things are going well or will get better"
+              },
+              "examples": [
+                {
+                  "en": "Sales rose this week, but one swallow doesn't make a summer.",
+                  "zh": "这周销量上升了，但一燕不成夏，现在还不能断定形势会持续好转。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谚语。"
+                }
+              ],
+              "explanation": {
+                "en": "One good sign alone cannot tell you whether things are going well now or will go well in the future.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "verb",
+      "senses": [
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "在某地度夏",
+            "en": "to spend the summer in a particular place"
+          },
+          "examples": [
+            {
+              "en": "The family summers by the lake and spends the winter in the city.",
+              "zh": "这家人在湖边度夏，冬天则住在城里。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

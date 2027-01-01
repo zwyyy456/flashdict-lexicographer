@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "advice",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ədˈvaɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ədˈvaɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "advice on something"
+            },
+            {
+              "text": "advice about something"
+            },
+            {
+              "text": "advice from somebody"
+            },
+            {
+              "text": "on the advice of somebody"
+            },
+            {
+              "text": "against the advice of somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "constructive",
+                "excellent",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of advice",
+              "items": [
+                "bit",
+                "piece",
+                "word"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + advice",
+              "items": [
+                "give (somebody)",
+                "offer (somebody)",
+                "pass on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "advice + noun",
+              "items": [
+                "centre",
+                "column"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against somebody’s advice",
+                "on somebody’s advice",
+                "advice about"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "劝告；忠告；建议；意见",
+            "en": "an opinion or suggestion about what someone should do in a situation"
+          },
+          "examples": [
+            {
+              "en": "On her doctor's advice, Mina took a few days off work.",
+              "zh": "米娜听从医生的建议，请了几天假。"
+            }
+          ],
+          "explanation": {
+            "en": "If you do something against someone's advice, you do it even though they advised you to do something different.",
+            "priority": "high"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "advice 是不可数名词，不能说 an advice 或 advices；一条建议可说 a piece of advice。"
+        },
+        {
+          "type": "common_mistake",
+          "zh": "advice 是名词；表示“建议”这一动作时用动词 advise。"
+        }
+      ]
+    }
+  ]
+}

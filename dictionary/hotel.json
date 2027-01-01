@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hotel",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "həʊˈtel"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "həʊˈtel"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at/in a hotel"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "little"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hotel",
+              "items": [
+                "stay at",
+                "stay in",
+                "book in at"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "hotel + verb",
+              "items": [
+                "be located",
+                "be situated",
+                "boast something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "hotel + noun",
+              "items": [
+                "accommodation",
+                "accommodations",
+                "bedroom"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the hotel",
+                "in a/​the hotel"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "旅馆；酒店",
+            "en": "a building where people pay to stay, usually briefly, and may have meals"
+          },
+          "examples": [
+            {
+              "en": "We booked a hotel near the station for two nights.",
+              "zh": "我们在车站附近订了一家酒店，住两晚。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "Australian English",
+              "New Zealand English"
+            ]
+          },
+          "definition": {
+            "zh": "酒馆；酒吧",
+            "en": "a place where people can buy and drink alcohol"
+          },
+          "examples": [
+            {
+              "en": "We met for a beer at the hotel after work.",
+              "zh": "下班后，我们在酒馆见面喝了杯啤酒。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于澳大利亚英语和新西兰英语。"
+            }
+          ],
+          "explanation": {
+            "en": "In Australian and New Zealand English, a hotel can be a pub that has no rooms for guests.",
+            "priority": "medium"
+          }
+        },
+        {
+          "labels": {
+            "region": [
+              "Indian English"
+            ]
+          },
+          "definition": {
+            "zh": "餐馆",
+            "en": "a place where people pay to eat meals"
+          },
+          "examples": [
+            {
+              "en": "We stopped at a hotel for lunch on our way to Mysuru.",
+              "zh": "我们去迈索尔的路上在一家餐馆停下来吃午饭。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于印度英语。"
+            }
+          ],
+          "explanation": {
+            "en": "In Indian English, a hotel can be a restaurant that has no rooms for guests.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

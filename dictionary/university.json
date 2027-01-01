@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "university",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌjuːnɪˈvɜːsəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌjuːnɪˈvɜːrsəti"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "universities"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at a/the university"
+            },
+            {
+              "text": "at university"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "elite",
+                "leading",
+                "major"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + university",
+              "items": [
+                "attend",
+                "go to",
+                "study at"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "university + noun",
+              "items": [
+                "lecturer",
+                "professor",
+                "researcher"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at (the) university"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "大学；高等学府",
+            "en": "a place of higher education where people study for degrees or do research"
+          },
+          "examples": [
+            {
+              "en": "She studies engineering at a university in Manchester.",
+              "zh": "她在曼彻斯特的一所大学学习工程学。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式英语中，at university 可表示“在上大学”；美式英语通常用 at a university 或 at the university，也常用 college 表示大学。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the university of life",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "人生大学：被视为教育来源、不同于正式学历的生活经历",
+                "en": "experience of life seen as an education instead of formal study and qualifications"
+              },
+              "examples": [
+                {
+                  "en": "He never went to college, but he learned a lot at the university of life.",
+                  "zh": "他从未上过大学，但在人生大学里学到了很多。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "The university of life is not a real university; it means learning from life experience.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

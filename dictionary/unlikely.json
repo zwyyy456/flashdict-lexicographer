@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unlikely",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈlaɪkli"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈlaɪkli"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unlikely to do something"
+            },
+            {
+              "text": "it is unlikely (that…)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "不大可能发生的",
+            "en": "not expected to happen or be done"
+          },
+          "examples": [
+            {
+              "en": "It is unlikely that the road will be open before Friday.",
+              "zh": "这条路在星期五之前不大可能开放。"
+            }
+          ],
+          "explanation": {
+            "en": "Something unlikely can still happen.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "出人意料的；非通常预想中的",
+            "en": "not the person, thing, or place one would normally expect"
+          },
+          "examples": [
+            {
+              "en": "The quietest student became an unlikely leader of the group.",
+              "zh": "最安静的那个学生竟然成了小组的领导者，出乎大家的意料。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义只用于名词前。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, unlikely can describe a real person, thing or place that is not what people would expect.",
+            "priority": "medium"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "难以相信的；不可信的",
+            "en": "difficult to believe because it does not seem likely to be true"
+          },
+          "examples": [
+            {
+              "en": "He gave an unlikely excuse about a bird stealing his homework.",
+              "zh": "他找了个难以令人相信的借口，说一只鸟偷走了他的作业。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义只用于名词前。"
+            }
+          ],
+          "explanation": {
+            "en": "Something that sounds unlikely may still be true.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

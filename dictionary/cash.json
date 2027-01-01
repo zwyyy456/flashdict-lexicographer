@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "cash",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kæʃ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in cash"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "cold",
+                "hard",
+                "ready"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cash",
+              "items": [
+                "pay",
+                "pay in",
+                "hold"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cash + noun",
+              "items": [
+                "desk",
+                "drawer",
+                "dispenser"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in cash"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "cash in hand",
+                "cash on delivery"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "现金；现钞和硬币",
+            "en": "money in the form of coins or paper notes"
+          },
+          "examples": [
+            {
+              "en": "The market stall accepts cash but not cards.",
+              "zh": "这个集市摊位收现金，不收银行卡。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "ready",
+                "spare",
+                "quick"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + cash",
+              "items": [
+                "generate",
+                "raise",
+                "be short of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "cash + noun",
+              "items": [
+                "holdings",
+                "reserves",
+                "resources"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "钱；资金",
+            "en": "money in any form"
+          },
+          "examples": [
+            {
+              "en": "The school needs to raise cash for a new library.",
+              "zh": "学校需要筹钱建一座新图书馆。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, cash can include money in a bank account, not just notes and coins.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "cash down",
+          "senses": [
+            {
+              "definition": {
+                "zh": "即付现款；立即用现金付款",
+                "en": "with payment in cash made immediately"
+              },
+              "examples": [
+                {
+                  "en": "Maya paid cash down for the lamp and took it home that day.",
+                  "zh": "玛雅当即用现金付了灯款，当天就把灯带回了家。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式用法，也可说 cash up front。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "en": "with payment made before the goods are received",
+                "zh": "预先付款；先付款后收货"
+              },
+              "examples": [
+                {
+                  "en": "We paid cash down for the chairs, which arrived two weeks later.",
+                  "zh": "我们预付了椅子的钱，两周后椅子才送到。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "cash down 为英式用法，也可说 cash up front。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "cash in hand",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "以现金支付（尤指使收款人得以避税）",
+                "en": "paying in cash, especially so the person paid can avoid tax"
+              },
+              "examples": [
+                {
+                  "en": "The builder asked to be paid cash in hand so he could avoid tax.",
+                  "zh": "建筑工要求用现金支付工钱，好让他避税。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "A cash-in-hand payment does not always mean that someone is avoiding tax.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "cash on delivery",
+          "senses": [
+            {
+              "definition": {
+                "zh": "货到付款；交货时付款",
+                "en": "a way of paying for goods when they are delivered"
+              },
+              "examples": [
+                {
+                  "en": "I ordered the book cash on delivery and paid when it arrived.",
+                  "zh": "我订购那本书时选择了货到付款，书送到时才付钱。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kæʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kæʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "cashes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkæʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkæʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "cashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "cashed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kæʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kæʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "cashing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkæʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkæʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "cash in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "cash up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "cash a cheque"
+            }
+          ],
+          "definition": {
+            "zh": "兑现（支票等）",
+            "en": "to exchange a cheque or similar paper for the money it is worth"
+          },
+          "examples": [
+            {
+              "en": "She cashed the cheque at her bank the next morning.",
+              "zh": "第二天早上，她在自己的银行兑现了那张支票。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "cash in your chips",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "死；去世",
+                "en": "to die"
+              },
+              "examples": [
+                {
+                  "en": "He joked that he wanted to see the world before he cashed in his chips.",
+                  "zh": "他开玩笑说，自己想在蹬腿之前看看这个世界。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式说法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the phrase refers to death rather than exchanging chips for money.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "cash in (on something)",
+          "senses": [
+            {
+              "definition": {
+                "en": "to use a situation as a chance to make money or gain an advantage, often unfairly",
+                "zh": "借机获利；乘机捞好处"
+              },
+              "examples": [
+                {
+                  "en": "Some shops tried to cash in on the shortage by raising prices.",
+                  "zh": "有些商店试图趁供应短缺而涨价获利。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "cash something in",
+          "senses": [
+            {
+              "definition": {
+                "en": "to exchange an investment, insurance policy or similar asset for money, sometimes before it is due",
+                "zh": "将投资、保险单等兑现（有时提前兑现）"
+              },
+              "examples": [
+                {
+                  "en": "She cashed in her savings bonds to pay for the repairs.",
+                  "zh": "她兑现了储蓄债券来支付维修费。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "cash up",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "en": "to count and calculate the money received, especially at the end of a working day",
+                "zh": "结算营业收入（尤指一天营业结束时）"
+              },
+              "examples": [
+                {
+                  "en": "The assistant cashed up before locking the shop.",
+                  "zh": "店员在锁门前结算了营业收入。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

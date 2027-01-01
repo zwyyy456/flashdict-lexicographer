@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "program",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprəʊɡræm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprəʊɡræm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "for a computer",
+            "zh": "计算机"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "computer",
+                    "software",
+                    "analysis"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + program",
+                  "items": [
+                    "run",
+                    "use",
+                    "create"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "program + verb",
+                  "items": [
+                    "crash",
+                    "allow something",
+                    "contain something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "program + noun",
+                  "items": [
+                    "file"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the program",
+                    "program for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "计算机程序",
+                "en": "a set of coded instructions that tells a computer what to do"
+              },
+              "examples": [
+                {
+                  "en": "I wrote a program that sorts my photos by date.",
+                  "zh": "我写了一个按日期给照片排序的程序。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on TV/radio",
+            "zh": "电视；广播"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program on something"
+                },
+                {
+                  "text": "program about something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "电视或广播节目",
+                "en": "something people watch on television or listen to on the radio"
+              },
+              "examples": [
+                {
+                  "en": "The radio program features music from local bands.",
+                  "zh": "这个广播节目播放本地乐队的音乐。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "plan",
+            "zh": "计划"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program for somebody"
+                },
+                {
+                  "text": "program of something"
+                },
+                {
+                  "text": "program to do something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "计划；方案",
+                "en": "a plan of activities intended to achieve or develop something"
+              },
+              "examples": [
+                {
+                  "en": "The town started a program to plant trees along its streets.",
+                  "zh": "镇上启动了一项沿街植树的计划。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "education",
+            "zh": "教育"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program in something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "课程；学习项目",
+                "en": "a planned course of study at a school, college, or university"
+              },
+              "examples": [
+                {
+                  "en": "Maya joined a two-year nursing program at the college.",
+                  "zh": "玛雅参加了这所学院为期两年的护理课程。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义尤用于北美英语。"
+                },
+                {
+                  "type": "distinction",
+                  "zh": "北美英语中，program 通常指完整的学习项目；course 通常指其中一门课。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "order of events",
+            "zh": "活动程序"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program of something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "（演出或活动的）流程；安排",
+                "en": "an organized order of performances or events"
+              },
+              "examples": [
+                {
+                  "en": "The festival's program begins with a dance and ends with fireworks.",
+                  "zh": "节日活动以舞蹈开场，以烟花表演收尾。"
+                }
+              ],
+              "explanation": {
+                "en": "This means the order of events, rather than the sheet that lists them.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for play/concert",
+            "zh": "戏剧；音乐会"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（戏剧、音乐会等的）节目单",
+                "en": "a small book or sheet giving information about a play, concert, or similar event"
+              },
+              "examples": [
+                {
+                  "en": "I bought a program at the concert to see the names of the musicians.",
+                  "zh": "我在音乐会上买了一份节目单，想看看演奏者的名字。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of machine",
+            "zh": "机器"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（洗衣机等机器的）工作程序",
+                "en": "a series of actions performed by a machine, such as a washing machine"
+              },
+              "examples": [
+                {
+                  "en": "Choose the short program to wash these clothes quickly.",
+                  "zh": "选择快速洗涤程序，很快就能洗好这些衣服。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "get with the program",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（用于劝告或责备）改变态度，按要求行事",
+                "en": "used to tell someone to change their attitude and do what is expected"
+              },
+              "examples": [
+                {
+                  "en": "Get with the program, Leo—we all need to follow the new safety rules.",
+                  "zh": "利奥，端正态度，我们都得遵守新的安全规定。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，主要用于北美英语。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'the program' does not have to be an actual plan or show.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "计算机程序通常在英美英语中都写作 program；节目、计划、节目单等非计算机义在英式英语中通常拼作 programme，美式英语则拼作 program。"
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprəʊɡræm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprəʊɡræm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "programs",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprəʊɡræmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprəʊɡræmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "programmed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprəʊɡræmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprəʊɡræmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "programmed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprəʊɡræmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprəʊɡræmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "programming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprəʊɡræmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprəʊɡræmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "computer",
+            "zh": "计算机"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（为计算机等）编程",
+                "en": "to give a computer coded instructions for doing a particular task"
+              },
+              "examples": [
+                {
+                  "en": "She programmed the computer to check the test results.",
+                  "zh": "她给计算机编写了程序，让它检查测试结果。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "plan",
+            "zh": "计划"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "(be) programmed"
+                },
+                {
+                  "text": "be programmed for something"
+                },
+                {
+                  "text": "be programmed to do something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "计划；安排",
+                "en": "to plan for something to happen, especially as part of a series of events"
+              },
+              "examples": [
+                {
+                  "en": "Three short films are programmed to follow the talk.",
+                  "zh": "按照安排，讲座之后将放映三部短片。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用于被动语态。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'programmed' means planned and does not require a computer.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "person/animal",
+            "zh": "人；动物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be programmed to do something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "使（人或动物）不假思索地以某种方式行动",
+                "en": "to make a person or animal behave in a particular way without thinking"
+              },
+              "examples": [
+                {
+                  "en": "The birds are programmed to fly south when the days grow shorter.",
+                  "zh": "当白昼变短时，这些鸟会本能地向南飞。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用于被动语态。"
+                }
+              ],
+              "explanation": {
+                "en": "A person or animal can be described as programmed without any computer instructions being involved.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "machine",
+            "zh": "机器"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "program something (to do something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "预设（机器）；给（机器）设定指令",
+                "en": "to set a machine to perform a particular task"
+              },
+              "examples": [
+                {
+                  "en": "I programmed the washing machine to start before I got home.",
+                  "zh": "我给洗衣机设定了程序，让它在我到家之前启动。"
+                }
+              ],
+              "explanation": {
+                "en": "You can program a machine by choosing its settings without writing computer code.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "表示计算机编程时，英美英语通常都写作 program；安排活动等非计算机用法在英式英语中通常拼作 programme，美式英语则用 program。"
+        }
+      ]
+    }
+  ]
+}

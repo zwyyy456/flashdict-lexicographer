@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "blame",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bleɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bleɪm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "blames",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bleɪmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bleɪmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "blamed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bleɪmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bleɪmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "blamed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "bleɪmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "bleɪmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "blaming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbleɪmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbleɪmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "blame somebody/something for something"
+            },
+            {
+              "text": "blame somebody/something for doing something"
+            },
+            {
+              "text": "blame somebody/something"
+            },
+            {
+              "text": "blame something on somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "unfairly",
+                "unjustly",
+                "partly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + blame",
+              "items": [
+                "can’t",
+                "don’t",
+                "can hardly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "on"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be to blame (for something)",
+                "be widely blamed for something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "责怪；指责；把……归咎于",
+            "en": "to think or say that someone or something caused a bad event"
+          },
+          "examples": [
+            {
+              "en": "Mia blamed herself for forgetting the tickets.",
+              "zh": "米娅责怪自己忘了带票。"
+            },
+            {
+              "en": "The driver blamed the delay on the snow.",
+              "zh": "司机把延误归咎于大雪。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ],
+              "cefr": "B2"
+            }
+          },
+          "type": "idiom",
+          "text": "be to blame (for something)",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "对坏事负有责任",
+                "en": "to be responsible for something bad that happened"
+              },
+              "examples": [
+                {
+                  "en": "A broken pipe was to blame for the water on the floor.",
+                  "zh": "地板上有水是因为一根水管破了。"
+                }
+              ],
+              "explanation": {
+                "en": "‘To blame’ describes who is responsible, not who is doing the blaming.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "don’t blame me",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "别怪我（劝阻别人做某事时的警告）",
+                "en": "used to warn someone not to do something when you expect them to do it anyway"
+              },
+              "examples": [
+                {
+                  "en": "Don't blame me if you get cold without a coat.",
+                  "zh": "不穿外套会冷，到时候可别怪我。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，常用于劝阻别人时，表示出了问题不要怪说话人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "I don’t blame you/her, etc. (for doing something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "我不怪你（或她等）；你的做法可以理解",
+                "en": "used to say that someone had a good reason for what they did"
+              },
+              "examples": [
+                {
+                  "en": "You left the party early? I don't blame you; the music was terribly loud.",
+                  "zh": "你提前离开了聚会？我能理解，音乐实在太吵了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，表示认为某人的做法合理或可以理解。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "only have yourself to blame | have nobody/no one to blame but yourself",
+          "senses": [
+            {
+              "definition": {
+                "zh": "只能怪自己；是自己的错",
+                "en": "used to say that someone's problem is their own fault"
+              },
+              "examples": [
+                {
+                  "en": "I missed the bus, but I only have myself to blame for getting up late.",
+                  "zh": "我没赶上公交车，但起床晚了只能怪我自己。"
+                }
+              ],
+              "explanation": {
+                "en": "‘Nobody to blame but yourself’ means you are responsible, not that nobody is responsible.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bleɪm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bleɪm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "blame (for something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + blame",
+              "items": [
+                "get",
+                "accept",
+                "bear"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "blame + verb",
+              "items": [
+                "fall on somebody",
+                "lie with somebody",
+                "rest with somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "blame for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "lay the blame at somebody’s door",
+                "part of the blame",
+                "a share of the blame"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "（坏事或错事的）责任；责备；指责",
+            "en": "responsibility for something wrong or bad, or words saying who is responsible"
+          },
+          "examples": [
+            {
+              "en": "Both teams accepted some blame for the mistake.",
+              "zh": "两个团队都承认对这个错误负有一部分责任。"
+            },
+            {
+              "en": "The manager put the blame for the late delivery on the driver.",
+              "zh": "经理把送货迟到的责任推到了司机身上。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the finger of blame/suspicion",
+          "senses": [
+            {
+              "definition": {
+                "zh": "怀疑或指责所指向的对象",
+                "en": "used to say who is suspected of a crime or blamed for something bad"
+              },
+              "examples": [
+                {
+                  "en": "After the fire, the finger of suspicion pointed at a former worker.",
+                  "zh": "火灾发生后，一名前员工成了怀疑对象。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用于 the finger of blame 或 the finger of suspicion points at someone 等结构。"
+                }
+              ],
+              "explanation": {
+                "en": "The ‘finger’ shows who people blame or suspect; it does not have to be a real finger.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

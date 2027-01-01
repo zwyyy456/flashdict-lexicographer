@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "enter into",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "enter into something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "开始讨论；着手处理",
+                "en": "to begin to discuss or deal with something"
+              },
+              "examples": [
+                {
+                  "en": "We can enter into the details after lunch.",
+                  "zh": "我们午饭后可以开始讨论细节。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "积极参加；投入",
+                "en": "to take an active part in something"
+              },
+              "examples": [
+                {
+                  "en": "The whole class entered into the spirit of the game.",
+                  "zh": "全班都积极投入到了游戏的气氛中。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "definition": {
+                "zh": "成为……的一部分；影响",
+                "en": "to be part of something or affect it"
+              },
+              "examples": [
+                {
+                  "en": "Cost did not enter into her decision.",
+                  "zh": "费用没有影响她的决定。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, it means something is considered or has an effect, not that it goes inside something.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        },
+        {
+          "pattern": "enter into something (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "开始；进入；参与",
+                "en": "to begin or become involved in something"
+              },
+              "examples": [
+                {
+                  "en": "The two firms entered into a contract last month.",
+                  "zh": "两家公司上个月签订了一份合同。"
+                },
+                {
+                  "en": "They entered into negotiations with the union.",
+                  "zh": "他们开始与工会谈判。"
+                }
+              ],
+              "explanation": {
+                "en": "With an agreement or contract, it means to make it, not to go inside it.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

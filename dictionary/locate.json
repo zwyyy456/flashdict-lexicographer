@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "locate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ləʊˈkeɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈləʊkeɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "locates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ləʊˈkeɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈləʊkeɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "located",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ləʊˈkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈləʊkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "located",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ləʊˈkeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈləʊkeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "locating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ləʊˈkeɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈləʊkeɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "locate somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "accurately",
+                "correctly",
+                "precisely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + locate",
+              "items": [
+                "be able to",
+                "be unable to",
+                "can"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "找出……的确切位置；确定……的准确地点",
+            "en": "to find exactly where a person or thing is"
+          },
+          "examples": [
+            {
+              "en": "Rescue workers located the missing climber before dark.",
+              "zh": "救援人员在天黑前找到了失踪登山者的确切位置。"
+            }
+          ],
+          "explanation": {
+            "en": "Locating someone does not necessarily mean reaching them.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "locate something + adv./prep."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "centrally",
+                "conveniently",
+                "ideally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "between",
+                "close to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "把……安置在（或建造于）某处",
+            "en": "to put or build something in a particular place"
+          },
+          "examples": [
+            {
+              "en": "The company located its new factory near the railway.",
+              "zh": "公司把新工厂建在了铁路附近。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "be located in、be located near 等常用来表示“位于……”“坐落在……附近”。"
+            }
+          ],
+          "explanation": {
+            "en": "When something is 'located in' a place, this tells you where it is, not whether someone moved it there.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "在某地创办企业",
+            "en": "to start a business in a particular place"
+          },
+          "examples": [
+            {
+              "en": "The new company located in a small town to keep its costs down.",
+              "zh": "这家新公司为了降低成本，在一个小镇上创办。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义尤用于北美英语，后接表示地点的词语。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

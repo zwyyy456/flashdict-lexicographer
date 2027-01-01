@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "ankle",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæŋkl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæŋkl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bad",
+                "broken",
+                "injured"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + ankle",
+              "items": [
+                "break",
+                "fracture",
+                "hurt"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "ankle + noun",
+              "items": [
+                "injury",
+                "sprain",
+                "bone"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "踝关节；踝部",
+            "en": "the joint between your foot and leg, or the narrow part just above it"
+          },
+          "examples": [
+            {
+              "en": "Maya twisted her ankle when she stepped off the curb.",
+              "zh": "玛雅走下路缘时扭伤了脚踝。"
+            },
+            {
+              "en": "She wore a thin silver chain around her ankle.",
+              "zh": "她的脚踝上戴着一条细银链。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "museum",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mjuˈziːəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mjuˈziːəm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at/in a museum"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "excellent",
+                "fascinating",
+                "great"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + museum",
+              "items": [
+                "go to",
+                "visit",
+                "tour"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "museum + verb",
+              "items": [
+                "open",
+                "be dedicated to somebody/​something",
+                "be devoted to something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "museum + noun",
+              "items": [
+                "building",
+                "complex",
+                "gallery"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the museum",
+                "in a/​the museum",
+                "museum of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "博物馆；收藏并向公众展出艺术、文化、历史或科学物品的建筑",
+            "en": "a place that collects items of artistic, cultural, historical, or scientific value and allows the public to see them"
+          },
+          "examples": [
+            {
+              "en": "At the museum, we saw old maps and tools used by sailors.",
+              "zh": "在博物馆里，我们看到了古老的地图和水手使用过的工具。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

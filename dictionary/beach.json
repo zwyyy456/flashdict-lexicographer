@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "beach",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "biːtʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "biːtʃ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on the beach"
+            },
+            {
+              "text": "to the beach"
+            },
+            {
+              "text": "at the beach"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "beautiful",
+                "fine",
+                "lovely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + beach",
+              "items": [
+                "overlook"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "beach + verb",
+              "items": [
+                "stretch"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "beach + noun",
+              "items": [
+                "towel",
+                "umbrella",
+                "house"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "along a/​the beach",
+                "at a/​the beach",
+                "on a/​the beach"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "海滩；湖滩",
+            "en": "an area of sand or small stones beside the sea or a lake"
+          },
+          "examples": [
+            {
+              "en": "We found a quiet beach beside the lake and had lunch there.",
+              "zh": "我们在湖边找到一片安静的沙滩，在那里吃了午饭。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "把沙滩视为平面时用 on the beach；把它视为地点时可用 at the beach，不用 in the beach。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "biːtʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "biːtʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "beaches",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbiːtʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbiːtʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "beached",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "biːtʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "biːtʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "beached",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "biːtʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "biːtʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "beaching",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbiːtʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbiːtʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "beach something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Beach is used with these nouns as the object:",
+              "items": [
+                "boat"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "把（船）拖上滩",
+            "en": "to move a boat from the water up onto the shore"
+          },
+          "examples": [
+            {
+              "en": "The fishermen beached their boat before the storm arrived.",
+              "zh": "暴风雨来临前，渔民们把船拖上了滩。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）搁浅",
+            "en": "to get stranded on the shore with no way of returning to the water, or to cause a boat or sea animal to get stranded in this way"
+          },
+          "examples": [
+            {
+              "en": "A young whale beached itself and could not get back into the sea.",
+              "zh": "一头幼鲸搁浅了，无法回到海里。"
+            }
+          ],
+          "explanation": {
+            "en": "When an animal beaches itself, it does not necessarily go onto land on purpose.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

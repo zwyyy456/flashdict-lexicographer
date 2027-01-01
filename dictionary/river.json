@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "river",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrɪvə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrɪvər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "up/down river"
+            },
+            {
+              "text": "in the river"
+            },
+            {
+              "text": "on the river"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "broad",
+                "great",
+                "large"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + river",
+              "items": [
+                "cross",
+                "ford",
+                "get across"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "river + verb",
+              "items": [
+                "flow",
+                "run",
+                "wind"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "river + noun",
+              "items": [
+                "bank",
+                "bed",
+                "bottom"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across a/​the river",
+                "along a/​the river",
+                "down a/​the river"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the banks, bottom, middle, side, surface, etc. of a river",
+                "the river’s edge",
+                "a bend in the river"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "Water flowing naturally in a long channel through the land, generally towards a lake, the sea or another river.",
+            "zh": "河；江"
+          },
+          "examples": [
+            {
+              "en": "A bridge crosses the river near our village.",
+              "zh": "我们村附近有一座桥横跨这条河。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "in the river 指在河水中；on the river 可指在水面上或河边；along the river 指沿河岸。"
+            },
+            {
+              "type": "usage",
+              "zh": "英国和欧洲的河名通常放在 River 之后，如 the River Thames；美国及欧洲以外的河名通常放在 River 之前，如 the Mississippi River。"
+            }
+          ],
+          "explanation": {
+            "en": "Up river means against the direction of the water's flow; down river means in the same direction.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "river (of something)"
+            }
+          ],
+          "definition": {
+            "zh": "（液体的）涌流",
+            "en": "a large amount of liquid flowing in one direction"
+          },
+          "examples": [
+            {
+              "en": "After the storm, rivers of mud flowed down the street.",
+              "zh": "暴风雨过后，泥水沿着街道汹涌而下。"
+            }
+          ],
+          "explanation": {
+            "en": "A river of liquid can be a large flow, even when there is no actual river.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "sell somebody down the river",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "出卖，辜负（答应帮助的人）",
+                "en": "to treat someone unfairly after promising to help them"
+              },
+              "examples": [
+                {
+                  "en": "The workers felt their leader had sold them down the river by accepting the deal.",
+                  "zh": "工人们觉得他们的领袖接受这项协议是出卖了他们。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Selling someone down the river means betraying them, not literally selling them.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

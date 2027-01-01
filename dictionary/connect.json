@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "connect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈnekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈnekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "connects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈnekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈnekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "connected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈnektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈnektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "connected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈnektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈnektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "connecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈnektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈnektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "connect up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "join",
+            "zh": "连接"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect A and B"
+                },
+                {
+                  "text": "connect A to B"
+                },
+                {
+                  "text": "connect A with B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "directly",
+                    "physically",
+                    "remotely"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）连接，联结",
+                "en": "to join two or more things together, or be joined together"
+              },
+              "examples": [
+                {
+                  "en": "Connect the two pieces of wood with a metal strip.",
+                  "zh": "用一条金属片把两块木头连接起来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "electricity/gas/water",
+            "zh": "电；煤气；水"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect something"
+                },
+                {
+                  "text": "connect something to something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "directly",
+                    "physically",
+                    "remotely"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）与设备连接；（使）接通电、煤气、水或电话网络",
+                "en": "to attach something to equipment or to an electricity, gas, water, or telephone supply or network, or to become linked in this way"
+              },
+              "examples": [
+                {
+                  "en": "Connect the speaker to the television with this cable.",
+                  "zh": "用这根线把音箱连接到电视上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可不及物使用 connect to，表示设备等接通供应或连接另一设备。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "internet",
+            "zh": "互联网"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect to something"
+                },
+                {
+                  "text": "connect something"
+                },
+                {
+                  "text": "connect something to something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "directly",
+                    "physically",
+                    "remotely"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使计算机或移动设备）连接互联网或计算机网络",
+                "en": "to link a computer, phone, or similar device to a network so that it can exchange data, or to establish such a link as a device"
+              },
+              "examples": [
+                {
+                  "en": "My tablet won't connect to the hotel network.",
+                  "zh": "我的平板电脑连不上酒店的网络。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "link",
+            "zh": "联系"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect A and B"
+                },
+                {
+                  "text": "connect A with/to B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "closely",
+                    "inextricably",
+                    "intimately"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "注意到……之间的关联；把……联系起来",
+                "en": "to see or show a link between people, things, or events"
+              },
+              "examples": [
+                {
+                  "en": "She connected her headaches with the paint in her new office.",
+                  "zh": "她把自己的头痛与新办公室里的油漆联系起来。"
+                }
+              ],
+              "explanation": {
+                "en": "When you connect two things in your mind, the link may be a belief rather than a proven fact.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of train/bus/plane",
+            "zh": "火车；公共汽车；飞机"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect (with something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（火车、公共汽车、飞机等）衔接，联运",
+                "en": "to arrive before another train, bus, or plane leaves, allowing passengers to change"
+              },
+              "examples": [
+                {
+                  "en": "The morning train connects with a bus to the village.",
+                  "zh": "早班火车与开往村里的公共汽车衔接。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'A connects with B', A arrives before B leaves.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "phone lines",
+            "zh": "电话线路"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect somebody (to somebody/something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "directly",
+                    "physically",
+                    "remotely"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "to",
+                    "with"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "为（某人）接通电话",
+                "en": "to put someone in contact with another person or service by phone"
+              },
+              "examples": [
+                {
+                  "en": "Please connect me to the hotel manager.",
+                  "zh": "请帮我接通酒店经理的电话。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'connect A to B', A is the person on the phone and B is the person or service A wants to reach.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "form relationship",
+            "zh": "建立关系"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect (with somebody)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（与某人）建立融洽关系，彼此理解",
+                "en": "to form a good relationship with someone and understand each other"
+              },
+              "examples": [
+                {
+                  "en": "The new teacher quickly connected with her students.",
+                  "zh": "新老师很快就和学生们建立了融洽的关系。"
+                }
+              ],
+              "explanation": {
+                "en": "Connecting with someone here means understanding each other, not just contacting them.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hit",
+            "zh": "击"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "connect (with somebody/something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "击中，打中",
+                "en": "to succeed in hitting someone or something"
+              },
+              "examples": [
+                {
+                  "en": "The boxer threw three punches before one finally connected.",
+                  "zh": "拳击手连出三拳，终于有一拳击中了对手。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, connect means actually hit someone or something.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

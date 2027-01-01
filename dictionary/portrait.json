@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "portrait",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɔːtreɪt"
+          },
+          {
+            "ipa": "ˈpɔːtrət"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɔːrtrət"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "portrait of somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full-length",
+                "half-length",
+                "oil"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + portrait",
+              "items": [
+                "do",
+                "draw",
+                "paint"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "portrait + verb",
+              "items": [
+                "hang"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "portrait + noun",
+              "items": [
+                "gallery",
+                "artist",
+                "painter"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "portrait by",
+                "portrait of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "肖像；人物画像；人物照片",
+            "en": "a painting, drawing, or photograph of a person, especially their head and shoulders"
+          },
+          "examples": [
+            {
+              "en": "A portrait of her grandfather hangs above the fireplace.",
+              "zh": "她祖父的一幅肖像挂在壁炉上方。"
+            }
+          ],
+          "explanation": {
+            "en": "A portrait of someone shows that person; a portrait by someone is made by that person.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "portrait of somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "intimate",
+                "vivid",
+                "pen"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + portrait",
+              "items": [
+                "create",
+                "draw",
+                "offer"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "详细的描述；描绘",
+            "en": "a detailed description of a person, place, or situation"
+          },
+          "examples": [
+            {
+              "en": "The book offers a vivid portrait of life in a small fishing village.",
+              "zh": "这本书生动地描绘了一个小渔村的生活。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a portrait describes what a person, place, or situation is like rather than being a picture.",
+            "priority": "high"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "纵向打印",
+            "en": "a way of printing with a short side at the top of the page"
+          },
+          "examples": [
+            {
+              "en": "Print the letter in portrait so it fits on one page.",
+              "zh": "把这封信用纵向格式打印，这样一页就能放下。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "竖式的；纵向的",
+            "en": "positioned with the longer sides running from top to bottom"
+          },
+          "examples": [
+            {
+              "en": "Choose portrait orientation for the tall poster.",
+              "zh": "这张高幅海报请选择纵向方向。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

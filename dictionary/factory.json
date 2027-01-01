@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "factory",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfæktri"
+          },
+          {
+            "ipa": "ˈfæktəri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfæktri"
+          },
+          {
+            "ipa": "ˈfæktəri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "factories"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in/at a factory"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "small",
+                "modern"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + factory",
+              "items": [
+                "build",
+                "open",
+                "set up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "factory + verb",
+              "items": [
+                "make something",
+                "produce something",
+                "open"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "factory + noun",
+              "items": [
+                "manager",
+                "owner",
+                "worker"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/the factory",
+                "in a/the factory"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "a place with one or more buildings equipped mainly for making goods by machine in large quantities",
+            "zh": "工厂；制造厂"
+          },
+          "examples": [
+            {
+              "en": "My mother works at a factory that makes shoes.",
+              "zh": "我母亲在一家制鞋厂工作。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "大量生产某类事物的人或机构",
+            "en": "a person or organization that keeps producing large amounts of a particular thing"
+          },
+          "examples": [
+            {
+              "en": "The studio has become a factory for cheap action movies.",
+              "zh": "这家电影制片厂成了批量生产低成本动作片的机器。"
+            }
+          ],
+          "explanation": {
+            "en": "A person or organization called a factory does not have to make physical goods.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

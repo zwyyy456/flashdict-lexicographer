@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "decade",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdekeɪd"
+          },
+          {
+            "ipa": "dɪˈkeɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdekeɪd"
+          },
+          {
+            "ipa": "dɪˈkeɪd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "over a decade"
+            },
+            {
+              "text": "for decades"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "current",
+                "present",
+                "coming"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + decade",
+              "items": [
+                "spend",
+                "span",
+                "enter"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "decade + verb",
+              "items": [
+                "elapse",
+                "go by",
+                "pass"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during a/​the decade",
+                "in a/​the decade",
+                "over a/​the decade"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "十年，十年期；尤指一个年代",
+            "en": "a period of ten years, especially one such as 2000–2009"
+          },
+          "examples": [
+            {
+              "en": "The town has changed greatly over the past decade.",
+              "zh": "这座小镇在过去十年间发生了巨大的变化。"
+            }
+          ],
+          "explanation": {
+            "en": "A decade can begin in any year, not just a year ending in zero.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lab",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "læb"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "læb"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a lab"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Lab is used before these nouns:",
+              "items": [
+                "animal",
+                "bench",
+                "coat"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "实验室",
+            "en": "a room or building used for scientific work or practical study"
+          },
+          "examples": [
+            {
+              "en": "The students tested the water in the lab.",
+              "zh": "学生们在实验室里检测水质。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

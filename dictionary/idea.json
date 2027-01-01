@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "idea",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "aɪˈdɪə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "aɪˈdiːə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "plan/thought",
+            "zh": "计划；思想"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "idea for something"
+                },
+                {
+                  "text": "idea of something"
+                },
+                {
+                  "text": "idea of doing something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bright",
+                    "brilliant",
+                    "clever"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + idea",
+                  "items": [
+                    "have",
+                    "come up with",
+                    "dream up"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "idea + verb",
+                  "items": [
+                    "come into somebody’s brain",
+                    "come into somebody’s head",
+                    "come into somebody’s mind"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "idea about",
+                    "idea for",
+                    "idea of"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be open to ideas",
+                    "the germ of an idea",
+                    "have other ideas"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "想法；构思；主意",
+                "en": "a thought or suggestion about what to do or make"
+              },
+              "examples": [
+                {
+                  "en": "Maya had an idea for turning the empty shop into a café.",
+                  "zh": "玛雅想到一个主意，把那间空店铺改成咖啡馆。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示“做某事的想法”时用 the idea of doing something；但可以说 it is a good idea to do something 或 it was somebody's idea to do something。"
+                },
+                {
+                  "type": "usage",
+                  "zh": "bright idea 指好主意，也常用反话指愚蠢的主意或做法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "impression",
+            "zh": "印象"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "idea (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "clear",
+                    "concrete",
+                    "precise"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + idea",
+                  "items": [
+                    "get",
+                    "espouse",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "idea + verb",
+                  "items": [
+                    "amuse somebody",
+                    "appeal to somebody",
+                    "please somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "idea about",
+                    "idea behind",
+                    "idea of"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "印象；概念；大致了解",
+                "en": "a picture or general understanding in your mind of what someone or something is like"
+              },
+              "examples": [
+                {
+                  "en": "The photos gave me an idea of what the village looked like.",
+                  "zh": "这些照片让我大致了解了村子的模样。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "get the wrong idea 意为产生误解，误以为某事属实。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "opinion",
+            "zh": "意见"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "ideas about something"
+                },
+                {
+                  "text": "ideas on something"
+                },
+                {
+                  "text": "ideas of something"
+                },
+                {
+                  "text": "idea that…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "clear",
+                    "concrete",
+                    "precise"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + idea",
+                  "items": [
+                    "get",
+                    "espouse",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "idea + verb",
+                  "items": [
+                    "amuse somebody",
+                    "appeal to somebody",
+                    "please somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "idea about",
+                    "idea behind",
+                    "idea of"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "看法；观念；信念",
+                "en": " an opinion or belief about something"
+              },
+              "examples": [
+                {
+                  "en": "Her ideas about education changed after she became a teacher.",
+                  "zh": "当了老师以后，她对教育的看法改变了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "feeling",
+            "zh": "感觉"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "idea that…"
+                },
+                {
+                  "text": "idea where, who, etc…"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "感觉；猜想",
+                "en": "a feeling that something may be true or possible"
+              },
+              "examples": [
+                {
+                  "en": "I have an idea that the shop closes at six, but I'm not sure.",
+                  "zh": "我猜那家店六点关门，但不确定。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "aim",
+            "zh": "目标"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "idea of something"
+                },
+                {
+                  "text": "idea of doing something"
+                },
+                {
+                  "text": "with the idea of doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "目的；意图",
+                "en": "the purpose of doing something or the result someone wants"
+              },
+              "examples": [
+                {
+                  "en": "The idea of the game is to find all the hidden keys.",
+                  "zh": "这个游戏的目的是找到所有藏起来的钥匙。"
+                }
+              ],
+              "explanation": {
+                "en": "The result is what someone wants, whether or not it happens.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "buck your ideas up",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "振作起来；改进表现",
+                "en": "to start behaving or working better"
+              },
+              "examples": [
+                {
+                  "en": "You'll have to buck your ideas up if you want to stay on the team.",
+                  "zh": "如果你想留在队里，就得振作起来，好好表现。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语，非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about improving how you act or work, rather than improving your thoughts.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "give somebody ideas | put ideas into somebody’s head",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使某人抱有不切实际的希望或想法",
+                "en": "to make someone hope for or think about something unlikely or unreasonable"
+              },
+              "examples": [
+                {
+                  "en": "Don't promise Leo a pony; you'll only put ideas into his head.",
+                  "zh": "别答应给利奥买小马，那只会让他心存不切实际的希望。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "使某人产生原本没有的念头，尤指不该做某事的念头",
+                "en": "to make someone think of doing something they had not considered, especially something they should not do"
+              },
+              "examples": [
+                {
+                  "en": "Don't tell Ben how you got into the office without a key; you'll give him ideas.",
+                  "zh": "别告诉本你是怎么没用钥匙就进办公室的，你会让他也想这么干。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "give somebody ideas/put ideas into somebody's head"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            "give somebody ideas/put ideas into somebody's head"
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ],
+              "cefr": "B1"
+            }
+          },
+          "type": "idiom",
+          "text": "have no idea | not have the faintest, first, etc. idea",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "丝毫不知道",
+                "en": "used to emphasize that you do not know something at all"
+              },
+              "examples": [
+                {
+                  "en": "I have no idea where I left my glasses.",
+                  "zh": "我完全不知道把眼镜落在哪儿了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "have the right idea",
+          "senses": [
+            {
+              "definition": {
+                "zh": "找到好的或成功的方式；找对路",
+                "en": "to have found a good way to live or do something"
+              },
+              "examples": [
+                {
+                  "en": "You have the right idea: work in the morning and spend the afternoon with your family.",
+                  "zh": "你的做法很对：上午工作，下午陪家人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "that’s an idea!",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "好主意！",
+                "en": "used to say that you like someone's suggestion"
+              },
+              "examples": [
+                {
+                  "en": "“Let's take the train instead.” “That's an idea!”",
+                  "zh": "“我们改坐火车吧。”“好主意！”"
+                }
+              ],
+              "explanation": {
+                "en": "This responds to a suggestion, while 'that's the idea' can praise an action or confirm understanding.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "that’s the idea!",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "做得对；干得好",
+                "en": "used to encourage someone by telling them they are doing something right"
+              },
+              "examples": [
+                {
+                  "en": "“Hold the brush gently. That's the idea!” said the art teacher.",
+                  "zh": "“轻轻握住画笔。对，就是这样！”美术老师说。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "you have no idea…",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "你难以想象……",
+                "en": "used to say that something is hard for someone else to imagine"
+              },
+              "examples": [
+                {
+                  "en": "You have no idea how relieved I was when the dog came home.",
+                  "zh": "你无法想象那只狗回家时我有多放心。"
+                }
+              ],
+              "explanation": {
+                "en": "This can emphasize how strong a feeling is, rather than literally say that the other person knows nothing about it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "that's the idea",
+          "senses": [
+            {
+              "definition": {
+                "zh": "对，就是这个意思；这就是要点",
+                "en": "used to stress a main point or say that someone has understood it"
+              },
+              "examples": [
+                {
+                  "en": "“So we share the cost instead of one person paying?” “That's the idea.”",
+                  "zh": "“所以费用由大家分担，而不是由一个人付？”“对，就是这个意思。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "is it somebody's idea of a joke?",
+          "senses": [
+            {
+              "definition": {
+                "en": "used to express surprise and often annoyance when you see nothing funny in someone's words or actions",
+                "zh": "有这样开玩笑的吗？（对某人的言行表示惊讶，常带有恼火的语气）"
+              },
+              "examples": [
+                {
+                  "en": "Is it your idea of a joke to set my alarm for four in the morning?",
+                  "zh": "你把我的闹钟调到凌晨四点，有你这样开玩笑的吗？"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "what's the big idea?",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "used to ask someone to explain an action that puzzles or annoys you",
+                "zh": "你这是干什么？（因不解或恼火而质问对方为什么这样做）"
+              },
+              "examples": [
+                {
+                  "en": "Hey, what's the big idea? I was still using that chair!",
+                  "zh": "哎，你这是干什么？那把椅子我还在用呢！"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

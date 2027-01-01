@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "declare",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈkleə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈkler"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "declares",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈkleəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklerz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "declared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈkleəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklerd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "declared",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈkleəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklerd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "declaring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "dɪˈkleərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "dɪˈklerɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "declare against"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "declare for"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "declare something"
+            },
+            {
+              "text": "declare that…"
+            },
+            {
+              "text": "declare something/somebody + noun"
+            },
+            {
+              "text": "declare something to be something"
+            },
+            {
+              "text": "declare something as something"
+            },
+            {
+              "text": "declare something/somebody + adj."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "virtually",
+                "immediately",
+                "promptly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "公布；宣布；宣告",
+            "en": "to say something officially or publicly"
+          },
+          "examples": [
+            {
+              "en": "The mayor declared the bridge unsafe after the inspection.",
+              "zh": "检查后，市长宣布这座桥不安全。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ speech"
+            },
+            {
+              "text": "declare that…"
+            },
+            {
+              "text": "declare something"
+            },
+            {
+              "text": "declare yourself + adj./noun"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "virtually",
+                "immediately",
+                "promptly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "明确表明；断言",
+            "en": "to say clearly and firmly what you think or feel"
+          },
+          "examples": [
+            {
+              "en": "“I will never sell this house,” she declared.",
+              "zh": "“我绝不会卖掉这栋房子。”她断然说道。"
+            }
+          ],
+          "explanation": {
+            "en": "You can declare what you think or feel without making an official announcement.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "declare yourself"
+            },
+            {
+              "text": "declare yourself to somebody"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "亮明身份；表明意愿",
+            "en": "to say openly who you are or what you intend to do"
+          },
+          "examples": [
+            {
+              "en": "After years in hiding, the spy declared himself to the authorities.",
+              "zh": "躲藏多年后，那名间谍向当局亮明了身份。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "declare something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "按规定向政府申报收入、财产等",
+            "en": "to report your income, property, or similar information officially to the government"
+          },
+          "examples": [
+            {
+              "en": "You must declare the money you earned from renting out the room.",
+              "zh": "你必须申报出租房间所得的收入。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "declare 也可指按规定向政府申报财产等。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "declare something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "向海关申报应纳税物品",
+            "en": "to tell customs officers about goods you are carrying that you must pay tax on"
+          },
+          "examples": [
+            {
+              "en": "She declared the expensive watch at the airport.",
+              "zh": "她在机场向海关申报了那块昂贵的手表。"
+            }
+          ],
+          "explanation": {
+            "en": "Declaring goods means reporting them to customs; it does not itself mean paying tax on them.",
+            "priority": "medium"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "（板球中）宣布停止本队击球",
+            "en": "in cricket, to end your team's turn at batting before all its players are out"
+          },
+          "examples": [
+            {
+              "en": "The captain declared with the score at 240 for four.",
+              "zh": "队长在本队四人出局、得分达到240分时宣布停止击球。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "declare an interest",
+          "senses": [
+            {
+              "definition": {
+                "zh": "申报与所议事项的利益关系",
+                "en": "to tell people about a personal or financial connection to something being discussed"
+              },
+              "examples": [
+                {
+                  "en": "Before the committee discussed the contract, Lena declared an interest: her brother owned the company.",
+                  "zh": "委员会讨论这份合约前，莉娜申报了自己的利益关系：她哥哥拥有那家公司。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, an interest is a personal or financial connection, not just a wish to know more.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "declare war on something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to announce that you are determined to fight a problem and put an end to it",
+                "zh": "宣布将全力打击或制止某事；向某种问题宣战"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "examples": [
+                {
+                  "en": "The city has declared war on illegal dumping.",
+                  "zh": "市政府宣布将全力打击非法倾倒垃圾行为。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

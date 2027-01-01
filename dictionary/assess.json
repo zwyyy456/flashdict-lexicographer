@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "assess",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈses"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈses"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "assesses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsesɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsesɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "assessed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsest"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsest"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "assessed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsest"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsest"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "assessing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əˈsesɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əˈsesɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "assess somebody/something"
+            },
+            {
+              "text": "assess somebody/something as something"
+            },
+            {
+              "text": "assess whether, how, etc…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "fully",
+                "accurately",
+                "correctly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + assess",
+              "items": [
+                "attempt to",
+                "try to",
+                "help to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "评估；评定（人、事物或情况的性质、质量、能力、影响等）",
+            "en": "to consider a person, thing or situation carefully and judge its nature, quality, ability, effects, etc."
+          },
+          "examples": [
+            {
+              "en": "The teacher assessed each student's reading skills before choosing books for the class.",
+              "zh": "老师在为班级选书之前，评估了每个学生的阅读能力。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'assess someone or something as ...', the words after 'as' give the judgment.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常见搭配：assess the impact/extent/effectiveness of something（评估某事的影响、程度或效果）。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "assess something"
+            },
+            {
+              "text": "assess something at something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "accurately",
+                "correctly",
+                "properly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + assess",
+              "items": [
+                "attempt to",
+                "try to",
+                "be difficult to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "估算，核定（数量或价值）",
+            "en": "to calculate the amount or value of something"
+          },
+          "examples": [
+            {
+              "en": "The insurance company assessed the damage at $5,000.",
+              "zh": "保险公司核定的损失金额为5000美元。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'assess something at ...', the words after 'at' give its calculated amount or value.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

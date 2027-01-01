@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "greet",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡriːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡriːt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "greets",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡriːts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡriːts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "greeted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡriːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡriːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "greeted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡriːtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡriːtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "greeting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡriːtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡriːtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "greet somebody"
+            },
+            {
+              "text": "greet somebody with something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "cheerfully",
+                "enthusiastically",
+                "warmly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + greet",
+              "items": [
+                "be there to",
+                "be waiting to",
+                "come to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "greet somebody by name"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "和（某人）打招呼；迎接；欢迎",
+            "en": "to say hello to someone or welcome them"
+          },
+          "examples": [
+            {
+              "en": "The teacher greeted each child by name at the door.",
+              "zh": "老师在门口逐一叫着孩子们的名字，向他们打招呼。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "greet somebody/something"
+            },
+            {
+              "text": "be greeted with something"
+            },
+            {
+              "text": "be greeted as something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "enthusiastically",
+                "coolly"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "grammar": {
+            "voice": "often_passive"
+          },
+          "definition": {
+            "zh": "以某种方式对（某人或某事）作出反应",
+            "en": "to react to someone or something in a particular way"
+          },
+          "examples": [
+            {
+              "en": "Her suggestion was greeted with silence.",
+              "zh": "她的建议提出后，大家都沉默不语。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义常用于被动语态，如 be greeted with something。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'be greeted with something', the words after 'with' describe the reaction.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "be greeted by something"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "（在某一时刻）首先映入（某人）眼帘，传入（某人）耳中或鼻中",
+            "en": "to be the first thing someone sees, hears, or smells at a particular time"
+          },
+          "examples": [
+            {
+              "en": "The smell of fresh bread greeted me when I opened the kitchen door.",
+              "zh": "我打开厨房门，一股新鲜面包的香味便扑鼻而来。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义通常用于被动语态，常见结构为 be greeted by something。"
+            }
+          ],
+          "explanation": {
+            "en": "A sight, sound, or smell that greets you does not actually say hello.",
+            "priority": "high"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "日常英语中，表示向某人打招呼时，通常用 say hello to somebody，而 greet 较正式。"
+        }
+      ]
+    }
+  ]
+}

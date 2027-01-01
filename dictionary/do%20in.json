@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "do in",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "do somebody/yourself in",
+          "senses": [
+            {
+              "definition": {
+                "zh": "杀死（某人）；自杀",
+                "en": "to kill someone or yourself"
+              },
+              "examples": [
+                {
+                  "en": "The gang threatened to do him in.",
+                  "zh": "那伙人威胁要干掉他。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, do in means kill; it does not mean go inside.",
+                "priority": "high"
+              }
+            },
+            {
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "使筋疲力尽",
+                "en": "to make someone very tired"
+              },
+              "examples": [
+                {
+                  "en": "I'm done in after moving all those boxes.",
+                  "zh": "搬完那些箱子，我累坏了。"
+                }
+              ],
+              "explanation": {
+                "en": "When someone is done in, they are very tired, not necessarily hurt or killed.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "pattern": "do something in",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "弄伤（身体某部位）",
+                "en": "to injure a part of your body"
+              },
+              "examples": [
+                {
+                  "en": "She did her knee in while skiing.",
+                  "zh": "她滑雪时弄伤了膝盖。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

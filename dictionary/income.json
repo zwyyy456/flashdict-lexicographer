@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "income",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪnkʌm"
+          },
+          {
+            "ipa": "ˈɪnkəm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪnkʌm"
+          },
+          {
+            "ipa": "ˈɪnkəm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on an income"
+            },
+            {
+              "text": "income from something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "large",
+                "six-figure"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + income",
+              "items": [
+                "have",
+                "receive",
+                "earn"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "income + verb",
+              "items": [
+                "arise (from something)",
+                "come from something",
+                "derive from something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "income + noun",
+              "items": [
+                "bracket",
+                "group",
+                "level"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on an income",
+                "income from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the distribution of income",
+                "the redistribution of income",
+                "a drop in income"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "收入；收益；所得",
+            "en": "money a person, business, region, or country receives from work, business, investments, or other sources"
+          },
+          "examples": [
+            {
+              "en": "Her income from renting out a room helps her pay for food.",
+              "zh": "她把一个房间租出去，所得的收入有助于支付伙食费。"
+            }
+          ],
+          "explanation": {
+            "en": "Your income is the money you receive over a period of time, not all the money you have.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

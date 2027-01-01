@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "argue",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɑːɡjuː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːrɡjuː"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "argues",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːɡjuːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrɡjuːz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "argued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːɡjuːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrɡjuːd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "argued",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːɡjuːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrɡjuːd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "arguing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːɡjuːɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrɡjuːɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "argue into doing"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "argue out of doing"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "argue with"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "argue with somebody about/over something"
+            },
+            {
+              "text": "argue about something"
+            },
+            {
+              "text": "argue over something"
+            },
+            {
+              "text": "argue with somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "bitterly",
+                "fiercely",
+                "furiously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "over",
+                "with"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "争论；争执；争吵",
+            "en": "to express disagreement with someone in words, often angrily"
+          },
+          "examples": [
+            {
+              "en": "The brothers argued over who should wash the dishes.",
+              "zh": "兄弟俩为该由谁洗碗而争吵。"
+            }
+          ],
+          "explanation": {
+            "en": "You argue with a person about a subject.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "argue for/against something/doing something"
+            },
+            {
+              "text": "argue something"
+            },
+            {
+              "text": "argue that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "forcefully",
+                "passionately",
+                "strenuously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + argue",
+              "items": [
+                "wish to",
+                "be prepared to",
+                "attempt to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against",
+                "for",
+                "in favour/​favor of"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "en": "to give reasons for or against an idea, often to persuade others",
+            "zh": "论证；说理；主张，认为（并陈述理由）"
+          },
+          "examples": [
+            {
+              "en": "She argued that the town needed a new library.",
+              "zh": "她提出理由，说明镇上需要一座新图书馆。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "argue something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "表明；证明",
+            "en": "to show clearly that something exists or is true"
+          },
+          "examples": [
+            {
+              "en": "Her calm response argued great courage.",
+              "zh": "她镇定的反应显示出极大的勇气。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于正式语体。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'argue' describes what something shows, not what someone says.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "argue the toss",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "对决定作无谓的争执",
+                "en": "to keep disagreeing about a decision, especially when it cannot be changed or matters little"
+              },
+              "examples": [
+                {
+                  "en": "The team had already left, but Tom was still arguing the toss about where to park.",
+                  "zh": "大家都已经离开了，汤姆还在为把车停在哪儿这个决定争个没完。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于英式英语，非正式。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

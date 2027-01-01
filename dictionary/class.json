@@ -1,0 +1,884 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "class",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "klɑːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "klæs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "in education",
+            "zh": "教育"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in the/your class"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "large",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + class",
+                  "items": [
+                    "attend",
+                    "go to",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + verb",
+                  "items": [
+                    "be easy",
+                    "be hard",
+                    "be available"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + noun",
+                  "items": [
+                    "member",
+                    "teacher",
+                    "size"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in (a/​the) class",
+                    "class in"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the back of the class",
+                    "the front of the class",
+                    "be top of the class"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "班；班级",
+                "en": "a group of students who are taught together"
+              },
+              "examples": [
+                {
+                  "en": "There are twenty students in my class.",
+                  "zh": "我们班有二十名学生。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "in class"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "large",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + class",
+                  "items": [
+                    "attend",
+                    "go to",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + verb",
+                  "items": [
+                    "be easy",
+                    "be hard",
+                    "be available"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + noun",
+                  "items": [
+                    "member",
+                    "teacher",
+                    "size"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in (a/​the) class",
+                    "class in"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the back of the class",
+                    "the front of the class",
+                    "be top of the class"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "课；上课时间",
+                "en": "a time when a group of students meets to learn"
+              },
+              "examples": [
+                {
+                  "en": "Please turn off your phone before class starts.",
+                  "zh": "上课前请关掉手机。"
+                }
+              ],
+              "explanation": {
+                "en": "In class means during a lesson, while in the class can refer to the group of students.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "class in something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "large",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + class",
+                  "items": [
+                    "attend",
+                    "go to",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + verb",
+                  "items": [
+                    "be easy",
+                    "be hard",
+                    "be available"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + noun",
+                  "items": [
+                    "member",
+                    "teacher",
+                    "size"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in (a/​the) class",
+                    "class in"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the back of the class",
+                    "the front of the class",
+                    "be top of the class"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（某科目的）系列课程",
+                "en": "a series of lessons on a particular subject"
+              },
+              "examples": [
+                {
+                  "en": "I'm taking a cooking class at the community center.",
+                  "zh": "我正在社区中心上烹饪课。"
+                }
+              ],
+              "explanation": {
+                "en": "A class in a subject can mean a whole course rather than one lesson.",
+                "priority": "medium"
+              }
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1"
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "同届毕业生",
+                "en": "the students who finish school or college in the same year"
+              },
+              "examples": [
+                {
+                  "en": "The class of 2015 met again ten years after graduation.",
+                  "zh": "2015届毕业生在毕业十年后再次聚会。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义尤用于北美英语。"
+                }
+              ],
+              "explanation": {
+                "en": "The year in 'class of' is the year the students finish, not the year they start.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in society",
+            "zh": "社会"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "leisure",
+                    "lower",
+                    "lower-middle"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + noun",
+                  "items": [
+                    "structure",
+                    "system",
+                    "consciousness"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "countable + singular or plural verb"
+                ]
+              },
+              "definition": {
+                "zh": "阶级；阶层",
+                "en": "a group of people at a similar social or economic level"
+              },
+              "examples": [
+                {
+                  "en": "The story is about a family from the working class.",
+                  "zh": "这个故事讲的是一个工人阶级家庭。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "leisure",
+                    "lower",
+                    "lower-middle"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "class + noun",
+                  "items": [
+                    "structure",
+                    "system",
+                    "consciousness"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "社会等级制度",
+                "en": "the system of dividing people into social and economic groups"
+              },
+              "examples": [
+                {
+                  "en": "The book looks at how class affects people's chances in life.",
+                  "zh": "这本书探讨了社会等级如何影响人们的人生机会。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in train/plane",
+            "zh": "火车；飞机"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（飞机、火车等的）舱位等级，座位等级",
+                "en": "a level of comfort and service offered to travellers"
+              },
+              "examples": [
+                {
+                  "en": "Business class offers larger seats than economy class.",
+                  "zh": "商务舱的座位比经济舱的宽大。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "group of people/animals",
+            "zh": "人／动物群体"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "large",
+                    "small",
+                    "distinct"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + class",
+                  "items": [
+                    "constitute",
+                    "form"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "class of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be in a class of your own",
+                    "be in a different class"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "en": "a category whose members share certain features, or a rank determined by quality or ability",
+                "zh": "种类；类别；（按质量或能力划分的）等级"
+              },
+              "examples": [
+                {
+                  "en": "This class of medicines is used to treat pain.",
+                  "zh": "这类药物用于止痛。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "in a class of your own 表示水平远超同类；in a different class 可表示处于截然不同的水平。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（比赛中的）组别",
+                "en": "a group of competitors in a competition"
+              },
+              "examples": [
+                {
+                  "en": "She won first place in the lightweight class.",
+                  "zh": "她赢得了轻量级组的第一名。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "skill/style",
+            "zh": "技巧；风格"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "great",
+                    "real"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + class",
+                  "items": [
+                    "have"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a touch of class"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "优雅；高超；出众的品质",
+                "en": "an attractive style or impressive level of skill"
+              },
+              "examples": [
+                {
+                  "en": "The pianist showed real class in the final piece.",
+                  "zh": "这位钢琴家在最后一首曲子中展现了高超的技艺。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, class praises the quality or style of a person or thing rather than naming a social group.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of university degree",
+            "zh": "大学学位"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（英国大学学位的）成绩等级",
+                "en": "a level of achievement in a British university degree"
+              },
+              "examples": [
+                {
+                  "en": "She graduated with a first-class degree in history.",
+                  "zh": "她毕业时获得了历史学一等学位。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "biology",
+            "zh": "生物学"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（生物分类的）纲",
+                "en": "a group of living things below a phylum in biological classification"
+              },
+              "examples": [
+                {
+                  "en": "Birds belong to the class Aves.",
+                  "zh": "鸟类属于鸟纲。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the chattering classes",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "喜欢对政治或社会问题发表意见的人",
+                "en": "a term, usually critical, for people who enjoy expressing their views about politics and what is happening in society"
+              },
+              "examples": [
+                {
+                  "en": "The new policy gave the chattering classes plenty to talk about.",
+                  "zh": "新政策给那些爱议论政治和社会问题的人提供了不少谈资。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于英国英语，通常含贬义。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "klɑːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "klæs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "classes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈklɑːsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈklæsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "classed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "klɑːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "klæst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "classed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "klɑːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "klæst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "classing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈklɑːsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈklæsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "voice": "often_passive"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "be classed as something"
+            },
+            {
+              "text": "class somebody/something as something"
+            }
+          ],
+          "definition": {
+            "zh": "把……看作；把……归类",
+            "en": "to consider or decide that someone or something belongs to a particular group"
+          },
+          "examples": [
+            {
+              "en": "The building is classed as a historic site.",
+              "zh": "这座建筑被列为历史遗址。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常用于被动语态，后接 as。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "klɑːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "klæs"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "很好的；优秀的；出色的",
+            "en": "very good or excellent"
+          },
+          "examples": [
+            {
+              "en": "She's a class player who can change a game in seconds.",
+              "zh": "她是一名出色的球员，能在几秒钟内改变比赛局势。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用语，只用于名词前。"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

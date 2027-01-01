@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "odd",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɒd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɑːd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 3
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "strange",
+            "zh": "奇怪"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "it is/seems odd that…"
+                },
+                {
+                  "text": "it is odd to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "feel",
+                    "look"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "how odd",
+                    "it is odd to think",
+                    "something odd"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "奇怪的；反常的",
+                "en": "strange or different from what is normal or expected"
+              },
+              "examples": [
+                {
+                  "en": "It's odd that Maya hasn't answered; she usually replies at once.",
+                  "zh": "玛雅没有回复真奇怪；她通常马上就回。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "odd-",
+            "zh": "（某方面）怪异"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在所指方面）奇怪的",
+                "en": "strange in the way described by the word that follows"
+              },
+              "examples": [
+                {
+                  "en": "An odd-looking bird landed on the garden wall.",
+                  "zh": "一只模样古怪的鸟落在了花园的墙上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于构成复合形容词，如 odd-looking。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "numbers",
+            "zh": "数字"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "奇数的",
+                "en": "not able to be divided exactly by two"
+              },
+              "examples": [
+                {
+                  "en": "Write down all the odd numbers between ten and twenty.",
+                  "zh": "写出十到二十之间的所有奇数。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not regular/often",
+            "zh": "不规则；不常"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "position": "only_before_noun"
+              },
+              "definition": {
+                "zh": "偶尔发生的；不时出现的",
+                "en": "happening sometimes, but not often or regularly"
+              },
+              "examples": [
+                {
+                  "en": "We still meet for the odd coffee when we're both in town.",
+                  "zh": "我们俩都在城里的时候，还是会偶尔见面喝杯咖啡。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于名词前，通常与 the 连用。"
+                }
+              ],
+              "explanation": {
+                "en": "The odd before a noun can mean occasional, rather than strange.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "various",
+            "zh": "各种各样"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "position": "only_before_noun"
+              },
+              "definition": {
+                "zh": "各种各样的；形状大小不一的；零散凑集的",
+                "en": "of different types, shapes or sizes, or collected without any special selection"
+              },
+              "examples": [
+                {
+                  "en": "She made a small table from odd pieces of wood.",
+                  "zh": "她用各种各样的木块做了一张小桌子。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于名词前。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not matching",
+            "zh": "不相配"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "restrictions": [
+                  "usually before noun"
+                ]
+              },
+              "definition": {
+                "zh": "不成对的；不相配的",
+                "en": "separated from its pair or set, or not matching another"
+              },
+              "examples": [
+                {
+                  "en": "I found an odd glove under the sofa, but couldn't find its pair.",
+                  "zh": "我在沙发底下找到一只落单的手套，却找不到另一只。"
+                }
+              ],
+              "explanation": {
+                "en": "An odd item can have a partner that does not match it.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "available",
+            "zh": "可得到的"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "position": "only_before_noun"
+              },
+              "definition": {
+                "zh": "可利用的；空闲的",
+                "en": "available for someone to use"
+              },
+              "examples": [
+                {
+                  "en": "He practises the guitar in odd moments between classes.",
+                  "zh": "他利用课间零碎的空闲时间练吉他。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于名词前，常见于 odd moment 等搭配，指可利用的零碎空闲时间。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "approximately",
+            "zh": "约略"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "大约；略多于",
+                "en": "about or a little more than the number mentioned"
+              },
+              "examples": [
+                {
+                  "en": "Twenty-odd people came to the first meeting.",
+                  "zh": "二十多个人参加了第一次会议。"
+                }
+              ],
+              "explanation": {
+                "en": "After a number, -odd gives an approximate amount; it does not mean the number is odd.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the odd man/one out",
+          "senses": [
+            {
+              "definition": {
+                "zh": "与其他人或物不同的一个；不合群的人",
+                "en": "the member of a group or set that is unlike the rest or does not belong comfortably with them"
+              },
+              "examples": [
+                {
+                  "en": "Everyone else wanted to go dancing, so I was the odd one out.",
+                  "zh": "其他人都想去跳舞，只有我不一样。"
+                }
+              ],
+              "explanation": {
+                "en": "Being the odd one out does not necessarily mean being left out of the group.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "an odd/a queer fish",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ],
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "古怪的人；有些荒唐的人",
+                "en": "a person who behaves in a slightly strange or silly way"
+              },
+              "examples": [
+                {
+                  "en": "Our neighbour was an odd fish who held long talks with his plants.",
+                  "zh": "我们的邻居是个怪人，他会和自己的植物长谈。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，现已过时。"
+                }
+              ],
+              "explanation": {
+                "en": "An odd fish is a person, not a fish.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "inflections": {
+        "comparative": [
+          {
+            "text": "odder"
+          }
+        ],
+        "superlative": [
+          {
+            "text": "oddest"
+          }
+        ]
+      }
+    }
+  ]
+}

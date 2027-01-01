@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "earthquake",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɜːθkweɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɜːrθkweɪk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a/the earthquake"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "great",
+                "huge"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + earthquake",
+              "items": [
+                "cause",
+                "trigger",
+                "experience"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "earthquake + verb",
+              "items": [
+                "happen",
+                "hit (something)",
+                "occur"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "earthquake + noun",
+              "items": [
+                "activity",
+                "zone",
+                "survivor"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in an/​the earthquake"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the epicentre/​epicenter of an earthquake",
+                "the magnitude of an earthquake"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "地震",
+            "en": "a sudden shaking of the ground, sometimes causing damage"
+          },
+          "examples": [
+            {
+              "en": "The earthquake damaged several bridges across the valley.",
+              "zh": "地震损坏了山谷上的几座桥。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

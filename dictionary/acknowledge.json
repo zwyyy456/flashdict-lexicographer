@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "acknowledge",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əkˈnɒlɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əkˈnɑːlɪdʒ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "acknowledges",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əkˈnɒlɪdʒɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əkˈnɑːlɪdʒɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "acknowledged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əkˈnɒlɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əkˈnɑːlɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "acknowledged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əkˈnɒlɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əkˈnɑːlɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "acknowledging",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əkˈnɒlɪdʒɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əkˈnɑːlɪdʒɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "admit",
+            "zh": "承认"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "acknowledge something"
+                },
+                {
+                  "text": "acknowledge that…"
+                },
+                {
+                  "text": "acknowledge something to be, have, etc. something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "fully",
+                    "freely",
+                    "readily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + acknowledge",
+                  "items": [
+                    "fail to",
+                    "refuse to",
+                    "be forced to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be generally acknowledged",
+                    "be universally acknowledged",
+                    "be widely acknowledged"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "承认（某事属实或存在）",
+                "en": "to accept that something is true, exists, or has happened"
+              },
+              "examples": [
+                {
+                  "en": "Maya acknowledged that her plan had a serious weakness.",
+                  "zh": "玛雅承认她的计划有一个严重缺陷。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "accept status",
+            "zh": "承认地位"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "acknowledge somebody/something"
+                },
+                {
+                  "text": "be acknowledged as something"
+                },
+                {
+                  "text": "be acknowledged to be, have, etc. something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "fully",
+                    "freely",
+                    "readily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + acknowledge",
+                  "items": [
+                    "fail to",
+                    "refuse to",
+                    "be forced to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be generally acknowledged",
+                    "be universally acknowledged",
+                    "be widely acknowledged"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "承认（某人或某事物的权威或地位）",
+                "en": "to accept that someone or something has a particular position or authority"
+              },
+              "examples": [
+                {
+                  "en": "The villages acknowledged her as their leader.",
+                  "zh": "各村都承认她是他们的领袖。"
+                }
+              ],
+              "explanation": {
+                "en": "Acknowledging someone's position does not necessarily mean giving them that position.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "reply to letter/email",
+            "zh": "回信"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "acknowledge something"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "告知收悉；确认收到",
+                "en": "to tell someone that you have received something they sent"
+              },
+              "examples": [
+                {
+                  "en": "The office acknowledged receipt of my application by email.",
+                  "zh": "办事处通过电子邮件告知我已收到我的申请。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Confirming that something arrived does not mean it has been approved.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "smile/wave",
+            "zh": "微笑；挥手"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "acknowledge somebody/something"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "（以微笑、挥手等）向……致意；表示注意到",
+                "en": "to show by a smile, wave, or other sign that you have noticed someone or something"
+              },
+              "examples": [
+                {
+                  "en": "She acknowledged the crowd with a wave as she entered the hall.",
+                  "zh": "她走进大厅时挥手向人群致意。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "express thanks",
+            "zh": "表示感谢"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "acknowledge something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "fully",
+                    "freely",
+                    "readily"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + acknowledge",
+                  "items": [
+                    "fail to",
+                    "refuse to",
+                    "be forced to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be generally acknowledged",
+                    "be universally acknowledged",
+                    "be widely acknowledged"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "（公开）感谢所得到的帮助",
+                "en": "to publicly thank someone for help they have given"
+              },
+              "examples": [
+                {
+                  "en": "In her speech, she acknowledged the help of the hospital staff.",
+                  "zh": "她在演讲中对医院工作人员的帮助表示感谢。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "认可（价值或重要性）",
+                "en": "to recognize how valuable or important someone or something is"
+              },
+              "examples": [
+                {
+                  "en": "The award acknowledges the care she puts into her work.",
+                  "zh": "这个奖项是对她工作中付出的用心的认可。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "lock",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "lɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "lɑːk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "locks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lɒks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lɑːks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "locked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "locked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "lɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "lɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "locking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈlɒkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈlɑːkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "lock away"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "lock down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "lock in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "lock onto"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "lock out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "lock up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "fasten",
+            "zh": "锁上"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "lock (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "carefully",
+                    "automatically",
+                    "electronically"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + lock",
+                  "items": [
+                    "forget to"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be firmly locked",
+                    "be securely locked",
+                    "keep something locked"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（用锁）锁上；被锁住",
+                "en": "to fasten something with a lock, or become fastened in this way"
+              },
+              "examples": [
+                {
+                  "en": "Maya locked the front door before leaving.",
+                  "zh": "玛雅出门前锁上了前门。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "keep safe",
+            "zh": "锁起"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "lock something + adv./prep."
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "away",
+                    "in"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be safely locked",
+                    "be securely locked"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "把……锁起来",
+                "en": "to put something in a place and lock it there for safety"
+              },
+              "examples": [
+                {
+                  "en": "He locked the documents in a drawer overnight.",
+                  "zh": "他把文件锁在抽屉里过夜。"
+                }
+              ],
+              "explanation": {
+                "en": "The object of ‘lock’ is the thing put inside, not the place that is locked.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "become fixed",
+            "zh": "固定"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "lock (something) (in/into/around, etc. something)"
+                },
+                {
+                  "text": "lock (something) (together)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）固定；（使）卡住",
+                "en": "to become fixed in one position and unable to move, or make something do this"
+              },
+              "examples": [
+                {
+                  "en": "The wheels locked as the car slid on the ice.",
+                  "zh": "汽车在冰上打滑时，车轮抱死了。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can lock in position without a key or a separate lock.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in difficult situation",
+            "zh": "困境"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "陷入，卷入（困境或争执等）",
+                "en": "to be involved in a difficult situation or argument that is hard to leave"
+              },
+              "examples": [
+                {
+                  "en": "The two companies are locked in a long legal dispute.",
+                  "zh": "两家公司陷入了一场旷日持久的法律纠纷。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, ‘locked’ describes a situation that is hard to leave, not a locked door.",
+                "priority": "high"
+              },
+              "patterns": [
+                {
+                  "text": "be locked in/into something"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be held tightly",
+            "zh": "紧抱"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "被紧紧抓住或抱住",
+                "en": "to be held very tightly by someone"
+              },
+              "examples": [
+                {
+                  "en": "The sisters stood locked in an embrace at the station.",
+                  "zh": "姐妹俩在车站紧紧相拥。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "be locked together"
+                },
+                {
+                  "text": "be locked in something"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "computing",
+            "zh": "计算机技术"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "lock something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "给（手机或计算机数据）加锁",
+                "en": "to protect data with a code or password so others cannot see or change it"
+              },
+              "examples": [
+                {
+                  "en": "She locked the files with a password before sharing her computer.",
+                  "zh": "把电脑借给别人用之前，她用密码锁定了这些文件。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "lock horns (with somebody) (over something)",
+          "senses": [
+            {
+              "definition": {
+                "en": "to argue or get into a fight with someone",
+                "zh": "（与某人）发生争执或争斗"
+              },
+              "examples": [
+                {
+                  "en": "The neighbors locked horns over where to put the fence.",
+                  "zh": "邻居们就篱笆该建在哪里争执起来。"
+                }
+              ],
+              "explanation": {
+                "en": "People who lock horns argue; no actual horns are involved.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "lock arms",
+          "senses": [
+            {
+              "definition": {
+                "zh": "臂挽着臂",
+                "en": "to join arms tightly with the people beside you"
+              },
+              "examples": [
+                {
+                  "en": "The friends locked arms and walked through the crowd together.",
+                  "zh": "朋友们臂挽着臂，一起穿过人群。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "lɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "lɑːk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "for door, window, etc.",
+            "zh": "门窗"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "combination",
+                    "cylinder",
+                    "deadbolt"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + lock",
+                  "items": [
+                    "fit",
+                    "break",
+                    "force"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "insert the key in the lock",
+                    "turn the key in the lock",
+                    "under lock and key"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "锁",
+                "en": "a device that keeps a door, window or box shut, usually opened with a key"
+              },
+              "examples": [
+                {
+                  "en": "The key broke inside the lock on the garden gate.",
+                  "zh": "钥匙断在了花园门的锁里。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for vehicle/equipment",
+            "zh": "车辆；器具"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "combination",
+                    "cylinder",
+                    "deadbolt"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + lock",
+                  "items": [
+                    "fit",
+                    "break",
+                    "force"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "insert the key in the lock",
+                    "turn the key in the lock",
+                    "under lock and key"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "车锁；设备锁定装置",
+                "en": "a device that stops a vehicle or piece of equipment from being used"
+              },
+              "examples": [
+                {
+                  "en": "Nina fitted a lock to her bicycle before leaving it outside.",
+                  "zh": "尼娜把自行车停在外面前给它上了锁。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on computer/phone",
+            "zh": "计算机；电话"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（计算机或手机的）上锁功能",
+                "en": "a feature that stops people using a computer or phone without a code"
+              },
+              "examples": [
+                {
+                  "en": "Turn on the screen lock to protect your phone.",
+                  "zh": "打开屏幕锁，保护你的手机。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "being fixed in position",
+            "zh": "固定"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（机器部件等的）锁定状态",
+                "en": "the state in which the parts of a machine are fixed and cannot move"
+              },
+              "examples": [
+                {
+                  "en": "The wheels remain in lock until the lever is released.",
+                  "zh": "松开操纵杆之前，轮子一直处于锁定状态。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "uncountable",
+                "number": "singular_only"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "前轮转向角度",
+                "en": "the amount a vehicle's front wheels can turn to one side"
+              },
+              "examples": [
+                {
+                  "en": "He put the car on full lock to get around the tight corner.",
+                  "zh": "他把方向盘打到底，驶过了那个急弯。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于英国英语。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, ‘lock’ is about how far the wheels turn, not whether they are fixed in place.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on canal or river",
+            "zh": "运河；河流"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "en": "a chamber in a river or canal with gates at both ends, where boats are raised or lowered by changing the water level",
+                "zh": "（运河或河流上的）船闸"
+              },
+              "examples": [
+                {
+                  "en": "The boat waited in the lock while the water rose.",
+                  "zh": "水位上升时，船在船闸里等待。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hair",
+            "zh": "头发"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "stray",
+                    "flowing",
+                    "blonde"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一绺头发",
+                "en": "a small amount of hair that hangs or lies together"
+              },
+              "examples": [
+                {
+                  "en": "A lock of hair fell across her face.",
+                  "zh": "一缕头发垂到了她脸上。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "stray",
+                    "flowing",
+                    "blonde"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "number": "plural_only"
+              },
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "头发",
+                "en": "a person's hair"
+              },
+              "examples": [
+                {
+                  "en": "Her dark locks shone in the morning sun.",
+                  "zh": "她的黑发在晨光中闪闪发亮。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用复数形式，属文学用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in rugby",
+            "zh": "橄榄球"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（橄榄球并列争球中的）第二排前锋，锁球队员",
+                "en": "a rugby player who plays in the second row of a scrum"
+              },
+              "examples": [
+                {
+                  "en": "The lock caught the ball and passed it to a teammate.",
+                  "zh": "那名第二排前锋接住球，传给了队友。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "total control",
+            "zh": "完全控制"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "a lock (on something)"
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "完全控制",
+                "en": "complete control of something"
+              },
+              "examples": [
+                {
+                  "en": "For years, one company had a lock on the local market.",
+                  "zh": "多年来，一家公司完全控制着当地市场。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于北美英语。"
+                }
+              ],
+              "explanation": {
+                "en": "The thing after ‘on’ is what someone controls.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（摔跤中使对手无法动弹的）擒抱，夹制",
+                "en": "a way of holding an opponent in wrestling so they cannot move"
+              },
+              "examples": [
+                {
+                  "en": "The wrestler held his opponent in a lock until the match ended.",
+                  "zh": "那名摔跤手夹住对手，直到比赛结束。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "lock, stock and barrel",
+          "senses": [
+            {
+              "definition": {
+                "zh": "全部；所有",
+                "en": "including every part of something"
+              },
+              "examples": [
+                {
+                  "en": "When we moved to the coast, we took the contents of our old house with us, lock, stock and barrel.",
+                  "zh": "搬到海边时，我们把旧房子里的东西全都带走了。"
+                }
+              ],
+              "explanation": {
+                "en": "The phrase means the whole thing, not three separate objects.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pick a lock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（不用钥匙）捅开锁",
+                "en": "to open a lock without its key, using a thin object"
+              },
+              "examples": [
+                {
+                  "en": "The locksmith picked the lock after the tenant lost her key.",
+                  "zh": "租户丢了钥匙后，锁匠把锁捅开了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(keep something/put something/be) under lock and key",
+          "senses": [
+            {
+              "definition": {
+                "zh": "被安全地锁起来；被关押",
+                "en": "locked safely in a place, or kept in prison"
+              },
+              "examples": [
+                {
+                  "en": "The old letters are kept under lock and key in a cabinet.",
+                  "zh": "那些旧信被妥善地锁在柜子里。"
+                },
+                {
+                  "en": "The prisoner remained under lock and key while awaiting trial.",
+                  "zh": "那名犯人在候审期间一直被关押着。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unfair",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌʌnˈfeə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌʌnˈfer"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unfair on somebody"
+            },
+            {
+              "text": "it is unfair to do something"
+            },
+            {
+              "text": "it is unfair to/on somebody to do something"
+            },
+            {
+              "text": "unfair to somebody"
+            },
+            {
+              "text": "it is unfair for somebody to do something"
+            },
+            {
+              "text": "it is unfair that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "seem",
+                "consider something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不公平的；不公正的",
+            "en": "not right according to rules or principles, or not treating people equally"
+          },
+          "examples": [
+            {
+              "en": "It would be unfair to give one team more time than the others.",
+              "zh": "给其中一支队伍比其他队伍更多的时间是不公平的。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'unfair for someone to do something', the person after 'for' does or experiences the action, but may not be the person treated unfairly.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

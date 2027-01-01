@@ -126,6 +126,45 @@
         {
           "patterns": [
             {
+              "text": "+ noun"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "有……重；重量为……",
+            "en": "to have a particular weight"
+          },
+          "examples": [
+            {
+              "en": "The empty suitcase weighs three kilos.",
+              "zh": "这个空行李箱重三公斤。"
+            },
+            {
+              "en": "How much does your dog weigh now?",
+              "zh": "你的狗现在有多重？"
+            }
+          ],
+          "explanation": {
+            "en": "Here, weigh tells you how heavy something is; it does not mean measuring it.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义为连系动词用法，可接表示重量的名词性成分，也可用 how much 询问重量。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
               "text": "weigh somebody/something/yourself"
             }
           ],
@@ -142,12 +181,12 @@
           },
           "definition": {
             "zh": "称……的重量；量……的体重",
-            "en": "to measure how heavy someone or something is"
+            "en": "to measure how heavy someone or something is, usually using scales"
           },
           "examples": [
             {
-              "en": "The nurse weighed the baby before the checkup.",
-              "zh": "护士在检查前给宝宝称了体重。"
+              "en": "The nurse weighed the baby at the clinic.",
+              "zh": "护士在诊所给婴儿量了体重。"
             }
           ]
         },
@@ -186,17 +225,17 @@
             "transitivity": "transitive"
           },
           "definition": {
-            "zh": "认真考虑；权衡",
-            "en": "to think carefully about something before making a decision"
+            "zh": "仔细考虑；权衡",
+            "en": "to think carefully about something, especially when comparing choices before deciding"
           },
           "examples": [
             {
-              "en": "We weighed up the options before choosing a school.",
-              "zh": "我们仔细权衡了各种选择后才选定学校。"
+              "en": "We weighed the cost of repairs against the price of a new car.",
+              "zh": "我们权衡了维修费用和购买新车的价格。"
             },
             {
-              "en": "She weighed the cost against the possible benefits.",
-              "zh": "她权衡了成本和可能获得的好处。"
+              "en": "We weighed up the options before choosing a school.",
+              "zh": "我们仔细权衡了各种选择后才选定学校。"
             }
           ]
         },
@@ -204,6 +243,9 @@
           "patterns": [
             {
               "text": "weigh (with somebody) (against somebody/something)"
+            },
+            {
+              "text": "weigh in somebody's/something's favour"
             }
           ],
           "collocations": [
@@ -230,10 +272,14 @@
             "transitivity": "intransitive"
           },
           "definition": {
-            "zh": "（对观点或决定）有影响；有分量",
-            "en": "to influence someone's opinion or a decision"
+            "zh": "对看法或结果有影响；有分量",
+            "en": "to influence someone's opinion or the result of a decision"
           },
           "examples": [
+            {
+              "en": "Her experience weighed heavily in our decision to hire her.",
+              "zh": "她的经验对我们决定聘用她起了很大作用。"
+            },
             {
               "en": "Her experience weighed in her favour when the team chose a leader.",
               "zh": "团队选负责人时，她的经验对她有利。"
@@ -244,13 +290,18 @@
             }
           ],
           "explanation": {
-            "en": "When a fact weighs against something, it makes people less likely to choose or accept it.",
+            "en": "When a fact weighs against a choice, it is a reason not to make that choice.",
             "priority": "high"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
           },
           "notes": [
             {
               "type": "usage",
-              "zh": "正式用语。此义通常与副词或介词搭配，如 weigh heavily against、weigh in someone's favour。"
+              "zh": "此义通常与副词或介词搭配，如 weigh heavily against、weigh in someone's favour。"
             }
           ]
         },
@@ -265,12 +316,12 @@
           },
           "definition": {
             "zh": "起（锚）",
-            "en": "to raise a boat's anchor before setting sail"
+            "en": "to bring a ship's anchor up so that the ship can leave"
           },
           "examples": [
             {
-              "en": "The crew weighed anchor at dawn.",
-              "zh": "船员们在黎明时起锚。"
+              "en": "At sunrise, the crew weighed anchor and left the bay.",
+              "zh": "日出时，船员们起锚驶离了海湾。"
             }
           ]
         }
@@ -282,69 +333,19 @@
           "senses": [
             {
               "definition": {
-                "zh": "斟酌字句；推敲措辞",
-                "en": "to choose what to say carefully"
+                "zh": "推敲；斟酌字句",
+                "en": "to choose what to say carefully so that it expresses exactly what you mean"
               },
               "examples": [
                 {
-                  "en": "Maya weighed her words before answering the difficult question.",
-                  "zh": "玛雅斟酌了一下措辞，才回答那个棘手的问题。"
+                  "en": "She weighed her words before explaining the problem to the customer.",
+                  "zh": "她斟酌了一下措辞，然后向顾客解释了这个问题。"
                 }
               ]
             }
           ]
         }
       ]
-    },
-    {
-      "pos": "linking_verb",
-      "senses": [
-        {
-          "patterns": [
-            {
-              "text": "+ noun"
-            }
-          ],
-          "levels": {
-            "oxford": {
-              "cefr": "B1",
-              "wordLists": [
-                "Oxford3000"
-              ]
-            }
-          },
-          "definition": {
-            "zh": "重；有……重",
-            "en": "to be a particular weight"
-          },
-          "examples": [
-            {
-              "en": "This empty suitcase weighs three kilos.",
-              "zh": "这个空行李箱重三公斤。"
-            },
-            {
-              "en": "How much does your dog weigh now?",
-              "zh": "你的狗现在有多重？"
-            }
-          ],
-          "explanation": {
-            "en": "Here, weigh tells you how heavy something is; it does not mean measuring it.",
-            "priority": "high"
-          }
-        }
-      ],
-      "pronunciations": {
-        "uk": [
-          {
-            "ipa": "weɪ"
-          }
-        ],
-        "us": [
-          {
-            "ipa": "weɪ"
-          }
-        ]
-      }
     }
   ]
 }

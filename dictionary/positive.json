@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "positive",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɒzətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɑːzətɪv"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "effective/useful",
+            "zh": "有效；有用"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "良好的；有益的",
+                "en": "good or useful in its effect"
+              },
+              "examples": [
+                {
+                  "en": "The new bus route has had a positive effect on local businesses.",
+                  "zh": "新公交线路对当地商家产生了积极影响。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "表示赞同或支持的",
+                "en": "showing agreement with or support for someone or something"
+              },
+              "examples": [
+                {
+                  "en": "The committee gave a positive response to our proposal.",
+                  "zh": "委员会对我们的提议表示赞同。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "积极的；旨在解决问题或取得成功的",
+                "en": "aimed at dealing with a problem or achieving a good result"
+              },
+              "examples": [
+                {
+                  "en": "The school is taking positive steps to reduce bullying.",
+                  "zh": "学校正采取积极措施减少霸凌。"
+                }
+              ],
+              "explanation": {
+                "en": "Positive steps aim to improve a situation, but they may not succeed.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "confident",
+            "zh": "有信心"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "positive about something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "appear",
+                    "be",
+                    "feel"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "积极乐观的；有信心的",
+                "en": "thinking about the good in a situation and expecting good things to happen"
+              },
+              "examples": [
+                {
+                  "en": "Despite the delay, Maya remains positive about the project.",
+                  "zh": "尽管项目有所耽搁，玛雅仍对它抱有信心。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "scientific test",
+            "zh": "科学试验"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "prove",
+                    "test"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "strongly",
+                    "weakly"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "阳性的；显示某种物质或疾病存在的",
+                "en": "showing that a substance or medical condition is present"
+              },
+              "examples": [
+                {
+                  "en": "The water sample tested positive for a harmful chemical.",
+                  "zh": "这份水样对一种有害化学物质的检测结果呈阳性。"
+                }
+              ],
+              "explanation": {
+                "en": "A positive test result indicates that something is present, but the test can be wrong. The result is not necessarily good news.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "sure/definite",
+            "zh": "确信；肯定"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "positive about something"
+                },
+                {
+                  "text": "positive (that)…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "seem",
+                    "sound"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "absolutely",
+                    "quite",
+                    "fairly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about",
+                    "of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              },
+              "definition": {
+                "zh": "确信的；有绝对把握的",
+                "en": "completely sure that something is true or correct"
+              },
+              "examples": [
+                {
+                  "en": "I'm positive I locked the door before we left.",
+                  "zh": "我确信我们离开前我锁了门。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义不用于名词前，语气较非正式。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, positive means sure something is true, rather than hopeful that something good will happen.",
+                "priority": "medium"
+              }
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "确凿的；明确的",
+                "en": "giving clear proof or information that leaves no doubt"
+              },
+              "examples": [
+                {
+                  "en": "The police had no positive identification of the person in the video.",
+                  "zh": "警方尚未确切确认视频中那个人的身份。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "position": "only_before_noun"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "完全的；绝对的",
+                "en": "complete or definite, used to emphasize a description"
+              },
+              "examples": [
+                {
+                  "en": "Without her glasses, finding the tiny button was a positive nightmare.",
+                  "zh": "没戴眼镜，要找到那颗小纽扣简直是一场噩梦。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义只用于名词前，属非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, positive adds emphasis to a description, even when it describes something bad.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "grammar",
+            "zh": "语法"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1"
+                }
+              },
+              "definition": {
+                "zh": "肯定的；非否定的",
+                "en": "expressing a statement without making it negative"
+              },
+              "examples": [
+                {
+                  "en": "Change the positive sentence “She knows” into a negative one.",
+                  "zh": "把肯定句“She knows”改成否定句。"
+                }
+              ],
+              "explanation": {
+                "en": "A positive sentence does not have to describe something good.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "number/quantity",
+            "zh": "数目；数量"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "definition": {
+                "zh": "正数的；大于零的",
+                "en": "greater than zero"
+              },
+              "examples": [
+                {
+                  "en": "The answer must be a positive number greater than ten.",
+                  "zh": "答案必须是一个大于十的正数。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "electricity",
+            "zh": "电"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "正电的；正极的",
+                "en": "having or producing the kind of electric charge carried by a proton"
+              },
+              "examples": [
+                {
+                  "en": "Connect the red wire to the positive terminal of the battery.",
+                  "zh": "把红线接到电池的正极上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "definition": {
+                "zh": "显示事情有望成功或好转的",
+                "en": "showing that something is likely to succeed or get better"
+              },
+              "examples": [
+                {
+                  "en": "The patient's return of appetite is a positive sign.",
+                  "zh": "病人恢复了食欲，这是好转的迹象。"
+                }
+              ],
+              "explanation": {
+                "en": "A positive sign suggests a good result, but it does not make the result certain.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɒzətɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɑːzətɪv"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "good quality",
+            "zh": "优点"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "优点；有益的方面",
+                "en": "a good or useful quality or part of something"
+              },
+              "examples": [
+                {
+                  "en": "One positive of living here is the short walk to the station.",
+                  "zh": "住在这里的一个好处是走到车站很近。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "result of test",
+            "zh": "化验结果"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "阳性结果；阳性反应",
+                "en": "a test result showing that a substance or condition is present"
+              },
+              "examples": [
+                {
+                  "en": "The lab repeated the test to check whether the positive was real.",
+                  "zh": "实验室重新做了检测，以确认阳性结果是否属实。"
+                }
+              ],
+              "explanation": {
+                "en": "A positive is a result indicating that something is present. It can be a false positive if the test is wrong.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in photography",
+            "zh": "摄影"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "正片",
+                "en": "a developed film image with light, dark and colors as they appeared in the scene"
+              },
+              "examples": [
+                {
+                  "en": "The photographer examined the positive on a light box.",
+                  "zh": "摄影师在看片灯箱上查看正片。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

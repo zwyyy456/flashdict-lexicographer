@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "block",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "blɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "blɑːk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "solid material",
+            "zh": "固体"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "block of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "huge",
+                    "large"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "on the chopping block"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（方形或长方形的）大块；块状物",
+                "en": "a large square or rectangular piece of solid material"
+              },
+              "examples": [
+                {
+                  "en": "The workers lifted a block of stone onto the wall.",
+                  "zh": "工人们把一大块石头抬到墙上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "building",
+            "zh": "建筑"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "high-rise",
+                    "tower",
+                    "tenement"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the block",
+                    "block of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "（公寓、办公等）大楼；（学校、医院等中的）一栋楼",
+                "en": "a large building with flats or offices, or one used for a particular purpose"
+              },
+              "examples": [
+                {
+                  "en": "Our chemistry classes are in the new science block.",
+                  "zh": "我们的化学课在新的理科教学楼里上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英式英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "streets",
+            "zh": "街道"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "city"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "around the block",
+                    "round the block",
+                    "block from"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "North American English"
+                ]
+              },
+              "definition": {
+                "zh": "（两条相交街道之间的）一段街道",
+                "en": "the distance along a street between two streets that cross it"
+              },
+              "examples": [
+                {
+                  "en": "Walk two blocks and turn left at the bank.",
+                  "zh": "沿街走两个街段，在银行处左转。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于北美英语。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "around the block"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "city"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "around the block",
+                    "round the block",
+                    "block from"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "街道围成的楼群；街区",
+                "en": "a group of buildings with a street on every side"
+              },
+              "examples": [
+                {
+                  "en": "The fire damaged several buildings on the same block.",
+                  "zh": "大火烧坏了同一街区的几栋建筑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "area of land",
+            "zh": "一片土地"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "especially North American English",
+                  "Australian English"
+                ]
+              },
+              "definition": {
+                "zh": "一大片土地",
+                "en": "a large area of land"
+              },
+              "examples": [
+                {
+                  "en": "The family bought a large block of land outside the city.",
+                  "zh": "这家人在城外买了一大片土地。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "Australian English"
+                ]
+              },
+              "definition": {
+                "zh": "宅基地；建房用地",
+                "en": "a piece of land intended for building a house"
+              },
+              "examples": [
+                {
+                  "en": "They bought a block near the beach and built a house on it.",
+                  "zh": "他们在海滩附近买了一块宅基地，并在上面建了房子。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于澳大利亚英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "amount",
+            "zh": "数量"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（东西的）一批，一组；（时间的）一段",
+                "en": "a quantity of things or a period of time treated as one unit"
+              },
+              "examples": [
+                {
+                  "en": "I set aside a block of two hours to answer emails.",
+                  "zh": "我留出两个小时专门回复邮件。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "block booking 指团体统一订购或预订；block voting 指集体统一投票。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "that stops progress",
+            "zh": "形成阻碍"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "block (to something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "mental",
+                    "writer’s"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + block",
+                  "items": [
+                    "experience",
+                    "have",
+                    "suffer from"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "en": "an obstacle that slows or stops movement or progress, including a temporary inability to think, learn or write normally",
+                "zh": "阻碍；障碍；（暂时的）思维、学习或写作障碍"
+              },
+              "examples": [
+                {
+                  "en": "Fear of failure was a block to her progress.",
+                  "zh": "对失败的恐惧阻碍了她的进步。"
+                },
+                {
+                  "en": "After a week of writer's block, I finally finished the chapter.",
+                  "zh": "经历了一周的写作瓶颈后，我终于写完了这一章。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（体育运动中的）阻挡，拦截",
+                "en": "a movement that stops an opposing player from moving or playing the ball forward"
+              },
+              "examples": [
+                {
+                  "en": "His block stopped the other player from reaching the ball.",
+                  "zh": "他的阻挡使对手无法接近球。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "起跑器",
+                "en": "two supports that runners push their feet against at the start of a race"
+              },
+              "examples": [
+                {
+                  "en": "The runners placed their feet against the blocks.",
+                  "zh": "赛跑选手把脚抵在起跑器上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用复数形式 the blocks。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for punishment",
+            "zh": "刑罚"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "huge",
+                    "large"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "on the chopping block"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "en": "a wooden support formerly used for the head of a person being executed by cutting off their head",
+                "zh": "（旧时斩首用的）垫头木"
+              },
+              "examples": [
+                {
+                  "en": "The prisoner was led to the block at dawn.",
+                  "zh": "黎明时分，囚犯被带到斩首木前。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于单数形式 the block，指过去的刑具。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a chip off the old block",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（相貌或行为）酷似父亲或母亲的人",
+                "en": "someone who looks or behaves very much like their mother or father"
+              },
+              "examples": [
+                {
+                  "en": "Maya tells jokes just like her dad; she's a chip off the old block.",
+                  "zh": "玛雅讲笑话的样子跟她爸爸一模一样，真是有其父必有其女。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "go on the block",
+          "senses": [
+            {
+              "definition": {
+                "zh": "被拿去出售；被推上拍卖场",
+                "en": "to be offered for sale, especially at an auction"
+              },
+              "examples": [
+                {
+                  "en": "The old painting will go on the block next week.",
+                  "zh": "这幅古画下周将被拍卖。"
+                }
+              ],
+              "explanation": {
+                "en": "Being offered for sale does not mean the item has been sold.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "have been around the block (a few times)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "经验丰富；见多识广",
+                "en": "to have a lot of experience of life or a particular activity"
+              },
+              "examples": [
+                {
+                  "en": "Ask Nina to handle the meeting; she's been around the block a few times.",
+                  "zh": "让尼娜来主持会议吧，她经验丰富。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase is about experience, not actually walking around a block.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "I’ll knock your block/head off!",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "我非揍你不可！（威胁要打人）",
+                "en": "used to threaten to hit someone"
+              },
+              "examples": [
+                {
+                  "en": "Touch my bike again and I'll knock your block off!",
+                  "zh": "你再碰我的自行车，我就揍你！"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，表示威胁。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a threat to hit someone, not to actually remove their head.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the new kid on the block",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "新来者；新手",
+                "en": "a person who has recently joined a place, group, or organization"
+              },
+              "examples": [
+                {
+                  "en": "As the new kid on the block, Leo was still learning everyone's names.",
+                  "zh": "利奥刚来，还在记大家的名字。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The new person does not have to be a child.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put/lay your head/neck on the block",
+          "senses": [
+            {
+              "definition": {
+                "zh": "冒失业、损害名誉等风险",
+                "en": "to risk losing your job or damaging your good name by saying or doing something"
+              },
+              "examples": [
+                {
+                  "en": "She put her neck on the block by speaking against the plan.",
+                  "zh": "她冒着风险公开反对这项计划。"
+                }
+              ],
+              "explanation": {
+                "en": "The phrase describes a risk; it does not mean that the bad result happens.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "blɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "blɑːk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "blocks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɒks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɑːks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "blocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "blocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "blɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "blɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "blocking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈblɒkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈblɑːkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "block in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "block off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "block out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "block up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "block something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "almost",
+                "partially"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + block",
+              "items": [
+                "try to",
+                "move to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "堵塞；阻塞",
+            "en": "to stop things moving through a road, pipe, or passage by filling it or putting something across it"
+          },
+          "examples": [
+            {
+              "en": "Fallen branches blocked the road after the storm.",
+              "zh": "暴风雨过后，落下的树枝堵住了道路。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "block the/somebody's way, exit, view, etc."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "almost",
+                "partially"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + block",
+              "items": [
+                "try to",
+                "move to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "堵住（去路）；挡住（视线）",
+            "en": "to be or put something in the way so that someone cannot pass or see something"
+          },
+          "examples": [
+            {
+              "en": "A tall man stood up and blocked my view of the stage.",
+              "zh": "一个高个子男人站了起来，挡住了我看舞台的视线。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "block something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "successfully",
+                "effectively"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + block",
+              "items": [
+                "attempt to",
+                "seek to",
+                "try to"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "阻止；妨碍",
+            "en": "to prevent something from happening or making progress"
+          },
+          "examples": [
+            {
+              "en": "The council blocked the plan to build a road through the park.",
+              "zh": "议会阻止了修路穿过公园的计划。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "block something"
+            }
+          ],
+          "definition": {
+            "zh": "挡住；拦截（球、打击等）",
+            "en": "to stop a ball or hit from reaching its intended place"
+          },
+          "examples": [
+            {
+              "en": "The goalkeeper blocked the shot with her hand.",
+              "zh": "守门员用手挡住了射门。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "block something"
+            }
+          ],
+          "definition": {
+            "zh": "锁定，禁用（手机）",
+            "en": "to disable a mobile phone so it can no longer be used"
+          },
+          "examples": [
+            {
+              "en": "After his phone was stolen, he asked the company to block it.",
+              "zh": "手机被偷后，他请运营商将其禁用。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "block somebody"
+            }
+          ],
+          "definition": {
+            "zh": "拉黑，屏蔽（社交媒体上的用户）",
+            "en": "to stop someone from contacting you on social media"
+          },
+          "examples": [
+            {
+              "en": "She blocked the account after receiving unwanted messages.",
+              "zh": "收到骚扰消息后，她拉黑了那个账号。"
+            }
+          ],
+          "explanation": {
+            "en": "The person you block is the one who cannot contact you.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "save",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "saves",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "seɪvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "seɪvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "saved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "seɪvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "seɪvd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "saved",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "seɪvd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "seɪvd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "saving",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈseɪvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈseɪvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "keep safe",
+            "zh": "使安全"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save somebody/something"
+                },
+                {
+                  "text": "save somebody/something from something"
+                },
+                {
+                  "text": "save somebody/something from doing something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "single-handedly",
+                    "possibly",
+                    "potentially"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + save",
+                  "items": [
+                    "be able to",
+                    "can",
+                    "be unable to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "an attempt to save something",
+                    "an effort to save something",
+                    "a battle to save something"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "救；救助；使免遭死亡、伤害或损失",
+                "en": "to keep someone or something safe from death, harm, loss, or destruction"
+              },
+              "examples": [
+                {
+                  "en": "A neighbor saved the children from the burning house.",
+                  "zh": "一位邻居把孩子们从着火的房子里救了出来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "口语中，You saved my life! 也用于感谢对方帮自己解决难题，意为“你可帮了我大忙！”例如 You brought a spare charger! You've saved my life.（你带了备用充电器！你可帮了我大忙。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "money",
+            "zh": "钱"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save for something"
+                },
+                {
+                  "text": "save up"
+                },
+                {
+                  "text": "save up for something"
+                },
+                {
+                  "text": "save something"
+                },
+                {
+                  "text": "save something up"
+                },
+                {
+                  "text": "save something (up) for something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "up"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + save",
+                  "items": [
+                    "look to",
+                    "try to",
+                    "manage to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "on"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "scrimp and save",
+                    "thereby saving"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "储蓄；攒钱",
+                "en": "to keep money instead of spending it, often for something you want to buy"
+              },
+              "examples": [
+                {
+                  "en": "Mina is saving up for a new bicycle.",
+                  "zh": "米娜正在攒钱买一辆新自行车。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "not waste",
+            "zh": "不浪费"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save something"
+                },
+                {
+                  "text": "save something on something"
+                },
+                {
+                  "text": "save somebody something on something"
+                },
+                {
+                  "text": "save somebody something"
+                },
+                {
+                  "text": "save on something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "up"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + save",
+                  "items": [
+                    "look to",
+                    "try to",
+                    "manage to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "on"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "scrimp and save",
+                    "thereby saving"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "节省；节约",
+                "en": "to avoid wasting something or using more of it than necessary"
+              },
+              "examples": [
+                {
+                  "en": "Taking the train saved us two hours on the journey.",
+                  "zh": "坐火车让我们在旅途中节省了两个小时。"
+                }
+              ],
+              "explanation": {
+                "en": "Save on something means use less of it or spend less on it, while save for something means keep money for it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "keep for future/somebody else",
+            "zh": "留存"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save something for something/somebody"
+                },
+                {
+                  "text": "save something"
+                },
+                {
+                  "text": "save somebody something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "保留；留存以供日后或他人使用",
+                "en": "to keep something for later use or enjoyment, or for someone else"
+              },
+              "examples": [
+                {
+                  "en": "I saved a piece of cake for you.",
+                  "zh": "我给你留了一块蛋糕。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "computing",
+            "zh": "计算机技术"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save something"
+                },
+                {
+                  "text": "save something to something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "保存；存盘",
+                "en": "to make a computer store a copy of data in a chosen place"
+              },
+              "examples": [
+                {
+                  "en": "Save the document to your computer before closing it.",
+                  "zh": "关闭文档前，先把它保存到电脑上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "collect something",
+            "zh": "收集"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "收集；收藏",
+                "en": "to collect things because you like them or for a particular purpose"
+              },
+              "examples": [
+                {
+                  "en": "Leo saves old postcards from the places he visits.",
+                  "zh": "利奥收藏他游览过的地方的旧明信片。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "save something up 也可指积存物品以备后用，如 We saved up empty jars to store spices.（我们攒空罐子用来装香料。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "avoid something bad",
+            "zh": "避免坏事"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save somebody from doing something"
+                },
+                {
+                  "text": "save something"
+                },
+                {
+                  "text": "save somebody something"
+                },
+                {
+                  "text": "save doing something"
+                },
+                {
+                  "text": "save somebody doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "避免；使免于做困难或不愉快的事",
+                "en": "to avoid a difficult or unpleasant task, or make it unnecessary for someone"
+              },
+              "examples": [
+                {
+                  "en": "Sending the form online saved me a trip to the office.",
+                  "zh": "在线提交表格让我免得跑一趟办公室。"
+                }
+              ],
+              "explanation": {
+                "en": "If something saves you a task, you no longer need to do that task.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "brilliantly",
+                    "superbly",
+                    "bravely"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（体育运动中）救球；阻止对方得分，尤指挡住射门",
+                "en": "to prevent an opponent from scoring in a sport, especially by stopping a shot"
+              },
+              "examples": [
+                {
+                  "en": "The goalkeeper saved a shot in the final minute.",
+                  "zh": "守门员在最后一分钟扑出了一记射门。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in Christian belief",
+            "zh": "基督教信仰"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "save (something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "en": "in Christian belief, to free someone from sin or save their soul from hell; also, to bring someone to the Christian faith",
+                "zh": "（基督教）救赎，使人脱离罪恶或使灵魂免入地狱；也指使人归信基督教"
+              },
+              "examples": [
+                {
+                  "en": "The preacher spoke about Jesus saving souls.",
+                  "zh": "传教士讲述了耶稣拯救灵魂的事。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "not be able to do something to save your life",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "完全不会做某事；怎么也做不了某事",
+                "en": "to be completely unable to do something"
+              },
+              "examples": [
+                {
+                  "en": "I can't sing to save my life, but I enjoy trying.",
+                  "zh": "我唱歌实在不行，但我喜欢尝试。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，常带夸张语气。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression does not mean that your life is in danger.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "save somebody’s bacon/neck",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "解救某人摆脱困境",
+                "en": "to help someone get out of a very difficult situation"
+              },
+              "examples": [
+                {
+                  "en": "Your quick answer saved my bacon during the meeting.",
+                  "zh": "开会时你迅速作答，帮我解了围。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法；也可用 save somebody's skin 表示帮助某人脱离险境或困境。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression is about escaping trouble, not saving food or a body part.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "save your breath",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "省省口舌；别白费口舌",
+                "en": "used to tell someone not to say something because it will change nothing"
+              },
+              "examples": [
+                {
+                  "en": "Save your breath; I've already made my decision.",
+                  "zh": "省省口舌吧，我已经做出决定了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "You are telling someone that speaking will change nothing, not asking them to stop breathing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "save the day/situation",
+          "senses": [
+            {
+              "definition": {
+                "zh": "挽回败局；扭转局面",
+                "en": "to prevent failure or defeat when it seems certain"
+              },
+              "examples": [
+                {
+                  "en": "With seconds left, Tara scored and saved the day for her team.",
+                  "zh": "比赛只剩几秒时，塔拉进了一球，为球队挽回了败局。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "save (somebody’s) face",
+          "senses": [
+            {
+              "definition": {
+                "zh": "保全面子；使某人免于丢脸",
+                "en": "to avoid embarrassment or help someone else avoid it"
+              },
+              "examples": [
+                {
+                  "en": "We let him correct the mistake quietly so he could save face.",
+                  "zh": "我们让他悄悄改正错误，好让他保全面子。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'face' means a person's good image, not a part of the body.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "save your (own) skin/hide/neck",
+          "senses": [
+            {
+              "definition": {
+                "zh": "保全自己（尤指不惜置他人于困境而逃避死亡、惩罚等）",
+                "en": "to try to escape death or punishment, especially by leaving others in trouble"
+              },
+              "examples": [
+                {
+                  "en": "He blamed his teammates to save his own skin.",
+                  "zh": "他为了自保，把责任推到了队友身上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "save somebody from themselves",
+          "senses": [
+            {
+              "definition": {
+                "en": "to stop someone from doing something they want to do because you believe it would harm them",
+                "zh": "阻止某人做自己想做但可能伤害自己的事；以免某人自尝苦果"
+              },
+              "examples": [
+                {
+                  "en": "I hid his car keys to save him from himself.",
+                  "zh": "我把他的车钥匙藏了起来，以免他自己做出有害的事。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪv"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brilliant",
+                "excellent",
+                "fine"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + save",
+              "items": [
+                "make",
+                "produce",
+                "pull off"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "save by",
+                "save from"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "（体育运动中球员的）救球；扑救（尤指守门员）",
+            "en": "an action by a player, especially a goalkeeper, that prevents the other team from scoring"
+          },
+          "examples": [
+            {
+              "en": "The goalkeeper made a brilliant save just before half-time.",
+              "zh": "守门员在上半场结束前作出了一次精彩扑救。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪv"
+          }
+        ]
+      },
+      "pos": "preposition",
+      "senses": [
+        {
+          "definition": {
+            "zh": "除……之外",
+            "en": "except for someone or something"
+          },
+          "examples": [
+            {
+              "en": "The room was empty save for one wooden chair.",
+              "zh": "房间里除了一把木椅外空无一物。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "旧时或正式用法，常用于 save for。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'save for' means 'except for', not keeping something for later.",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "seɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "seɪv"
+          }
+        ]
+      },
+      "pos": "conjunction",
+      "senses": [
+        {
+          "definition": {
+            "zh": "除了；只是",
+            "en": "except that; apart from the fact that"
+          },
+          "examples": [
+            {
+              "en": "The two rooms were alike, save that one had a larger window.",
+              "zh": "两个房间很相似，只是其中一间的窗户大一些。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "旧时或正式用法，后接从句。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

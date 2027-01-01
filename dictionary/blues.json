@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "blues",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "bluːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "bluːz"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + blues",
+              "items": [
+                "play",
+                "sing"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "blues + noun",
+              "items": [
+                "band",
+                "musician",
+                "singer"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "布鲁斯音乐；蓝调",
+            "en": "a style of music with a strong beat that often expresses sadness, created in the US South by African American musicians"
+          },
+          "examples": [
+            {
+              "en": "A blues singer performed at the festival.",
+              "zh": "一位蓝调歌手在音乐节上演出。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "the blues"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + a blues",
+              "items": [
+                "play",
+                "sing"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "一首布鲁斯歌曲；一首蓝调歌曲",
+            "en": "a blues song"
+          },
+          "examples": [
+            {
+              "en": "The guitarist played a blues for the crowd.",
+              "zh": "吉他手为观众演奏了一首蓝调歌曲。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + the blues",
+              "items": [
+                "have",
+                "get",
+                "suffer from"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "number": "plural_only"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "忧郁；沮丧",
+            "en": "feelings of sadness"
+          },
+          "examples": [
+            {
+              "en": "A walk in the sun helped chase away the blues.",
+              "zh": "在阳光下散步有助于驱散忧郁。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the blues means a sad feeling, not a kind of music.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

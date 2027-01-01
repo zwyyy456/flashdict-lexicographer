@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "happy",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhæpi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhæpi"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "feeling/giving pleasure",
+            "zh": "感到／给予快乐"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "happy to do something"
+                },
+                {
+                  "text": "happy for somebody"
+                },
+                {
+                  "text": "happy (that)…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "appear",
+                    "be",
+                    "feel"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about",
+                    "for",
+                    "with"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "快乐的；高兴的",
+                "en": "feeling or showing pleasure"
+              },
+              "examples": [
+                {
+                  "en": "Maya was happy to hear that her brother had found a job.",
+                  "zh": "听说弟弟找到了工作，玛雅很高兴。"
+                }
+              ],
+              "explanation": {
+                "en": "When you are happy for someone, you are pleased about something good in their life.",
+                "priority": "high"
+              }
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verbs",
+                  "items": [
+                    "be",
+                    "seem"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "extremely",
+                    "fairly",
+                    "very"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "令人愉快的；幸福的",
+                "en": "giving people pleasure or making them feel happy"
+              },
+              "examples": [
+                {
+                  "en": "They have many happy memories of summers by the lake.",
+                  "zh": "他们对湖边度过的夏天有许多美好的回忆。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "at celebration",
+            "zh": "祝贺"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "（用于节日或特殊日子的祝愿）快乐的",
+                "en": "used to wish someone a pleasant celebration on a special day"
+              },
+              "examples": [
+                {
+                  "en": "Happy New Year, everyone!",
+                  "zh": "大家新年快乐！"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "satisfied",
+            "zh": "满意"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "happy with somebody/something"
+                },
+                {
+                  "text": "happy about somebody/something"
+                },
+                {
+                  "text": "happy about somebody/something doing something"
+                },
+                {
+                  "text": "happy doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "满意的；放心的",
+                "en": "satisfied that someone or something is good or right, or not worried about it"
+              },
+              "examples": [
+                {
+                  "en": "Are you happy with the changes I made to the plan?",
+                  "zh": "你对我给计划做的修改满意吗？"
+                }
+              ],
+              "explanation": {
+                "en": "If you are not happy with something, you are dissatisfied with that thing, but you may still be happy in general.",
+                "priority": "high"
+              },
+              "grammar": {
+                "restrictions": [
+                  "not before noun"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "willing",
+            "zh": "情愿"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "happy to do something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "乐意的；愿意的",
+                "en": "willing or pleased to do something"
+              },
+              "examples": [
+                {
+                  "en": "I'd be happy to show you how the machine works.",
+                  "zh": "我很乐意向你演示这台机器的用法。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用于 happy to do something，表示乐意做某事。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'happy to do something' can show willingness rather than describe a feeling of happiness.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "lucky",
+            "zh": "幸运"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "幸运的；成功的",
+                "en": "fortunate or successful"
+              },
+              "examples": [
+                {
+                  "en": "By a happy coincidence, both families had booked the same hotel.",
+                  "zh": "巧得很，两家人订了同一家酒店。"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "only before noun"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "suitable",
+            "zh": "合适"
+          },
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "合适的；恰当的",
+                "en": "suitable for a particular situation"
+              },
+              "examples": [
+                {
+                  "en": "That was not a happy choice of words for such a serious meeting.",
+                  "zh": "在这样严肃的会议上，那样措辞并不恰当。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'happy' describes how suitable something is, not how a person feels.",
+                "priority": "high"
+              },
+              "grammar": {
+                "restrictions": [
+                  "only before noun"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "(not) a happy camper / (not) a happy bunny",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "对处境（不）满意的人",
+                "en": "someone who is pleased or not pleased with a situation"
+              },
+              "examples": [
+                {
+                  "en": "I was not a happy camper when the train was cancelled.",
+                  "zh": "火车取消时，我很不高兴。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，常用于否定形式；happy bunny 尤用于英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "A 'happy camper' does not have to be someone who is camping.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a happy event",
+          "senses": [
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "（生孩子的）喜事",
+                "en": "the birth of a baby"
+              },
+              "examples": [
+                {
+                  "en": "The family sent cards to celebrate the happy event.",
+                  "zh": "家人寄来贺卡，庆祝宝宝出生这一喜事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "旧式说法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the happy/golden mean",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "approving"
+                ]
+              },
+              "definition": {
+                "zh": "中庸之道；不走极端的做法",
+                "en": "a way of acting that avoids extremes"
+              },
+              "examples": [
+                {
+                  "en": "The teacher sought the happy mean between strict rules and complete freedom.",
+                  "zh": "老师在严格的规定与完全自由之间寻求中庸之道。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the happy medium",
+          "senses": [
+            {
+              "definition": {
+                "zh": "折中办法",
+                "en": "a choice or way of doing something between two different possibilities"
+              },
+              "examples": [
+                {
+                  "en": "We found a happy medium by meeting twice a month instead of every week.",
+                  "zh": "我们找到了一个折中办法：每月见两次面，而不是每周都见。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "many happy returns (of the day)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "生日快乐，长命百岁",
+                "en": "used to wish someone a happy birthday"
+              },
+              "examples": [
+                {
+                  "en": "Many happy returns, Grandpa! We made you a cake.",
+                  "zh": "爷爷，生日快乐，长命百岁！我们给您做了个蛋糕。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'returns' refers to the birthday coming again, not to a person coming back.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "a/your happy place",
+          "senses": [
+            {
+              "definition": {
+                "en": "a place you think of to feel calm and cheerful when something is troubling you",
+                "zh": "心中的快乐之地（烦恼时想象的、使自己平静愉快的地方）"
+              },
+              "examples": [
+                {
+                  "en": "Whenever the hospital gets too noisy, I picture my happy place by the sea.",
+                  "zh": "每当医院太嘈杂时，我就想象自己来到海边那个让我平静快乐的地方。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

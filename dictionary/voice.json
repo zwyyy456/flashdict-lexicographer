@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "voice",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "vɔɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "vɔɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "sound from mouth",
+            "zh": "口中发出的声音"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in a… voice"
+                },
+                {
+                  "text": "in somebody's voice"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "beautiful",
+                    "fine",
+                    "good"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + voice",
+                  "items": [
+                    "hear",
+                    "raise",
+                    "drop"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "voice + verb",
+                  "items": [
+                    "go up",
+                    "rise",
+                    "die away"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "voice + noun",
+                  "items": [
+                    "coach",
+                    "teacher",
+                    "lessons"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​your voice"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "at the top of your voice",
+                    "a babble of voices",
+                    "a hum of voices"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "嗓音；说话声；歌声；发声能力",
+                "en": "the sound someone makes in speech or song, or their ability to make that sound"
+              },
+              "examples": [
+                {
+                  "en": "I recognized her voice before I saw her.",
+                  "zh": "我还没见到她，就认出了她的声音。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "lose your voice 指暂时说不出话或嗓音嘶哑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "-voiced (in compound adjectives)",
+            "zh": "-voiced（构成复合形容词）"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "有……嗓音的",
+                "en": "having a voice of the kind described"
+              },
+              "examples": [
+                {
+                  "en": "A soft-voiced nurse explained the test to me.",
+                  "zh": "一位嗓音柔和的护士向我解释了这项检查。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "…-voiced"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "opinion",
+            "zh": "看法"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "voice (in something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "发言权；影响决策的权利",
+                "en": "the right to express an opinion and influence decisions"
+              },
+              "examples": [
+                {
+                  "en": "Students should have a voice in decisions about their school.",
+                  "zh": "学生应当对学校事务的决策有发言权。"
+                }
+              ],
+              "explanation": {
+                "en": "Having a voice in a decision does not mean you get to make the final decision.",
+                "priority": "medium"
+              }
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "critical",
+                    "dissenting",
+                    "lone"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + voice",
+                  "items": [
+                    "find",
+                    "add",
+                    "lend"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "voice of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "make your voice heard",
+                    "speak with one voice"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "表达出的意见、态度或感受；内心的想法",
+                "en": "an opinion or feeling that is expressed or felt inside"
+              },
+              "examples": [
+                {
+                  "en": "A small voice inside her warned her not to trust him.",
+                  "zh": "她内心有个微弱的声音警告她不要相信他。"
+                }
+              ],
+              "explanation": {
+                "en": "A voice inside you can mean a thought or feeling, not a sound you hear.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "the voice of reason/experience 等可指理性的观点、经验之谈，也可指提出这类观点的人。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "en": "a person, organization or publication that represents a group by expressing its views or wishes",
+                "zh": "代表某一群体表达意见或愿望的人、组织或刊物；喉舌"
+              },
+              "examples": [
+                {
+                  "en": "The association has become a strong voice for small farmers.",
+                  "zh": "该协会已成为小农户有力的代言组织。"
+                },
+                {
+                  "en": "She became a voice for families affected by the floods.",
+                  "zh": "她成了受洪灾影响的家庭的代言人。"
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "grammar",
+            "zh": "语法"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "the active/passive voice"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "en": "a verb form showing whether a sentence's subject does the action (active voice) or receives the action (passive voice)",
+                "zh": "语态"
+              },
+              "examples": [
+                {
+                  "en": "In the sentence ‘The door was opened’, the verb is in the passive voice.",
+                  "zh": "在句子“The door was opened”中，动词用的是被动语态。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "phonetics",
+            "zh": "语音学"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "浊音；声带振动产生的声音",
+                "en": "the sound produced by vibration of the vocal cords when pronouncing vowels and some consonants"
+              },
+              "examples": [
+                {
+                  "en": "The sounds /z/ and /s/ differ in voice.",
+                  "zh": "/z/ 和 /s/ 的区别在于声带是否振动。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "歌唱者",
+                "en": "a person who sings, especially as part of a group"
+              },
+              "examples": [
+                {
+                  "en": "The choir needs another voice in the alto section.",
+                  "zh": "合唱团的女低音声部还需要一名歌手。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at the top of your voice",
+          "senses": [
+            {
+              "definition": {
+                "zh": "扯着嗓子；放声地",
+                "en": "as loudly as you can"
+              },
+              "examples": [
+                {
+                  "en": "He called for help at the top of his voice.",
+                  "zh": "他扯着嗓子呼救。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "find your voice/tongue",
+          "senses": [
+            {
+              "definition": {
+                "zh": "能够说话；能够表达自己的意见",
+                "en": "to become able to speak or express your opinions"
+              },
+              "examples": [
+                {
+                  "en": "After months of staying quiet, she finally found her voice at the meeting.",
+                  "zh": "沉默了数月之后，她终于在会上说出了自己的看法。"
+                }
+              ],
+              "explanation": {
+                "en": "When this is about opinions, it means becoming able to express them, not finding a lost sound.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "give voice to something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "表达感受、忧虑等",
+                "en": "to express your feelings, worries, or thoughts"
+              },
+              "examples": [
+                {
+                  "en": "Parents gave voice to their worries about the busy road.",
+                  "zh": "家长们表达了对那条繁忙道路的担忧。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "like, etc. the sound of your own voice",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "喜欢说个没完，通常不愿听别人说",
+                "en": "to enjoy talking too much, usually without listening to others"
+              },
+              "examples": [
+                {
+                  "en": "He likes the sound of his own voice and rarely lets anyone else speak.",
+                  "zh": "他喜欢说个没完，很少让别人插话。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "This criticizes someone for talking too much, rather than saying they like how their voice sounds.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "make your voice heard",
+          "senses": [
+            {
+              "definition": {
+                "zh": "发表意见或表达感受，以引起他人重视",
+                "en": "to express your opinions or feelings so people notice and consider them"
+              },
+              "examples": [
+                {
+                  "en": "Local residents made their voices heard at the council meeting.",
+                  "zh": "当地居民在议会会议上表达了意见，引起了关注。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the still small voice",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "上帝的教示；良心的呼唤",
+                "en": "the voice of God or your conscience telling you to do what is right"
+              },
+              "examples": [
+                {
+                  "en": "A still small voice told him to return the money.",
+                  "zh": "良心的呼唤告诉他要把钱还回去。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用语。"
+                }
+              ],
+              "explanation": {
+                "en": "When this means your conscience, the voice is your sense of right and wrong, not necessarily a sound you hear.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "with one voice",
+          "senses": [
+            {
+              "definition": {
+                "zh": "异口同声地；一致地",
+                "en": "as a group whose members all agree"
+              },
+              "examples": [
+                {
+                  "en": "The team said with one voice that the plan should go ahead.",
+                  "zh": "团队成员一致表示计划应该继续推进。"
+                }
+              ],
+              "explanation": {
+                "en": "The group members agree, but they do not have to speak at the same time.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "vɔɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "vɔɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "voices",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈvɔɪsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈvɔɪsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "voiced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "vɔɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "vɔɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "voiced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "vɔɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "vɔɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "voicing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈvɔɪsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈvɔɪsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "give opinion",
+            "zh": "发表意见"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "voice something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "表达，吐露（感受或意见）",
+                "en": "to tell people your feelings or opinions about something"
+              },
+              "examples": [
+                {
+                  "en": "Several workers voiced concern about the new schedule.",
+                  "zh": "几名员工对新的工作安排表达了担忧。"
+                }
+              ],
+              "explanation": {
+                "en": "You can voice an opinion in writing as well as by speaking.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "phonetics",
+            "zh": "语音学"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "voice something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "发（浊音）",
+                "en": "to pronounce a speech sound with the vocal cords vibrating as air passes through them"
+              },
+              "examples": [
+                {
+                  "en": "Try voicing the sound while holding your hand against your throat.",
+                  "zh": "试着把手放在喉咙上，将这个音发成浊音。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

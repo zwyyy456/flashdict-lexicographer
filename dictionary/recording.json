@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "recording",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈkɔːdɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈkɔːrdɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "recording of somebody/something"
+            },
+            {
+              "text": "recording by somebody"
+            },
+            {
+              "text": "on a recording"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "excellent",
+                "fine",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + recording",
+              "items": [
+                "do (somebody)",
+                "make (somebody)",
+                "produce"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "recording + verb",
+              "items": [
+                "give something",
+                "show something",
+                "sound…"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "recording + noun",
+              "items": [
+                "process",
+                "session",
+                "facility"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "recording by"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "录音；录像；录制的音像",
+            "en": "sounds or pictures saved in a file or on a disc or other device"
+          },
+          "examples": [
+            {
+              "en": "We listened to a recording of the birds singing at dawn.",
+              "zh": "我们听了一段黎明时鸟儿歌唱的录音。"
+            }
+          ],
+          "explanation": {
+            "en": "A recording of someone has them in it; a recording by someone is one they made.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "recording of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "recording + noun",
+              "items": [
+                "process",
+                "session",
+                "facility",
+                "studio",
+                "equipment"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "录音；录像；录制（音乐、电影、广播或电视节目等）",
+            "en": "the act of capturing and storing sound or images, for example for music, films or broadcast programmes"
+          },
+          "examples": [
+            {
+              "en": "Recording for the new radio show begins next week.",
+              "zh": "新广播节目的录制将于下周开始。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "（正式的）记录，记载",
+            "en": "the act of writing down and keeping information for official use"
+          },
+          "examples": [
+            {
+              "en": "The hospital changed its system for the recording of patient details.",
+              "zh": "医院更换了记录病人详细信息的系统。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

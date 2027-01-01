@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "advertisement",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ədˈvɜːtɪsmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌædvərˈtaɪzmənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "advertisement for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "discreet",
+                "misleading"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + advertisement",
+              "items": [
+                "place",
+                "put",
+                "take out"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "advertisement + verb",
+              "items": [
+                "appear",
+                "say something",
+                "show something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the advertisement",
+                "advertisement for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "广告；启事",
+            "en": "a notice, picture, or film giving information about a product, service, job, or event"
+          },
+          "examples": [
+            {
+              "en": "I saw an advertisement for a part-time job at the library.",
+              "zh": "我看到一则招聘图书馆兼职人员的启事。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "advertisement for something"
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "展现某事物优点的典范",
+            "en": "a person or thing that shows the good qualities of something"
+          },
+          "examples": [
+            {
+              "en": "Her energy is a great advertisement for regular exercise.",
+              "zh": "她精力充沛，充分说明了经常锻炼的好处。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a person or thing can show how good something is without being an actual ad.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "广告宣传；发布广告",
+            "en": "the activity of making something known to the public through advertising"
+          },
+          "examples": [
+            {
+              "en": "The advertisement of the festival began months before the event.",
+              "zh": "这个节日的广告宣传在活动开始前几个月就启动了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

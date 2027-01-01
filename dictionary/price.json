@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "price",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "praɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "praɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "price for something"
+            },
+            {
+              "text": "in price"
+            },
+            {
+              "text": "at a price"
+            },
+            {
+              "text": "for a price"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "exorbitant",
+                "high",
+                "inflated"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + price",
+              "items": [
+                "command",
+                "fetch",
+                "go for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "price + verb",
+              "items": [
+                "climb",
+                "double",
+                "go up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "price + noun",
+              "items": [
+                "level",
+                "range",
+                "hike"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the price",
+                "in price"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a drop in price",
+                "a fall in price",
+                "a reduction in price"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "价格；价钱",
+            "en": "the amount of money you must pay for something"
+          },
+          "examples": [
+            {
+              "en": "The price of bread has gone up this month.",
+              "zh": "这个月面包涨价了。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "price for something"
+            },
+            {
+              "text": "price for doing something"
+            },
+            {
+              "text": "at a… price"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "代价",
+            "en": "an unpleasant thing you must endure for the sake of a desired result or as a consequence of an achievement, mistake, or bad action"
+          },
+          "examples": [
+            {
+              "en": "She paid a high price for success, spending years away from her family.",
+              "zh": "她为成功付出了高昂的代价，多年未能与家人相伴。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the price is something unpleasant, rather than money.",
+            "priority": "high"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（赛马的）投注赔率",
+            "en": "the numbers showing how much you can win by betting on a horse"
+          },
+          "examples": [
+            {
+              "en": "The horse was offered at a price of five to one.",
+              "zh": "这匹马的投注赔率是五比一。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at any price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不惜任何代价；无论多难都要",
+                "en": "whatever the cost or difficulties may be"
+              },
+              "examples": [
+                {
+                  "en": "He was determined to keep the business open at any price.",
+                  "zh": "他决心不惜一切代价让公司继续营业。"
+                }
+              ],
+              "explanation": {
+                "en": "The cost can be trouble or harm, not just money.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "at a price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "以高价；花大钱",
+                "en": "for a lot of money"
+              },
+              "examples": [
+                {
+                  "en": "You can get a room near the beach, but only at a price.",
+                  "zh": "你可以在海滩附近订到房间，但要花不少钱。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'at a price' means that the price is high, not just that there is a price.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "付出代价；伴随不愉快的后果",
+                "en": "with an unpleasant result or condition"
+              },
+              "examples": [
+                {
+                  "en": "The new road brought jobs, but at a price: many trees were lost.",
+                  "zh": "新公路带来了就业机会，但也付出了代价：许多树木被砍掉了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the price is an unpleasant result or condition, rather than money.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "beyond price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "无价的；极珍贵的；极重要的",
+                "en": "extremely valuable or important"
+              },
+              "examples": [
+                {
+                  "en": "Her letters from home were beyond price to him.",
+                  "zh": "对他来说，她从家里寄来的信无比珍贵。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于正式或文学语境。"
+                }
+              ],
+              "explanation": {
+                "en": "Something beyond price is so valuable that its value cannot be measured in money.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "cheap at the price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "价钱虽高但物有所值",
+                "en": "so good or useful that the cost seems reasonable"
+              },
+              "examples": [
+                {
+                  "en": "This warm winter coat was cheap at twice the price.",
+                  "zh": "这件保暖的冬衣就算贵一倍也值。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'cheap' means good value for the money, even if the price is high.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可说 cheap at twice the price 或 cheap at half the price。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "everyone has their price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "人皆有价；只要给够好处，谁都能被收买",
+                "en": "anyone can be persuaded to do something if given enough of what they want"
+              },
+              "examples": [
+                {
+                  "en": "He claimed everyone has their price, but she refused his money.",
+                  "zh": "他声称人人都能被收买，但她拒绝了他的钱。"
+                }
+              ],
+              "explanation": {
+                "en": "The 'price' can be something a person wants, not just money.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not at any price",
+          "senses": [
+            {
+              "definition": {
+                "zh": "给多少钱也不；无论如何也不",
+                "en": "used to express a refusal to do something or part with an object, even in return for a great deal of money"
+              },
+              "examples": [
+                {
+                  "en": "I wouldn't sell my grandfather's watch, not at any price.",
+                  "zh": "我不会卖掉祖父的手表，多少钱都不卖。"
+                }
+              ],
+              "explanation": {
+                "en": "This means you refuse, however much money someone offers you.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pay the/a penalty/price (for something/for doing something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（因厄运、错误或自己的行为）受害，付出代价",
+                "en": "to experience harmful consequences of one's actions, an error, or an unfortunate event"
+              },
+              "examples": [
+                {
+                  "en": "He paid the price for driving too fast when he lost his licence.",
+                  "zh": "他因开车超速付出了代价，驾照被吊销了。"
+                }
+              ],
+              "explanation": {
+                "en": "The suffering does not have to be an official punishment.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a price on somebody’s head",
+          "senses": [
+            {
+              "definition": {
+                "zh": "缉拿或杀害某人的悬赏金",
+                "en": "money offered as a reward for catching or killing someone"
+              },
+              "examples": [
+                {
+                  "en": "The gang leader fled when he learned there was a price on his head.",
+                  "zh": "匪首得知有人悬赏捉拿或杀死他后，就逃走了。"
+                }
+              ],
+              "explanation": {
+                "en": "The money is offered to the person who catches or kills them, not to the person being hunted.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put a price on something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "给某物定价；确定某物的金钱价值",
+                "en": "to determine the financial value of something"
+              },
+              "examples": [
+                {
+                  "en": "The museum asked an expert to put a price on the old painting.",
+                  "zh": "博物馆请专家给那幅古画估价。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "what price…?",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（认为所获的成就得不偿失）……有什么用？",
+                "en": "used to suggest that something achieved was not worth the problems it caused"
+              },
+              "examples": [
+                {
+                  "en": "What price fame if you can no longer walk down the street in peace?",
+                  "zh": "如果连上街都不得安宁，出名又有什么用？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于英国英语的非正式语境。"
+                }
+              ],
+              "explanation": {
+                "en": "This questions the value of an achievement rather than asking how much it costs.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "（认为某事不大可能）……可能吗？",
+                "en": "used to suggest that something is unlikely to happen or be true"
+              },
+              "examples": [
+                {
+                  "en": "With both sides refusing to talk, what price a quick agreement?",
+                  "zh": "双方都拒绝交谈，怎么可能很快达成协议呢？"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于英国英语的非正式语境。"
+                }
+              ],
+              "explanation": {
+                "en": "This suggests that something is unlikely rather than asking about its price.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "praɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "praɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "prices",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpraɪsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈpraɪsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "priced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "praɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "praɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "priced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "praɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "praɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "pricing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpraɪsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈpraɪsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "be priced + adv./prep."
+            },
+            {
+              "text": "be priced at something"
+            },
+            {
+              "text": "price + adv./prep."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "exorbitantly",
+                "highly",
+                "outrageously"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at",
+                "between",
+                "from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be priced high",
+                "be priced low"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "给……定价",
+            "en": "to set the price of something at a particular level"
+          },
+          "examples": [
+            {
+              "en": "The shop priced the new lamp at forty pounds.",
+              "zh": "商店将这款新灯定价为四十英镑。"
+            }
+          ],
+          "explanation": {
+            "en": "Setting a price means deciding the amount, while marking a price means putting it on the goods.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "price something (up)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2"
+            }
+          },
+          "definition": {
+            "zh": "给（商品）标价；给（商品）贴价格标签",
+            "en": "to write or put prices on goods"
+          },
+          "examples": [
+            {
+              "en": "We priced the shirts before putting them on the shelves.",
+              "zh": "我们给衬衫标好价后才把它们摆上货架。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "price something"
+            }
+          ],
+          "definition": {
+            "zh": "比较……的价格",
+            "en": "to compare the prices of different things of the same type"
+          },
+          "examples": [
+            {
+              "en": "We priced washing machines at three shops before buying one.",
+              "zh": "我们在三家商店比较了洗衣机的价格，然后才买了一台。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "price yourself/something out of the market",
+          "senses": [
+            {
+              "definition": {
+                "zh": "因索价过高而无人问津",
+                "en": "to charge so much for goods or services that nobody wants to buy them"
+              },
+              "examples": [
+                {
+                  "en": "The hotel priced itself out of the market and lost most of its guests.",
+                  "zh": "这家酒店定价过高，无人问津，失去了大部分客人。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

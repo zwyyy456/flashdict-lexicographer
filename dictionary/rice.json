@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "rice",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "raɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "raɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brown",
+                "red",
+                "white"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of rice",
+              "items": [
+                "grain",
+                "bag",
+                "sack"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + rice",
+              "items": [
+                "cultivate",
+                "grow",
+                "produce"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "rice + noun",
+              "items": [
+                "crop",
+                "production",
+                "farmer"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "米；稻米；水稻",
+            "en": "small white or brown grains eaten as food, or the plant grown in wet fields for these grains"
+          },
+          "examples": [
+            {
+              "en": "She served the vegetables with a bowl of brown rice.",
+              "zh": "她把蔬菜和一碗糙米饭一起端上桌。"
+            },
+            {
+              "en": "Farmers grow rice in the wet fields near the river.",
+              "zh": "农民在河边的水田里种水稻。"
+            }
+          ],
+          "explanation": {
+            "en": "Rice can mean the grains before or after they are cooked.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

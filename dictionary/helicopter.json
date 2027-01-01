@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "helicopter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhelɪkɒptə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhelɪkɑːptər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by helicopter"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "air-force",
+                "army",
+                "coastguard"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + helicopter",
+              "items": [
+                "fly",
+                "pilot",
+                "board"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "helicopter + verb",
+              "items": [
+                "fly",
+                "circle",
+                "hover"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "helicopter + noun",
+              "items": [
+                "flight",
+                "ride",
+                "trip"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by helicopter",
+                "in a/​the helicopter"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "直升机",
+            "en": "an aircraft with turning blades on top that can rise straight up and stay still in the air"
+          },
+          "examples": [
+            {
+              "en": "A helicopter hovered above the lake to rescue the stranded swimmers.",
+              "zh": "一架直升机悬停在湖面上方，营救被困的游泳者。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

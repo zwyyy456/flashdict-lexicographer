@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "clock",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "klɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "klɑːk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by a clock"
+            },
+            {
+              "text": "on a clock"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "12-hour",
+                "24-hour"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + clock",
+              "items": [
+                "reset",
+                "set",
+                "wind"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "clock + verb",
+              "items": [
+                "beep",
+                "buzz",
+                "chime (something)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "clock + noun",
+              "items": [
+                "face",
+                "tower",
+                "radio"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "against the clock",
+                "around the clock",
+                "round the clock"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the dial of a clock",
+                "the face of a clock",
+                "the hands of a clock"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "时钟；钟",
+            "en": "a device that shows the time, usually kept in one place"
+          },
+          "examples": [
+            {
+              "en": "The clock above the kitchen door is five minutes slow.",
+              "zh": "厨房门上方的钟慢了五分钟。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "on the clock"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "（车辆的）里程表",
+            "en": "the device in a vehicle that shows how far it has travelled"
+          },
+          "examples": [
+            {
+              "en": "The van had 80,000 miles on the clock when we bought it.",
+              "zh": "我们买下这辆货车时，里程表显示它已经行驶了八万英里。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，通常说 the clock。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, the clock shows distance, not speed.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "against the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "抢时间；争分夺秒",
+                "en": "working quickly to finish something before a particular time"
+              },
+              "examples": [
+                {
+                  "en": "The builders worked against the clock to finish the school before term began.",
+                  "zh": "建筑工人争分夺秒地施工，赶在开学前建完学校。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "计时进行；以计时方式比赛",
+                "en": "while being timed to see how quickly one covers a distance"
+              },
+              "examples": [
+                {
+                  "en": "Each swimmer raced against the clock, and the fastest time won.",
+                  "zh": "每位游泳选手都进行计时比赛，用时最短的获胜。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "around/round the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "日夜不停；夜以继日",
+                "en": "all day and all night without stopping"
+              },
+              "examples": [
+                {
+                  "en": "Nurses cared for the injured child around the clock.",
+                  "zh": "护士们日夜不停地照料那个受伤的孩子。"
+                }
+              ],
+              "explanation": {
+                "en": "When people work around the clock, different people can take turns.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "beat the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "赶在规定时间前完成",
+                "en": "to finish a task or race before the time limit"
+              },
+              "examples": [
+                {
+                  "en": "Maya beat the clock and submitted her entry one minute before the deadline.",
+                  "zh": "玛雅赶在截止时间前一分钟提交了参赛作品。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "clean somebody's clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "彻底击败某人",
+                "en": "to defeat someone completely or do much better than them"
+              },
+              "examples": [
+                {
+                  "en": "Our team cleaned their clock in the final, winning 6–0.",
+                  "zh": "我们队在决赛中以6比0彻底击败了他们。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语，非正式用法。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "狠狠揍某人",
+                "en": "to hit someone hard or beat them in a fight"
+              },
+              "examples": [
+                {
+                  "en": "The boxer cleaned his opponent's clock with a hard punch.",
+                  "zh": "拳击手用重重的一拳狠狠击倒了对手。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "北美英语，非正式用法。"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ],
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "the clock is ticking (down)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "时间不多了；某事快要发生了",
+                "en": "used to say that there is little time left before something happens"
+              },
+              "examples": [
+                {
+                  "en": "The clock is ticking: the train leaves in three minutes.",
+                  "zh": "时间不多了：火车三分钟后就要开了。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression is about time running out; there does not have to be a real clock.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the clocks go forward/back",
+          "senses": [
+            {
+              "definition": {
+                "en": "the official time moves forward or back, usually by one hour, for example when daylight saving time begins or ends",
+                "zh": "官方时间拨快或拨慢（通常为一小时），例如在夏令时开始或结束时"
+              },
+              "examples": [
+                {
+                  "en": "The clocks go forward on Sunday, so we will lose an hour of sleep.",
+                  "zh": "星期天时间要拨快一小时，所以我们会少睡一个小时。"
+                }
+              ],
+              "explanation": {
+                "en": "Forward means the official time moves to a later hour; back means it moves to an earlier hour.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语常用此表达。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put/turn the clock back",
+          "senses": [
+            {
+              "definition": {
+                "zh": "回到过去的状态；回忆往昔",
+                "en": "to return to an earlier situation or remember an earlier time"
+              },
+              "examples": [
+                {
+                  "en": "Looking at those school photos turned the clock back for me.",
+                  "zh": "看着那些学校照片，我仿佛回到了过去。"
+                }
+              ],
+              "explanation": {
+                "en": "This can mean remembering the past, rather than returning to an earlier situation.",
+                "priority": "high"
+              }
+            },
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "开倒车；回到过时的做法或观念",
+                "en": "to return to old-fashioned ways or ideas instead of making progress"
+              },
+              "examples": [
+                {
+                  "en": "The new rule turns the clock back on women's rights.",
+                  "zh": "这项新规定使妇女权利倒退了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义；也可用 set the clock back 表示开倒车。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put the clock(s) forward/back | set/move the clock(s) ahead/back",
+          "senses": [
+            {
+              "definition": {
+                "en": "to set a clock forward or back to match the new official time, usually by one hour, for example when daylight saving time begins or ends",
+                "zh": "按新的官方时间把钟拨快或拨慢（通常为一小时），例如在夏令时开始或结束时"
+              },
+              "examples": [
+                {
+                  "en": "Remember to put the clocks back an hour before bed tonight.",
+                  "zh": "记得今晚睡前把钟拨回一小时。"
+                }
+              ],
+              "explanation": {
+                "en": "Forward means setting a clock to a later time; back means setting it to an earlier time.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语常用 put the clock(s) forward/back，北美英语常用 set/move the clock(s) ahead/back。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a race against time/the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "与时间赛跑；抢时间",
+                "en": "a situation in which something must be done quickly before it is too late"
+              },
+              "examples": [
+                {
+                  "en": "It was a race against time to get medicine to the village before the storm.",
+                  "zh": "要在暴风雨来临前把药送到村里，必须争分夺秒。"
+                }
+              ],
+              "explanation": {
+                "en": "The expression does not say whether the task is finished in time.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "run down/out the clock | kill the clock",
+          "senses": [
+            {
+              "definition": {
+                "en": "to use up the remaining time in a game by keeping possession of the ball so that the opponents cannot score",
+                "zh": "（比赛末段）通过控球耗完剩余时间，阻止对方得分"
+              },
+              "examples": [
+                {
+                  "en": "With a small lead, the team ran out the clock by keeping the ball.",
+                  "zh": "球队以微弱优势领先，便靠控球耗完了剩余的比赛时间。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "kill the clock 和 run out the clock 常用于美国英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "stop the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在限时比赛或活动中）停止计时",
+                "en": "to stop measuring time in a game or activity with a time limit"
+              },
+              "examples": [
+                {
+                  "en": "The judge stopped the clock when the runner fell.",
+                  "zh": "那名选手摔倒时，裁判停止了计时。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "相反的动作是 start the clock（开始计时），如 The referee started the clock when play resumed.（比赛恢复时，裁判开始计时。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "watch the clock",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "盯着钟等下班；只想着不多工作",
+                "en": "to make sure you work no longer than required, or to care more about leaving work than doing it"
+              },
+              "examples": [
+                {
+                  "en": "He spent the afternoon watching the clock instead of helping his customers.",
+                  "zh": "他整个下午都在盯着钟等下班，而不是帮助顾客。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "You can watch the clock in this sense without actually looking at a clock.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "twenty-four hour clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "二十四小时制",
+                "en": "a system that shows the hours of a day using numbers from 0 to 23"
+              },
+              "examples": [
+                {
+                  "en": "The train timetable uses the twenty-four hour clock, so 18:00 means six in the evening.",
+                  "zh": "列车时刻表采用二十四小时制，所以18:00表示晚上六点。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the clock",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（车辆的）速度表",
+                "en": "the device in a vehicle that shows how fast it is moving"
+              },
+              "examples": [
+                {
+                  "en": "The clock showed 50 miles an hour as we entered the village.",
+                  "zh": "我们驶入村庄时，速度表显示车速为每小时50英里。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the clock shows speed, not distance.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "klɒk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "klɑːk"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "clocks",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "klɒks"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "klɑːks"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "clocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "klɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "klɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "clocked",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "klɒkt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "klɑːkt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "clocking",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈklɒkɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈklɑːkɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "clock in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "clock off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "clock on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "clock out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "clock up"
+        }
+      ],
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "clock something"
+            }
+          ],
+          "definition": {
+            "zh": "达到（某时间或速度）",
+            "en": "to reach a particular time or speed"
+          },
+          "examples": [
+            {
+              "en": "The runner clocked 12 seconds in the final.",
+              "zh": "这名选手在决赛中跑出了12秒的成绩。"
+            }
+          ],
+          "explanation": {
+            "en": "The subject is the person or thing that reaches the time or speed.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "clock somebody doing something"
+            },
+            {
+              "text": "clock somebody/something (at something)"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "测量……的速度",
+            "en": "to measure how fast someone or something is travelling"
+          },
+          "examples": [
+            {
+              "en": "Police clocked the car at 90 miles an hour.",
+              "zh": "警方测得那辆车的时速为90英里。"
+            }
+          ],
+          "explanation": {
+            "en": "The person or thing after 'clock' is moving at the speed that is measured.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "clock somebody"
+            },
+            {
+              "text": "clock that…"
+            },
+            {
+              "text": "clock what/where, etc…"
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "注意到；认出",
+            "en": "to notice or recognize someone or notice something"
+          },
+          "examples": [
+            {
+              "en": "I clocked my old neighbour standing near the station.",
+              "zh": "我注意到以前的邻居正站在车站附近。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语，非正式用法。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "clock somebody"
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "击打（某人，尤指头部）",
+            "en": "to hit someone, especially on the head"
+          },
+          "examples": [
+            {
+              "en": "He clocked the attacker on the head with a pan.",
+              "zh": "他用平底锅打了袭击者的头。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "clock something"
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "非法回拨（车辆）里程表",
+            "en": "to illegally lower the distance shown on a vehicle's measuring device"
+          },
+          "examples": [
+            {
+              "en": "The seller had clocked the car to make it look less used.",
+              "zh": "卖家回拨了这辆车的里程表，让它看起来没怎么开过。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语，非正式用法。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "为……计时；记录……的用时",
+            "en": "to measure or record the time someone or something takes"
+          },
+          "examples": [
+            {
+              "en": "The coach clocked each runner over the final lap.",
+              "zh": "教练为每名跑步选手的最后一圈计时。"
+            }
+          ],
+          "explanation": {
+            "en": "The person or thing after 'clock' is timed, rather than doing the timing.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "仔细看",
+            "en": "to look carefully at someone or something"
+          },
+          "examples": [
+            {
+              "en": "Clock the detail on that old painting.",
+              "zh": "仔细看看那幅旧画上的细节。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语，非正式用法。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

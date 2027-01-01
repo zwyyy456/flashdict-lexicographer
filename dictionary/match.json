@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "match",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mætʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mætʃ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "in sport",
+            "zh": "体育运动"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "boxing",
+                    "chess",
+                    "football"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "play",
+                    "have",
+                    "go to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "match + verb",
+                  "items": [
+                    "take place"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "during a/​the match",
+                    "in a/​the match",
+                    "match against"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "especially British English"
+                ]
+              },
+              "definition": {
+                "zh": "比赛；竞赛",
+                "en": "a sports event in which people or teams compete against each other"
+              },
+              "examples": [
+                {
+                  "en": "Our school won its first football match of the year.",
+                  "zh": "我们学校赢得了今年的第一场足球比赛。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义尤用于英式英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "an equal",
+            "zh": "匹敌者"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "a/no match for somebody (at something)"
+                },
+                {
+                  "text": "somebody’s match (at something)"
+                },
+                {
+                  "text": "more than a match for somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "excellent",
+                    "good",
+                    "perfect"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "find",
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "match between",
+                    "match for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "meet your match",
+                    "the right match"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "旗鼓相当的人；对手",
+                "en": "a person who is equal to another in strength, skill, or intelligence"
+              },
+              "examples": [
+                {
+                  "en": "At chess, Lena is a good match for her older brother.",
+                  "zh": "下国际象棋时，莉娜和她哥哥棋逢对手。"
+                },
+                {
+                  "en": "Despite her age, the veteran boxer was more than a match for her younger opponent.",
+                  "zh": "尽管年纪较大，这位资深拳击手的实力仍胜过年轻的对手。"
+                }
+              ],
+              "explanation": {
+                "en": "A match for someone is their equal. If you are no match for them, they are better than you; if you are more than a match for them, you are better than they are.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "somebody/something that combines well",
+            "zh": "相称的人／物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "a… match for somebody"
+                },
+                {
+                  "text": "a… match between A and B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "excellent",
+                    "good",
+                    "perfect"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "find",
+                    "make"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "match between",
+                    "match for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the right match"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "相配的人或物；相配；匹配关系",
+                "en": "a person or thing that goes well with another, or a situation in which two people or things suit each other"
+              },
+              "examples": [
+                {
+                  "en": "His calm manner makes him a good match for his lively business partner.",
+                  "zh": "他性格沉稳，和活泼的生意伙伴很合得来。"
+                }
+              ],
+              "explanation": {
+                "en": "A good match can be different from the person or thing it goes well with.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "something the same",
+            "zh": "相同的东西"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "exact"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "find"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "match for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "相同或非常相似的东西",
+                "en": "a thing that is exactly or very nearly the same as another"
+              },
+              "examples": [
+                {
+                  "en": "I found a match for the broken tile in an old box.",
+                  "zh": "我在一个旧盒子里找到了和那块破瓷砖一样的瓷砖。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for lighting fires",
+            "zh": "用于点火"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "lighted",
+                    "lit"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of matches",
+                  "items": [
+                    "book",
+                    "box"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "light",
+                    "strike",
+                    "blow out"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "put a match to something"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "火柴",
+                "en": "a small wooden or cardboard stick used for lighting a fire"
+              },
+              "examples": [
+                {
+                  "en": "He struck a match to light the camping stove.",
+                  "zh": "他划了根火柴点燃露营炉。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "marriage",
+            "zh": "婚姻"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "婚姻；一对夫妇；婚配对象",
+                "en": "a marriage, a married couple, or a person chosen as a husband or wife"
+              },
+              "examples": [
+                {
+                  "en": "Her parents hoped to find her a suitable match.",
+                  "zh": "她的父母希望为她找一个合适的婚配对象。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "单指婚配对象的用法较旧。a match made in heaven 常指十分般配的一对或理想的结合。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "find/meet your match (in somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "遇到旗鼓相当甚至更胜一筹的对手",
+                "en": "to meet someone who is as good as or better than you at something"
+              },
+              "examples": [
+                {
+                  "en": "The champion finally met his match in a young player from Peru.",
+                  "zh": "这位冠军终于遇到了对手：一位来自秘鲁的年轻选手。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(the) man of the match",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "本场最佳男球员",
+                "en": "the man chosen as the best player in a particular sports game"
+              },
+              "examples": [
+                {
+                  "en": "After scoring twice, Ben was named man of the match.",
+                  "zh": "本进了两个球，被评为本场最佳球员。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于英式英语的体育语境。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "shouting match",
+          "senses": [
+            {
+              "definition": {
+                "en": "an angry exchange of insults, with each side shouting at the other",
+                "zh": "双方高声互相辱骂的激烈争吵"
+              },
+              "examples": [
+                {
+                  "en": "The discussion about parking turned into a shouting match.",
+                  "zh": "关于停车的讨论变成了一场激烈的争吵。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mætʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mætʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "matches",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "matched",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mætʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mætʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "matched",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mætʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mætʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "matching",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "match against"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "match up"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "match with"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "find something similar/connected",
+            "zh": "配对"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "match A and B"
+                },
+                {
+                  "text": "match A to/with B"
+                },
+                {
+                  "text": "match somebody/something for something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "carefully",
+                    "correctly",
+                    "up"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "seek to",
+                    "try to"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "to",
+                    "with"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "把相称或相关的人或物配对",
+                "en": "to find and put together people or things that suit or are connected with each other"
+              },
+              "examples": [
+                {
+                  "en": "The teacher asked us to match each picture with the right word.",
+                  "zh": "老师让我们把每张图片和相应的单词配对。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be the same",
+            "zh": "相同"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "match (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "well",
+                    "nicely",
+                    "perfectly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "to match"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "相同；相似；一致",
+                "en": "to be the same as or very similar to something else"
+              },
+              "examples": [
+                {
+                  "en": "The number on the package matches the number on my order.",
+                  "zh": "包裹上的号码与我订单上的号码一致。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "combine well",
+            "zh": "匹配"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "match (something)"
+                },
+                {
+                  "text": "to match (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "well",
+                    "nicely",
+                    "perfectly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "to match"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（颜色、图案或风格）相配",
+                "en": "to look good together because of having a similar colour, pattern, or style"
+              },
+              "examples": [
+                {
+                  "en": "Your blue scarf matches your coat nicely.",
+                  "zh": "你的蓝围巾和外套很相配。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "common_mistake",
+                  "zh": "表示一物与另一物相配时，match 后直接接宾语，不加 with 或 to。"
+                }
+              ],
+              "explanation": {
+                "en": "Things can match in colour or style without being exactly the same.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be equal/better",
+            "zh": "一样；更好"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "match somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "almost",
+                    "nearly",
+                    "not quite"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "be able to",
+                    "be unable to",
+                    "try to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "come close to matching",
+                    "be equally matched",
+                    "be evenly matched"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "与……相匹敌；和……不相上下",
+                "en": "to be equal to someone or something in value, size, quality, success or ability"
+              },
+              "examples": [
+                {
+                  "en": "Few singers can match her ability to hold an audience's attention.",
+                  "zh": "很少有歌手能像她那样吸引观众的注意力。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "match something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "almost",
+                    "nearly",
+                    "not quite"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + match",
+                  "items": [
+                    "be able to",
+                    "be unable to",
+                    "try to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "come close to matching",
+                    "be equally matched",
+                    "be evenly matched"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "使等同于或优于",
+                "en": "to make something as great as or greater than something else"
+              },
+              "examples": [
+                {
+                  "en": "The company promised to match every dollar its workers gave to the charity.",
+                  "zh": "公司承诺，员工每向慈善机构捐一美元，公司就配捐一美元。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "provide something suitable",
+            "zh": "提供合适的东西"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "match something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "适应；满足",
+                "en": "to be suitable or sufficient for a person, thing or situation, or to provide what is needed"
+              },
+              "examples": [
+                {
+                  "en": "The hospital changed its working hours to match local needs.",
+                  "zh": "医院调整了工作时间，以满足当地的需求。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "answer/fit/match a description (of somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "与对某人或某物的描述相符",
+                "en": "to be like the person or thing that has been described"
+              },
+              "examples": [
+                {
+                  "en": "A dog matching the description of the missing pet was found near the station.",
+                  "zh": "车站附近发现了一只狗，与走失宠物的描述相符。"
+                }
+              ],
+              "explanation": {
+                "en": "Matching a description does not prove that someone or something is the one described.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "mix and match",
+          "senses": [
+            {
+              "definition": {
+                "zh": "混合搭配；以不同方式组合",
+                "en": "to combine things in different ways for different purposes"
+              },
+              "examples": [
+                {
+                  "en": "You can mix and match the shelves to fit your room.",
+                  "zh": "你可以把这些架子自由组合，以适应房间的空间。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

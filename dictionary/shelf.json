@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "shelf",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʃelf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʃelf"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "shelves",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ʃelvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ʃelvz"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a shelf"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "low",
+                "deep"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + shelf",
+              "items": [
+                "have",
+                "build",
+                "put up"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "shelf + verb",
+              "items": [
+                "be full of something",
+                "contain something",
+                "hold something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "shelf + noun",
+              "items": [
+                "space",
+                "life"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "off a/​the shelf",
+                "on a/​the shelf",
+                "shelf of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be filled with shelves",
+                "be lined with shelves",
+                "a place on your shelves"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "搁板；架子",
+            "en": "a flat board fixed to a wall or inside furniture, used for holding things"
+          },
+          "examples": [
+            {
+              "en": "She put the jars on a shelf above the sink.",
+              "zh": "她把罐子放在水槽上方的搁板上。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "（悬崖或海底的）岩架；陆架",
+            "en": "a flat area of rock sticking out from a cliff or under the sea"
+          },
+          "examples": [
+            {
+              "en": "The divers rested on a rock shelf below the water.",
+              "zh": "潜水员们在水下的岩架上休息。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "地质学用语。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "off the shelf",
+          "senses": [
+            {
+              "definition": {
+                "zh": "现成有售的；无需定制的",
+                "en": "available to buy immediately, without being specially made or ordered"
+              },
+              "examples": [
+                {
+                  "en": "We bought an off-the-shelf program to manage the shop's accounts.",
+                  "zh": "我们买了一个现成的软件来管理商店的账目。"
+                }
+              ],
+              "explanation": {
+                "en": "The product does not have to come from an actual shelf.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "on the shelf",
+          "senses": [
+            {
+              "definition": {
+                "en": "left unused, unwanted, or without consideration",
+                "zh": "闲置的；搁置不用或不予考虑的"
+              },
+              "examples": [
+                {
+                  "en": "The old printer has been left on the shelf since the office bought a new one.",
+                  "zh": "办公室买了新打印机后，旧的就一直闲置着。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can be on the shelf in this sense without being on an actual shelf.",
+                "priority": "high"
+              }
+            },
+            {
+              "labels": {
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "因年纪太大而被认为难以结婚或找到伴侣的",
+                "en": "considered too old to marry or find a partner"
+              },
+              "examples": [
+                {
+                  "en": "Her aunt worried that she would be left on the shelf if she waited too long to marry.",
+                  "zh": "她姑妈担心她要是迟迟不结婚，就会年纪太大而嫁不出去。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "过时说法，尤用于女性。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a judgment about someone, not proof that they will never find a partner.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "take something off the market/shelves",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使停止销售；将……下架",
+                "en": "to stop selling a product"
+              },
+              "examples": [
+                {
+                  "en": "The company took the toy off the shelves after finding a safety problem.",
+                  "zh": "公司发现这款玩具有安全问题后，将它下架了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

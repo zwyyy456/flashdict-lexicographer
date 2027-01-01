@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "available",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈveɪləbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈveɪləbl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "available from somebody/something"
+            },
+            {
+              "text": "available for something"
+            },
+            {
+              "text": "available to somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "easily",
+                "freely",
+                "readily"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from",
+                "to"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "可获得的；可买到的；可找到或使用的",
+            "en": "able to be found, bought, obtained or used"
+          },
+          "examples": [
+            {
+              "en": "The app is available to download for free.",
+              "zh": "这款应用可免费下载。"
+            }
+          ],
+          "explanation": {
+            "en": "Something that is available may still cost money.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "available to do something"
+            },
+            {
+              "text": "available for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "not available for comment"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "有空见人或交谈的",
+            "en": "free to meet or talk with someone"
+          },
+          "examples": [
+            {
+              "en": "The doctor is available to discuss your test results this afternoon.",
+              "zh": "医生今天下午有空和你讨论检查结果。"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          }
+        },
+        {
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "单身的；目前没有恋爱或性关系的",
+            "en": "not currently in a romantic or sexual relationship"
+          },
+          "examples": [
+            {
+              "en": "I thought he was available, but he has a girlfriend.",
+              "zh": "我还以为他是单身，没想到他有女朋友了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于非正式语境。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, available refers to a person's relationship status, not to having free time.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

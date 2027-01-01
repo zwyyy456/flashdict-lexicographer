@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "salary",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsæləri"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsæləri"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "salaries"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a salary (of something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "generous",
+                "good"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + salary",
+              "items": [
+                "pay (somebody)",
+                "command",
+                "earn"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "salary + verb",
+              "items": [
+                "increase",
+                "rise"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "salary + noun",
+              "items": [
+                "package",
+                "hike",
+                "increase"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on a salary"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an increase in salary",
+                "a raise in salary",
+                "a rise in salary"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "薪金；薪水（尤指办公室职员或专业人员通常按月领取的报酬）",
+            "en": "money paid regularly for a job, usually every month, especially in an office or profession"
+          },
+          "examples": [
+            {
+              "en": "The new teacher receives her salary at the end of each month.",
+              "zh": "这位新教师每月底领取薪水。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "distinction",
+              "zh": "salary 通常指按月发放、常以年薪表述的薪金；pay 是较笼统的工资用语，wages 常指工钱。"
+            }
+          ],
+          "explanation": {
+            "en": "A salary is usually a fixed amount for a set period, rather than pay calculated by the hour.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

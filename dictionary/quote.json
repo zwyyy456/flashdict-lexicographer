@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "quote",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kwəʊt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kwəʊt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "quotes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kwəʊts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kwəʊts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "quoted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkwəʊtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkwəʊtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "quoted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkwəʊtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkwəʊtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "quoting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkwəʊtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkwəʊtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "repeat exact words",
+            "zh": "引述"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "quote something"
+                },
+                {
+                  "text": "quote something from something"
+                },
+                {
+                  "text": "quote from something"
+                },
+                {
+                  "text": "quote somebody/something in something"
+                },
+                {
+                  "text": "quote somebody"
+                },
+                {
+                  "text": "quote somebody as doing something"
+                },
+                {
+                  "text": "quote somebody on something"
+                },
+                {
+                  "text": "quote + speech"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "at length",
+                    "extensively",
+                    "in full"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as",
+                    "from"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "引用；引述",
+                "en": "to repeat the exact words that someone has said or written"
+              },
+              "examples": [
+                {
+                  "en": "The reporter quoted the mayor as saying that the bridge was safe.",
+                  "zh": "记者引述市长的话说，这座桥是安全的。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "give example",
+            "zh": "举例"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "quote (somebody) something"
+                },
+                {
+                  "text": "quote something as something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "frequently",
+                    "often"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as",
+                    "on"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "widely quoted"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "举例说明",
+                "en": "to mention an example to support what you are saying"
+              },
+              "examples": [
+                {
+                  "en": "She quoted the new library as an example of a successful community project.",
+                  "zh": "她举新图书馆为例，说明社区项目可以办得很成功。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, you can quote an example without repeating someone's exact words.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "give price",
+            "zh": "报价"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "quote something"
+                },
+                {
+                  "text": "quote something for (doing) something"
+                },
+                {
+                  "text": "quote somebody something"
+                },
+                {
+                  "text": "quote somebody something for (doing) something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "开价；报价",
+                "en": "to tell a customer how much you will charge for a product or service"
+              },
+              "examples": [
+                {
+                  "en": "The painter quoted us £500 for the job.",
+                  "zh": "油漆工给我们报的工价是500英镑。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'quote someone a price', the person is the customer who receives the price.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "quote something (at something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "为股票、黄金或外汇报市价",
+                "en": "to give the market price of shares, gold, or foreign money"
+              },
+              "examples": [
+                {
+                  "en": "The shares were quoted at £12 each this morning.",
+                  "zh": "这些股票今天上午的报价是每股12英镑。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "quote something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "在证券交易所为公司股票挂牌报价",
+                "en": "to list the prices of a company's shares on a stock exchange"
+              },
+              "examples": [
+                {
+                  "en": "The company's shares are quoted on the London Stock Exchange.",
+                  "zh": "该公司的股票在伦敦证券交易所上市交易。"
+                }
+              ],
+              "explanation": {
+                "en": "'Quoted on' tells you the stock exchange where the shares are listed, not their price.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "提供或告知（书面记载的信息）",
+                "en": "to give a number or other detail from a written record"
+              },
+              "examples": [
+                {
+                  "en": "Please quote the account number on your bill when you call.",
+                  "zh": "打电话时请告知账单上的账户号码。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "quote (… unquote)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "引文起（……引文止）（用于标明引用他人原话的开头和结尾）",
+                "en": "used to mark the beginning and sometimes the end of someone else's exact words"
+              },
+              "examples": [
+                {
+                  "en": "The manager called the delay, quote, a minor problem, unquote.",
+                  "zh": "经理把这次延误称为，原话是，“一个小问题”。"
+                }
+              ],
+              "explanation": {
+                "en": "A speaker can also use 'quote … unquote' to show doubt about the words.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "口语中也可在复述原话前插入 I quote，强调接下来的话与原话完全一致。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kwəʊt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kwəʊt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "exact words",
+            "zh": "原话"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "quote from something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "famous",
+                    "memorable",
+                    "quotable"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + quote",
+                  "items": [
+                    "take",
+                    "attribute"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "quote + verb",
+                  "items": [
+                    "come from something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "quote from"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "引语；引文；语录",
+                "en": "words taken from a book, speech, or other source and repeated because they are interesting or useful"
+              },
+              "examples": [
+                {
+                  "en": "Maya began her talk with a quote from a famous scientist.",
+                  "zh": "玛雅以一位著名科学家的语录作为演讲的开头。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "price",
+            "zh": "价格"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "written",
+                    "free"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + quote",
+                  "items": [
+                    "give (somebody)",
+                    "get",
+                    "obtain"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "quote for"
+                  ]
+                }
+              ],
+              "definition": {
+                "zh": "报价；估价",
+                "en": "a statement of how much a particular job will cost"
+              },
+              "examples": [
+                {
+                  "en": "We got a written quote for repairing the roof.",
+                  "zh": "我们拿到了一份维修屋顶的书面报价。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "punctuation",
+            "zh": "标点符号"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in quotes"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "double",
+                    "single"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in quotes"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "引号",
+                "en": "a pair of marks around words to show, for example, that someone said them"
+              },
+              "examples": [
+                {
+                  "en": "Put the words she actually said in quotes.",
+                  "zh": "把她实际说的话放在引号里。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义通常用复数形式 quotes。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "register": [
+          "rather informal"
+        ]
+      }
+    }
+  ]
+}

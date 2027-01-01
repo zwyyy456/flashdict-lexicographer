@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "literature",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlɪtrətʃə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlɪtrətʃər"
+          },
+          {
+            "ipa": "ˈlɪtrətʃʊr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "classical",
+                "contemporary",
+                "modern"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of literature",
+              "items": [
+                "piece",
+                "work"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + literature",
+              "items": [
+                "read",
+                "study",
+                "teach"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "文学；文学作品",
+            "en": "writing valued as art, especially novels, plays and poems"
+          },
+          "examples": [
+            {
+              "en": "She studies modern literature, especially novels and plays.",
+              "zh": "她研究现代文学，尤其是小说和戏剧。"
+            }
+          ],
+          "explanation": {
+            "en": "Literature can include writing about real events as well as made-up stories.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "literature on something"
+            },
+            {
+              "text": "literature about something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "extensive",
+                "vast",
+                "voluminous"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of literature",
+              "items": [
+                "body"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "literature about",
+                "literature concerning",
+                "literature on"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "关于某一主题的文献、著述或印刷资料",
+            "en": "books, articles or printed information about a particular subject"
+          },
+          "examples": [
+            {
+              "en": "The doctor read the scientific literature on the new treatment.",
+              "zh": "这位医生阅读了有关这种新疗法的科学文献。"
+            },
+            {
+              "en": "The hotel gave us literature about local boat tours.",
+              "zh": "酒店给了我们一些当地乘船游览的宣传资料。"
+            }
+          ],
+          "explanation": {
+            "en": "Literature on a subject can include practical information, not just academic writing.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

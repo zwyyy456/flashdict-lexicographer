@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "series",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɪəriːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɪriːz"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "series"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "radio",
+                "television",
+                "TV"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + series",
+              "items": [
+                "film",
+                "commission",
+                "broadcast"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the series",
+                "series about",
+                "series on"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an episode of a series",
+                "a part of a series"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（电视、广播或播客的）系列节目；连续剧",
+            "en": "a set of TV, radio or podcast programmes with the same subject or characters"
+          },
+          "examples": [
+            {
+              "en": "Her new podcast series follows the lives of three families on the island.",
+              "zh": "她的新播客系列讲述了岛上三个家庭的生活。"
+            }
+          ],
+          "explanation": {
+            "en": "The programmes in a series do not have to tell one continuing story.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "series of something"
+            },
+            {
+              "text": "in a series of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "entire",
+                "whole",
+                "ongoing"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the series",
+                "series of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the first of a/​the series",
+                "the last of a/​the series",
+                "the first in a series"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "definition": {
+            "en": "events or activities taking place in succession, or a set of similar or related things",
+            "zh": "一连串相继发生的事件或活动；一系列同类或相关事物"
+          },
+          "examples": [
+            {
+              "en": "A series of storms damaged the boats in the harbour.",
+              "zh": "接连几场暴风雨损坏了港口里的船只。"
+            },
+            {
+              "en": "The library bought a series of books about life under the sea.",
+              "zh": "图书馆购入了一套关于海底生物的系列丛书。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "racing",
+                "World Series",
+                "championship"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + series",
+              "items": [
+                "lose",
+                "win",
+                "level"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in the series",
+                "series with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（两队之间的）系列比赛",
+            "en": "a set of sports games played between the same two teams"
+          },
+          "examples": [
+            {
+              "en": "Our baseball team won the series after beating the visitors three times.",
+              "zh": "我们的棒球队三次击败客队，赢得了这轮系列赛。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "串联电路",
+            "en": "an electrical circuit in which current passes through each part in turn"
+          },
+          "examples": [
+            {
+              "en": "A series circuit provides only one path for the current.",
+              "zh": "串联电路只有一条电流通路。"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "series 单复数同形；指一组时通常与单数谓语连用。"
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "in series",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（电路元件）串联地",
+                "en": "connected so that the same electric current passes through each part in turn"
+              },
+              "examples": [
+                {
+                  "en": "The two lamps are connected in series, so if one breaks, both go out.",
+                  "zh": "这两盏灯是串联的，所以一盏坏了，两盏都会灭。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

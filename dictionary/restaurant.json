@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "restaurant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈrestrɒnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈrestrɑːnt"
+          },
+          {
+            "ipa": "ˈrestərɑːnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "little",
+                "small"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + restaurant",
+              "items": [
+                "go out to",
+                "go to",
+                "visit"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "restaurant + verb",
+              "items": [
+                "offer something",
+                "serve something",
+                "specialize in something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "restaurant + noun",
+              "items": [
+                "employee",
+                "manager",
+                "operator"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the restaurant",
+                "in a/​the restaurant"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "餐馆；餐厅",
+            "en": "a place where you pay for a meal and eat it there"
+          },
+          "examples": [
+            {
+              "en": "We had lunch at a small restaurant near the station.",
+              "zh": "我们在车站附近的一家小餐馆吃了午饭。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

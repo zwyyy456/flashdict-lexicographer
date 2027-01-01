@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "campus",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkæmpəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkæmpəs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on campus"
+            },
+            {
+              "text": "off campus"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "large",
+                "sprawling",
+                "small"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + campus",
+              "items": [
+                "have"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "campus + noun",
+              "items": [
+                "newspaper",
+                "bookstore",
+                "novel"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the campus",
+                "off campus",
+                "on campus"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "（大学或学院的）校园，校区",
+            "en": "the land and buildings of a university or college"
+          },
+          "examples": [
+            {
+              "en": "Students gathered on campus for the first day of classes.",
+              "zh": "学生们在校园里集合，迎接开学第一天。"
+            }
+          ],
+          "explanation": {
+            "en": "On campus means within the university or college grounds; off campus means outside them.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（大公司的）园区",
+            "en": "the land and buildings belonging to a large company"
+          },
+          "examples": [
+            {
+              "en": "The company built a new campus with offices and a staff restaurant.",
+              "zh": "这家公司建了一个新园区，里面有办公楼和员工餐厅。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

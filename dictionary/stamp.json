@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "stamp",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "stæmp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "stæmp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "on letter/package",
+            "zh": "信函；包裹"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "postage",
+                    "first-class",
+                    "second-class"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of stamps",
+                  "items": [
+                    "book",
+                    "set",
+                    "sheet"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + stamp",
+                  "items": [
+                    "put",
+                    "put on",
+                    "stick"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "stamp + noun",
+                  "items": [
+                    "album",
+                    "collecting",
+                    "collection"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "邮票",
+                "en": "a small piece of paper bought and stuck on mail to pay for sending it"
+              },
+              "examples": [
+                {
+                  "en": "I put a stamp on the envelope before mailing my letter.",
+                  "zh": "我寄信前在信封上贴了一张邮票。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "printing tool",
+            "zh": "印章"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "official",
+                    "date",
+                    "time"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "stamp of approval"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "印章；图章；戳子",
+                "en": "a tool used to print a date, words, or design on a surface"
+              },
+              "examples": [
+                {
+                  "en": "The clerk used a date stamp to mark each form.",
+                  "zh": "办事员用日期戳在每张表格上盖了日期。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "printed design/words",
+            "zh": "印记"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "official",
+                    "date",
+                    "time"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "stamp of approval"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "印记；戳记",
+                "en": "a date, words, or design printed on a surface with a tool"
+              },
+              "examples": [
+                {
+                  "en": "The stamp on the form showed the date it was received.",
+                  "zh": "表格上的戳记显示了它的接收日期。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "proof of payment",
+            "zh": "付款证明"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "印花；贴在文件上作为缴费凭证的票证",
+                "en": "a small piece of paper stuck on a document to show a payment was made"
+              },
+              "examples": [
+                {
+                  "en": "The official checked the stamp on the document before accepting it.",
+                  "zh": "工作人员检查了文件上的缴费印花后才收下文件。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "在英国也特指贴在正式文件上证明已缴税的印花税票。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "character/quality",
+            "zh": "特征；特性"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "personal",
+                    "unmistakable",
+                    "indelible"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + stamp",
+                  "items": [
+                    "bear",
+                    "carry",
+                    "leave on"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "stamp of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "特征；痕迹；烙印",
+                "en": "a clear sign of a particular quality or person's influence"
+              },
+              "examples": [
+                {
+                  "en": "The garden bears the stamp of its owner's love of wild plants.",
+                  "zh": "这座花园带有主人热爱野生植物的鲜明印记。"
+                }
+              ],
+              "explanation": {
+                "en": "The stamp of a person or quality is a clear sign, not a physical mark.",
+                "priority": "high"
+              }
+            },
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "类型；种类，尤指人的类型",
+                "en": "a particular kind of person or thing"
+              },
+              "examples": [
+                {
+                  "en": "Teachers of her stamp can make even a quiet child want to speak.",
+                  "zh": "像她这一类的老师能让连安静的孩子都愿意开口。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of foot",
+            "zh": "脚"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "跺脚；跺脚声；跺蹄声",
+                "en": "an act or sound of putting a foot down heavily"
+              },
+              "examples": [
+                {
+                  "en": "With a loud stamp of his foot, he demanded everyone's attention.",
+                  "zh": "他重重地跺了一下脚，要求大家注意听。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "储蓄印花；逐次购买和积存以备付款的票券",
+                "en": "a small piece of paper bought and saved with others to pay for something later"
+              },
+              "examples": [
+                {
+                  "en": "Every week, she bought savings stamps to help pay her electricity bill.",
+                  "zh": "她每周购买储蓄印花，积攒起来支付电费。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "stæmp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "stæmp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "stamps",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stæmps"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stæmps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "stamped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stæmpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stæmpt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "stamped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "stæmpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "stæmpt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "stamping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈstæmpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈstæmpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "stamp on"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "stamp out"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "foot",
+            "zh": "脚"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp (something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "hard",
+                    "impatiently",
+                    "about"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "跺（脚）；重踩；重踏",
+                "en": "to put a foot down on the ground hard and noisily"
+              },
+              "examples": [
+                {
+                  "en": "The children stamped their feet to keep warm.",
+                  "zh": "孩子们跺脚取暖。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "walk",
+            "zh": "走"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "+ adv./prep."
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "hard",
+                    "impatiently",
+                    "about"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "迈着重重的步伐走",
+                "en": "to walk somewhere with heavy, noisy steps"
+              },
+              "examples": [
+                {
+                  "en": "He stamped out of the room and shut the door behind him.",
+                  "zh": "他脚步沉重地走出房间，随手关上了门。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "stamp around/out of/off 等常暗示生气或不满。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "print design/words",
+            "zh": "盖印；盖章"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp A (with B)"
+                },
+                {
+                  "text": "stamp B on A"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "indelibly"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "stamped all over something"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "voice": "often_passive"
+              },
+              "definition": {
+                "zh": "在……上盖印；把……盖在……上",
+                "en": "to use a tool to print words or a design on something"
+              },
+              "examples": [
+                {
+                  "en": "The worker stamped the date on each box.",
+                  "zh": "工人在每个盒子上都盖了日期。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'stamp A with B', A is the surface; in 'stamp B on A', B is the words or design.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "show feeling/quality",
+            "zh": "显露感情／性质"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp A with B"
+                },
+                {
+                  "text": "stamp B over, across, etc. A"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "使（感情等）清楚地表露出来",
+                "en": "to make a feeling easy to see on someone's face or in their actions"
+              },
+              "examples": [
+                {
+                  "en": "Relief was stamped across her face when she saw her son was safe.",
+                  "zh": "看到儿子平安无事，她脸上露出了明显的欣慰神情。"
+                }
+              ],
+              "explanation": {
+                "en": "A feeling stamped across someone's face is clearly visible, not a physical mark.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "stamp somebody as something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "表明（某人）具有某种特质",
+                "en": "to show clearly that a person has a particular quality"
+              },
+              "examples": [
+                {
+                  "en": "Her calm response stamped her as a strong leader.",
+                  "zh": "她镇定的反应表明她是一位坚强的领导者。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on letter/package",
+            "zh": "信函；包裹"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "在……上贴邮票",
+                "en": "to stick a postage stamp on a letter or package"
+              },
+              "examples": [
+                {
+                  "en": "Please stamp the parcel before you take it to the post office.",
+                  "zh": "请先在包裹上贴好邮票，再拿去邮局。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "cut out object",
+            "zh": "冲压"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "stamp something (out) (of/from something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to use a machine or tool to press metal or plastic so that an object is cut out and shaped",
+                "zh": "冲压；用机器或工具从金属或塑料材料上切出并压制成形"
+              },
+              "examples": [
+                {
+                  "en": "The machine stamps small parts out of sheets of metal.",
+                  "zh": "这台机器从金属片上冲压出小零件。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'stamp something out of a material', the material is used to make the object.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "给……留下深刻或持久的影响、印象",
+                "en": "to have a strong or lasting effect on a person or thing, or leave a deep impression on someone's memory"
+              },
+              "examples": [
+                {
+                  "en": "The sight of the burning house was stamped on Maya's memory for years.",
+                  "zh": "房屋燃烧的景象多年来一直深深印在玛雅的记忆中。"
+                },
+                {
+                  "en": "Years of hardship had stamped him with a deep distrust of strangers.",
+                  "zh": "多年的苦难使他对陌生人产生了根深蒂固的不信任。"
+                }
+              ],
+              "explanation": {
+                "en": "Something stamped on your memory leaves an impression, not a physical mark.",
+                "priority": "high"
+              },
+              "patterns": [
+                {
+                  "text": "stamp somebody with something"
+                },
+                {
+                  "text": "stamp something on somebody's memory"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "propose",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prəˈpəʊz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prəˈpəʊz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "proposes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈpəʊzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈpəʊzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "proposed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈpəʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈpəʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "proposed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈpəʊzd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈpəʊzd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "proposing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prəˈpəʊzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prəˈpəʊzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "suggest plan",
+            "zh": "建议"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "propose something"
+                },
+                {
+                  "text": "propose something to somebody"
+                },
+                {
+                  "text": "propose that…"
+                },
+                {
+                  "text": "it is proposed that…"
+                },
+                {
+                  "text": "propose doing something"
+                },
+                {
+                  "text": "it is proposed to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "seriously",
+                    "formally",
+                    "first"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "as",
+                    "for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "newly proposed",
+                    "recently proposed"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "提议；建议",
+                "en": "to suggest a plan or idea for people to consider and decide on"
+              },
+              "examples": [
+                {
+                  "en": "The parents proposed opening the school library on Saturdays.",
+                  "zh": "家长们建议学校图书馆周六开放。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "较正式。propose 后可接动名词或 that 从句；日常英语中从句可用正常的现在式，较正式时可用动词原形；也可用 should 加动词原形，尤其在英式英语中。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "intend",
+            "zh": "意欲"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "propose to do something"
+                },
+                {
+                  "text": "propose doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "打算；计划",
+                "en": "to intend to do something"
+              },
+              "examples": [
+                {
+                  "en": "I propose to stay in the village until the bridge is repaired.",
+                  "zh": "我打算留在村里，直到桥修好。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'propose to do' expresses your own intention rather than a suggestion for others to consider.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "marriage",
+            "zh": "婚姻"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "propose to somebody"
+                },
+                {
+                  "text": "propose something (to somebody)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "求婚",
+                "en": "to ask someone to marry you"
+              },
+              "examples": [
+                {
+                  "en": "Maya proposed to Daniel during their walk by the lake.",
+                  "zh": "玛雅和丹尼尔在湖边散步时向他求了婚。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "较正式的及物用法为 propose marriage (to somebody)。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "at formal meeting",
+            "zh": "正式会议"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "propose somebody (for/as something)"
+                },
+                {
+                  "text": "propose something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "提名；提出供表决",
+                "en": "to formally suggest a person or an action for people to vote on at a meeting"
+              },
+              "examples": [
+                {
+                  "en": "At the meeting, Rosa proposed a motion to extend the opening hours.",
+                  "zh": "会上，罗莎提出了一项延长开放时间的动议，供大家表决。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "suggest explanation/theory/method",
+            "zh": "提出解释、理论或方法"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "propose something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "to put forward an explanation, theory or method for others to consider, such as a possible solution to a problem in science",
+                "zh": "提出（解释、理论、观点或方法）供考虑，例如科学问题的可能解决方案"
+              },
+              "examples": [
+                {
+                  "en": "The researchers proposed a new explanation for the sudden rise in sea levels.",
+                  "zh": "研究人员对海平面突然上升提出了一种新的解释。"
+                }
+              ],
+              "explanation": {
+                "en": "A proposed explanation or method has not necessarily been shown to be correct or effective.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "propose a toast (to somebody) | propose somebody’s health",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（为某人）祝酒",
+                "en": "to ask people to raise their glasses and drink to wish someone well"
+              },
+              "examples": [
+                {
+                  "en": "At dinner, Leo proposed a toast to the new teachers.",
+                  "zh": "晚宴上，利奥提议为新来的老师们干杯。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'a toast' means words of good wishes said before people drink, not a piece of bread.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

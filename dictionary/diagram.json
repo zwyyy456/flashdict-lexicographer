@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "diagram",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdaɪəɡræm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdaɪəɡræm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "diagrams",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdaɪəɡræmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdaɪəɡræmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "diagrammed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdaɪəɡræmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdaɪəɡræmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "diagrammed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdaɪəɡræmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdaɪəɡræmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "diagramming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdaɪəɡræmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdaɪəɡræmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "diagram something"
+            }
+          ],
+          "definition": {
+            "zh": "用图表示",
+            "en": "to show how something looks or works in a simple drawing"
+          },
+          "examples": [
+            {
+              "en": "The engineer diagrammed the flow of water through the building.",
+              "zh": "工程师用图示表示了水流在楼内的走向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdaɪəɡræm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdaɪəɡræm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "diagram of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "clear",
+                "detailed",
+                "simple"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + diagram",
+              "items": [
+                "draw",
+                "see"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "diagram + verb",
+              "items": [
+                "depict something",
+                "illustrate something",
+                "indicate something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the diagram",
+                "on a/​the diagram",
+                "diagram of"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "示意图；图解",
+            "en": "a simple drawing that uses lines to explain where things are or how something works"
+          },
+          "examples": [
+            {
+              "en": "The diagram shows where each part of the machine goes.",
+              "zh": "这张示意图标明了机器各部件的位置。"
+            }
+          ],
+          "explanation": {
+            "en": "A diagram can show connections between ideas as well as physical things.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "baseball",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbeɪsbɔːl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbeɪsbɔːl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "major-league",
+                "minor-league",
+                "Little League"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + baseball",
+              "items": [
+                "play",
+                "coach",
+                "follow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "baseball + noun",
+              "items": [
+                "game",
+                "play-off",
+                "player"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "棒球运动",
+            "en": "a game in which two teams hit a ball and run around four bases to score"
+          },
+          "examples": [
+            {
+              "en": "We played baseball in the park on Sunday.",
+              "zh": "星期天我们在公园打棒球。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + baseball",
+              "items": [
+                "pitch",
+                "throw",
+                "toss"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "棒球",
+            "en": "the ball used in the game of baseball"
+          },
+          "examples": [
+            {
+              "en": "She threw the baseball to her teammate.",
+              "zh": "她把棒球扔给了队友。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "inside baseball",
+          "senses": [
+            {
+              "definition": {
+                "zh": "棒球专业知识",
+                "en": "detailed knowledge about how baseball is played and managed"
+              },
+              "examples": [
+                {
+                  "en": "The coach taught us some inside baseball about choosing the right pitcher.",
+                  "zh": "教练教了我们一些关于如何选择合适投手的棒球专业知识。"
+                }
+              ]
+            },
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（某个领域的）专业内情；行话",
+                "en": "detailed technical knowledge about a subject, known mainly by people who work in it"
+              },
+              "examples": [
+                {
+                  "en": "The article is full of inside baseball about how films get funded.",
+                  "zh": "这篇文章满是电影融资方面的专业内情。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase can refer to details in a field other than baseball.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "US English"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

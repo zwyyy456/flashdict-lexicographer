@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "computer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəmˈpjuːtə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəmˈpjuːtər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "by computer"
+            },
+            {
+              "text": "on a computer"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "fast",
+                "high-speed",
+                "powerful"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + computer",
+              "items": [
+                "access",
+                "operate",
+                "run"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "computer + verb",
+              "items": [
+                "run",
+                "work",
+                "hold something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "computer + noun",
+              "items": [
+                "network",
+                "program",
+                "system"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on (a/​the) computer"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "计算机；电脑：能存储和处理信息，也能控制其他机器的电子设备",
+            "en": "an electronic machine that stores and processes information and can control other machines"
+          },
+          "examples": [
+            {
+              "en": "The computer controls the lights in the greenhouse and records the temperature.",
+              "zh": "这台电脑控制着温室里的灯光，并记录温度。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

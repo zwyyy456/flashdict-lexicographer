@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "laptop",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈlæptɒp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈlæptɑːp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on a laptop"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "Laptop is used before these nouns:",
+              "items": [
+                "battery",
+                "computer",
+                "keyboard"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "笔记本电脑",
+            "en": "a small, easy-to-carry computer that can run on a battery"
+          },
+          "examples": [
+            {
+              "en": "Maya opened her laptop on the train and finished her report.",
+              "zh": "玛雅在火车上打开笔记本电脑，完成了报告。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

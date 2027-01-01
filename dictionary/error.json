@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "error",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈerə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈerər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "error in something"
+            },
+            {
+              "text": "error in doing something"
+            },
+            {
+              "text": "error of something"
+            },
+            {
+              "text": "in error"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "egregious",
+                "fundamental",
+                "glaring"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + error",
+              "items": [
+                "commit",
+                "make",
+                "cause"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "error + verb",
+              "items": [
+                "arise (from something)",
+                "occur",
+                "result (from something)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "error + noun",
+              "items": [
+                "detection",
+                "correction",
+                "message"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in error",
+                "error in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a comedy of errors",
+                "an error in judgement/​judgment",
+                "an error of judgement/​judgment"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "错误；差错；（计算机运行中的）错误",
+            "en": "a mistake that may lead to an incorrect result or other trouble, including a problem that prevents a computer from carrying out an operation"
+          },
+          "examples": [
+            {
+              "en": "An error in the figures led the team to order too much paint.",
+              "zh": "数字上的一处错误导致团队订购了过多的油漆。"
+            },
+            {
+              "en": "The payment was sent to your account in error.",
+              "zh": "这笔款项被误转到了你的账户。"
+            },
+            {
+              "en": "The board was in error when it rejected her application.",
+              "zh": "委员会拒绝她的申请是错误的。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "error 较正式；日常表达中常用 mistake。in error 可表示“错误地”或“弄错了”。计算机程序出错时常显示 error message（错误提示）。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "see, realize, etc. the error of your ways",
+          "senses": [
+            {
+              "definition": {
+                "zh": "认识到自己的做法不对并决心改正",
+                "en": "to realize or admit that your behavior was wrong and decide to change it"
+              },
+              "examples": [
+                {
+                  "en": "After upsetting his friends, Tom saw the error of his ways and apologized.",
+                  "zh": "让朋友们伤心后，汤姆认识到自己的做法不对，决心改正，并向他们道了歉。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式或幽默用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "trial and error",
+          "senses": [
+            {
+              "definition": {
+                "zh": "反复试验；不断摸索",
+                "en": "the process of trying different ways to solve a problem until one works"
+              },
+              "examples": [
+                {
+                  "en": "By trial and error, Maya found the right amount of water for the plants.",
+                  "zh": "经过反复尝试，玛雅摸索出了给这些植物浇水的合适水量。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

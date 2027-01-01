@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "forget",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fəˈɡet"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fərˈɡet"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "forgets",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡets"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡets"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "forgot",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡɒt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡɑːt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "forgotten",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡɒtn"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡɑːtn"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "forgetting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡetɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡetɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "to do something",
+            "zh": "做某事"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "forget about something"
+                },
+                {
+                  "text": "forget to do something"
+                },
+                {
+                  "text": "forget something/somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "completely",
+                    "quite",
+                    "totally"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + forget",
+                  "items": [
+                    "seem to",
+                    "tend to",
+                    "want to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "forget all about something",
+                    "keep forgetting",
+                    "largely forgotten"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "忘记做、带或买",
+                "en": "to not remember to do, bring, or buy something you should"
+              },
+              "examples": [
+                {
+                  "en": "I forgot to buy milk on my way home.",
+                  "zh": "我回家路上忘了买牛奶。"
+                }
+              ],
+              "explanation": {
+                "en": "If you forget to do something, you do not do it because you did not remember to do it.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "Aren't you forgetting ...? 或 Haven't you forgotten ...? 常用于提醒对方别遗漏某事，有时带幽默语气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "events/facts",
+            "zh": "事情；事实"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "forget about something"
+                },
+                {
+                  "text": "forget something"
+                },
+                {
+                  "text": "forget (that)…"
+                },
+                {
+                  "text": "forget where, how, etc…"
+                },
+                {
+                  "text": "forget doing something"
+                },
+                {
+                  "text": "forget somebody doing something"
+                },
+                {
+                  "text": "it is forgotten that…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "completely",
+                    "quite",
+                    "totally"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + forget",
+                  "items": [
+                    "seem to",
+                    "tend to",
+                    "want to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "forget all about something",
+                    "keep forgetting",
+                    "largely forgotten"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "忘记；记不起",
+                "en": "to be unable to remember something you knew or experienced before"
+              },
+              "examples": [
+                {
+                  "en": "I've forgotten where we first met.",
+                  "zh": "我忘了我们第一次是在哪里见面的。"
+                }
+              ],
+              "explanation": {
+                "en": "If you forget doing something, you did it but cannot remember doing it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "stop thinking about something",
+            "zh": "不再想"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "forget about somebody/something"
+                },
+                {
+                  "text": "forget somebody/something"
+                },
+                {
+                  "text": "forget (that)…"
+                },
+                {
+                  "text": "forget what…"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "completely",
+                    "quite",
+                    "totally"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + forget",
+                  "items": [
+                    "seem to",
+                    "tend to",
+                    "want to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "about"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "forget all about something",
+                    "keep forgetting",
+                    "largely forgotten"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "en": "to put someone or something out of your mind, or cease to care about or pay attention to them",
+                "zh": "不再想；不再把……放在心上；不再关注或关心"
+              },
+              "examples": [
+                {
+                  "en": "Try to forget about work and enjoy your holiday.",
+                  "zh": "别再想着工作了，好好享受假期吧。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "forget about something"
+                },
+                {
+                  "text": "forget something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "不再考虑……的可能性",
+                "en": "to stop considering something as a possibility"
+              },
+              "examples": [
+                {
+                  "en": "With my injured ankle, I can forget about winning the race.",
+                  "zh": "我的脚踝受了伤，别再想赢得比赛了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, you stop considering something as possible, rather than just stop worrying about it.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "yourself",
+            "zh": "自己"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "forget yourself"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to act inappropriately, especially when you lose control of yourself",
+                "zh": "举止不得体；言行失态"
+              },
+              "examples": [
+                {
+                  "en": "He forgot himself and shouted at the guests.",
+                  "zh": "他一时失态，冲着客人们大喊大叫。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'forget yourself' is about how you behave, not about forgetting who you are.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "and don’t (you) forget it",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "你可给我记住；可别忘了",
+                "en": "used to firmly remind someone of a fact that should affect their behavior"
+              },
+              "examples": [
+                {
+                  "en": "This is my house, and don't you forget it!",
+                  "zh": "这是我的家，你可给我记住！"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "forget it",
+          "senses": [
+            {
+              "definition": {
+                "zh": "没关系；不必在意",
+                "en": "used to say that something is not important and needs no worry"
+              },
+              "examples": [
+                {
+                  "en": "“Sorry I'm a little late.” “Forget it. I've only just arrived.”",
+                  "zh": "“抱歉，我来晚了一点。”“没关系，我也刚到。”"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "算了；别提了",
+                "en": "used to say that you do not want to repeat what you said"
+              },
+              "examples": [
+                {
+                  "en": "“What did you say?” “Forget it. It wasn't important.”",
+                  "zh": "“你刚才说什么？”“算了，不是什么重要的事。”"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "休想；不可能",
+                "en": "used to strongly refuse something or say it is impossible"
+              },
+              "examples": [
+                {
+                  "en": "“Can I borrow your car for a week?” “Forget it!”",
+                  "zh": "“我能借你的车用一周吗？”“休想！”"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "住嘴；别再说了",
+                "en": "used to tell someone to stop talking about something that annoys you"
+              },
+              "examples": [
+                {
+                  "en": "You've complained about the meal all evening. Forget it!",
+                  "zh": "你整个晚上都在抱怨这顿饭。别再说了！"
+                }
+              ]
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "forgive and forget",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不念旧恶；不记仇",
+                "en": "to stop being angry about a wrong and act as if it never happened"
+              },
+              "examples": [
+                {
+                  "en": "They decided to forgive and forget after their argument.",
+                  "zh": "争吵过后，他们决定不再记恨彼此。"
+                }
+              ],
+              "explanation": {
+                "en": "You can forgive and forget even if you still remember what happened.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not forgetting…",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "还包括；还有",
+                "en": "used to add something to a list you have just mentioned"
+              },
+              "examples": [
+                {
+                  "en": "We need plates, cups and spoons, not forgetting a cake for Mia.",
+                  "zh": "我们需要盘子、杯子和勺子，还有给米娅准备的蛋糕。"
+                }
+              ],
+              "explanation": {
+                "en": "This means the speaker is adding something, not leaving it out.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "forget yourself",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "忘我；沉浸其中",
+                "en": "to become so involved in something that you notice nothing else"
+              },
+              "examples": [
+                {
+                  "en": "She forgot herself in the music and didn't notice the rain.",
+                  "zh": "她沉浸在音乐中，连下雨都没注意到。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'forget yourself' means becoming fully involved in something, not behaving badly.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

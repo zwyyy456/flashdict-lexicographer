@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "crop",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "krɒp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "krɑːp"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "plants for food",
+            "zh": "庄稼"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "agricultural",
+                    "cash",
+                    "commercial"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + crop",
+                  "items": [
+                    "cultivate",
+                    "grow",
+                    "produce"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "crop + verb",
+                  "items": [
+                    "grow",
+                    "fail"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "crop + noun",
+                  "items": [
+                    "rotation",
+                    "damage",
+                    "failure"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "crop of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "庄稼；作物",
+                "en": "a plant grown in large amounts, especially for food"
+              },
+              "examples": [
+                {
+                  "en": "Rice is the main crop grown in these fields.",
+                  "zh": "水稻是这些田地里种植的主要作物。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "abundant",
+                    "bumper",
+                    "excellent"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + crop",
+                  "items": [
+                    "get",
+                    "harvest",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "crop of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（谷物、水果等一季的）收成，产量",
+                "en": "the amount of grain, fruit, or other produce grown in one season"
+              },
+              "examples": [
+                {
+                  "en": "The farm had a good apple crop this year.",
+                  "zh": "这个农场今年的苹果收成很好。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "group of people",
+            "zh": "一群人"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "crop (of something)"
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（同时做某事的）一群人，一批人；（同时发生的）一些事情",
+                "en": "a group of people doing something at the same time, or things happening together"
+              },
+              "examples": [
+                {
+                  "en": "This year's crop of new teachers includes several former nurses.",
+                  "zh": "今年新来的一批教师中有几位曾经是护士。"
+                },
+                {
+                  "en": "A crop of injuries has kept several players off the field.",
+                  "zh": "多名球员接连受伤，无法上场。"
+                }
+              ],
+              "explanation": {
+                "en": "A crop of people or things is a group, not something grown on a farm.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "whip",
+            "zh": "鞭子"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（骑手用的）短马鞭",
+                "en": "a short whip used by someone riding a horse"
+              },
+              "examples": [
+                {
+                  "en": "The rider held a crop in her right hand.",
+                  "zh": "骑手右手握着一根短马鞭。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hair",
+            "zh": "头发"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "短发发型",
+                "en": "a hairstyle in which the hair is cut very short"
+              },
+              "examples": [
+                {
+                  "en": "She changed her long hair to a short crop.",
+                  "zh": "她把长发剪成了短发。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "a crop of dark, fair, etc. hair/curls"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "短而密的头发",
+                "en": "a thick growth of short hair"
+              },
+              "examples": [
+                {
+                  "en": "The little boy had a crop of dark curls.",
+                  "zh": "小男孩长着一头浓密的黑色短卷发。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes the hair itself, rather than a particular hairstyle.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of bird",
+            "zh": "鸟"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "嗉囊",
+                "en": "a bag-like part of a bird's throat where food is stored before entering the stomach"
+              },
+              "examples": [
+                {
+                  "en": "The chicken stored the grain in its crop before it reached the stomach.",
+                  "zh": "鸡先把谷粒储存在嗉囊里，然后谷粒才进入胃部。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "krɒp"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "krɑːp"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "crops",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "krɒps"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "krɑːps"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "cropped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "krɒpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "krɑːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "cropped",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "krɒpt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "krɑːpt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "cropping",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkrɒpɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkrɑːpɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "crop up"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "hair",
+            "zh": "头发"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "crop something (+ adj.)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "closely"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "crop something short"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "把（头发）剪得很短",
+                "en": "to cut someone's hair very short"
+              },
+              "examples": [
+                {
+                  "en": "He cropped his hair short before the summer trip.",
+                  "zh": "夏季旅行前，他把头发剪得很短。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "image",
+            "zh": "图像"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "crop something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "裁剪，裁切（照片、图片等）",
+                "en": "to cut away part of a photo or image"
+              },
+              "examples": [
+                {
+                  "en": "I cropped the photo to remove the empty space on the left.",
+                  "zh": "我裁剪了照片，去掉左边的空白部分。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of animals",
+            "zh": "动物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "crop something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "（动物）啃吃（青草或其他植物的上部）",
+                "en": "to bite off and eat the tops of grass or other plants"
+              },
+              "examples": [
+                {
+                  "en": "The sheep cropped the grass close to the ground.",
+                  "zh": "羊把草啃得很短，几乎贴到了地面。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "plants",
+            "zh": "植物"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（植物）有收成，结果实或谷粒",
+                "en": "to produce fruit, grain, or other useful parts"
+              },
+              "examples": [
+                {
+                  "en": "These apple trees crop well even in cool summers.",
+                  "zh": "这些苹果树即使在凉爽的夏天也能结出很多果实。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "crop something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "在（土地上）种庄稼",
+                "en": "to use land for growing crops"
+              },
+              "examples": [
+                {
+                  "en": "The family has cropped this land for three generations.",
+                  "zh": "这家人已经在这片土地上种了三代庄稼。"
+                }
+              ],
+              "explanation": {
+                "en": "The object of the verb is the land used to grow plants, not the plants themselves.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "crop up",
+          "senses": [
+            {
+              "definition": {
+                "en": "to happen or appear unexpectedly",
+                "zh": "突然出现；意外发生"
+              },
+              "examples": [
+                {
+                  "en": "An urgent issue cropped up during the meeting.",
+                  "zh": "会议期间突然出现了一个紧急问题。"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

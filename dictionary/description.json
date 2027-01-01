@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "description",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dɪˈskrɪpʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dɪˈskrɪpʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "description of somebody/something"
+            },
+            {
+              "text": "beyond description"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "complete",
+                "comprehensive",
+                "detailed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + description",
+              "items": [
+                "give (somebody)",
+                "issue",
+                "offer (somebody)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "description + verb",
+              "items": [
+                "apply to somebody",
+                "fit somebody"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "描述；描写；说明",
+            "en": "words that say what someone or something is like, or the act of giving them"
+          },
+          "examples": [
+            {
+              "en": "Her description of the village made me want to visit it.",
+              "zh": "她对那个村庄的描述让我很想去看看。"
+            },
+            {
+              "en": "The course includes the description of plants and their uses.",
+              "zh": "这门课包括对植物及其用途的描述。"
+            }
+          ],
+          "explanation": {
+            "en": "Beyond description means that words cannot describe something well enough.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "of some, all, every, etc. description"
+            }
+          ],
+          "definition": {
+            "zh": "种类；类型",
+            "en": "a type or kind of person or thing"
+          },
+          "examples": [
+            {
+              "en": "The shop sells hats of every description.",
+              "zh": "这家店出售各种各样的帽子。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于 of every、some、any 等词后的结构中。"
+            }
+          ],
+          "explanation": {
+            "en": "Of every description means of every kind, not described in every possible way.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "answer/fit/match a description (of somebody/something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "与对某人或某物的描述相符",
+                "en": "to be like the person or thing that has been described"
+              },
+              "examples": [
+                {
+                  "en": "A woman matching the description was seen near the station.",
+                  "zh": "有人在车站附近看见了一名与描述相符的女子。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "beggar belief/description",
+          "senses": [
+            {
+              "definition": {
+                "en": "to be almost impossible to believe (belief) or impossible to put into words (description) because of how extreme something is",
+                "zh": "令人难以置信（belief）；极端到无法用语言形容（description）"
+              },
+              "examples": [
+                {
+                  "en": "The mess they left in the kitchen beggars description.",
+                  "zh": "他们把厨房弄得乱得无法形容。"
+                },
+                {
+                  "en": "It beggars belief that no one noticed the mistake for years.",
+                  "zh": "多年间竟然没有人注意到这个错误，实在令人难以置信。"
+                }
+              ],
+              "explanation": {
+                "en": "Beggars belief can express great surprise at something that is known to be true.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

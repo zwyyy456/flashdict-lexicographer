@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "temperature",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈtemprətʃə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈtemprətʃər"
+          },
+          {
+            "ipa": "ˈtemprətʃʊr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at a temperature"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "hot",
+                "warm"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + temperature",
+              "items": [
+                "have",
+                "heat something to",
+                "increase"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "temperature + verb",
+              "items": [
+                "go up",
+                "increase",
+                "rise"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "temperature + noun",
+              "items": [
+                "conditions",
+                "change",
+                "difference"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at… temperature",
+                "in a temperature",
+                "temperature above"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a change in temperature",
+                "a variation in temperature",
+                "a range of temperature"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "温度；气温",
+            "en": "a measure in degrees of how hot or cold a place or thing is"
+          },
+          "examples": [
+            {
+              "en": "The water temperature dropped overnight.",
+              "zh": "水温一夜之间下降了。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "high",
+                "slight"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + temperature",
+              "items": [
+                "have",
+                "run",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "temperature + verb",
+              "items": [
+                "go up",
+                "rise",
+                "come down"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "temperature of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "体温",
+            "en": "a measure in degrees of how hot someone's body is"
+          },
+          "examples": [
+            {
+              "en": "The nurse took his temperature before he saw the doctor.",
+              "zh": "他看医生前，护士给他量了体温。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "how intense people's feelings or reactions are in a situation",
+            "zh": "（某场合）情绪或反应的激烈程度；气氛"
+          },
+          "examples": [
+            {
+              "en": "The temperature of the discussion changed when the budget came up.",
+              "zh": "谈到预算时，讨论的气氛变了。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "raise/lower the temperature",
+          "senses": [
+            {
+              "definition": {
+                "zh": "升温／降温；使某种情绪或气氛变得更强烈／缓和",
+                "en": "to increase or reduce the level of excitement or emotion in a situation"
+              },
+              "examples": [
+                {
+                  "en": "Her calm reply lowered the temperature in the room.",
+                  "zh": "她平静的回答缓和了房间里的紧张气氛。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, temperature refers to emotion, not how hot or cold a place is.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "have a temperature",
+          "senses": [
+            {
+              "definition": {
+                "zh": "发烧",
+                "en": "to have a body temperature above normal, especially because you are ill"
+              },
+              "examples": [
+                {
+                  "en": "Maya stayed home because she had a temperature.",
+                  "zh": "玛雅因为发烧待在家里。"
+                }
+              ],
+              "explanation": {
+                "en": "Having a temperature means having a fever, not just having a body temperature.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也常说 run a temperature 或 be running a temperature，均表示发烧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "jeans",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "dʒiːnz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "dʒiːnz"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "number": "plural_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in jeans"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "skintight",
+                "stretch",
+                "tight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of jeans",
+              "items": [
+                "pair"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + jeans",
+              "items": [
+                "pull on",
+                "pull up",
+                "pull off"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "jeans + noun",
+              "items": [
+                "pocket"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "牛仔裤；粗斜纹棉布裤",
+            "en": "trousers made from a strong cotton cloth called denim"
+          },
+          "examples": [
+            {
+              "en": "She wore her faded jeans to paint the fence.",
+              "zh": "她穿着那条褪了色的牛仔裤去刷栅栏。"
+            }
+          ],
+          "explanation": {
+            "en": "“Jeans” takes a plural verb, even when you mean one pair.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

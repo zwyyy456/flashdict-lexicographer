@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "usual",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈjuːʒuəl"
+          },
+          {
+            "ipa": "ˈjuːʒəl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈjuːʒuəl"
+          },
+          {
+            "ipa": "ˈjuːʒəl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "usual for somebody/something"
+            },
+            {
+              "text": "it is usual to do something"
+            },
+            {
+              "text": "it is usual for somebody/something to do something"
+            },
+            {
+              "text": "usual in somebody/something"
+            },
+            {
+              "text": "not be your usual self"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quite",
+                "very",
+                "far from"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "as per usual",
+                "as usual",
+                "like usual"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "normal for a person or situation because it is what generally happens, exists or is done",
+            "zh": "通常的；惯常的；平常的"
+          },
+          "examples": [
+            {
+              "en": "The bus arrived at its usual time, just after eight.",
+              "zh": "公交车在平常的时间到了，刚过八点。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "not be your usual self 表示某人的表现和平时不一样，尤其指显得忧虑或烦恼。your 随人称变化，如 She hasn't been her usual self today.（她今天表现得和平时不太一样。）"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "惯常的事物；常喝的饮料",
+            "en": "what someone normally does or has, especially their regular drink"
+          },
+          "examples": [
+            {
+              "en": "When I walked into the café, the waiter asked if I wanted the usual.",
+              "zh": "我走进咖啡馆时，服务员问我要不要喝平时点的饮料。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，常用作 the usual。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "as per normal/usual",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "照常；按惯例；一如既往",
+                "en": "in the usual way, or as often happens"
+              },
+              "examples": [
+                {
+                  "en": "As per usual, Dad made breakfast for everyone on Sunday.",
+                  "zh": "跟往常一样，爸爸周日给大家做了早餐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法；说某件坏事又发生时，也可带抱怨语气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "as usual",
+          "senses": [
+            {
+              "definition": {
+                "zh": "像往常一样；照例",
+                "en": "in the same way as happens most of the time"
+              },
+              "examples": [
+                {
+                  "en": "As usual, Mei walked to work through the park.",
+                  "zh": "梅像往常一样，步行穿过公园去上班。"
+                }
+              ],
+              "explanation": {
+                "en": "When something annoying happens again, 'as usual' can show that the speaker is annoyed.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "business as usual",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（尽管处境困难）一切照常",
+                "en": "used to say that things will continue normally despite a difficult situation"
+              },
+              "examples": [
+                {
+                  "en": "The front door was damaged in the storm, but the shop was open for business as usual.",
+                  "zh": "商店的前门在暴风雨中受损了，但仍照常营业。"
+                }
+              ],
+              "explanation": {
+                "en": "'Business as usual' can describe normal activity outside a business too.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the usual suspects",
+          "senses": [
+            {
+              "definition": {
+                "en": "the people or things normally expected to be involved in or responsible for something",
+                "zh": "通常会参与某事的人或涉及的事物；常见的责任人或原因"
+              },
+              "examples": [
+                {
+                  "en": "The usual suspects were there to help clean up after the party.",
+                  "zh": "聚会结束后，来帮忙收拾的还是那几个老面孔。"
+                }
+              ],
+              "explanation": {
+                "en": "'The usual suspects' can refer to people who are not suspected of doing anything wrong.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

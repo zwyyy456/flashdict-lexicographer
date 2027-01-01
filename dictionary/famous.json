@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "famous",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfeɪməs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfeɪməs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "famous for something"
+            },
+            {
+              "text": "famous as something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "make somebody/​something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as",
+                "for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "rich and famous"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "著名的；出名的",
+            "en": "known about by many people"
+          },
+          "examples": [
+            {
+              "en": "The town is famous for its old stone bridge.",
+              "zh": "这座小镇因其古老的石桥而闻名。"
+            }
+          ],
+          "explanation": {
+            "en": "Famous for names the reason someone or something is known, while famous as names what they are known to be.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "名人",
+            "en": "people who are known about by many people"
+          },
+          "examples": [
+            {
+              "en": "The hotel is popular with the rich and famous.",
+              "zh": "这家酒店深受富人和名人的欢迎。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用作 the famous，表示一类人。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "famous last words",
+          "senses": [
+            {
+              "definition": {
+                "zh": "说得倒轻巧（讽刺某人对接下来要发生的事过于自信）",
+                "en": "said to suggest that someone is too confident about what will happen"
+              },
+              "examples": [
+                {
+                  "en": "“We'll finish painting the room in an hour,” said Tom. “Famous last words!” replied Anna.",
+                  "zh": "“我们一小时就能把房间刷完。”汤姆说。“说得倒轻巧！”安娜答道。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'last words' does not literally mean the final words someone says before they die.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

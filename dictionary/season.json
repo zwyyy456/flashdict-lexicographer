@@ -32,6 +32,27 @@
       "pos": "noun",
       "senses": [
         {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "spring",
+                "summer",
+                "autumn",
+                "winter"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "season + verb",
+              "items": [
+                "begin",
+                "end",
+                "change"
+              ]
+            }
+          ],
           "levels": {
             "oxford": {
               "cefr": "A2",
@@ -41,13 +62,13 @@
             }
           },
           "definition": {
-            "zh": "（春、夏、秋、冬四季中的）一季，季节",
-            "en": "one of the four parts of the year called spring, summer, autumn and winter"
+            "zh": "季；季节，指春、夏、秋、冬之一",
+            "en": "one of the four main parts of the year: spring, summer, autumn, or winter"
           },
           "examples": [
             {
-              "en": "We photographed the same tree in all four seasons.",
-              "zh": "我们在一年四季都给同一棵树拍了照。"
+              "en": "Autumn is my favorite season because the leaves change color.",
+              "zh": "秋天是我最喜欢的季节，因为树叶会变色。"
             }
           ]
         },
@@ -66,7 +87,8 @@
                 "rainy",
                 "wet",
                 "monsoon"
-              ]
+              ],
+              "truncated": true
             }
           ],
           "levels": {
@@ -78,10 +100,14 @@
             }
           },
           "definition": {
-            "zh": "（热带地区的）雨季，旱季",
-            "en": "a part of the tropical year marked by heavy rain or very little rain"
+            "zh": "（热带地区的）旱季或雨季",
+            "en": "a part of the year in a tropical country when it is very dry or rainy"
           },
           "examples": [
+            {
+              "en": "During the rainy season, the river often floods the fields.",
+              "zh": "雨季时，这条河经常泛滥，淹没田地。"
+            },
             {
               "en": "The river shrinks to a narrow stream in the dry season.",
               "zh": "到了旱季，这条河就缩成了一条窄窄的小溪。"
@@ -142,10 +168,14 @@
             }
           },
           "definition": {
-            "zh": "（每年某项活动或事件通常发生的）时节，赛季，旺季",
-            "en": "the part of each year when a particular activity or event usually takes place"
+            "zh": "（一年中某活动或事件通常发生的）季节，时期，时节，赛季，旺季",
+            "en": "a time each year when a particular activity or event usually takes place"
           },
           "examples": [
+            {
+              "en": "The fishing season begins in April, when boats return to the lake.",
+              "zh": "捕鱼季节从四月开始，那时船只会重返湖面。"
+            },
             {
               "en": "The beach is closed during the turtles’ nesting season.",
               "zh": "海龟产卵季节，海滩不对外开放。"
@@ -159,10 +189,14 @@
               "zh": "旅游旺季会增开渡船。"
             }
           ],
+          "explanation": {
+            "en": "This kind of season does not have to match spring, summer, autumn, or winter.",
+            "priority": "medium"
+          },
           "notes": [
             {
               "type": "usage",
-              "zh": "high season 或 peak season 指旅游旺季，low season 或 off season 指旅游淡季。"
+              "zh": "tourist season（旅游季）；在旅游语境中，high/peak season 指旅游旺季，low/off season 指旅游淡季。holiday season 在英式英语中指度假旺季，在美式英语中 the holiday season 常指感恩节至新年前后的节庆期，英式英语也称 the festive season。"
             }
           ]
         },
@@ -173,10 +207,14 @@
             }
           },
           "definition": {
-            "zh": "（戏剧在某地的）演出期，（戏剧、电影、广播电视节目等的）系列展演，展播季",
-            "en": "a period when a play runs at one theatre, or a planned series of shows, films or broadcasts"
+            "zh": "（戏剧在某地的）上演期；（戏剧、电影、广播或电视节目等的）系列展演，展播季",
+            "en": "a period when a play is performed at a particular theater, or a planned series of plays, films, or TV or radio programs presented over a period"
           },
           "examples": [
+            {
+              "en": "The theater has announced a summer season of plays by local writers.",
+              "zh": "剧院宣布将在夏季上演一系列本地作家创作的戏剧。"
+            },
             {
               "en": "The musical ended its six-week season in Leeds.",
               "zh": "这部音乐剧结束了在利兹为期六周的演出。"
@@ -185,7 +223,11 @@
               "en": "The cinema is hosting a season of silent films.",
               "zh": "这家电影院正在举办默片展映。"
             }
-          ]
+          ],
+          "explanation": {
+            "en": "A season can be a series of different productions rather than episodes of one show.",
+            "priority": "medium"
+          }
         },
         {
           "levels": {
@@ -194,23 +236,17 @@
             }
           },
           "definition": {
-            "zh": "（服饰、发型等的）流行季",
-            "en": "a period of the fashion year when a particular style is popular"
+            "zh": "（服装、发型等的）流行期",
+            "en": "a part of the year when particular styles of clothes, hair, or other things are fashionable"
           },
           "examples": [
             {
-              "en": "Wide belts are back in fashion this season.",
-              "zh": "这一季宽腰带又流行起来了。"
+              "en": "Short jackets are popular this season, especially in bright colors.",
+              "zh": "短夹克这一季很流行，尤其是颜色鲜艳的款式。"
             }
           ]
         },
         {
-          "relations": [
-            {
-              "type": "synonym",
-              "text": "series"
-            }
-          ],
           "levels": {
             "oxford": {
               "cefr": "B2"
@@ -222,13 +258,25 @@
             ]
           },
           "definition": {
-            "zh": "（讲述同一组人物或围绕同一主题的电视或广播节目）一季",
-            "en": "one set of episodes of a TV or radio show about the same people or subject"
+            "zh": "（电视或广播节目的）一季，系列",
+            "en": "a set of TV or radio programs with the same characters or subject"
           },
           "examples": [
             {
-              "en": "The mystery was finally solved in the last episode of season three.",
-              "zh": "谜团终于在第三季最后一集揭开了。"
+              "en": "In the second season, the family moves to a new town.",
+              "zh": "在第二季中，这家人搬到了一个新城镇。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义尤用于北美英语。"
+            }
+          ],
+          "relations": [
+            {
+              "type": "synonym",
+              "text": "series"
             }
           ]
         }
@@ -240,36 +288,48 @@
           "senses": [
             {
               "definition": {
-                "zh": "（食物）正当时令，开始上市",
+                "zh": "（食物）当令；进入当令期",
                 "en": "to be or become ready to eat and easy to find at that time of year"
               },
               "examples": [
                 {
-                  "en": "Local cherries come into season in June.",
-                  "zh": "当地的樱桃六月开始上市。"
+                  "en": "Strawberries are in season now, so the market has plenty of them.",
+                  "zh": "草莓现在正当令，所以市场上有很多。"
                 },
                 {
-                  "en": "Peaches are much cheaper when they’re in season.",
-                  "zh": "桃子当季时便宜得多。"
+                  "en": "Local cherries come into season in June.",
+                  "zh": "当地的樱桃六月开始上市。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Food comes into season when its usual time of year starts; it is in season during that time.",
+                "priority": "high"
+              }
             },
             {
+              "definition": {
+                "zh": "（尤指雌性动物）处于或进入发情期",
+                "en": "to be or become ready to mate and produce young, especially of a female animal"
+              },
+              "examples": [
+                {
+                  "en": "The dog is in season, so we are keeping her away from male dogs.",
+                  "zh": "这只母狗正在发情，所以我们让她远离公狗。"
+                },
+                {
+                  "en": "The mares usually come into season in spring.",
+                  "zh": "这些母马通常在春季进入发情期。"
+                }
+              ],
+              "explanation": {
+                "en": "An animal comes into season when this period starts; it is in season during that period.",
+                "priority": "high"
+              },
               "relations": [
                 {
                   "type": "synonym",
                   "text": "on heat",
                   "lookup": "heat"
-                }
-              ],
-              "definition": {
-                "zh": "（动物）处于或进入发情期",
-                "en": "to be or become ready to mate and have young"
-              },
-              "examples": [
-                {
-                  "en": "The mares usually come into season in spring.",
-                  "zh": "这些母马通常在春季进入发情期。"
                 }
               ]
             }
@@ -281,25 +341,33 @@
           "senses": [
             {
               "definition": {
-                "zh": "（食物）不当令，过季",
-                "en": "hard to get fresh because it is the wrong time of year"
+                "zh": "（食物）不合时令的，过季的",
+                "en": "not easily available fresh because it is not the usual time of year for it"
               },
               "examples": [
+                {
+                  "en": "Fresh cherries are expensive when they are out of season.",
+                  "zh": "新鲜樱桃不当令时价格很贵。"
+                },
                 {
                   "en": "Fresh figs are hard to find here out of season.",
                   "zh": "无花果不当令时，这里很难买到新鲜的。"
                 }
-              ]
+              ],
+              "explanation": {
+                "en": "Food that is out of season may still be available.",
+                "priority": "medium"
+              }
             },
             {
               "definition": {
-                "zh": "在旅游淡季",
-                "en": "during a part of the year when few tourists visit"
+                "zh": "在度假淡季；在旅游淡季",
+                "en": "at a time of year when few people go on holiday"
               },
               "examples": [
                 {
-                  "en": "Many cafés along the seafront close out of season.",
-                  "zh": "旅游淡季，海滨的许多咖啡馆都关门歇业。"
+                  "en": "We visited the seaside town out of season, when the beaches were quiet.",
+                  "zh": "我们在旅游淡季去了那座海滨小镇，那时海滩很清静。"
                 }
               ]
             }
@@ -311,13 +379,13 @@
           "senses": [
             {
               "definition": {
-                "zh": "节日快乐（常写在圣诞节前后的贺卡上）",
-                "en": "a wish for a happy holiday, often written on a card around Christmas"
+                "zh": "节日快乐（圣诞节、光明节等年末节庆的祝语）",
+                "en": "a greeting, especially on cards, wishing someone a happy Christmas, Hanukkah or other holiday around the end of the year"
               },
               "examples": [
                 {
-                  "en": "Season’s greetings from everyone at the bookshop!",
-                  "zh": "书店全体员工祝您节日快乐！"
+                  "en": "Season's greetings! We hope you enjoy the holidays with your family.",
+                  "zh": "节日快乐！祝你和家人假期愉快。"
                 }
               ]
             }
@@ -335,12 +403,18 @@
               },
               "definition": {
                 "zh": "圣诞节前后（传统上向他人表达善意的时期）",
-                "en": "the period around Christmas, traditionally associated with kindness to others"
+                "en": "the time around Christmas, traditionally associated with kindness to others"
               },
               "examples": [
                 {
-                  "en": "During the season of goodwill, the bakery sends free pies to elderly neighbours.",
-                  "zh": "每逢圣诞节前后，这家面包店都会免费给街坊里的老人送馅饼。"
+                  "en": "During the season of goodwill, our neighbors collected food for families in need.",
+                  "zh": "圣诞节期间，我们的邻居为有需要的家庭募集食物。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "the season of goodwill 是较老式的说法。"
                 }
               ]
             }
@@ -431,6 +505,9 @@
           }
         ]
       },
+      "grammar": {
+        "transitivity": "both"
+      },
       "pos": "verb",
       "senses": [
         {
@@ -464,10 +541,14 @@
             }
           ],
           "definition": {
-            "zh": "给（食物）调味，加调料",
-            "en": "to improve the flavour of food with salt, herbs or other ingredients"
+            "zh": "（给食物）加调料调味",
+            "en": "to add salt, pepper, or other things to food to improve its taste"
           },
           "examples": [
+            {
+              "en": "Season the soup with a little pepper before serving it.",
+              "zh": "上桌前给汤加一点胡椒粉调味。"
+            },
             {
               "en": "I seasoned the beans with cumin and lemon juice.",
               "zh": "我用孜然和柠檬汁给豆子调味。"
@@ -477,8 +558,9 @@
               "zh": "把汤搅匀，然后按口味调味。"
             }
           ],
-          "grammar": {
-            "transitivity": "both"
+          "explanation": {
+            "en": "In ‘season food with something’, the thing after ‘with’ is added to the food.",
+            "priority": "high"
           }
         },
         {
@@ -486,13 +568,13 @@
             "transitivity": "transitive"
           },
           "definition": {
-            "zh": "使（木材）逐渐干燥以便使用",
-            "en": "to let wood dry slowly so it is ready to use"
+            "zh": "使（木材）逐渐干燥以备使用",
+            "en": "to prepare wood for use by letting it dry slowly"
           },
           "examples": [
             {
-              "en": "They season the oak for several years before making barrels from it.",
-              "zh": "他们先把橡木放上几年，让它慢慢干燥，再用来制桶。"
+              "en": "The carpenter seasoned the wood before using it to make a table.",
+              "zh": "木匠把木材慢慢晾干后，才用它做桌子。"
             }
           ]
         }

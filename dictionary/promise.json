@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "promise",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprɒmɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprɑːmɪs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "promises",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmɪsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmɪsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "promised",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "promised",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmɪst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmɪst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "promising",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɒmɪsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɑːmɪsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "promise to do something"
+            },
+            {
+              "text": "promise something"
+            },
+            {
+              "text": "promise (that)…"
+            },
+            {
+              "text": "promise somebody (that)…"
+            },
+            {
+              "text": "promise something to somebody"
+            },
+            {
+              "text": "promise somebody something"
+            },
+            {
+              "text": "promise yourself something"
+            },
+            {
+              "text": "promise (somebody) + speech"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "faithfully",
+                "solemnly",
+                "initially"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + promise",
+              "items": [
+                "can",
+                "cannot",
+                "seem to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "as promised",
+                "I can’t promise anything"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "许诺；承诺；保证",
+            "en": "to assure someone that they can count on you to do, give or refrain from doing something, or that a particular event will take place"
+          },
+          "examples": [
+            {
+              "en": "Maya promised her brother that she would help him move.",
+              "zh": "玛雅答应弟弟会帮他搬家。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示答应某人做某事，可说 promise someone that you will do something，不说 promise someone to do something。"
+            },
+            {
+              "type": "usage",
+              "zh": "I can't promise (anything) 常用于委婉表示会尽力，但无法保证能办到。"
+            }
+          ],
+          "explanation": {
+            "en": "When you promise yourself something, you make the promise to yourself.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "it promises to be something"
+            },
+            {
+              "text": "promise something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "预示；使……看来很可能发生",
+            "en": "to show signs that something is likely to happen or be a certain way"
+          },
+          "examples": [
+            {
+              "en": "With so many musicians on the program, the concert promises to be exciting.",
+              "zh": "节目单上有这么多音乐家，这场音乐会看来会很精彩。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, promise describes what seems likely, rather than an agreement to do something.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "I (can) promise you",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "我向你保证；保管（用于鼓励或警告）",
+                "en": "used to encourage or warn someone by saying that something will certainly happen"
+              },
+              "examples": [
+                {
+                  "en": "If you ignore those warning signs, I can promise you that you'll regret it.",
+                  "zh": "如果你无视那些警告标志，我敢保证你会后悔的。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "promise (somebody) the earth/moon/world",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "作出不可能实现的承诺；向某人夸下海口",
+                "en": "to promise things that you cannot possibly give or do"
+              },
+              "examples": [
+                {
+                  "en": "The company promised us the moon, but the new service never worked properly.",
+                  "zh": "那家公司向我们夸下海口，可新服务从来就没正常运行过。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the earth, moon or world stands for things someone cannot possibly give or do.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "I promise you",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "我向你保证；我说的是真的",
+                "en": "used to emphasize that what you are saying is true"
+              },
+              "examples": [
+                {
+                  "en": "I promise you, I've never seen that painting before.",
+                  "zh": "我向你保证，我以前从没见过那幅画。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, you are saying that something is true, not necessarily promising to do anything.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈprɒmɪs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈprɑːmɪs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "promise to do something"
+            },
+            {
+              "text": "promise to somebody"
+            },
+            {
+              "text": "promise from/by somebody"
+            },
+            {
+              "text": "promise of something"
+            },
+            {
+              "text": "promise (that…)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "rash",
+                "broken"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + promise",
+              "items": [
+                "give somebody",
+                "make (somebody)",
+                "hold out"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "promise + noun",
+              "items": [
+                "ring"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "promise about",
+                "promise of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "诺言；承诺",
+            "en": "an assurance that a particular thing will happen or that you will give, do or refrain from doing something"
+          },
+          "examples": [
+            {
+              "en": "Leo kept his promise to call his grandmother every Sunday.",
+              "zh": "利奥信守诺言，每周日都给祖母打电话。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "promise for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "enormous",
+                "great"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + promise",
+              "items": [
+                "hold",
+                "show",
+                "fulfil/​fulfill"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "of promise",
+                "promise as"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "full of promise"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "成功的迹象；潜力",
+            "en": "signs that someone or something is likely to be successful"
+          },
+          "examples": [
+            {
+              "en": "The young violinist showed great promise at her first public concert.",
+              "zh": "这位年轻小提琴手在首次公开演奏会上展现出很大的潜力。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "promise of something"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "迹象；（尤指好事的）希望",
+            "en": "a sign or reason to hope that something, especially something good, may happen"
+          },
+          "examples": [
+            {
+              "en": "The dark clouds brought the promise of rain to the dry fields.",
+              "zh": "乌云给干旱的田野带来了降雨的希望。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, promise means a sign of what may happen, not a promise made by someone.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a lick and a promise",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "草草了事；（尤指）马马虎虎地洗刷",
+                "en": "a hurried job done without much care, often when cleaning something"
+              },
+              "examples": [
+                {
+                  "en": "I gave the kitchen a lick and a promise before the guests arrived.",
+                  "zh": "客人到来之前，我把厨房草草打扫了一下。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase describes a quick, careless job, rather than an actual lick or promise.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

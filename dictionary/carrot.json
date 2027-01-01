@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "carrot",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkærət"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkærət"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "raw",
+                "cooked",
+                "steamed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + carrot",
+              "items": [
+                "eat",
+                "have",
+                "cook"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "carrot + noun",
+              "items": [
+                "top",
+                "cake",
+                "juice"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "胡萝卜",
+            "en": "a long, pointed orange root vegetable"
+          },
+          "examples": [
+            {
+              "en": "She chopped a carrot for the soup.",
+              "zh": "她切了一根胡萝卜放进汤里。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + carrot",
+              "items": [
+                "dangle",
+                "hold out",
+                "offer (somebody)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a carrot and stick"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（为劝说某人做事而许诺的）好处，报酬",
+            "en": "a reward promised to persuade someone to do something"
+          },
+          "examples": [
+            {
+              "en": "The company offered a bonus as a carrot to keep workers until the project ended.",
+              "zh": "公司许诺发奖金作为诱因，让员工留到项目结束。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "常用作比喻，指用来诱使人做某事的好处。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the carrot and (the) stick (approach)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "胡萝卜加大棒；威逼利诱",
+                "en": "a way of encouraging someone to act by promising rewards for doing so and threatening punishment if they do not"
+              },
+              "examples": [
+                {
+                  "en": "The school used a carrot and stick approach to improve attendance, offering prizes but also warning students about missed classes.",
+                  "zh": "学校采用软硬兼施的办法提高出勤率：既提供奖励，也警告学生不要旷课。"
+                }
+              ],
+              "explanation": {
+                "en": "The carrot is an offered reward, while the stick is a threat of punishment.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

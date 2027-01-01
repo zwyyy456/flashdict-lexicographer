@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "accident",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈæksɪdənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈæksɪdənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in an accident"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bad",
+                "dreadful",
+                "horrible"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + accident",
+              "items": [
+                "be involved in",
+                "have",
+                "meet with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "accident + verb",
+              "items": [
+                "happen",
+                "occur",
+                "take place"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "accident + noun",
+              "items": [
+                "black spot",
+                "victim",
+                "prevention"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in an/​the accident"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an accident involving",
+                "an accident waiting to happen",
+                "the scene of the accident"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "事故；意外造成伤害或损失的事件",
+            "en": "an unexpected unpleasant event that causes injury or damage, especially involving a vehicle"
+          },
+          "examples": [
+            {
+              "en": "Two passengers were hurt in a bus accident near the bridge.",
+              "zh": "桥附近发生了一起公共汽车事故，两名乘客受伤。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mere",
+                "pure",
+                "sheer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by accident"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an accident of birth",
+                "an accident of history",
+                "be no accident that…"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "偶然的事；机缘",
+            "en": "something that happens by chance, without a clear cause or plan"
+          },
+          "examples": [
+            {
+              "en": "By an accident of birth, she had the right to live in both countries.",
+              "zh": "由于出生的机缘，她有权在两个国家居住。"
+            }
+          ],
+          "explanation": {
+            "en": "An accident in this sense can be a good or neutral event, not just an unpleasant one.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "an accident/a disaster waiting to happen",
+          "senses": [
+            {
+              "definition": {
+                "zh": "隐患；很可能造成危险或问题的人或事物",
+                "en": "a person or thing likely to cause danger or trouble because of how they behave or what condition they are in"
+              },
+              "examples": [
+                {
+                  "en": "That loose shelf above the baby's bed is an accident waiting to happen.",
+                  "zh": "婴儿床上方那块松动的搁板是个隐患。"
+                }
+              ],
+              "explanation": {
+                "en": "This warns that an accident or other trouble is likely, not that it has already happened.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "accidents will happen",
+          "senses": [
+            {
+              "definition": {
+                "zh": "出事是难免的，别放在心上",
+                "en": "used to tell someone not to worry about an accident they have had"
+              },
+              "examples": [
+                {
+                  "en": "Don't worry about the broken glass; accidents will happen.",
+                  "zh": "别为打碎了杯子担心，难免会有不小心的时候。"
+                }
+              ],
+              "explanation": {
+                "en": "This is meant to comfort someone, not to say that an accident will happen soon.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可以说 accidents happen。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "by accident",
+          "senses": [
+            {
+              "definition": {
+                "zh": "偶然地；无意中",
+                "en": "without being planned or intended"
+              },
+              "examples": [
+                {
+                  "en": "I found her old letter by accident while clearing the desk.",
+                  "zh": "我收拾书桌时，无意中发现了她以前写的信。"
+                }
+              ],
+              "explanation": {
+                "en": "Something can happen by accident even if nobody is hurt.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a chapter of accidents",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "一连串倒霉事；祸不单行",
+                "en": "a series of unpleasant events caused by bad luck"
+              },
+              "examples": [
+                {
+                  "en": "The trip was a chapter of accidents: we missed the train, lost a bag and got caught in the rain.",
+                  "zh": "这趟旅行真是祸不单行：我们误了火车，丢了一个包，还淋了雨。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英国英语。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

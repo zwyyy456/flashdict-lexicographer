@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "print",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪnt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "prints",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "prɪnts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "prɪnts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "printed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɪntɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɪntɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "printed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɪntɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɪntɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "printing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈprɪntɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈprɪntɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "print off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "print out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "letters/pictures",
+            "zh": "图文"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print (something)"
+                },
+                {
+                  "text": "be printed with something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "badly",
+                    "cheaply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "in",
+                    "on"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "打印，用机器将文字、图片等印在纸上；（文件）打印出来",
+                "en": "to produce words or pictures on paper with a machine, or (of a document) to be produced in this way"
+              },
+              "examples": [
+                {
+                  "en": "The machine prints the address on each envelope.",
+                  "zh": "这台机器在每个信封上打印地址。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "可用文件、页面等作主语，表示其被打印出来，如 The last page didn't print. 最后一页没有打印出来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "books/newspapers",
+            "zh": "书报"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "badly",
+                    "cheaply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "in",
+                    "on"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "印刷，大量印制（书报等）",
+                "en": "to make many copies of a book, newspaper, or similar work"
+              },
+              "examples": [
+                {
+                  "en": "The company printed ten thousand copies of the guide.",
+                  "zh": "这家公司印刷了一万册指南。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "publish",
+            "zh": "出版"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "刊登；发表",
+                "en": "to publish a piece of writing in a printed form"
+              },
+              "examples": [
+                {
+                  "en": "The local paper printed her letter about the park.",
+                  "zh": "当地报纸刊登了她写的关于公园的信。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "photograph",
+            "zh": "照片"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print something (from something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "badly",
+                    "cheaply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "in",
+                    "on"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "冲印；从数字文件或胶片制作纸质照片",
+                "en": "to make a photograph on paper from a digital file or film"
+              },
+              "examples": [
+                {
+                  "en": "I printed a photo from the file on my phone.",
+                  "zh": "我用手机里的文件打印了一张照片。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "write",
+            "zh": "书写"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print (something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "用印刷体书写，字母之间不连笔",
+                "en": "to write by hand with the letters separate from one another"
+              },
+              "examples": [
+                {
+                  "en": "Please print your name so we can read it clearly.",
+                  "zh": "请用印刷体写下姓名，以便我们看清楚。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "make mark",
+            "zh": "留痕迹"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print something (in/on something)"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "在表面或松软材料中压印出（痕迹）",
+                "en": "to press a mark onto a surface or into a soft material"
+              },
+              "examples": [
+                {
+                  "en": "The child printed a hand shape in the wet clay.",
+                  "zh": "孩子在湿黏土上压出了一个手印。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "make design",
+            "zh": "印图案"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "print A on B"
+                },
+                {
+                  "text": "print B with A"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "badly",
+                    "cheaply"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "from",
+                    "in",
+                    "on"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "在表面或布料上印制（图案）；印染",
+                "en": "to put a design on a surface or cloth using ink or dye"
+              },
+              "examples": [
+                {
+                  "en": "She printed blue stars on the cotton bags.",
+                  "zh": "她在棉布袋上印了蓝色星星。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'print A on B' and 'print B with A', A is the design and B is the surface.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a licence to print money",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "不费多少力气就能赚大钱的生意；摇钱树",
+                "en": "a business that makes a lot of money with little effort"
+              },
+              "examples": [
+                {
+                  "en": "With no real competition, the company had a licence to print money.",
+                  "zh": "由于没有真正的竞争对手，这家公司简直拥有了一棵摇钱树。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about earning money, not literally printing it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not worth the paper it’s written/printed on",
+          "senses": [
+            {
+              "definition": {
+                "zh": "毫无价值，尤指没有法律效力或不会得到履行",
+                "en": "having no value, especially because it has no legal force or will not be kept"
+              },
+              "examples": [
+                {
+                  "en": "Without their signatures, the agreement isn't worth the paper it's written on.",
+                  "zh": "没有他们的签名，这份协议就没有任何法律效力。"
+                }
+              ],
+              "explanation": {
+                "en": "The expression is about the value of the document or promise, not the value of the paper itself.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the printed word/page",
+          "senses": [
+            {
+              "definition": {
+                "zh": "书报等印刷品上的文字",
+                "en": "writing published in books, newspapers, and other printed works"
+              },
+              "examples": [
+                {
+                  "en": "She grew up trusting the printed word more than anything she heard.",
+                  "zh": "她从小就觉得书报上的文字比听来的任何消息都可靠。"
+                }
+              ],
+              "explanation": {
+                "en": "'The printed word' means published writing in general, not one printed word.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "prɪnt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "prɪnt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "letters/numbers",
+            "zh": "文字；数字"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in… print"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "large",
+                    "fine",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + print",
+                  "items": [
+                    "read"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "print + noun",
+                  "items": [
+                    "journalism",
+                    "media",
+                    "ad"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in print",
+                    "out of print"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "印刷的文字、数字等",
+                "en": "letters, words, or numbers that have been printed on paper"
+              },
+              "examples": [
+                {
+                  "en": "The print in this book is too small for me to read comfortably.",
+                  "zh": "这本书的印刷字体太小，我读起来费劲。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "newspapers/books",
+            "zh": "书报"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "large",
+                    "fine",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + print",
+                  "items": [
+                    "read"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "print + noun",
+                  "items": [
+                    "journalism",
+                    "media",
+                    "ad"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in print",
+                    "out of print"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "印刷出版业；报刊和图书出版界",
+                "en": "the business of producing printed newspapers, magazines, and books"
+              },
+              "examples": [
+                {
+                  "en": "After years in print, she found a job with an online news site.",
+                  "zh": "她在印刷出版界工作多年后，找到了一份新闻网站的工作。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "mark",
+            "zh": "痕迹"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_plural"
+              },
+              "definition": {
+                "zh": "印痕，印记（如指纹、手印、脚印或物体压出的痕迹）",
+                "en": "a mark left on a surface by a finger, foot, or another object pressed against it"
+              },
+              "examples": [
+                {
+                  "en": "We found the dog's muddy prints on the kitchen floor.",
+                  "zh": "我们在厨房地板上发现了狗留下的泥脚印。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "picture",
+            "zh": "图片"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "版画；通过照相制版制作的绘画复制品",
+                "en": "a picture made by printing from an engraved woodblock or metal plate, or a printed reproduction of a photographed painting"
+              },
+              "examples": [
+                {
+                  "en": "The artist made a print of a bird from a cut piece of wood.",
+                  "zh": "艺术家用一块刻好的木版印出了一幅鸟的版画。"
+                }
+              ],
+              "explanation": {
+                "en": "A print can be an original artwork, not just a copy of a painting.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "photograph",
+            "zh": "照片"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "由胶片冲印的照片",
+                "en": "a photograph made on paper from film"
+              },
+              "examples": [
+                {
+                  "en": "She put the prints from the old film in an album.",
+                  "zh": "她把用那卷旧胶片冲印出的照片放进了相册。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可指由数码照片打印出的纸质照片。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "cloth",
+            "zh": "织物"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "印花布（尤指棉布）；印在布上的图案",
+                "en": "cloth, especially cotton, decorated with a printed pattern, or the pattern itself"
+              },
+              "examples": [
+                {
+                  "en": "She chose a cotton print with tiny yellow flowers for the dress.",
+                  "zh": "她选了一块带黄色小花图案的印花棉布做连衣裙。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "get into print",
+          "senses": [
+            {
+              "definition": {
+                "zh": "被出版；被发表",
+                "en": "to be published in a printed form"
+              },
+              "examples": [
+                {
+                  "en": "It took years for his first novel to get into print.",
+                  "zh": "他的第一部小说花了好几年才得以出版。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in print",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（书）仍在印行，可从出版商处买到",
+                "en": "still available from the company that publishes it"
+              },
+              "examples": [
+                {
+                  "en": "The guide is still in print, so the bookshop can order it for you.",
+                  "zh": "这本指南仍在印行，书店可以帮你订购。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'in print' means the book is available from its publisher, not that it is being printed now.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "已在书报等印刷品上刊载",
+                "en": "published in a book, newspaper, or other printed work"
+              },
+              "examples": [
+                {
+                  "en": "She was thrilled to see her poem in print for the first time.",
+                  "zh": "第一次看到自己的诗被刊印出来，她激动极了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'in print' says that the writing has been published, not that a book is still available from its publisher.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "out of print",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（书）已绝版，不能再从出版商处买到",
+                "en": "no longer available from the company that publishes it"
+              },
+              "examples": [
+                {
+                  "en": "The cookbook is out of print, but I found a used copy.",
+                  "zh": "这本食谱已经绝版，但我找到了一本二手的。"
+                }
+              ],
+              "explanation": {
+                "en": "An out-of-print book may still be available from other sellers.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the small/fine print",
+          "senses": [
+            {
+              "definition": {
+                "en": "the detailed conditions of a legal agreement or document, often written in very small letters",
+                "zh": "法律文书或合同中的细则，小字条款"
+              },
+              "examples": [
+                {
+                  "en": "Check the fine print before signing the rental agreement.",
+                  "zh": "签租赁合同前要仔细查看小字条款。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

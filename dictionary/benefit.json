@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "benefit",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbenɪfɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbenɪfɪt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "benefit of doing something"
+            },
+            {
+              "text": "be of benefit to somebody/something"
+            },
+            {
+              "text": "to somebody's benefit"
+            },
+            {
+              "text": "benefit for somebody/something"
+            },
+            {
+              "text": "without the benefit of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "considerable",
+                "enormous",
+                "great"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + benefit",
+              "items": [
+                "enjoy",
+                "experience",
+                "have"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "benefit + verb",
+              "items": [
+                "accrue",
+                "arise from something",
+                "result from something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for somebody’s benefit",
+                "of benefit to",
+                "to somebody’s benefit"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "益处；好处；成效",
+            "en": "an advantage or helpful result that something gives"
+          },
+          "examples": [
+            {
+              "en": "One benefit of cycling to work is that I get more exercise.",
+              "zh": "骑自行车上班的一个好处是我能得到更多锻炼。"
+            }
+          ],
+          "explanation": {
+            "en": "Without the benefit of something means without the help or advantage it could give.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "with the benefit of hindsight/experience 表示借助事后的认识或经验来判断某事，如 With the benefit of hindsight, we should have waited. 现在回过头看，我们本该等等。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "on benefits"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "welfare",
+                "state",
+                "insurance"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of benefit",
+              "items": [
+                "amount",
+                "level"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + benefit",
+              "items": [
+                "be eligible for",
+                "be entitled to",
+                "qualify for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "benefit + verb",
+              "items": [
+                "be paid"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "benefit + noun",
+              "items": [
+                "benefits agency",
+                "office",
+                "payment"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on benefit"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both",
+            "number": "usually_plural"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "（政府发放的）补助金，救济金",
+            "en": "money the government gives people who need financial help"
+          },
+          "examples": [
+            {
+              "en": "After losing her job, she applied for unemployment benefit.",
+              "zh": "失业后，她申请了失业救济金。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义主要用于英国英语。"
+            }
+          ],
+          "explanation": {
+            "en": "If someone is on benefits, they receive government payments.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "fringe",
+                "tax",
+                "employee"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + benefit",
+              "items": [
+                "give",
+                "receive",
+                "extend"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "benefit + noun",
+              "items": [
+                "plan",
+                "benefits package"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "（雇主提供的）福利，额外待遇",
+            "en": "an extra advantage or payment that an employer gives a worker besides their pay"
+          },
+          "examples": [
+            {
+              "en": "The job offers benefits such as free meals and extra paid leave.",
+              "zh": "这份工作提供免费餐食和额外带薪假期等福利。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "保险金；保险给付",
+            "en": "money paid to someone by an insurance company"
+          },
+          "examples": [
+            {
+              "en": "His family received an insurance benefit after his death.",
+              "zh": "他去世后，家人领到了一笔保险金。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "慈善活动；公益活动",
+            "en": "an event held to raise money for a person or charity"
+          },
+          "examples": [
+            {
+              "en": "Local musicians held a benefit for a family whose home had burned down.",
+              "zh": "当地音乐人为一个房屋被烧毁的家庭举办了募捐演出。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a benefit is the event that raises money, not the money raised.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "for the benefit of somebody | for somebody’s benefit",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为了帮助某人；为某人的利益",
+                "en": "in order to help someone or be useful to them"
+              },
+              "examples": [
+                {
+                  "en": "For the benefit of new students, we put up a map of the school.",
+                  "zh": "为了方便新生，我们张贴了一张校园地图。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "give somebody the benefit of the doubt",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在证据不足时）姑且相信某人，假定某人没有错",
+                "en": "to accept that someone is telling the truth or has done nothing wrong when you cannot prove otherwise"
+              },
+              "examples": [
+                {
+                  "en": "I couldn't check why Dan was late, so I gave him the benefit of the doubt.",
+                  "zh": "我无法核实丹迟到的原因，所以姑且相信了他。"
+                }
+              ],
+              "explanation": {
+                "en": "Giving someone the benefit of the doubt is a choice to trust them, not proof that they are right.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbenɪfɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbenɪfɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "benefits",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "benefited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ]
+            }
+          },
+          {
+            "text": "benefitted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "benefited",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ]
+            }
+          },
+          {
+            "text": "benefitted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "benefiting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪŋ"
+                }
+              ]
+            }
+          },
+          {
+            "text": "benefitting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbenɪfɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbenɪfɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "benefit somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "enormously",
+                "greatly"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使受益；有益于",
+            "en": "to help someone or make their life better in some way"
+          },
+          "examples": [
+            {
+              "en": "The new bus route will benefit people who live far from the station.",
+              "zh": "新公交线路将使住得离车站较远的人受益。"
+            }
+          ],
+          "explanation": {
+            "en": "In “A benefits B”, B is the one who gains.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "benefit from something"
+            },
+            {
+              "text": "benefit by doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "considerably",
+                "enormously",
+                "greatly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "from"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "得益；受益",
+            "en": "to gain an advantage or become better off because of something"
+          },
+          "examples": [
+            {
+              "en": "Small shops benefited from the new market in the town square.",
+              "zh": "小商店得益于镇广场上新开的集市。"
+            }
+          ],
+          "explanation": {
+            "en": "In “A benefits from B”, A is the one who gains.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "valley",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvæli"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvæli"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in a valley"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "broad",
+                "deep",
+                "high"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + valley",
+              "items": [
+                "enter",
+                "leave",
+                "reach"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "valley + noun",
+              "items": [
+                "bottom",
+                "floor",
+                "side"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the valley"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "山谷；溪谷；流域",
+            "en": "an area of low land between hills or mountains, or land along a river"
+          },
+          "examples": [
+            {
+              "en": "Small farms cover the valley where the river flows between the mountains.",
+              "zh": "河流从两山之间流过，谷地上遍布着小农场。"
+            },
+            {
+              "en": "Many towns grew along the river valley.",
+              "zh": "许多城镇沿着河谷发展起来。"
+            }
+          ],
+          "explanation": {
+            "en": "A river valley is the low land along a river; the area where water flows into the river can be much larger.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

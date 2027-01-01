@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "assignment",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈsaɪnmənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈsaɪnmənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on an assignment"
+            },
+            {
+              "text": "on assignment"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "reading",
+                "writing",
+                "written",
+                "special",
+                "important",
+                "dangerous"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + assignment",
+              "items": [
+                "give",
+                "hand out",
+                "set",
+                "accept",
+                "take on",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "assignment on",
+                "on assignment"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（工作或学习中的）任务，作业",
+            "en": "a piece of work given to someone to do for their job or studies"
+          },
+          "examples": [
+            {
+              "en": "Maya's first assignment was to interview the new coach.",
+              "zh": "玛雅的第一项任务是采访新教练。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "具体任务或作业通常可数；on assignment 表示受派执行任务时可以不加冠词。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "assignment (of somebody) (to something)"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "分配，指派；分派任务",
+            "en": "the act of giving something to someone or choosing someone to do a task"
+          },
+          "examples": [
+            {
+              "en": "The assignment of extra staff to the clinic reduced waiting times.",
+              "zh": "向诊所增派人手缩短了等候时间。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'the assignment of someone to a task,' the person after 'of' is the one chosen to do the task.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "分配到的东西，如座位或设备",
+            "en": "something given to someone to use for a particular purpose"
+          },
+          "examples": [
+            {
+              "en": "My seat assignment was next to the window.",
+              "zh": "我分到的座位靠窗。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

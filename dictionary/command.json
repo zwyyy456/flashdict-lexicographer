@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "command",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmɑːnd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmænd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "order",
+            "zh": "命令"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "basic",
+                    "simple"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + command",
+                  "items": [
+                    "carry out",
+                    "obey",
+                    "disobey"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at somebody’s command"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "your wish is my command"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "命令；指令",
+                "en": "an order given to a person or an animal"
+              },
+              "examples": [
+                {
+                  "en": "The dog sat as soon as it heard the command.",
+                  "zh": "狗一听到指令就坐下了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for computer",
+            "zh": "计算机"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "spoken",
+                    "verbal",
+                    "voice"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + command",
+                  "items": [
+                    "enter",
+                    "type",
+                    "use"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "command + noun",
+                  "items": [
+                    "line",
+                    "prompt"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（计算机）指令，命令",
+                "en": "an instruction that tells a computer what to do"
+              },
+              "examples": [
+                {
+                  "en": "Type the command to open the file.",
+                  "zh": "输入命令以打开文件。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "control",
+            "zh": "控制"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "under somebody's command"
+                },
+                {
+                  "text": "command of somebody/something"
+                },
+                {
+                  "text": "in command"
+                },
+                {
+                  "text": "in command of something/yourself"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "complete",
+                    "full",
+                    "total"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + command",
+                  "items": [
+                    "have",
+                    "assume",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "command + noun",
+                  "items": [
+                    "centre/​center",
+                    "chair",
+                    "deck"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in command",
+                    "in command of",
+                    "under somebody’s command"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the chain of command",
+                    "the line of command"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "控制；管辖；指挥",
+                "en": "control and authority over a situation or a group of people"
+              },
+              "examples": [
+                {
+                  "en": "She took command of the rescue operation.",
+                  "zh": "她接手指挥了救援行动。"
+                }
+              ],
+              "explanation": {
+                "en": "If you are in command of a group, you lead it; if you are under someone's command, they lead you.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in army",
+            "zh": "军队"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（陆军、空军等的）兵团，军区；指挥部，司令部",
+                "en": "a separately controlled part of an army or air force, or the officers who direct it"
+              },
+              "examples": [
+                {
+                  "en": "The regional command sent more troops to the border.",
+                  "zh": "地区司令部向边境增派了部队。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "knowledge",
+            "zh": "知识"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command (of something)"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "excellent",
+                    "fluent",
+                    "good"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + command",
+                  "items": [
+                    "have",
+                    "demonstrate",
+                    "show"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at your command",
+                    "command of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable",
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "知识；（尤指对语言的）掌握，运用能力",
+                "en": "knowledge of a subject or ability to use something, especially a language"
+              },
+              "examples": [
+                {
+                  "en": "Her command of Spanish helped her work with the local team.",
+                  "zh": "她对西班牙语的掌握帮助她与当地团队合作。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（同一军官统率的）部队",
+                "en": "the soldiers who are under the control of an officer"
+              },
+              "examples": [
+                {
+                  "en": "The general visited the soldiers in her command.",
+                  "zh": "将军视察了她统率的士兵。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "at your command",
+          "senses": [
+            {
+              "definition": {
+                "zh": "可自由使用；可支配",
+                "en": "available for you to use fully and effectively"
+              },
+              "examples": [
+                {
+                  "en": "With all these tools at her command, she finished the repair quickly.",
+                  "zh": "有了这些工具可供使用，她很快就完成了修理。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be at somebody’s command",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "听候某人吩咐；服从某人支配",
+                "en": "to be ready to obey someone's orders"
+              },
+              "examples": [
+                {
+                  "en": "The guards were at the king's command.",
+                  "zh": "卫兵听候国王的吩咐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "your wish is my command",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "humorous"
+                ]
+              },
+              "definition": {
+                "zh": "悉听阁下吩咐",
+                "en": "used humorously to say you are ready to do whatever someone asks"
+              },
+              "examples": [
+                {
+                  "en": "“Could you bring me some tea?” “Your wish is my command!”",
+                  "zh": "“能给我拿点茶吗？”“悉听阁下吩咐！”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "be in command of yourself",
+          "senses": [
+            {
+              "definition": {
+                "zh": "能控制自己的情绪和思想",
+                "en": "to be able to control your own feelings and thoughts"
+              },
+              "examples": [
+                {
+                  "en": "Even during the argument, she remained in command of herself.",
+                  "zh": "即使在争吵中，她也始终能控制自己的情绪。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kəˈmɑːnd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kəˈmænd"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "commands",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmɑːndz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmændz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "commanded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmɑːndɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmændɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "commanded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmɑːndɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmændɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "commanding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kəˈmɑːndɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kəˈmændɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "order",
+            "zh": "命令"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command somebody to do something"
+                },
+                {
+                  "text": "command something"
+                },
+                {
+                  "text": "command (somebody) + speech"
+                },
+                {
+                  "text": "command that…"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "命令；下令",
+                "en": "to order someone to do something or order that something happen"
+              },
+              "examples": [
+                {
+                  "en": "The officer commanded the guards to open the gate.",
+                  "zh": "军官命令卫兵打开大门。"
+                }
+              ],
+              "explanation": {
+                "en": "Commanding someone to do something does not mean they will do it.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in army",
+            "zh": "军队"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command somebody/something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "指挥，统率（军队等）",
+                "en": "to be in charge of a group in the army, navy, or other armed forces"
+              },
+              "examples": [
+                {
+                  "en": "She commanded a small unit during the mission.",
+                  "zh": "执行任务期间，她指挥一支小部队。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "deserve and get",
+            "zh": "应得"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command something"
+                }
+              ],
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "definition": {
+                "en": "to attract respect, attention, or support, or be able to obtain a high price or payment, because of your qualities or importance",
+                "zh": "（因自身特质、重要性或受欢迎程度）赢得（尊敬、关注、支持等）；获得（较高的价格、报酬等）"
+              },
+              "examples": [
+                {
+                  "en": "His calm leadership commanded the respect of his team.",
+                  "zh": "他沉着的领导作风赢得了团队的尊敬。"
+                }
+              ],
+              "explanation": {
+                "en": "You can command respect or attention, and a popular product or a skilled professional can command a high price or fee.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "view",
+            "zh": "视野"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command something"
+                }
+              ],
+              "grammar": {
+                "voice": "no_passive"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "（从某处）俯瞰；居高临下地控制",
+                "en": "to have a clear view of or control over a place from a particular position"
+              },
+              "examples": [
+                {
+                  "en": "The old fort commands the narrow road through the valley.",
+                  "zh": "这座古老的堡垒居高临下，控制着穿过山谷的狭窄道路。"
+                }
+              ],
+              "explanation": {
+                "en": "A building can command a place when its position gives a clear view of that place.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "control",
+            "zh": "控制"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "command something"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "控制；掌管；拥有……可供使用",
+                "en": "to control something or have it available to use"
+              },
+              "examples": [
+                {
+                  "en": "The research team commands enough funds to continue its work.",
+                  "zh": "这个研究团队掌握着足够的资金，可以继续开展工作。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

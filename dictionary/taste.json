@@ -1,0 +1,960 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "taste",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "teɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "teɪst"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "of food and drink",
+            "zh": "食物；饮料"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "delicious",
+                    "fresh",
+                    "nice"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + taste",
+                  "items": [
+                    "have",
+                    "leave",
+                    "affect"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "taste + noun",
+                  "items": [
+                    "buds"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "味道；滋味",
+                "en": "the quality of a food or drink that you notice in your mouth"
+              },
+              "examples": [
+                {
+                  "en": "The lemon gives the soup a fresh taste.",
+                  "zh": "柠檬使汤有一股清新的味道。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "sense",
+            "zh": "感觉官能"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "味觉",
+                "en": "the sense that lets you recognize the taste of food and drink"
+              },
+              "examples": [
+                {
+                  "en": "After the illness, he slowly got his sense of taste back.",
+                  "zh": "病后，他的味觉慢慢恢复了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "small quantity",
+            "zh": "少量"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "brief",
+                    "little",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + taste",
+                  "items": [
+                    "get",
+                    "have",
+                    "taste"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "taste of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a taste of things to come"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "少许尝的东西；一口",
+                "en": "a small amount of food or drink that you try"
+              },
+              "examples": [
+                {
+                  "en": "She gave me a taste of her mango juice.",
+                  "zh": "她让我尝了一口她的芒果汁。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "short experience",
+            "zh": "短暂经历"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "brief",
+                    "little",
+                    "small"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + taste",
+                  "items": [
+                    "get",
+                    "have",
+                    "taste"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "taste of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a taste of things to come"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "短暂的体验；初次感受",
+                "en": "a short experience that shows you what something is like"
+              },
+              "examples": [
+                {
+                  "en": "The school trip gave us a taste of life on a farm.",
+                  "zh": "学校组织的旅行让我们体验了一下农场生活。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a taste is an experience, not something you eat or drink.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "ability to choose well",
+            "zh": "判断力"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste in something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "excellent",
+                    "exquisite",
+                    "fine"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + taste",
+                  "items": [
+                    "reflect",
+                    "show",
+                    "exercise"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in … taste",
+                    "with taste",
+                    "taste in"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "an arbiter of taste",
+                    "in the best possible taste",
+                    "in the worst possible taste"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "鉴赏力；品位",
+                "en": "the ability to choose things that are of good quality or appropriate"
+              },
+              "examples": [
+                {
+                  "en": "Her good taste in furniture made the small room look elegant.",
+                  "zh": "她挑选家具的品位很好，让这间小屋显得很雅致。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "what you like",
+            "zh": "喜好"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste for something"
+                },
+                {
+                  "text": "taste in something"
+                },
+                {
+                  "text": "to somebody's taste"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "catholic",
+                    "eclectic",
+                    "varied"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + taste",
+                  "items": [
+                    "have",
+                    "like",
+                    "share"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "taste + verb",
+                  "items": [
+                    "lie",
+                    "run",
+                    "change"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for somebody’s taste",
+                    "to taste",
+                    "to your taste"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a man/​woman of … tastes",
+                    "a matter of (personal) taste",
+                    "a wide range/​variety of tastes"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "爱好；喜好",
+                "en": "the kinds of things that a person likes or prefers"
+              },
+              "examples": [
+                {
+                  "en": "My taste in music is different from my brother's.",
+                  "zh": "我和哥哥的音乐喜好不同。"
+                }
+              ],
+              "explanation": {
+                "en": "Taste in something describes what you like within a category, while taste for something means a liking for that thing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "en": "the feeling that remains after an experience, especially an unpleasant one",
+                "zh": "（尤指不愉快的经历后留下的）感受；滋味"
+              },
+              "examples": [
+                {
+                  "en": "The unfair decision left a bitter taste.",
+                  "zh": "这个不公平的决定让人事后仍觉得很不是滋味。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "an acquired taste",
+          "senses": [
+            {
+              "definition": {
+                "zh": "逐渐培养出的爱好；开始不喜欢但慢慢喜欢上的东西",
+                "en": "something you do not like at first but learn to enjoy"
+              },
+              "examples": [
+                {
+                  "en": "For me, black coffee was an acquired taste.",
+                  "zh": "对我来说，黑咖啡是慢慢才喜欢上的。"
+                }
+              ],
+              "explanation": {
+                "en": "An acquired taste can be something other than food or drink.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be in bad, poor, the worst possible, etc. taste",
+          "senses": [
+            {
+              "definition": {
+                "zh": "粗俗；不得体；令人反感",
+                "en": "to be offensive and not suitable for the situation"
+              },
+              "examples": [
+                {
+                  "en": "His joke about the accident was in very poor taste.",
+                  "zh": "他拿那场事故开玩笑，非常不得体。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, taste is about whether something is suitable, not how it tastes in your mouth.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be in good, the best possible, etc. taste",
+          "senses": [
+            {
+              "definition": {
+                "zh": "得体；不冒犯人",
+                "en": "to be suitable for the situation and not offensive"
+              },
+              "examples": [
+                {
+                  "en": "The simple memorial was in good taste.",
+                  "zh": "这场简朴的纪念活动办得很得体。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, taste is about whether something is suitable, not how it tastes in your mouth.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "leave a bad/nasty taste in the mouth",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使事后感到难过或羞愧；留下不愉快的印象",
+                "en": "to make someone feel upset or ashamed after an experience"
+              },
+              "examples": [
+                {
+                  "en": "The way they treated the waiter left a bad taste in my mouth.",
+                  "zh": "他们对待服务员的方式让我事后想起来仍很不舒服。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes a bad feeling after an experience, not an actual taste in the mouth.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a taste/dose of your own medicine",
+          "senses": [
+            {
+              "definition": {
+                "zh": "自己曾给别人尝过的苦头",
+                "en": "the same kind of bad treatment that you have given others"
+              },
+              "examples": [
+                {
+                  "en": "When his friends played a trick on him, he got a taste of his own medicine.",
+                  "zh": "朋友们捉弄了他一回，让他也尝到了自己捉弄别人时的滋味。"
+                }
+              ],
+              "explanation": {
+                "en": "The person who treated others badly is the one who receives similar treatment.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "there’s no accounting for taste",
+          "senses": [
+            {
+              "definition": {
+                "zh": "人各有所好；人的喜好难以解释",
+                "en": "used to say it is hard to understand why someone likes something you dislike"
+              },
+              "examples": [
+                {
+                  "en": "He loves that ugly painting, but there's no accounting for taste.",
+                  "zh": "他很喜欢那幅难看的画，不过人的喜好真是说不清。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用于表示不理解或不赞同别人的喜好。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "to taste",
+          "senses": [
+            {
+              "definition": {
+                "zh": "按个人口味；适量",
+                "en": "in the amount needed to give food the taste you prefer"
+              },
+              "examples": [
+                {
+                  "en": "Add lemon juice to taste before serving.",
+                  "zh": "上桌前按个人口味加入适量柠檬汁。"
+                }
+              ],
+              "explanation": {
+                "en": "In a recipe, to taste tells you how much to add, rather than telling you to taste the food.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "teɪst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "teɪst"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tastes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "teɪsts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "teɪsts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "tasted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "tasted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪstɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "tasting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈteɪstɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈteɪstɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "have taste",
+            "zh": "味道"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "+ adj."
+                },
+                {
+                  "text": "taste like something"
+                },
+                {
+                  "text": "taste of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "strongly",
+                    "faintly",
+                    "slightly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "like",
+                    "of"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "taste awful",
+                    "taste bad",
+                    "taste bitter"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "有……味道",
+                "en": "to have a particular taste when someone eats or drinks it"
+              },
+              "examples": [
+                {
+                  "en": "This sauce tastes slightly sweet.",
+                  "zh": "这种酱汁尝起来有点甜。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示食物或饮料有某种味道时，通常不用进行时。"
+                }
+              ],
+              "explanation": {
+                "en": "Taste like describes a flavour; the thing named does not have to be an ingredient.",
+                "priority": "high"
+              }
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "compound adjectives",
+                  "items": [
+                    "sweet-tasting",
+                    "bitter-tasting",
+                    "strong-tasting"
+                  ]
+                }
+              ],
+              "definition": {
+                "en": "(-tasting, in compound adjectives) having the kind of taste described by the first part of the word",
+                "zh": "（-tasting，用于复合形容词）有……味道的"
+              },
+              "examples": [
+                {
+                  "en": "The children preferred the sweet-tasting medicine.",
+                  "zh": "孩子们更喜欢味道甜的药。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "-tasting 与前面的词构成复合形容词，如 sweet-tasting。"
+                }
+              ],
+              "patterns": [
+                {
+                  "text": "-tasting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "recognize taste",
+            "zh": "辨味"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "尝出；品出",
+                "en": "to notice or recognize a taste in food or drink"
+              },
+              "examples": [
+                {
+                  "en": "I could taste garlic in the sauce.",
+                  "zh": "我尝出酱汁里有蒜味。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "test taste",
+            "zh": "尝味"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "尝；品尝",
+                "en": "to eat or drink a little of something to test its taste"
+              },
+              "examples": [
+                {
+                  "en": "The cook tasted the soup and added more salt.",
+                  "zh": "厨师尝了尝汤，又加了些盐。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "eat/drink",
+            "zh": "吃；喝"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "吃；喝",
+                "en": "to eat or drink something"
+              },
+              "examples": [
+                {
+                  "en": "She was so nervous that she hadn't tasted food all day.",
+                  "zh": "她太紧张了，一整天都没吃东西。"
+                }
+              ],
+              "explanation": {
+                "en": "In a negative sentence, taste can mean eat or drink any of something at all.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "have short experience",
+            "zh": "有短暂经历"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "taste something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "短暂体验；尝到……的滋味",
+                "en": "to experience something briefly, especially something you want more of"
+              },
+              "examples": [
+                {
+                  "en": "After tasting life by the sea for a week, they wanted to stay longer.",
+                  "zh": "在海边体验了一周的生活后，他们想再多待一阵子。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, taste describes an experience rather than eating or drinking.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

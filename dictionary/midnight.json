@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "midnight",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmɪdnaɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmɪdnaɪt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at midnight"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + midnight",
+              "items": [
+                "chime",
+                "strike"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "midnight + verb",
+              "items": [
+                "strike",
+                "approach",
+                "come"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "midnight + noun",
+              "items": [
+                "feast",
+                "snack",
+                "black"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "approaching midnight",
+                "around midnight",
+                "near midnight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "at the stroke of midnight"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "午夜；子夜",
+            "en": "twelve o’clock at night"
+          },
+          "examples": [
+            {
+              "en": "The fireworks began at midnight.",
+              "zh": "烟花在午夜燃放起来。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示“在午夜”用 at midnight，不用 in the midnight。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "深蓝色；午夜蓝",
+            "en": "a very dark shade of blue"
+          },
+          "examples": [
+            {
+              "en": "The coat comes in midnight, grey and cream.",
+              "zh": "这款外套有深蓝色、灰色和奶油色可选。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "burn the midnight oil",
+          "senses": [
+            {
+              "definition": {
+                "zh": "熬夜学习或工作；挑灯夜战",
+                "en": "to study or work until late at night"
+              },
+              "examples": [
+                {
+                  "en": "Maya burned the midnight oil to finish her report.",
+                  "zh": "玛雅熬夜赶完了报告。"
+                }
+              ],
+              "explanation": {
+                "en": "The phrase refers to work or study, not to burning actual oil.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "do a (moonlight/midnight) flit",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（通常为躲债）突然秘密离开；连夜逃走",
+                "en": "to slip away from a place without warning, particularly during the night, often to escape having to pay your debts"
+              },
+              "examples": [
+                {
+                  "en": "The tenants did a midnight flit without paying the rent.",
+                  "zh": "房客没付房租就连夜悄悄搬走了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语，非正式用法；也可说 do a moonlight flit。"
+                }
+              ],
+              "explanation": {
+                "en": "A midnight flit does not have to happen at exactly midnight.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

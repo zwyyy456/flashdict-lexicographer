@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "object",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɒbdʒɪkt"
+          },
+          {
+            "ipa": "ˈɒbdʒekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːbdʒɪkt"
+          },
+          {
+            "ipa": "ˈɑːbdʒekt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "inanimate",
+                "solid",
+                "three-dimensional"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "物体；物品；东西",
+            "en": "a thing that can be seen and touched but is not alive"
+          },
+          "examples": [
+            {
+              "en": "The child picked up a shiny object from the sand.",
+              "zh": "孩子从沙子里捡起一个闪闪发亮的东西。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "object of desire, study, attention, etc."
+            }
+          ],
+          "definition": {
+            "en": "the person or thing towards which a feeling, thought, or activity is directed",
+            "zh": "（感情、思想或活动所指向的）对象"
+          },
+          "examples": [
+            {
+              "en": "The old bridge became an object of study for local historians.",
+              "zh": "这座老桥成了当地历史学家的研究对象。"
+            }
+          ],
+          "explanation": {
+            "en": "The object of a feeling or activity is the person or thing that the feeling or activity is directed at.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "with the object of doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "main",
+                "primary",
+                "principal"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "object + noun",
+              "items": [
+                "lesson"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the object of the exercise",
+                "the object of the game"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "目的；目标；宗旨",
+            "en": "the purpose of an action, plan, or activity"
+          },
+          "examples": [
+            {
+              "en": "The object of the game is to collect the most cards.",
+              "zh": "这个游戏的目标是收集最多的卡片。"
+            }
+          ],
+          "explanation": {
+            "en": "'With the object of doing something' expresses an aim, not a result that has already been achieved.",
+            "priority": "high"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "definition": {
+            "zh": "宾语（包括直接宾语和间接宾语）",
+            "en": "a noun, noun phrase, or pronoun referring to a person or thing affected by an action (direct object), or to its recipient or beneficiary (indirect object)"
+          },
+          "examples": [
+            {
+              "en": "In “She sent him a letter”, “him” is the indirect object.",
+              "zh": "在“She sent him a letter”中，“him”是间接宾语。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "介词宾语",
+            "en": "a noun, noun phrase, or pronoun connected to another word by a preposition"
+          },
+          "examples": [
+            {
+              "en": "In “under the bed”, “the bed” is the object of the preposition “under”.",
+              "zh": "在“under the bed”中，“the bed”是介词“under”的宾语。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（计算机中的）对象",
+            "en": "information stored on a computer together with instructions for using it"
+          },
+          "examples": [
+            {
+              "en": "The program stores each picture as an object with its own data and instructions.",
+              "zh": "程序将每张图片存为一个对象，每个对象都有自己的数据和指令。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "money is no object",
+          "senses": [
+            {
+              "definition": {
+                "zh": "钱不成问题",
+                "en": "used to say that someone is willing and able to spend as much money as needed"
+              },
+              "examples": [
+                {
+                  "en": "Choose the best hotel you can find; money is no object.",
+                  "zh": "选你能找到的最好的酒店，钱不成问题。"
+                }
+              ],
+              "explanation": {
+                "en": "This means that cost is not a concern, not that there is no money.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可用 expense is no object，表示有意花钱且不在乎费用。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "object lesson",
+          "senses": [
+            {
+              "definition": {
+                "en": "an experience or example that clearly shows what should or should not be done",
+                "zh": "可资借鉴的事例；鲜明的经验或教训"
+              },
+              "examples": [
+                {
+                  "en": "The failed rescue was an object lesson in the importance of clear communication.",
+                  "zh": "那次失败的救援鲜明地说明了有效沟通的重要性。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əbˈdʒekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əbˈdʒekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "objects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əbˈdʒekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əbˈdʒekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "objected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əbˈdʒektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əbˈdʒektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "objected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əbˈdʒektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əbˈdʒektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "objecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "əbˈdʒektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "əbˈdʒektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "object to somebody/something"
+            },
+            {
+              "text": "object to doing something"
+            },
+            {
+              "text": "object to somebody doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "strenuously",
+                "strongly",
+                "vehemently"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + object",
+              "items": [
+                "can hardly",
+                "be entitled to",
+                "have a/​the right to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "object on the grounds that…"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "反对；不赞成",
+            "en": "to feel or express opposition or disapproval towards something"
+          },
+          "examples": [
+            {
+              "en": "Several neighbors objected to the plan to cut down the trees.",
+              "zh": "几位邻居反对砍伐树木的计划。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "common_mistake",
+              "zh": "表示反对某事时，用 object to something；to 后接动词时用动名词。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'object to someone doing something', the objection is to the action, not necessarily to the person.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "object that…"
+            },
+            {
+              "text": "+ speech"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "提出……作为反对的理由；反对说",
+            "en": "to give a fact or opinion as a reason for opposing something"
+          },
+          "examples": [
+            {
+              "en": "Maya objected that the meeting was too early for parents with young children.",
+              "zh": "玛雅反对说，会议时间太早，有年幼孩子的家长赶不上。"
+            }
+          ],
+          "explanation": {
+            "en": "After 'object that', the clause gives a reason for objecting; after 'object to', the words name what someone opposes.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

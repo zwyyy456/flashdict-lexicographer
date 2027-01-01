@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "poverty",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpɒvəti"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpɑːvərti"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in poverty"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "abject",
+                "absolute",
+                "extreme"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + poverty",
+              "items": [
+                "alleviate",
+                "combat",
+                "fight"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "poverty + noun",
+              "items": [
+                "trap",
+                "rate",
+                "reduction"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in poverty",
+                "poverty among",
+                "poverty of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "above/​below/​under the poverty level",
+                "above/​below/​under the poverty line",
+                "at the poverty level"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "贫穷；贫困",
+            "en": "the state of being poor, with very little money or few resources"
+          },
+          "examples": [
+            {
+              "en": "After losing her job, she and her children lived in poverty for years.",
+              "zh": "失业后，她和孩子们在贫困中生活了多年。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable",
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "贫乏；短缺；劣质",
+            "en": "a lack of something, or the poor quality of something"
+          },
+          "examples": [
+            {
+              "en": "The poverty of ideas in the plan worried the teachers.",
+              "zh": "计划中缺乏新意，让老师们感到担忧。"
+            },
+            {
+              "en": "The poverty of the building materials made the houses unsafe.",
+              "zh": "建筑材料质量低劣，使这些房子不安全。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义常用于 poverty of 后接所缺乏或质量低劣的事物。指缺少某种素质时多用于正式语境。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, poverty can refer to a lack or poor quality of things other than money.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the poverty trap",
+          "senses": [
+            {
+              "definition": {
+                "en": "a situation in which an unemployed person in poverty would be unable to manage financially if they exchanged their government benefits for the wages of a poorly paid job",
+                "zh": "贫困陷阱（失业的贫困者若接受低薪工作便会失去政府补助，导致经济上难以维持的处境）"
+              },
+              "examples": [
+                {
+                  "en": "The poverty trap kept Mei from taking the job: its pay was less than the government money she would lose.",
+                  "zh": "贫困陷阱使梅无法接受那份工作：工资比她会失去的政府补助还少。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the poverty line / the poverty level",
+          "senses": [
+            {
+              "definition": {
+                "en": "an official income threshold used to identify people who are too poor to meet their needs",
+                "zh": "贫困线（用于判定个人或家庭是否贫困的官方收入标准）"
+              },
+              "examples": [
+                {
+                  "en": "Many families in the area earn less than the poverty line.",
+                  "zh": "该地区许多家庭的收入低于贫困线。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

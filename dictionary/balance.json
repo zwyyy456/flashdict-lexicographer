@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "balance",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbæləns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbæləns"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "equal amounts",
+            "zh": "等量"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "balance between A and B"
+                },
+                {
+                  "text": "in balance"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "changing",
+                    "shifting",
+                    "military"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "affect",
+                    "change",
+                    "shift"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "balance + verb",
+                  "items": [
+                    "change",
+                    "shift",
+                    "swing"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the balance of advantage",
+                    "the balance of forces",
+                    "the balance of power"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable",
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "均衡；平衡；均势；心境平稳，情绪稳定",
+                "en": "a state in which different things are present in suitable or equal amounts, or in which someone's mind and emotions are stable"
+              },
+              "examples": [
+                {
+                  "en": "The garden has a good balance of sunny and shady areas.",
+                  "zh": "这座花园里向阳和背阴的地方分配得很均衡。"
+                }
+              ],
+              "explanation": {
+                "en": "The different things do not have to be in exactly equal amounts.",
+                "priority": "medium"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "balance of mind 或 mental balance 可表示心境、情绪的稳定。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of body",
+            "zh": "身体"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "excellent",
+                    "good",
+                    "poor"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have",
+                    "affect",
+                    "improve"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "balance + noun",
+                  "items": [
+                    "beam"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "off balance"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "a sense of balance"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "平衡能力",
+                "en": "the ability to stay steady without falling"
+              },
+              "examples": [
+                {
+                  "en": "She held the rail to keep her balance on the bus.",
+                  "zh": "她在公交车上抓着扶手保持平衡。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "money",
+            "zh": "钱"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "account",
+                    "bank",
+                    "cash"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have",
+                    "ask for",
+                    "request"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the balance of payments",
+                    "the balance of trade"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "余额；结余",
+                "en": "the amount left in an account or total after money or numbers are taken away"
+              },
+              "examples": [
+                {
+                  "en": "After the payment, my bank balance was only fifty pounds.",
+                  "zh": "付款后，我的银行账户余额只剩五十英镑。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "account",
+                    "bank",
+                    "cash"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have",
+                    "ask for",
+                    "request"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the balance of payments",
+                    "the balance of trade"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "欠款余额；结欠",
+                "en": "the money still owed after part of a bill or debt has been paid"
+              },
+              "examples": [
+                {
+                  "en": "We paid a deposit and will pay the balance when the work is finished.",
+                  "zh": "我们付了订金，等工作完成后再付清余款。"
+                }
+              ],
+              "explanation": {
+                "en": "This balance is money you still owe, rather than money you have in an account.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "largest part",
+            "zh": "大部分"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "the balance (of something)"
+                }
+              ],
+              "definition": {
+                "zh": "大部分；优势地位",
+                "en": "the greater part of something, or a position of greater advantage or attention"
+              },
+              "examples": [
+                {
+                  "en": "The balance of opinion at the meeting was against closing the library.",
+                  "zh": "会上多数人反对关闭图书馆。"
+                },
+                {
+                  "en": "The balance of public opinion is now in favour of the ban.",
+                  "zh": "如今多数公众支持这项禁令。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, balance can mean the larger share, rather than an equal amount on each side.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "instrument for weighing",
+            "zh": "秤"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "天平",
+                "en": "an instrument for weighing things, with two dishes hanging from a bar"
+              },
+              "examples": [
+                {
+                  "en": "The children used a balance to compare the weights of two stones.",
+                  "zh": "孩子们用天平比较两块石头的重量。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "(on) the balance of evidence/probability",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "（从）权衡双方证据或可能性来看",
+                "en": "considering the evidence or possibilities on both sides to decide what is most likely"
+              },
+              "examples": [
+                {
+                  "en": "On the balance of evidence, the fire started in the kitchen.",
+                  "zh": "综合权衡证据来看，火灾最可能是从厨房开始的。"
+                }
+              ],
+              "explanation": {
+                "en": "This says what is most likely, not what is certain.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(be/hang) in the balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（前途或结果）悬而未决，尚不明朗",
+                "en": "if a future or result hangs in the balance, it is still uncertain"
+              },
+              "examples": [
+                {
+                  "en": "The future of the village school hangs in the balance until the vote.",
+                  "zh": "要等到投票后，村里学校的前途才能明朗。"
+                }
+              ],
+              "explanation": {
+                "en": "The final result could be good or bad.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(catch/throw somebody) off balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使某人失去平衡；使某人险些摔倒",
+                "en": "to make someone unsteady and likely to fall"
+              },
+              "examples": [
+                {
+                  "en": "A sudden wave threw him off balance as he climbed into the boat.",
+                  "zh": "他爬上船时，一个突如其来的浪头让他险些摔倒。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "使某人措手不及；使某人慌乱",
+                "en": "to surprise someone so that they become confused or less calm"
+              },
+              "examples": [
+                {
+                  "en": "Her unexpected question caught me off balance during the interview.",
+                  "zh": "面试时，她出人意料的问题让我措手不及。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "on balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "全面考虑之后；总的来说",
+                "en": "after considering all the facts or points involved"
+              },
+              "examples": [
+                {
+                  "en": "On balance, I think the new timetable is better for the students.",
+                  "zh": "综合考虑，我认为新的时间表对学生更有利。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "redress the balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "恢复平衡；使情况重新公平合理",
+                "en": "to make a situation fair or equal again"
+              },
+              "examples": [
+                {
+                  "en": "Most funding has gone to city schools, so the new plan aims to redress the balance.",
+                  "zh": "大部分资金都给了城市学校，因此新计划旨在纠正这种不平衡。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "strike a balance (between A and B)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在对立的双方之间）取得平衡；找到折中办法",
+                "en": "to find an acceptable middle position between two opposing needs or aims"
+              },
+              "examples": [
+                {
+                  "en": "The plan strikes a balance between protecting wildlife and allowing visitors into the park.",
+                  "zh": "该计划在保护野生动物和允许游客进入公园之间取得了平衡。"
+                }
+              ],
+              "explanation": {
+                "en": "The two sides do not have to be given exactly equal importance.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "tip the balance/scales; swing the balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使结果倾向某方；起决定性作用",
+                "en": "to influence a result so that one side or choice becomes more likely to win"
+              },
+              "examples": [
+                {
+                  "en": "Her experience may tip the balance in her favour when the team chooses a leader.",
+                  "zh": "团队选领导时，她的经验可能起决定性作用，使她胜出。"
+                }
+              ],
+              "explanation": {
+                "en": "Making one side more likely to win does not mean it will win.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the balance",
+          "senses": [
+            {
+              "definition": {
+                "zh": "剩余部分；余下的东西",
+                "en": "the part of something that remains after some has been used or taken"
+              },
+              "examples": [
+                {
+                  "en": "We used half the paint today and saved the balance for tomorrow.",
+                  "zh": "我们今天用了一半油漆，剩下的留到明天用。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbæləns"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbæləns"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "balances",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbælənsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbælənsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "balanced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbælənst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbælənst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "balanced",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbælənst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbælənst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "balancing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈbælənsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈbælənsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "keep steady",
+            "zh": "保持平衡"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "balance on something"
+                },
+                {
+                  "text": "balance something on something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "carefully",
+                    "delicately",
+                    "precariously"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）保持平衡；（使）立稳",
+                "en": "to keep your body or something else steady so that it does not fall"
+              },
+              "examples": [
+                {
+                  "en": "He balanced the tray on one hand while opening the door.",
+                  "zh": "他一手托稳托盘，另一只手开门。"
+                }
+              ],
+              "explanation": {
+                "en": "You can balance on something yourself or balance another thing on it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "be/keep equal",
+            "zh": "（使）相等"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "balance A with/and B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "delicately",
+                    "evenly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have to",
+                    "need to",
+                    "seek to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "against",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "en": "to treat two very different things or aspects as equally important",
+                "zh": "同等重视；兼顾"
+              },
+              "examples": [
+                {
+                  "en": "The course balances practical work with classroom learning.",
+                  "zh": "这门课程同等重视实践和课堂学习。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "balance out"
+                },
+                {
+                  "text": "balance something out"
+                },
+                {
+                  "text": "be balanced by something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "delicately",
+                    "evenly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have to",
+                    "need to",
+                    "seek to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "against",
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "en": "to match something that has an opposite effect in amount or value, or to cancel its effect by providing an equal amount or value",
+                "zh": "（使）相抵；（使）抵消"
+              },
+              "examples": [
+                {
+                  "en": "The money we saved on food balanced out the extra cost of travel.",
+                  "zh": "我们节省的餐费抵消了额外的交通费。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "compare",
+            "zh": "比较"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "balance A against B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "beautifully",
+                    "delicately",
+                    "evenly"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + balance",
+                  "items": [
+                    "have to",
+                    "need to",
+                    "seek to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "against",
+                    "with"
+                  ]
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "比较；权衡（不同事物的重要性）",
+                "en": "to compare the importance of two different things when making a decision"
+              },
+              "examples": [
+                {
+                  "en": "We must balance the cost of repairs against the price of a new car.",
+                  "zh": "我们必须权衡修车费用和买新车的价格。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'against' introduces the thing you compare the first thing with.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "money",
+            "zh": "钱"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "balance something"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "使收支平衡；结平账目",
+                "en": "to manage money or prepare accounts so that spending equals income"
+              },
+              "examples": [
+                {
+                  "en": "The council balanced its budget by cutting travel costs.",
+                  "zh": "市政会通过削减差旅费使预算收支平衡。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "en": "if accounts balance, the amounts on both sides agree after any remaining balance is taken into account, or the money spent equals the money received",
+                "zh": "（账目）借贷双方核算相符；收支平衡"
+              },
+              "examples": [
+                {
+                  "en": "The club's accounts did not balance at the end of the year.",
+                  "zh": "俱乐部的账目到年底时没有达到收支平衡。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "账目核算相符时仍可能有结余；收支均衡则表示收入与支出相等。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "die",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "daɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "daɪ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "dies",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "died",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "died",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "daɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "daɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "dying",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈdaɪɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈdaɪɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "die away"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "die back"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "die down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "die off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "die out"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "die of/from something"
+            },
+            {
+              "text": "die with something"
+            },
+            {
+              "text": "die for something"
+            },
+            {
+              "text": "die a… death"
+            },
+            {
+              "text": "die + adj."
+            },
+            {
+              "text": "die + noun"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "peacefully",
+                "suddenly",
+                "unexpectedly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + die",
+              "items": [
+                "be going to",
+                "be allowed to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "from",
+                "of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "die a natural, violent, etc. death"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "死；死亡；枯死",
+            "en": "to stop living"
+          },
+          "examples": [
+            {
+              "en": "The old tree died after the long, dry summer.",
+              "zh": "经过漫长干旱的夏天，那棵老树枯死了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "口语中 die 可作夸张表达：I'm dying of thirst（我快渴死了）；I nearly died!（我惊呆了或尴尬死了，具体依语境）；I could have died of embarrassment when I fell on stage（我在台上摔倒时尴尬得要命）。这些说法不一定指真的死亡。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "消失；消亡；不复存在",
+            "en": "to stop existing or disappear"
+          },
+          "examples": [
+            {
+              "en": "The custom died when the last people who followed it left the village.",
+              "zh": "最后一批遵循这一习俗的人离开村子后，这一习俗便消失了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "in the dying minutes/seconds/moments of something 指某事临近结束的最后几分钟、几秒钟或最后时刻，如 in the dying seconds of the match（比赛的最后几秒钟）。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "停止运转；失灵",
+            "en": "to stop working"
+          },
+          "examples": [
+            {
+              "en": "My phone died halfway through the call.",
+              "zh": "电话打到一半，我的手机突然不工作了。"
+            }
+          ],
+          "explanation": {
+            "en": "Something that dies may work again later.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be dying for something/to do something",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "渴望得到某物；迫切想做某事",
+                "en": "to want something or want to do something very much"
+              },
+              "examples": [
+                {
+                  "en": "I'm dying to hear how your trip went.",
+                  "zh": "我特别想听听你的旅行怎么样。"
+                }
+              ],
+              "explanation": {
+                "en": "This expresses a strong wish; it does not mean you are dying.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "cross my heart (and hope to die)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "我发誓，千真万确；我保证说到做到",
+                "en": "used to stress that you are telling the truth or will keep a promise"
+              },
+              "examples": [
+                {
+                  "en": "I won't tell anyone your secret, cross my heart.",
+                  "zh": "我保证不会把你的秘密告诉任何人。"
+                }
+              ],
+              "explanation": {
+                "en": "The words 'hope to die' do not mean that the speaker really wants to die.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "die a/the death",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to end in complete failure, to fail gradually, or to be forgotten",
+                "zh": "彻底失败；逐渐走向失败；被人遗忘"
+              },
+              "examples": [
+                {
+                  "en": "Their plan for a village cinema died a death when no one offered a building.",
+                  "zh": "由于没人愿意提供场地，他们开办乡村电影院的计划彻底泡汤了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "主要用于英国英语，属非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "die in your bed",
+          "senses": [
+            {
+              "definition": {
+                "zh": "寿终正寝；正常死亡",
+                "en": "to die from old age or illness rather than in a violent way"
+              },
+              "examples": [
+                {
+                  "en": "After years of dangerous work, he hoped to die in his bed.",
+                  "zh": "做了多年危险工作后，他希望自己能寿终正寝。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes how someone dies, not necessarily where they die.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "die laughing",
+          "senses": [
+            {
+              "definition": {
+                "zh": "觉得可笑极了；笑死人",
+                "en": "to find something extremely funny"
+              },
+              "examples": [
+                {
+                  "en": "You'll die laughing when you see the photo of me in that hat.",
+                  "zh": "你看到我戴那顶帽子的照片准会笑死。"
+                }
+              ],
+              "explanation": {
+                "en": "This does not mean that someone actually dies from laughing.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "die/fall/drop like flies",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "大批死亡；大批病倒",
+                "en": "to die or become ill in very large numbers"
+              },
+              "examples": [
+                {
+                  "en": "During the severe winter, the sheep were dying like flies.",
+                  "zh": "严冬期间，羊群大批死亡。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "do or die",
+          "senses": [
+            {
+              "definition": {
+                "zh": "拼死一搏；孤注一掷",
+                "en": "a situation where you must act with great determination or risk failure"
+              },
+              "examples": [
+                {
+                  "en": "It was do or die for the team: they had to win to stay in the competition.",
+                  "zh": "球队到了孤注一掷的时候：他们必须获胜才能继续留在比赛中。"
+                }
+              ],
+              "explanation": {
+                "en": "The risk is usually failure, not actual death.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "never say die",
+          "senses": [
+            {
+              "definition": {
+                "zh": "别泄气；别气馁；不言放弃",
+                "en": "used to encourage someone to keep hoping"
+              },
+              "examples": [
+                {
+                  "en": "We haven't found the dog yet, but never say die.",
+                  "zh": "我们还没有找到那只狗，但别灰心。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "old habits, traditions, etc. die hard",
+          "senses": [
+            {
+              "definition": {
+                "zh": "旧习惯、传统等根深蒂固，难以改变",
+                "en": "used to say that old ways of doing things are slow to change"
+              },
+              "examples": [
+                {
+                  "en": "Dad still writes every appointment on paper; old habits die hard.",
+                  "zh": "爸爸仍然把每个约定都写在纸上；老习惯很难改。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "to die for",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "让人梦寐以求的；让人不惜一切也想得到的",
+                "en": "so desirable that you would do almost anything to get it"
+              },
+              "examples": [
+                {
+                  "en": "The house has a sea view to die for.",
+                  "zh": "那栋房子的海景让人梦寐以求。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，通常是夸张说法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "I'd rather die",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "我宁愿死也不；我死也不",
+                "en": "used to say very strongly that you do not want to do something"
+              },
+              "examples": [
+                {
+                  "en": "Sing in front of the whole school? I'd rather die!",
+                  "zh": "在全校师生面前唱歌？我死也不干！"
+                }
+              ],
+              "explanation": {
+                "en": "The speaker is usually not saying that they actually want to die.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "daɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "daɪ"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "definition": {
+            "zh": "模具；冲模；压模",
+            "en": "a shaped metal block used to form metal or press patterns into materials"
+          },
+          "examples": [
+            {
+              "en": "The worker used a die to press a pattern into the leather.",
+              "zh": "工人用压模在皮革上压出图案。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示模具时，复数为 dies。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "骰子；色子",
+            "en": "a small cube with a different number of spots on each side, used in games"
+          },
+          "examples": [
+            {
+              "en": "Roll the die and move forward that many spaces.",
+              "zh": "掷骰子，然后按点数向前移动相应的格数。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示骰子时，复数为 dice。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the die is cast",
+          "senses": [
+            {
+              "definition": {
+                "zh": "事已成定局；木已成舟",
+                "en": "used to say that an event or decision cannot now be changed"
+              },
+              "examples": [
+                {
+                  "en": "Once the papers were signed, the die was cast.",
+                  "zh": "文件一签，事情就成了定局。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

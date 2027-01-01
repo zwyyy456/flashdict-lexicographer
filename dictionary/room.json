@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "room",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ruːm"
+          },
+          {
+            "ipa": "rʊm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ruːm"
+          },
+          {
+            "ipa": "rʊm"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "in building",
+            "zh": "建筑物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "in the/somebody's room"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "cavernous",
+                    "enormous"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + room",
+                  "items": [
+                    "burst into",
+                    "come into",
+                    "creep into"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "room + verb",
+                  "items": [
+                    "adjoin something",
+                    "face something",
+                    "overlook something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "room + noun",
+                  "items": [
+                    "key",
+                    "number",
+                    "lights"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "around a/​the room",
+                    "round a/​the room",
+                    "from room to room"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "房间；室",
+                "en": "a part of a building with its own walls, floor and ceiling"
+              },
+              "examples": [
+                {
+                  "en": "She painted the walls of her room blue.",
+                  "zh": "她把自己房间的墙刷成了蓝色。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "-roomed/-room",
+            "zh": "…室；…房间"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "有……个房间的",
+                "en": "having the stated number of rooms"
+              },
+              "examples": [
+                {
+                  "en": "They live in a two-room apartment above the shop.",
+                  "zh": "他们住在商店楼上一套两居室的公寓里。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用于构成以 -room 或 -roomed 结尾的复合词。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in hotel",
+            "zh": "旅馆"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "big",
+                    "cavernous",
+                    "enormous"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + room",
+                  "items": [
+                    "burst into",
+                    "come into",
+                    "creep into"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "room + verb",
+                  "items": [
+                    "adjoin something",
+                    "face something",
+                    "overlook something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "room + noun",
+                  "items": [
+                    "key",
+                    "number",
+                    "lights"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "around a/​the room",
+                    "round a/​the room",
+                    "from room to room"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（酒店等的）客房",
+                "en": "a bedroom that guests pay to stay in at a hotel or similar place"
+              },
+              "examples": [
+                {
+                  "en": "Our hotel room has a view of the sea.",
+                  "zh": "从我们的酒店客房可以看到大海。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "place to live",
+            "zh": "居所"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "zh": "（租住的或在大学住宿的）一组居室；寓所",
+                "en": "two or more rooms rented as a home or provided as living quarters at a college"
+              },
+              "examples": [
+                {
+                  "en": "She rented rooms above a bakery when she first moved to London.",
+                  "zh": "她刚搬到伦敦时，租住在一家面包店楼上的几间房里。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "用复数 rooms，主要用于英式英语，现已过时。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "space",
+            "zh": "空间"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "room for somebody/something"
+                },
+                {
+                  "text": "room to do something"
+                },
+                {
+                  "text": "room for somebody to do something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "ample",
+                    "considerable",
+                    "enough"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + room",
+                  "items": [
+                    "find",
+                    "leave",
+                    "make"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "room for"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "room for manoeuvre/​maneuver"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "空间；地方；余地",
+                "en": "empty space available for a person, thing or activity"
+              },
+              "examples": [
+                {
+                  "en": "There is enough room in the bag for your shoes.",
+                  "zh": "包里有足够的空间放你的鞋子。"
+                }
+              ],
+              "explanation": {
+                "en": "Room can mean available space even when it is not inside a room.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "possibility",
+            "zh": "可能性"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "room for something"
+                },
+                {
+                  "text": "room to do something"
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "可能性；机会；余地",
+                "en": "the possibility that something can happen or exist, or the chance to do something"
+              },
+              "examples": [
+                {
+                  "en": "The clear instructions left little room for confusion.",
+                  "zh": "说明写得很清楚，几乎不会引起误解。"
+                }
+              ],
+              "explanation": {
+                "en": "Room for something means it is possible, not that it will happen.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "people",
+            "zh": "人"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "房间里所有的人",
+                "en": "all the people in a room"
+              },
+              "examples": [
+                {
+                  "en": "The whole room laughed at her story.",
+                  "zh": "房间里的人听了她的故事都笑了。"
+                }
+              ],
+              "explanation": {
+                "en": "When the room does something, it is the people in it who do it.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the elephant in the room",
+          "senses": [
+            {
+              "definition": {
+                "zh": "众所周知却避而不谈的问题",
+                "en": "an obvious problem everyone knows about but avoids talking about"
+              },
+              "examples": [
+                {
+                  "en": "The company's debt was the elephant in the room at the meeting.",
+                  "zh": "公司的债务是会上众所周知却避而不谈的问题。"
+                }
+              ],
+              "explanation": {
+                "en": "The elephant is the problem people avoid discussing, not an animal.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "freedom of/room for manoeuvre",
+          "senses": [
+            {
+              "definition": {
+                "zh": "回旋余地；改变事态和影响决策的机会",
+                "en": "the chance to change what happens and influence decisions"
+              },
+              "examples": [
+                {
+                  "en": "The small budget gives the team little room for manoeuvre.",
+                  "zh": "预算很少，让团队几乎没有回旋余地。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, room for manoeuvre refers to the team's freedom to change its actions. The expression can also describe actual space for movement.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "no room to swing a cat",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（幽默）地方小得连转身都困难",
+                "en": "used humorously to say that a place is very small and has little space to move"
+              },
+              "examples": [
+                {
+                  "en": "There was no room to swing a cat in the tiny kitchen.",
+                  "zh": "那个厨房小得连转身都困难。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式、幽默用语，也可说 not enough room to swing a cat。"
+                }
+              ],
+              "explanation": {
+                "en": "This expression is about a lack of space; no cat needs to be there.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a smoke-filled room",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "（少数人私下决策的）密室",
+                "en": "a private place where a small group makes decisions without open discussion"
+              },
+              "examples": [
+                {
+                  "en": "The new leader was chosen in a smoke-filled room, not by the members.",
+                  "zh": "新领导人是少数人私下选出来的，而不是由成员们选出的。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义，强调决策不公开、不民主。"
+                }
+              ],
+              "explanation": {
+                "en": "A smoke-filled room does not have to contain actual smoke.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ruːm"
+          },
+          {
+            "ipa": "rʊm"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ruːm"
+          },
+          {
+            "ipa": "rʊm"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "rooms",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ruːmz"
+                },
+                {
+                  "ipa": "rʊmz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ruːmz"
+                },
+                {
+                  "ipa": "rʊmz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "roomed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ruːmd"
+                },
+                {
+                  "ipa": "rʊmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ruːmd"
+                },
+                {
+                  "ipa": "rʊmd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "roomed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ruːmd"
+                },
+                {
+                  "ipa": "rʊmd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ruːmd"
+                },
+                {
+                  "ipa": "rʊmd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "rooming",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈruːmɪŋ"
+                },
+                {
+                  "ipa": "ˈrʊmɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈruːmɪŋ"
+                },
+                {
+                  "ipa": "ˈrʊmɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "grammar": {
+        "transitivity": "intransitive"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "room (with somebody)"
+            },
+            {
+              "text": "room (together)"
+            }
+          ],
+          "definition": {
+            "zh": "租房住；与人合租",
+            "en": "to rent a room to live in, or share rented rooms with someone"
+          },
+          "examples": [
+            {
+              "en": "During college, she roomed with a friend near the station.",
+              "zh": "上大学时，她和一位朋友在车站附近合租。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "主要用于北美英语。"
+            }
+          ],
+          "explanation": {
+            "en": "If you room with someone, you live with them rather than rent a room to them.",
+            "priority": "high"
+          }
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "labels": {
+        "region": [
+          "North American English"
+        ]
+      }
+    }
+  ]
+}

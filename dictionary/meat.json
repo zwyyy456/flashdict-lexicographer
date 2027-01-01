@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "meat",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "miːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "miːt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "fresh",
+                "bad",
+                "rancid"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of meat",
+              "items": [
+                "bit",
+                "chunk",
+                "lump"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + meat",
+              "items": [
+                "consume",
+                "eat",
+                "chew"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "meat + verb",
+              "items": [
+                "be off",
+                "go off",
+                "rot"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "meat + noun",
+              "items": [
+                "ball",
+                "broth",
+                "dish"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "肉；某种食用肉",
+            "en": "animal or bird flesh used for food, or a particular variety of such food"
+          },
+          "examples": [
+            {
+              "en": "Cook the meat slowly until it is soft.",
+              "zh": "把肉慢慢煮到软烂。"
+            },
+            {
+              "en": "The shop sells several meats, including lamb and chicken.",
+              "zh": "这家店出售几种肉，包括羊肉和鸡肉。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "口语中 meat 也可指人身上的肉，如 have little meat on one's bones 表示身材很瘦。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "meat (of something)"
+            }
+          ],
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "重要或有趣的部分",
+            "en": "the important or interesting part of something"
+          },
+          "examples": [
+            {
+              "en": "The first chapter is mostly background; the meat of the book comes later.",
+              "zh": "第一章主要介绍背景，这本书的精彩内容在后面。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, meat means the substance of something, not food.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "dead meat",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "处境很糟；要倒大霉",
+                "en": "in serious trouble, especially because someone is angry with you"
+              },
+              "examples": [
+                {
+                  "en": "If Dad finds out who broke the window, I'm dead meat.",
+                  "zh": "如果爸爸发现是谁打破了窗户，我就惨了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Dead meat does not mean that the person has died.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "easy meat",
+          "senses": [
+            {
+              "definition": {
+                "en": "someone you think you can beat, fool or hurt without much effort",
+                "zh": "看起来容易击败、欺骗或伤害的人"
+              },
+              "examples": [
+                {
+                  "en": "The new player looked like easy meat, but she won the match.",
+                  "zh": "那个新选手看上去很好对付，却赢得了比赛。"
+                }
+              ],
+              "explanation": {
+                "en": "Someone who looks like easy meat may not actually be easy to defeat or trick.",
+                "priority": "high"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "meat and drink to somebody",
+          "senses": [
+            {
+              "definition": {
+                "zh": "让某人非常开心的事",
+                "en": "something that someone enjoys very much"
+              },
+              "examples": [
+                {
+                  "en": "Public debates are meat and drink to Maya, who loves defending her ideas.",
+                  "zh": "公开辩论让玛雅乐在其中，她喜欢为自己的观点辩护。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes what someone enjoys, not necessarily what they can do easily.",
+                "priority": "medium"
+              }
+            },
+            {
+              "definition": {
+                "zh": "某人习以为常、应付自如的事",
+                "en": "something someone deals with easily because they are used to it"
+              },
+              "examples": [
+                {
+                  "en": "Fixing this kind of fault is meat and drink to our experienced engineer.",
+                  "zh": "修理这类故障对我们经验丰富的工程师来说是家常便饭。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes what someone can handle easily; it does not necessarily mean they enjoy it.",
+                "priority": "medium"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "one man’s meat is another man’s poison",
+          "senses": [
+            {
+              "definition": {
+                "zh": "各有所好；一人喜欢的东西可能是另一人讨厌的",
+                "en": "used to say that what one person likes, another may dislike"
+              },
+              "examples": [
+                {
+                  "en": "I love rainy holidays, but my brother hates them. One man's meat is another man's poison.",
+                  "zh": "我喜欢下雨的假期，我弟弟却讨厌。真是各有所好。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "谚语。"
+                }
+              ],
+              "explanation": {
+                "en": "This saying is about different tastes, not necessarily about food or poison.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the meat and potatoes",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（讨论、工作等的）最重要或最基本的部分",
+                "en": "the most important or basic parts of a job, discussion, or subject"
+              },
+              "examples": [
+                {
+                  "en": "Now let's get to the meat and potatoes of planning the school trip.",
+                  "zh": "现在我们来讨论学校出游计划的核心内容吧。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "the meat and potatoes 为非正式的美式英语表达。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, meat and potatoes means the core of something, not a meal.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

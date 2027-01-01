@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "attached",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "əˈtætʃt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "əˈtætʃt"
+          }
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "attached to something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "remain",
+                "stay"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "firmly",
+                "securely",
+                "loosely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "附着的；附带的",
+            "en": "joined to or included with something"
+          },
+          "examples": [
+            {
+              "en": "Please read the attached instructions before you start.",
+              "zh": "开始之前请阅读随附的说明。"
+            },
+            {
+              "en": "A small bell was attached to the door.",
+              "zh": "门上挂着一个小铃铛。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "attached (to somebody/something)"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "deeply",
+                "strongly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "依恋的；喜爱的",
+            "en": "feeling a lot of affection for someone or something"
+          },
+          "examples": [
+            {
+              "en": "Maya is very attached to her old dog.",
+              "zh": "玛雅非常喜爱她的老狗。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, attached describes a strong feeling, not a physical connection.",
+            "priority": "high"
+          }
+        },
+        {
+          "relations": [
+            {
+              "type": "antonym",
+              "text": "unattached"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not usually before noun"
+            ]
+          },
+          "definition": {
+            "zh": "有伴侣的；非单身的",
+            "en": "married or in a romantic relationship"
+          },
+          "examples": [
+            {
+              "en": "Is your friend attached, or is he single?",
+              "zh": "你的朋友有伴侣了，还是单身？"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "attached to something"
+            }
+          ],
+          "grammar": {
+            "restrictions": [
+              "not before noun"
+            ]
+          },
+          "definition": {
+            "en": "working for an organization or with a group of people, often for a short time; part of a larger organization and managed by it",
+            "zh": "（人）为某组织工作或与一群人共事，往往为期较短；（机构）隶属于某个较大的组织并受其管理"
+          },
+          "examples": [
+            {
+              "en": "She is a doctor attached to a local hospital.",
+              "zh": "她是一名在当地医院工作的医生。"
+            },
+            {
+              "en": "The museum is attached to the Ministry of Culture.",
+              "zh": "这家博物馆隶属于文化部。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

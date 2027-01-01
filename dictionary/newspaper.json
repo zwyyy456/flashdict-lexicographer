@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "newspaper",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈnjuːzpeɪpə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈnuːzpeɪpər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the newspaper"
+            },
+            {
+              "text": "according to the newspaper"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "daily",
+                "evening",
+                "morning"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of newspaper",
+              "items": [
+                "copy",
+                "edition"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + newspaper",
+              "items": [
+                "buy",
+                "get",
+                "take"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "newspaper + verb",
+              "items": [
+                "come out",
+                "print something",
+                "publish something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "newspaper + noun",
+              "items": [
+                "page",
+                "account",
+                "advertisement"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the newspaper",
+                "on a/​the newspaper"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "报纸；网络报刊；报社",
+            "en": "a daily or weekly news publication in print or online, or the organization that produces it"
+          },
+          "examples": [
+            {
+              "en": "I read about the bridge closure in the newspaper's online edition.",
+              "zh": "我在这份报纸的网络版上读到了大桥封闭的消息。"
+            },
+            {
+              "en": "The local newspaper hired Maya to report on schools.",
+              "zh": "当地报社聘请玛雅报道学校方面的新闻。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示在报纸上读到或刊载某内容，用 in a/the newspaper；on a/the newspaper 可表示在报纸实物上（如把物品放在报纸上）。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "旧报纸；废报纸",
+            "en": "paper from old newspapers, often kept for another use"
+          },
+          "examples": [
+            {
+              "en": "We wrapped the bowls in newspaper before putting them in the box.",
+              "zh": "我们先用旧报纸把碗包好，再放进箱子里。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

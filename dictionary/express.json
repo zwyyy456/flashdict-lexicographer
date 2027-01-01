@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "express",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "expresses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈspresɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈspresɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "expressed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsprest"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsprest"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "expressed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈsprest"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈsprest"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "expressing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪkˈspresɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪkˈspresɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "express something"
+            },
+            {
+              "text": "express something to somebody"
+            },
+            {
+              "text": "express how, what, etc…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "well",
+                "fully",
+                "forcefully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + express",
+              "items": [
+                "be able to",
+                "feel able to",
+                "be unable to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a chance to express something",
+                "an opportunity to express something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "表达，表露（感情、意见等）",
+            "en": "to make a feeling, opinion, or thought known through words, looks, or actions"
+          },
+          "examples": [
+            {
+              "en": "Nora expressed her concern about the plan at the meeting.",
+              "zh": "诺拉在会上表达了她对这个计划的担忧。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "express yourself"
+            },
+            {
+              "text": "express yourself + adv./prep."
+            },
+            {
+              "text": "express yourself + adj."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "well",
+                "fully",
+                "forcefully"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + express",
+              "items": [
+                "be able to",
+                "feel able to",
+                "be unable to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a chance to express something",
+                "an opportunity to express something"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "表达自己的思想或感情",
+            "en": "to communicate what you think or feel in words or another way"
+          },
+          "examples": [
+            {
+              "en": "Leo finds it easier to express himself through music than through words.",
+              "zh": "利奥觉得用音乐比用语言更容易表达自己的思想感情。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "express itself (+ adv./prep.)"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "以某种方式显现出来",
+            "en": "to become noticeable in a particular way"
+          },
+          "examples": [
+            {
+              "en": "Her excitement expressed itself in a huge smile.",
+              "zh": "她灿烂的笑容显露出她的兴奋。"
+            }
+          ],
+          "explanation": {
+            "en": "The feeling or quality can become noticeable without anyone choosing to show it.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "express something as something"
+            },
+            {
+              "text": "express something in something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "（用符号、数字等）表示",
+            "en": "to represent a number, quantity, relationship, or other mathematical information in a particular form"
+          },
+          "examples": [
+            {
+              "en": "Express the answer as a percentage.",
+              "zh": "用百分数表示答案。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于数学。"
+            }
+          ],
+          "explanation": {
+            "en": "Expressing a quantity in a different form does not change how much it is.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "express something (from something)"
+            }
+          ],
+          "definition": {
+            "zh": "挤出，压榨出（空气或液体）",
+            "en": "to press air or liquid out of something"
+          },
+          "examples": [
+            {
+              "en": "The machine expresses oil from the seeds.",
+              "zh": "这台机器从种子中榨取油。"
+            }
+          ],
+          "explanation": {
+            "en": "The air or liquid comes out of the thing after 'from'.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "express milk/breast milk 常指把母乳挤出，以备随后喂养婴儿。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "express something (to somebody/something)"
+            }
+          ],
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "用快递寄送",
+            "en": "to send something using a fast delivery service"
+          },
+          "examples": [
+            {
+              "en": "I'll express the documents to your office today.",
+              "zh": "我今天会把文件快递到你的办公室。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于北美英语。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "特快的；快速运行的；便于快速通过的",
+            "en": "traveling or operating very quickly, or designed to help people move through a place quickly"
+          },
+          "examples": [
+            {
+              "en": "We took the express bus to the airport.",
+              "zh": "我们乘坐机场快线巴士去了机场。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "express train/coach/bus 通常停站较少，因而较快；美语中还可指让人快速通过某处的设施，如 express lane 或 express checkout。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "用快递寄送的",
+            "en": "sent using a fast delivery service"
+          },
+          "examples": [
+            {
+              "en": "An express package arrived for you this morning.",
+              "zh": "今天早上有个寄给你的快递包裹到了。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "提供快递服务的",
+            "en": "providing a fast service for sending things"
+          },
+          "examples": [
+            {
+              "en": "She works for an express delivery company.",
+              "zh": "她在一家快递公司工作。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于北美英语。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "明确表示的；明文规定的",
+            "en": "clearly and openly stated"
+          },
+          "examples": [
+            {
+              "en": "You need her express permission to use the photo.",
+              "zh": "使用这张照片需要得到她的明确许可。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "position": "only_before_noun"
+          },
+          "definition": {
+            "zh": "特意的；专门的",
+            "en": "deliberately intended for a particular purpose"
+          },
+          "examples": [
+            {
+              "en": "They built the room for the express purpose of recording music.",
+              "zh": "他们专门建了这个房间来录制音乐。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "distinction",
+              "zh": "此义强调专为某一目的；表示“明确表示的”时强调说得清楚明白。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "形容词用法只用于名词前。"
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ]
+      },
+      "pos": "adverb",
+      "senses": [
+        {
+          "definition": {
+            "zh": "使用快递服务",
+            "en": "using a special fast delivery service"
+          },
+          "examples": [
+            {
+              "en": "Please send the forms express so they arrive tomorrow.",
+              "zh": "请把表格用快递寄出，好让它们明天送到。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪkˈspres"
+          }
+        ]
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "B1"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "特快列车；快速巴士",
+            "en": "a fast train or bus that stops at only a few places"
+          },
+          "examples": [
+            {
+              "en": "The express gets to the capital an hour before the local train.",
+              "zh": "特快列车比普通列车早一小时到达首都。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "快递服务；快运服务",
+            "en": "a service that sends or transports things quickly"
+          },
+          "examples": [
+            {
+              "en": "The store offers express for customers who need their orders quickly.",
+              "zh": "这家商店为急需收到订单的顾客提供快递服务。"
+            }
+          ]
+        }
+      ],
+      "levels": {
+        "longman": {
+          "frequencyBand": 2
+        }
+      }
+    }
+  ]
+}

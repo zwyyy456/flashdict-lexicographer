@@ -1,0 +1,994 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "test",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "test"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "test"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "of knowledge/ability",
+            "zh": "知识；能力"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test on something"
+                },
+                {
+                  "text": "test in something"
+                },
+                {
+                  "text": "in a test"
+                },
+                {
+                  "text": "on a test"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "demanding",
+                    "difficult",
+                    "gruelling/​grueling"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "do",
+                    "sit",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + noun",
+                  "items": [
+                    "result",
+                    "score",
+                    "conditions"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the test",
+                    "on a/​the test",
+                    "test in"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "测验；考试",
+                "en": "a set of questions or tasks used to measure someone's knowledge or ability"
+              },
+              "examples": [
+                {
+                  "en": "Maya passed her driving test on her first try.",
+                  "zh": "玛雅第一次参加驾照考试就通过了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示参加考试用 take a test 或 do a test；pass a test 指考试及格或通过。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of health",
+            "zh": "健康"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test for something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "exhaustive",
+                    "extensive",
+                    "rigorous"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of tests",
+                  "items": [
+                    "number",
+                    "series"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "have",
+                    "undergo",
+                    "carry out"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + verb",
+                  "items": [
+                    "take place",
+                    "confirm something",
+                    "demonstrate something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + noun",
+                  "items": [
+                    "result",
+                    "data",
+                    "statistics"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "test for",
+                    "test on"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "（医疗上的）检查；化验",
+                "en": "a medical examination to check someone's health or find the cause of a problem"
+              },
+              "examples": [
+                {
+                  "en": "The doctor ordered a blood test to find out why Leo was so tired.",
+                  "zh": "医生让利奥验血，以查明他如此疲惫的原因。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of machine/product, etc.",
+            "zh": "机器、产品等"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "exhaustive",
+                    "extensive",
+                    "rigorous"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of tests",
+                  "items": [
+                    "number",
+                    "series"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "have",
+                    "undergo",
+                    "carry out"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + verb",
+                  "items": [
+                    "take place",
+                    "confirm something",
+                    "demonstrate something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + noun",
+                  "items": [
+                    "result",
+                    "data",
+                    "statistics"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "test for",
+                    "test on"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "试验；测试",
+                "en": "a procedure used to check whether something works properly, how well it works, or to learn more about it"
+              },
+              "examples": [
+                {
+                  "en": "The team ran several tests on the new water filter.",
+                  "zh": "团队对新的滤水器进行了多次测试。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of strength, etc.",
+            "zh": "实力等"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "good",
+                    "critical",
+                    "crucial"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "pose",
+                    "provide",
+                    "put somebody/​something to the test"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "test + noun",
+                  "items": [
+                    "case"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the acid test",
+                    "the litmus test",
+                    "stand the test of time"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "definition": {
+                "zh": "检验；考验",
+                "en": "a situation or event that shows how good or strong someone or something is"
+              },
+              "examples": [
+                {
+                  "en": "The long walk was a real test of their friendship.",
+                  "zh": "那次长途步行对他们的友谊是一次真正的考验。"
+                }
+              ],
+              "explanation": {
+                "en": "A test can be a situation that happens naturally, without anyone planning it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in cricket, etc.",
+            "zh": "板球等"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "（板球或橄榄球的）国家队间对抗赛",
+                "en": "a cricket or rugby match between two national teams, often one of a series"
+              },
+              "examples": [
+                {
+                  "en": "She watched the Test between England and Australia with her father.",
+                  "zh": "她和父亲一起观看了英格兰队与澳大利亚队之间的国际对抗赛。"
+                }
+              ],
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，常写作 Test，也称 Test match。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "医疗检测工具；检测试剂",
+                "en": "a piece of equipment used to check a person's health or physical condition"
+              },
+              "examples": [
+                {
+                  "en": "She bought a pregnancy test at the pharmacy.",
+                  "zh": "她在药店买了一支验孕棒。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "en": "an examination of someone's breath, blood or other bodily substance by the police to check whether they have done something illegal",
+                "zh": "警方为调查违法行为而进行的检查、检测（如呼气酒精检测）"
+              },
+              "examples": [
+                {
+                  "en": "The officer asked the driver to take a breath test at the roadside.",
+                  "zh": "警察要求那名司机在路边接受呼气酒精检测。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "put somebody/something to the test",
+          "senses": [
+            {
+              "definition": {
+                "zh": "使受考验；使受检验",
+                "en": "to put someone or something in a situation that shows their true qualities"
+              },
+              "examples": [
+                {
+                  "en": "The steep path put our new walking shoes to the test.",
+                  "zh": "陡峭的小路考验了我们的新徒步鞋。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "stand the test of time",
+          "senses": [
+            {
+              "definition": {
+                "zh": "经得起时间的考验",
+                "en": "to remain good, useful, or popular over a long period"
+              },
+              "examples": [
+                {
+                  "en": "The design has stood the test of time and still looks modern.",
+                  "zh": "这一设计经受住了时间的考验，如今看起来仍很现代。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "teach to the test",
+          "senses": [
+            {
+              "definition": {
+                "zh": "为考试而教学；实行应试教育",
+                "en": "to teach only what students need to pass a particular test"
+              },
+              "examples": [
+                {
+                  "en": "Teachers felt forced to teach to the test instead of encouraging wider reading.",
+                  "zh": "老师们觉得自己被迫为考试而教学，而不是鼓励学生广泛阅读。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "test"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "test"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "tests",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tests"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tests"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "tested",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "tested",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "testing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtestɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtestɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "knowledge/ability",
+            "zh": "知识；能力"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test somebody"
+                },
+                {
+                  "text": "test somebody on something"
+                },
+                {
+                  "text": "test somebody in something"
+                },
+                {
+                  "text": "test something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "测验；考查",
+                "en": "to use questions or tasks to find out what someone knows or can do"
+              },
+              "examples": [
+                {
+                  "en": "Dad tested me on the new words before my French lesson.",
+                  "zh": "爸爸在我上法语课前考了考我的新词。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "test well/badly"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "在知识或能力测试中表现得好／不好",
+                "en": "to perform well or badly in a test of knowledge or ability"
+              },
+              "examples": [
+                {
+                  "en": "Nina knows the material but does not always test well.",
+                  "zh": "妮娜掌握了这些内容，但考试时并不总能发挥好。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'test well', the person takes the test rather than gives it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "health",
+            "zh": "健康"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test somebody/something"
+                },
+                {
+                  "text": "test somebody/something for something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "adequately",
+                    "properly",
+                    "extensively"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "decide to",
+                    "attempt to",
+                    "seek to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "on"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "get something tested",
+                    "have something tested",
+                    "test negative/​positive"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "检查（身体）；化验（血液等）；检测是否服用了药物",
+                "en": "to examine someone's body or a substance from it to check their health, find a medical problem, or see whether they have taken a drug"
+              },
+              "examples": [
+                {
+                  "en": "The nurse tested his blood for signs of infection.",
+                  "zh": "护士检验了他的血液，看是否有感染的迹象。"
+                }
+              ],
+              "explanation": {
+                "en": "Testing someone for a condition does not mean they have it.",
+                "priority": "high"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "test + adj. (for something)"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "检测结果为；化验结果为",
+                "en": "to have a particular result from a medical examination"
+              },
+              "examples": [
+                {
+                  "en": "She tested negative for the virus and returned to work.",
+                  "zh": "她的病毒检测结果为阴性，于是回去上班了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用于 test positive 或 test negative，后可接 for 表示检测的疾病或物质。"
+                }
+              ],
+              "explanation": {
+                "en": "A positive result says the test found what it was looking for, while a negative result says it did not.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "machine/product/theory, etc.",
+            "zh": "机器、产品、理论等"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test something"
+                },
+                {
+                  "text": "test something on somebody/something"
+                },
+                {
+                  "text": "test something out"
+                },
+                {
+                  "text": "test (something) for something"
+                },
+                {
+                  "text": "test something against something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "adequately",
+                    "properly",
+                    "extensively"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + test",
+                  "items": [
+                    "decide to",
+                    "attempt to",
+                    "seek to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "for",
+                    "on"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "get something tested",
+                    "have something tested",
+                    "test negative/​positive"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "试验；检验；测试",
+                "en": "to try or examine something to see how well it works or to discover its qualities or what it contains"
+              },
+              "examples": [
+                {
+                  "en": "The engineers tested the bridge model in strong winds.",
+                  "zh": "工程师在强风条件下测试了桥梁模型。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'test something on someone', the person is used in the test of the thing.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "检测某种成分可说 test something for something；检测对象明确时也可直接说 test for something。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "test well/badly"
+                }
+              ],
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "（机器或产品）测试结果好／不好",
+                "en": "to perform well or badly when a machine or product is tested"
+              },
+              "examples": [
+                {
+                  "en": "The new battery tested well in cold weather.",
+                  "zh": "新电池在寒冷天气下的测试表现良好。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "strength, etc.",
+            "zh": "实力等"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "test somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "seriously",
+                    "severely",
+                    "sorely"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "考验；检验（能力、强度、耐心等）",
+                "en": "to challenge someone or something in a way that shows or demands strength, skill, patience or other abilities"
+              },
+              "examples": [
+                {
+                  "en": "Caring for three young children tested his patience.",
+                  "zh": "照顾三个年幼的孩子很考验他的耐心。"
+                }
+              ],
+              "explanation": {
+                "en": "Testing someone's patience does not mean that they lose it.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "test the waters",
+          "senses": [
+            {
+              "definition": {
+                "zh": "摸清情况；试探反应",
+                "en": "to find out what a situation is like before acting or deciding"
+              },
+              "examples": [
+                {
+                  "en": "The shop tested the waters by selling the new bread for one weekend.",
+                  "zh": "这家店先卖了一个周末的新面包，试探顾客的反应。"
+                }
+              ],
+              "explanation": {
+                "en": "You can test the waters by trying something on a small scale before deciding what to do next.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可说 test the water。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "tried and tested/tried and trusted/tried and true",
+          "senses": [
+            {
+              "definition": {
+                "zh": "经过考验的；可靠的",
+                "en": "used or relied on successfully before and known to work well"
+              },
+              "examples": [
+                {
+                  "en": "For the school play, we used a tried and tested way of making costumes.",
+                  "zh": "为了学校演出，我们用了一种经过实践检验的服装制作方法。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "tried and tested、tried and trusted 为英式英语；tried and true 为北美英语。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

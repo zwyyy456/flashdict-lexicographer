@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "pass down",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "pass something down",
+          "senses": [
+            {
+              "relations": [
+                {
+                  "type": "synonym",
+                  "text": "hand down",
+                  "lookup": "hand-down"
+                }
+              ],
+              "grammar": {
+                "voice": "often_passive"
+              },
+              "definition": {
+                "zh": "将……传给后代；使世代相传",
+                "en": "to give or teach something to younger people so that they can pass it on to later generations"
+              },
+              "examples": [
+                {
+                  "en": "The recipe has been passed down through our family for generations.",
+                  "zh": "这个食谱在我们家传了好几代。"
+                },
+                {
+                  "en": "She passed down the craft to her grandchildren.",
+                  "zh": "她把这门手艺传给了孙辈。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'down' refers to later generations, not a lower place.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

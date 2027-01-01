@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "age",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eɪdʒ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "at the age of…"
+            },
+            {
+              "text": "from the age of…"
+            },
+            {
+              "text": "between the ages of…"
+            },
+            {
+              "text": "under/over the age of…"
+            },
+            {
+              "text": "for your age"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "early",
+                "tender",
+                "young"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + age",
+              "items": [
+                "attain",
+                "get to",
+                "live to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "age + noun",
+              "items": [
+                "group",
+                "range",
+                "limit"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the age",
+                "between the ages",
+                "by the age"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the age of consent",
+                "somebody’s own age",
+                "years of age"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "年龄；存在的年数",
+            "en": "the number of years a person has lived or a thing has existed"
+          },
+          "examples": [
+            {
+              "en": "Children of all ages helped plant the trees.",
+              "zh": "各个年龄段的孩子都帮忙种了树。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "日常询问年龄通常用 how old。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "for ages"
+            },
+            {
+              "text": "ages ago"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + ages/​an age",
+              "items": [
+                "spend",
+                "take"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "absolutely ages",
+                "ages ago",
+                "for ages"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ],
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "很长时间；很久",
+            "en": "a very long time"
+          },
+          "examples": [
+            {
+              "en": "We waited ages for the bus in the rain.",
+              "zh": "我们在雨中等了很久的公共汽车。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法，尤其常见于英式英语；通常用 ages，也可用 an age。"
+            }
+          ],
+          "explanation": {
+            "en": "Ages means a long time, but it does not have to mean many years.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "middle",
+                "old"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + age",
+              "items": [
+                "reach",
+                "settle into"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in middle age",
+                "in old age"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "年龄段；人生阶段",
+            "en": "a particular period in a person's life"
+          },
+          "examples": [
+            {
+              "en": "She took up painting in middle age.",
+              "zh": "她到了中年才开始学画画。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "through the ages"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "another",
+                "bygone",
+                "different"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during the… age",
+                "in a/​the age",
+                "through the ages"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "in this day and age"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（历史上的）时代，时期",
+            "en": "a particular period of history"
+          },
+          "examples": [
+            {
+              "en": "The museum shows how people lived in the Stone Age.",
+              "zh": "这家博物馆展示了石器时代人们的生活。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "with age"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "年老；陈旧；老化",
+            "en": "the state of being old"
+          },
+          "examples": [
+            {
+              "en": "The paper had turned yellow with age.",
+              "zh": "纸张因年久而泛黄了。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（地质年代的）期",
+            "en": "a division of an epoch in the history of the Earth"
+          },
+          "examples": [
+            {
+              "en": "This age was part of a much longer epoch.",
+              "zh": "这个期是一个长得多的世的一部分。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "地质学用语；期是世的下一级地质年代单位。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "en": "the age at which the law allows someone to do a particular thing",
+            "zh": "法定年龄（依法可从事某项活动的年龄）"
+          },
+          "examples": [
+            {
+              "en": "You must be of age to sign the contract yourself.",
+              "zh": "你必须达到法定年龄才能自行签署这份合同。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be/act your age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "行为与年龄相称；别再孩子气",
+                "en": "to behave as someone your age should, rather than like a much younger person"
+              },
+              "examples": [
+                {
+                  "en": "Stop throwing food and act your age!",
+                  "zh": "别扔食物了，举止成熟点！"
+                }
+              ],
+              "explanation": {
+                "en": "When you tell someone to act their age, you are criticizing their behavior as childish.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "come of age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "达到法定成年年龄",
+                "en": "to reach the age when you have the legal rights and duties of an adult"
+              },
+              "examples": [
+                {
+                  "en": "When Maya came of age, she could make her own legal decisions.",
+                  "zh": "玛雅达到法定成年年龄后，就可以自己作出法律决定了。"
+                }
+              ]
+            },
+            {
+              "definition": {
+                "zh": "成熟；达到为人认可和重视的阶段",
+                "en": "to reach a stage of development when people accept and value it"
+              },
+              "examples": [
+                {
+                  "en": "The art form came of age when major museums began to show it.",
+                  "zh": "随着各大博物馆开始展出这种艺术形式，它逐渐成熟并得到认可。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, coming of age is about development and recognition, not a person's legal age.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "feel your age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "感到自己上年纪了",
+                "en": "to realize you are getting old, especially when you are with younger people"
+              },
+              "examples": [
+                {
+                  "en": "I felt my age when none of the younger staff knew the song.",
+                  "zh": "年轻员工没有一个知道这首歌，我顿时觉得自己上年纪了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the grand old age (of…)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "高龄",
+                "en": "a great age"
+              },
+              "examples": [
+                {
+                  "en": "Her grandfather reached the grand old age of 102.",
+                  "zh": "她的祖父活到了102岁高龄。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "有时也用来幽默或反讽地指并不大的年纪。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "in this day and age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在当今时代；在今天",
+                "en": "now, in the modern world"
+              },
+              "examples": [
+                {
+                  "en": "In this day and age, many jobs can be done from home.",
+                  "zh": "在当今时代，很多工作都可以在家完成。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase can show surprise or disapproval that something happens in modern times.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "look your age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "容貌与实际年龄相当",
+                "en": "to have an appearance that matches your actual age"
+              },
+              "examples": [
+                {
+                  "en": "He is fifty, but he doesn't look his age.",
+                  "zh": "他五十岁了，但看起来不像这个年纪的人。"
+                }
+              ],
+              "explanation": {
+                "en": "If someone doesn't look their age, they may look either younger or older than they are.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "of advanced years | somebody’s advanced age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "年事已高；高龄",
+                "en": "used as a polite way to say that someone is very old"
+              },
+              "examples": [
+                {
+                  "en": "Despite her advanced age, Mrs Lee still tends her own garden.",
+                  "zh": "尽管年事已高，李太太仍然自己打理花园。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "委婉说法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "of a certain age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "年纪不轻的；中年的",
+                "en": "no longer young, but not yet old"
+              },
+              "examples": [
+                {
+                  "en": "The club is popular with people of a certain age who remember its early days.",
+                  "zh": "这家俱乐部很受一些中年人的欢迎，他们还记得它初创时的样子。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase refers to someone's age without saying exactly how old they are.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/the ripe old age (of…)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "高龄",
+                "en": "an age that is considered very old"
+              },
+              "examples": [
+                {
+                  "en": "Our cat lived to the ripe old age of twenty.",
+                  "zh": "我们的猫活到了二十岁的高龄。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "under age",
+          "senses": [
+            {
+              "definition": {
+                "zh": "未到从事某事的法定年龄",
+                "en": "not legally old enough to do a particular thing"
+              },
+              "examples": [
+                {
+                  "en": "The bar refused to serve him because he was under age.",
+                  "zh": "酒吧因他未到法定饮酒年龄而拒绝向他售酒。"
+                }
+              ],
+              "explanation": {
+                "en": "Someone can be under age for one activity but old enough for another.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "eɪdʒ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "eɪdʒ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "ages",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈeɪdʒɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈeɪdʒɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "aged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "eɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "eɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "aged",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "eɪdʒd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "eɪdʒd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "aging",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈeɪdʒɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈeɪdʒɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "a lot",
+                "really",
+                "a little"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "变老；老化",
+            "en": "to become older"
+          },
+          "examples": [
+            {
+              "en": "Like all living things, trees age over time.",
+              "zh": "和所有生物一样，树木也会随着时间推移而衰老。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "age somebody"
+            },
+            {
+              "text": "age something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "a lot",
+                "really",
+                "a little"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使）看起来、感觉或显得更老",
+            "en": "to look, feel or seem older, or to make someone or something seem older"
+          },
+          "examples": [
+            {
+              "en": "The years of worry had aged him.",
+              "zh": "多年的忧虑使他显得苍老了。"
+            }
+          ],
+          "explanation": {
+            "en": "If something ages you, it can make you look older without changing your actual age.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "age something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "a lot",
+                "really",
+                "a little"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "（使食物或酒）熟成，陈化",
+            "en": "to develop a better taste over time, or to let food or drink do this"
+          },
+          "examples": [
+            {
+              "en": "The maker ages the cheese for six months before selling it.",
+              "zh": "制作商让奶酪熟成六个月后再出售。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

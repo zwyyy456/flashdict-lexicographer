@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "investigate",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɪnˈvestɪɡeɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɪnˈvestɪɡeɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "investigates",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "investigated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "investigated",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "investigating",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɪnˈvestɪɡeɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "investigate something"
+            },
+            {
+              "text": "investigate what, how, etc…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "closely",
+                "in detail"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + investigate",
+              "items": [
+                "ask somebody to",
+                "be called in to",
+                "decide to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "调查，侦查（事件、案件等，以查明真相或经过）",
+            "en": "to examine the facts of an event or situation to find out what happened or why"
+          },
+          "examples": [
+            {
+              "en": "Police are investigating how the fire started.",
+              "zh": "警方正在调查火灾是如何发生的。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "investigate somebody for something"
+            },
+            {
+              "text": "investigate somebody over something"
+            },
+            {
+              "text": "investigate somebody"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "调查（某人的品行、活动等）",
+            "en": "to try to find out about someone's character or activities"
+          },
+          "examples": [
+            {
+              "en": "The company investigated the manager over claims that he had taken money from clients.",
+              "zh": "有人指控那位经理拿了客户的钱，公司对此展开了调查。"
+            }
+          ],
+          "explanation": {
+            "en": "If someone is investigated, this does not mean they have done anything wrong.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "investigate something"
+            },
+            {
+              "text": "investigate how, what, etc…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "closely",
+                "in detail"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + investigate",
+              "items": [
+                "ask somebody to",
+                "be called in to",
+                "decide to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "研究，调查（课题或问题）",
+            "en": "to study a subject or problem to learn facts about it"
+          },
+          "examples": [
+            {
+              "en": "The researchers investigated how noise affects children's sleep.",
+              "zh": "研究人员研究了噪声如何影响儿童的睡眠。"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "日常英语中，表示调查某事时常用 look into。"
+        }
+      ]
+    }
+  ]
+}

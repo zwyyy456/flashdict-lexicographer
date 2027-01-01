@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "species",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈspiːʃiːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈspiːʃiːz"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "species"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "species of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "living",
+                "extinct",
+                "common"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "species + verb",
+              "items": [
+                "be found",
+                "grow",
+                "live"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "species of"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a member of a species"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "物种，种（能相互繁殖并产生健康后代的生物类群，分类等级低于属，有拉丁学名）",
+            "en": "a group of living things that can produce healthy young together, below a genus and with a Latin name"
+          },
+          "examples": [
+            {
+              "en": "This species of frog lays its eggs on leaves above streams.",
+              "zh": "这种蛙把卵产在溪流上方的树叶上。"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "species 单复数同形。"
+        }
+      ]
+    }
+  ]
+}

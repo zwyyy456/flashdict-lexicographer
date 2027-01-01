@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "paragraph",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈpærəɡrɑːf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈpærəɡræf"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "new",
+                "introductory",
+                "opening"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + paragraph",
+              "items": [
+                "begin",
+                "start",
+                "read"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "paragraph + verb",
+              "items": [
+                "describe something",
+                "explain something",
+                "say something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the paragraph",
+                "in accordance with paragraph 3, etc.",
+                "under paragraph 9, etc."
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "段；段落：文章中另起一行的一部分，通常由讨论同一主题的几个句子组成",
+            "en": "a part of a piece of writing that starts on a new line and usually has several sentences about one subject"
+          },
+          "examples": [
+            {
+              "en": "In the final paragraph, the writer explains why the old bridge should be saved.",
+              "zh": "在最后一段，作者解释了为什么应该保留这座老桥。"
+            }
+          ],
+          "explanation": {
+            "en": "A paragraph can have just one sentence.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

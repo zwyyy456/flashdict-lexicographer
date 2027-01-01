@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 4,
+  "type": "phrasal_verb",
+  "headword": "point to",
+  "lexemes": [
+    {
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "pattern": "point to something",
+          "senses": [
+            {
+              "definition": {
+                "zh": "指出，提及（重要的事或原因）",
+                "en": "to mention something because you think it is important or explains a situation"
+              },
+              "examples": [
+                {
+                  "en": "The mayor pointed to rising costs as a reason for closing the pool.",
+                  "zh": "市长指出，成本上涨是关闭游泳池的一个原因。"
+                },
+                {
+                  "en": "She pointed to the fact that many students had no internet access at home.",
+                  "zh": "她提到许多学生在家无法上网这一事实。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, you point to something by mentioning it as an important fact or reason.",
+                "priority": "high"
+              }
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "clearly",
+                    "directly"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + point to",
+                  "items": [
+                    "seem to"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "表明；暗示；预示",
+                "en": "to suggest that something is true or likely to happen"
+              },
+              "examples": [
+                {
+                  "en": "The empty shelves point to a shortage of supplies.",
+                  "zh": "空空的货架表明物资短缺。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, something points to a fact or result when it suggests that it is true or likely.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

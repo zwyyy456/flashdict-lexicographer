@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "evening",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈiːvnɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈiːvnɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the evening"
+            },
+            {
+              "text": "for the evening"
+            },
+            {
+              "text": "on the evening of"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "this",
+                "tomorrow",
+                "yesterday"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + evening",
+              "items": [
+                "spend",
+                "begin",
+                "start"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "evening + verb",
+              "items": [
+                "progress",
+                "wear on"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "evening + noun",
+              "items": [
+                "light",
+                "sky",
+                "star"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during the evening",
+                "for an/​the evening",
+                "in the evening"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an evening off",
+                "an evening out",
+                "good evening"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "傍晚；晚上",
+            "en": "the part of the day between afternoon and the time you go to bed"
+          },
+          "examples": [
+            {
+              "en": "We sat outside until the evening grew cool.",
+              "zh": "我们坐在外面，直到晚上天气变凉。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gala",
+                "musical",
+                "social"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + evening",
+              "items": [
+                "hold",
+                "host",
+                "open"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "evening + noun",
+              "items": [
+                "clothes",
+                "dress",
+                "gown"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during the evening",
+                "for the evening"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "晚会；晚间活动",
+            "en": "an event of a particular kind held in the evening"
+          },
+          "examples": [
+            {
+              "en": "The library is hosting an evening of poetry and music.",
+              "zh": "图书馆将举办一场诗歌音乐晚会。"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "表示在晚上用 in the evening；表示在星期几的晚上用 on Monday evening 等；this evening、tomorrow evening 和 yesterday evening 前通常不加介词。"
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "good evening",
+          "senses": [
+            {
+              "definition": {
+                "zh": "晚上好（晚上见面时的问候语）",
+                "en": "used to greet someone when you meet them in the evening"
+              },
+              "examples": [
+                {
+                  "en": "Good evening, Ms Li. It's lovely to see you.",
+                  "zh": "晚上好，李女士。很高兴见到您。"
+                }
+              ],
+              "explanation": {
+                "en": "Unlike good evening, good night is usually said when leaving or going to bed.",
+                "priority": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "interjection",
+      "labels": {
+        "register": [
+          "informal"
+        ]
+      },
+      "senses": [
+        {
+          "definition": {
+            "zh": "晚上好（非正式问候语）",
+            "en": "used as an informal greeting when you meet someone in the evening"
+          },
+          "examples": [
+            {
+              "en": "Evening, Sam! Did you find the house all right?",
+              "zh": "晚上好，萨姆！你顺利找到这栋房子了吗？"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式场合中，evening 可单独用作问候语，相当于 good evening。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

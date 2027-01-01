@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "crowded",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkraʊdɪd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkraʊdɪd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "crowded with somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "become",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "with"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "人多的；拥挤的",
+            "en": "having a lot of people, sometimes too many"
+          },
+          "examples": [
+            {
+              "en": "The bus was crowded with people going to work.",
+              "zh": "公交车上挤满了去上班的人。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "crowded (with something)"
+            }
+          ],
+          "definition": {
+            "zh": "充满（事物）的；挤满的",
+            "en": "filled with a lot of things"
+          },
+          "examples": [
+            {
+              "en": "The shelves were crowded with jars of spices.",
+              "zh": "架子上摆满了一罐罐香料。"
+            }
+          ],
+          "explanation": {
+            "en": "Crowded can also describe a schedule filled with activities.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "birthday",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈbɜːθdeɪ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈbɜːrθdeɪ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "last",
+                "next"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + birthday",
+              "items": [
+                "have",
+                "spend",
+                "celebrate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "birthday + noun",
+              "items": [
+                "gift",
+                "present",
+                "card"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for your birthday",
+                "on your birthday"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "happy birthday!",
+                "wish somebody a happy birthday"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "生日",
+            "en": "the day each year that falls on the same date as the day you were born"
+          },
+          "examples": [
+            {
+              "en": "Maya invited her cousins to dinner on her birthday.",
+              "zh": "玛雅在生日那天请表亲们一起吃晚饭。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（机构的）诞生日；（事件的）周年纪念日",
+            "en": "a date that is an exact number of years after an organization began or an event first happened"
+          },
+          "examples": [
+            {
+              "en": "The town library is celebrating its fiftieth birthday this week.",
+              "zh": "镇图书馆本周正庆祝建馆五十周年。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "in your birthday suit",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "humorous"
+                ]
+              },
+              "definition": {
+                "zh": "一丝不挂；光着身子",
+                "en": "not wearing any clothes"
+              },
+              "examples": [
+                {
+                  "en": "The little boy ran out of the bathroom in his birthday suit.",
+                  "zh": "小男孩一丝不挂地从浴室里跑了出来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "幽默用法。"
+                }
+              ],
+              "explanation": {
+                "en": "You can be in your birthday suit on any day of the year.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

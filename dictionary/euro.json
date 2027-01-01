@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "euro",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈjʊərəʊ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈjʊrəʊ"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "euros"
+          },
+          {
+            "text": "euro"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in euros"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "欧元（欧盟某些国家的货币单位）",
+            "en": "the unit of money used in some European Union countries"
+          },
+          "examples": [
+            {
+              "en": "The ticket costs twelve euros.",
+              "zh": "这张票十二欧元。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "欧元货币体系；欧元对其他货币的比值",
+            "en": "the money system based on euros, or its value against the money of other countries"
+          },
+          "examples": [
+            {
+              "en": "The country joined the euro in 2002.",
+              "zh": "该国于2002年加入欧元区。"
+            },
+            {
+              "en": "The euro rose against the dollar today.",
+              "zh": "今天欧元对美元升值了。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于金融语境，通常说 the euro。"
+            }
+          ],
+          "explanation": {
+            "en": "If the euro rises against another currency, one euro is worth more of that currency.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

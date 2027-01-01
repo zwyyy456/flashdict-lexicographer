@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fold",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fəʊld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fəʊld"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "folds",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəʊldz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fəʊldz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "folded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfəʊldɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfəʊldɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "folded",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfəʊldɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfəʊldɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "folding",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfəʊldɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfəʊldɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "fold in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "fold into"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "fold something"
+            },
+            {
+              "text": "fold something up"
+            },
+            {
+              "text": "fold something down"
+            },
+            {
+              "text": "fold something back"
+            },
+            {
+              "text": "fold something over"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "neatly",
+                "gently"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "into"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "折叠；对折",
+            "en": "to bend paper, cloth, or another material so that one part lies over another"
+          },
+          "examples": [
+            {
+              "en": "Mina folded the letter in half before putting it in the envelope.",
+              "zh": "米娜把信对折后放进信封。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "fold something away"
+            },
+            {
+              "text": "fold something down"
+            },
+            {
+              "text": "fold something up"
+            },
+            {
+              "text": "fold up"
+            },
+            {
+              "text": "fold away"
+            },
+            {
+              "text": "fold down"
+            },
+            {
+              "text": "fold out"
+            },
+            {
+              "text": "+ adj."
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "折小；叠平；可折小；可叠平",
+            "en": "to bend something, or be able to bend, into a smaller or flatter shape for storage or carrying"
+          },
+          "examples": [
+            {
+              "en": "The table folds flat, so we can store it behind the door.",
+              "zh": "这张桌子可以叠平，所以我们能把它放在门后。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "fold A in B"
+            },
+            {
+              "text": "fold B around/round/over A"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "包；裹",
+            "en": "to wrap something around a person or thing"
+          },
+          "examples": [
+            {
+              "en": "He folded soft paper around each glass ornament.",
+              "zh": "他用软纸把每件玻璃饰品包起来。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'fold A in B' and 'fold B around A', B goes around A.",
+            "priority": "high"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "倒闭；停演；结束",
+            "en": "to close or stop operating because of a lack of success"
+          },
+          "examples": [
+            {
+              "en": "The local theatre company folded after selling too few tickets.",
+              "zh": "当地剧团因票房惨淡而解散了。"
+            }
+          ],
+          "patterns": [
+            {
+              "text": "fold up"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "fold your arms",
+          "senses": [
+            {
+              "definition": {
+                "zh": "双臂交叉在胸前",
+                "en": "to hold your arms against your body with one over the other"
+              },
+              "examples": [
+                {
+                  "en": "Ben folded his arms and waited for an answer.",
+                  "zh": "本双臂交叉在胸前，等待答复。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "fold your hands",
+          "senses": [
+            {
+              "definition": {
+                "zh": "双手合拢（常十指交叉）",
+                "en": "to hold your hands together, usually with the fingers crossed"
+              },
+              "examples": [
+                {
+                  "en": "She folded her hands in her lap during the meeting.",
+                  "zh": "开会时，她十指交叉放在膝上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "fold somebody in your arms",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "literary"
+                ]
+              },
+              "definition": {
+                "zh": "拥抱；搂住",
+                "en": "to put your arms around someone and hold them close"
+              },
+              "examples": [
+                {
+                  "en": "He folded his daughter in his arms when she came home.",
+                  "zh": "女儿回家时，他把她搂进怀里。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "文学用语。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fəʊld"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fəʊld"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "loose",
+                "soft",
+                "deep"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fold",
+              "items": [
+                "be hidden behind",
+                "be hidden by",
+                "be hidden in"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in a/​the fold",
+                "fold in"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "folds of flesh",
+                "folds of skin"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_plural"
+          },
+          "definition": {
+            "zh": "褶；褶层；折叠部分",
+            "en": "a part of cloth, skin, or other material that lies or hangs over another part"
+          },
+          "examples": [
+            {
+              "en": "The ring was hidden in the folds of her dress.",
+              "zh": "戒指藏在她连衣裙的褶层里。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "along the fold",
+                "on either side of the fold",
+                "fold in"
+              ]
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "褶痕；折线",
+            "en": "a line made by folding something, or showing where it should be folded"
+          },
+          "examples": [
+            {
+              "en": "Draw a star on each side of the fold in the paper.",
+              "zh": "在纸的折痕两侧各画一颗星。"
+            }
+          ],
+          "explanation": {
+            "en": "A fold can be the line where material bends, rather than the part that lies over another part.",
+            "priority": "medium"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "畜栏；羊圈",
+            "en": "an area in a field with a fence or wall where animals, especially sheep, are kept safe"
+          },
+          "examples": [
+            {
+              "en": "The farmer led the sheep into the fold before dark.",
+              "zh": "天黑前，农场主把羊赶进了羊圈。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "international"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + the fold",
+              "items": [
+                "join",
+                "leave",
+                "come back into"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "within a/​the fold"
+              ]
+            }
+          ],
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "志同道合的人；信仰相同的群体",
+            "en": "a group of people who share the same ideas or beliefs"
+          },
+          "examples": [
+            {
+              "en": "After years away, she returned to the fold and joined the group again.",
+              "zh": "离开多年后，她回归了这个志同道合的群体，重新加入了他们。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（地壳岩层的）褶皱",
+            "en": "a bend in layers of rock in the earth's crust"
+          },
+          "examples": [
+            {
+              "en": "The fold in the rock layers was clearly visible on the cliff.",
+              "zh": "峭壁上的岩层褶皱清晰可见。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          },
+          "definition": {
+            "zh": "山坳；山洼",
+            "en": "a hollow area among hills or mountains"
+          },
+          "examples": [
+            {
+              "en": "A small village lay in a fold among the hills.",
+              "zh": "一座小村庄坐落在群山间的山坳里。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "above/below the fold",
+          "senses": [
+            {
+              "definition": {
+                "zh": "在（报纸或网页）最显眼／不显眼的部分",
+                "en": "in the part of a newspaper or web page that is immediately visible (above), or in the part that is not immediately visible (below)"
+              },
+              "examples": [
+                {
+                  "en": "The main story was above the fold on the front page.",
+                  "zh": "头条新闻位于报纸头版折线以上的显眼位置。"
+                },
+                {
+                  "en": "The sign-up button was below the fold, so visitors had to scroll down to find it.",
+                  "zh": "注册按钮位于网页首屏下方，访客必须向下滚动才能找到。"
+                }
+              ],
+              "explanation": {
+                "en": "On a web page, 'above the fold' means visible without scrolling, while 'below the fold' means you need to scroll to see it.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

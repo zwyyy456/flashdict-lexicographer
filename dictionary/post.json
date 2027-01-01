@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "post",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pəʊst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "poʊst"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "letters",
+            "zh": "信函"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "by post"
+                },
+                {
+                  "text": "in the post"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "first-class",
+                    "second-class",
+                    "registered"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "by post",
+                    "in the post"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "by return of post"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "邮政；邮递",
+                "en": "the system for sending and delivering letters and packages"
+              },
+              "examples": [
+                {
+                  "en": "We sent the documents by post.",
+                  "zh": "我们把文件邮寄出去了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义主要用于英式英语；美式英语通常用 mail。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "first",
+                    "last"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "check",
+                    "open"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "post + noun",
+                  "items": [
+                    "box"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "邮件；信件；包裹",
+                "en": "letters and packages sent or delivered to someone"
+              },
+              "examples": [
+                {
+                  "en": "There was a small parcel in the post today.",
+                  "zh": "今天的邮件里有一个小包裹。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义主要用于英式英语；美式英语通常用 mail。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "in the post"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "first",
+                    "second",
+                    "last"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "catch",
+                    "miss"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable",
+                "number": "singular_only"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "收发邮件的时间；邮班",
+                "en": "a time during the day when letters are collected or delivered"
+              },
+              "examples": [
+                {
+                  "en": "If you hurry, you can catch the last post.",
+                  "zh": "你快一点就能赶上最后一班收信。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "The last post can be the last collection or the last delivery of the day.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "internet",
+            "zh": "互联网"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post about somebody/something"
+                },
+                {
+                  "text": "post by somebody"
+                },
+                {
+                  "text": "post from somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "blog",
+                    "earlier",
+                    "original"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "make",
+                    "write",
+                    "read"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "post + verb",
+                  "items": [
+                    "be entitled something",
+                    "be titled something"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "post about",
+                    "post on"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "帖子；博文",
+                "en": "a message in an online discussion or a piece of writing on a blog"
+              },
+              "examples": [
+                {
+                  "en": "Her latest post explains how she grew tomatoes on her balcony.",
+                  "zh": "她最新的博文讲述了她如何在阳台上种番茄。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "job",
+            "zh": "工作"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "senior",
+                    "full-time",
+                    "part-time"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "apply for",
+                    "get",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "post as",
+                    "post of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "职位；职务",
+                "en": "a job, especially an important one in a large organization"
+              },
+              "examples": [
+                {
+                  "en": "She applied for the post of head teacher.",
+                  "zh": "她申请了校长一职。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, a post is a job, rather than the place where someone works.",
+                "priority": "medium"
+              }
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "senior",
+                    "full-time",
+                    "part-time"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "apply for",
+                    "get",
+                    "take"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "post as",
+                    "post of"
+                  ]
+                }
+              ],
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "派驻；外派任命",
+                "en": "the act of sending someone to work in a particular place"
+              },
+              "examples": [
+                {
+                  "en": "For her first overseas post, the ministry sent her to Kenya for two years.",
+                  "zh": "她第一次被派驻海外时，部里派她去肯尼亚工作了两年。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示“派驻”时，英式英语通常用名词 posting，派驻地点可用 to 引出。例如 The officer's posting to the island was confirmed last week.（那名官员被派驻到岛上的任命上周得到了确认。）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for soldier/guard",
+            "zh": "士兵；警卫"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "army",
+                    "police",
+                    "command"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "take up",
+                    "desert"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at your post"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "岗位；哨位；哨所；关卡",
+                "en": "a place where someone, especially a soldier or guard, is stationed for work, including a place for guarding or checking people or goods"
+              },
+              "examples": [
+                {
+                  "en": "The guard stayed at his post all night.",
+                  "zh": "卫兵整晚都守在岗位上。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也用于具体守卫或检查地点，如 border post（边境哨所）、customs post（海关关卡）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "wood/metal",
+            "zh": "木头；金属"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "fence",
+                    "finishing",
+                    "winning"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be pipped at the post",
+                    "pip somebody/​something to the post"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "柱；桩；标志杆",
+                "en": "an upright piece of wood or metal in the ground, often supporting something"
+              },
+              "examples": [
+                {
+                  "en": "We tied the gate to a wooden post.",
+                  "zh": "我们把大门系在一根木桩上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "end of race",
+            "zh": "速度比赛终点"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "finishing",
+                    "winning"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "be pipped at the post",
+                    "pip somebody/​something to the post"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（尤指赛马的）终点；终点标志",
+                "en": "the place or mark at the end of a race, especially a horse race"
+              },
+              "examples": [
+                {
+                  "en": "Her horse reached the post just ahead of the others.",
+                  "zh": "她的马以微弱优势领先其他马到达终点。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "football",
+            "zh": "足球"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "near",
+                    "far"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + post",
+                  "items": [
+                    "hit"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "球门柱",
+                "en": "one of the two upright supports at the sides of a goal"
+              },
+              "examples": [
+                {
+                  "en": "The coach showed the goalkeeper how to protect her near post.",
+                  "zh": "教练向守门员示范了如何守住近门柱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "报（用于某些报纸的名称）",
+                "en": "a word used in the names of some newspapers"
+              },
+              "examples": [
+                {
+                  "en": "She read about the election in The Washington Post.",
+                  "zh": "她在《华盛顿邮报》上读到了有关选举的报道。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be driven, pushed, etc. from pillar to post",
+          "senses": [
+            {
+              "definition": {
+                "zh": "被迫四处奔波却一无所获；到处碰壁",
+                "en": "to be sent from one person or place to another without getting a result"
+              },
+              "examples": [
+                {
+                  "en": "He was sent from pillar to post when he tried to get his payment back.",
+                  "zh": "他想拿回付款，却被支来支去，始终没有结果。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(as) deaf as a post",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "聋得厉害；几乎什么也听不见",
+                "en": "completely or very nearly unable to hear"
+              },
+              "examples": [
+                {
+                  "en": "Without his hearing aids, my grandfather is as deaf as a post.",
+                  "zh": "我爷爷不戴助听器就什么也听不见。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ],
+              "explanation": {
+                "en": "This can also mean that someone can hear only a little.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pəʊst"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "poʊst"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "posts",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "pəʊsts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "posted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpəʊstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "posted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpəʊstɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "posting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈpəʊstɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "letters",
+            "zh": "信函"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post something"
+                },
+                {
+                  "text": "post something off"
+                },
+                {
+                  "text": "post something to somebody"
+                },
+                {
+                  "text": "post somebody something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "邮寄；寄出",
+                "en": "to send a letter or package to someone by post"
+              },
+              "examples": [
+                {
+                  "en": "I posted the parcel to my sister yesterday.",
+                  "zh": "我昨天把包裹寄给了姐姐。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于英式英语；美式英语通常用 mail。"
+                }
+              ],
+              "explanation": {
+                "en": "Posting something does not mean it has already arrived.",
+                "priority": "medium"
+              }
+            },
+            {
+              "patterns": [
+                {
+                  "text": "post something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "把（信件等）投入邮筒",
+                "en": "to put a letter or package into a postbox"
+              },
+              "examples": [
+                {
+                  "en": "She posted the letter in the box outside the station.",
+                  "zh": "她把信投进了车站外的邮筒。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义用于英式英语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "something through hole",
+            "zh": "塞入孔中"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post something + adv./prep."
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "把……从开口放入容器",
+                "en": "to put something through an opening into a container"
+              },
+              "examples": [
+                {
+                  "en": "The children posted coins through the slot in the collection box.",
+                  "zh": "孩子们把硬币从募捐箱的投币口放了进去。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "give information",
+            "zh": "发布信息"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post something on something"
+                },
+                {
+                  "text": "post something"
+                },
+                {
+                  "text": "post on something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（在网站上）发布；发帖",
+                "en": "to put information or pictures on a website"
+              },
+              "examples": [
+                {
+                  "en": "He posted a photo of the finished cake on his blog.",
+                  "zh": "他在博客上发布了一张做好的蛋糕的照片。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "post something"
+                },
+                {
+                  "text": "be posted + adj."
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "公开发布；正式公布",
+                "en": "to announce information officially or publicly, especially financial news or a warning"
+              },
+              "examples": [
+                {
+                  "en": "The company posted a loss of two million dollars for the year.",
+                  "zh": "公司公布了当年两百万美元的亏损。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'post' does not have to mean putting the information online.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "somebody for job",
+            "zh": "委派"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be posted + adv./prep."
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "派驻；调派",
+                "en": "to send someone to work in a place for a period of time"
+              },
+              "examples": [
+                {
+                  "en": "After her training, she was posted to the embassy in Madrid.",
+                  "zh": "培训结束后，她被派驻到马德里的大使馆工作。"
+                }
+              ],
+              "explanation": {
+                "en": "The person who is posted is the one sent to work somewhere.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "soldier/guard",
+            "zh": "士兵；警卫"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be posted + adv./prep."
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "使驻守；布置……站岗",
+                "en": "to put someone in a place to guard a building or area"
+              },
+              "examples": [
+                {
+                  "en": "Two soldiers were posted at the entrance to the camp.",
+                  "zh": "两名士兵被派到营地入口处站岗。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "public notice",
+            "zh": "公告"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be posted + adv./prep."
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive",
+                "voice": "often_passive"
+              },
+              "definition": {
+                "zh": "张贴（告示等）",
+                "en": "to put a notice in a public place for people to see"
+              },
+              "examples": [
+                {
+                  "en": "A notice about the road closure was posted on the village board.",
+                  "zh": "村里的公告栏上贴出了一则道路封闭通知。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也说 post something up，如 post up a notice（张贴告示）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "pay money to court",
+            "zh": "向法院交款"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "post bail/(a) bond"
+                }
+              ],
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "labels": {
+                "region": [
+                  "especially North American English"
+                ]
+              },
+              "definition": {
+                "zh": "交付（保释金）",
+                "en": "to provide a court with the required bail money so that an accused person can be released pending trial"
+              },
+              "examples": [
+                {
+                  "en": "Her family posted bail, and she left jail to await her trial.",
+                  "zh": "她的家人交了保释金，她得以离开监狱等候审判。"
+                }
+              ],
+              "explanation": {
+                "en": "The person who pays may be different from the person who goes free.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "keep somebody posted (about/on something)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "及时向某人通报；定期告知某人最新进展",
+                "en": "to regularly give someone the latest information about a situation"
+              },
+              "examples": [
+                {
+                  "en": "Please keep me posted on your mother's recovery.",
+                  "zh": "请随时告诉我你母亲的康复情况。"
+                }
+              ],
+              "explanation": {
+                "en": "The person you keep posted gets the information from you.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "post something through somebody's door/letterbox",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "en": "to push something through the mail slot in someone's door",
+                "zh": "把东西从某人家门上的投信口塞进去"
+              },
+              "examples": [
+                {
+                  "en": "No one was home, so I posted the invitation through their letterbox.",
+                  "zh": "他们家没人，我就把请柬从门上的投信口塞了进去。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "be posted missing",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "en": "for a soldier to be officially reported missing",
+                "zh": "（指士兵）被正式宣布失踪"
+              },
+              "examples": [
+                {
+                  "en": "Two soldiers were posted missing after the patrol.",
+                  "zh": "巡逻结束后，两名士兵被正式宣布失踪。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

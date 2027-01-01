@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "injured",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪndʒəd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪndʒərd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "lie",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "badly",
+                "critically",
+                "gravely"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "受伤的；有伤的",
+            "en": "physically hurt or having damage to part of the body"
+          },
+          "examples": [
+            {
+              "en": "The injured bird could not fly, so we took it to a vet.",
+              "zh": "那只受伤的鸟飞不起来了，于是我们把它送到了兽医那里。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "伤者；伤员",
+            "en": "people who have been physically hurt, especially in an accident or a battle"
+          },
+          "examples": [
+            {
+              "en": "Volunteers brought water and blankets to the injured.",
+              "zh": "志愿者给伤员送去了水和毯子。"
+            }
+          ],
+          "explanation": {
+            "en": "The injured takes a plural verb because it refers to people.",
+            "priority": "medium"
+          }
+        },
+        {
+          "definition": {
+            "zh": "委屈的；因受到不公正待遇而伤心或生气的",
+            "en": "upset or offended because you feel you have been treated unfairly"
+          },
+          "examples": [
+            {
+              "en": "She sounded injured when no one thanked her for organizing the trip.",
+              "zh": "没人感谢她组织了这次旅行，她听起来很委屈。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, injured describes someone's feelings rather than physical harm.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the injured party",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "en": "the person or side that has been wronged in a situation (formal)",
+                "zh": "（正式）受不公正待遇的一方；权益受损方"
+              },
+              "examples": [
+                {
+                  "en": "The company agreed to pay compensation to the injured party.",
+                  "zh": "公司同意向权益受损的一方支付赔偿。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

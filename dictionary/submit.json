@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "submit",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "səbˈmɪt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "səbˈmɪt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "submits",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈmɪts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈmɪts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "submitted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈmɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈmɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "submitted",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈmɪtɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈmɪtɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "submitting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "səbˈmɪtɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "səbˈmɪtɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "submit something"
+            },
+            {
+              "text": "submit something to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "formally",
+                "respectfully",
+                "humbly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + submit",
+              "items": [
+                "ask somebody to",
+                "invite somebody to",
+                "require somebody to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "提交，呈递（文件、建议等，供有权者审阅或考虑）",
+            "en": "to give a document or proposal to someone in authority for them to consider"
+          },
+          "examples": [
+            {
+              "en": "Maya submitted her proposal to the school board.",
+              "zh": "玛雅向学校董事会提交了她的提案。"
+            }
+          ],
+          "explanation": {
+            "en": "Submitting something does not mean it has been approved.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "submit to somebody/something"
+            },
+            {
+              "text": "submit yourself to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "voluntarily",
+                "willingly",
+                "meekly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + submit",
+              "items": [
+                "refuse to",
+                "agree to",
+                "be prepared to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "en": "to yield to another person's power or control, or let something be done to you, often because you cannot avoid it",
+            "zh": "顺从；屈服；接受（某种处理或程序，尤指别无选择时）"
+          },
+          "examples": [
+            {
+              "en": "The villagers refused to submit to the soldiers' control.",
+              "zh": "村民们拒绝屈服于士兵的控制。"
+            },
+            {
+              "en": "All passengers must submit to a security check.",
+              "zh": "所有乘客都必须接受安全检查。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语，常用于 submit to somebody/something；也可说 submit yourself to somebody/something。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "submit that…"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "提出，主张，表示（观点或建议）",
+            "en": "to formally state an opinion or suggest an idea, especially in a court of law"
+          },
+          "examples": [
+            {
+              "en": "The lawyer submitted that the witness had made a mistake.",
+              "zh": "律师主张证人犯了错误。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于正式场合或法律语境，常接 that 从句。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

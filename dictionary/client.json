@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "client",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈklaɪənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈklaɪənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "important",
+                "large"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + client",
+              "items": [
+                "advise",
+                "assist",
+                "help"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on behalf of client"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "委托人；当事人；客户",
+            "en": "a person who uses the services or advice of a professional or an organization"
+          },
+          "examples": [
+            {
+              "en": "The lawyer met her client to discuss the case.",
+              "zh": "律师会见了当事人，商讨案情。"
+            }
+          ],
+          "explanation": {
+            "en": "A customer may buy goods, while a client usually receives services or advice.",
+            "priority": "medium"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "en": "a program or device that requests information or services from a server",
+            "zh": "客户端（软件或设备）；客户机"
+          },
+          "examples": [
+            {
+              "en": "Each client is connected to the office server.",
+              "zh": "每台客户机都连接着办公室的服务器。"
+            }
+          ],
+          "explanation": {
+            "en": "A client can request information or services from the server.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

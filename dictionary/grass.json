@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "grass",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡrɑːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡræs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "green",
+                "coarse",
+                "rough"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of grass",
+              "items": [
+                "blade",
+                "clump",
+                "tuft"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + grass",
+              "items": [
+                "eat",
+                "cut",
+                "mow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "grass + verb",
+              "items": [
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "grass + noun",
+              "items": [
+                "clippings",
+                "cuttings",
+                "seed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across the grass",
+                "in the grass",
+                "on the grass"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "草；青草；牧草",
+            "en": "a common plant with narrow green leaves, often eaten by farm animals"
+          },
+          "examples": [
+            {
+              "en": "The sheep were eating grass beside the river.",
+              "zh": "羊群正在河边吃草。"
+            }
+          ]
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "green",
+                "coarse",
+                "rough"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of grass",
+              "items": [
+                "blade",
+                "clump",
+                "tuft"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + grass",
+              "items": [
+                "eat",
+                "cut",
+                "mow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "grass + verb",
+              "items": [
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "grass + noun",
+              "items": [
+                "clippings",
+                "cuttings",
+                "seed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across the grass",
+                "in the grass",
+                "on the grass"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "一种禾本科植物",
+            "en": "a particular kind of narrow-leaved plant in the grass family"
+          },
+          "examples": [
+            {
+              "en": "Several grasses grow well in this dry soil.",
+              "zh": "有几种禾本科植物在这种干燥的土壤里长得很好。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, a grass is a kind of plant, not a single blade of grass.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "on the grass"
+            },
+            {
+              "text": "on grass"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "green",
+                "coarse",
+                "rough"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of grass",
+              "items": [
+                "blade",
+                "clump",
+                "tuft"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + grass",
+              "items": [
+                "eat",
+                "cut",
+                "mow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "grass + verb",
+              "items": [
+                "grow"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "grass + noun",
+              "items": [
+                "clippings",
+                "cuttings",
+                "seed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "across the grass",
+                "in the grass",
+                "on the grass"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "草地；草坪；牧场",
+            "en": "an area of ground covered with grass"
+          },
+          "examples": [
+            {
+              "en": "We spread a blanket on the grass and had lunch.",
+              "zh": "我们在草地上铺了条毯子，吃了午饭。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "大麻",
+            "en": "marijuana, a drug made from a plant"
+          },
+          "examples": [
+            {
+              "en": "The police found grass in his bag.",
+              "zh": "警方在他的包里发现了大麻。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用语。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "向警方告密的人（通常指罪犯）",
+            "en": "someone, usually a criminal, who tells the police about other people's crimes or plans"
+          },
+          "examples": [
+            {
+              "en": "The gang called him a grass after he spoke to the police.",
+              "zh": "他向警方供述后，团伙里的人骂他是告密者。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国非正式用语，通常含贬义。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the grass is (always) greener on the other side (of the fence)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "这山望着那山高；总觉得别人的处境更好",
+                "en": "used to say that people often think other situations are better than their own"
+              },
+              "examples": [
+                {
+                  "en": "Maya keeps wishing she had another job, but the grass is always greener on the other side.",
+                  "zh": "玛雅总希望自己做的是另一份工作，但人总是这山望着那山高。"
+                }
+              ],
+              "explanation": {
+                "en": "Other situations may seem better without actually being better.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kick something into the long grass/into touch",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "搁置；不予理会；停止处理",
+                "en": "to reject something, treat it as unimportant, or stop dealing with it"
+              },
+              "examples": [
+                {
+                  "en": "The council kicked the housing problem into the long grass instead of finding a solution.",
+                  "zh": "市政会没有设法解决住房问题，而是把它搁置了起来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国用语。"
+                }
+              ],
+              "explanation": {
+                "en": "Kicking a problem into the long grass does not necessarily mean it has been solved.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "not let the grass grow under your feet",
+          "senses": [
+            {
+              "definition": {
+                "zh": "做事不拖拉",
+                "en": "to act or get things done without delay"
+              },
+              "examples": [
+                {
+                  "en": "Ella didn't let the grass grow under her feet: she sent the application that same evening.",
+                  "zh": "埃拉做事毫不拖拉：当天晚上她就递交了申请。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "put somebody out to grass",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "迫使某人离职或退休，尤指因其年老",
+                "en": "to force someone to leave their job, especially because they are old"
+              },
+              "examples": [
+                {
+                  "en": "The company put him out to grass at sixty, although he wanted to keep working.",
+                  "zh": "公司在他六十岁时迫使他退休，尽管他还想继续工作。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a snake (in the grass)",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "假装友好却不可信的人；阴险的人",
+                "en": "someone who pretends to be a friend but cannot be trusted"
+              },
+              "examples": [
+                {
+                  "en": "I thought Ben was helping me, but the snake in the grass told my boss my private plans.",
+                  "zh": "我以为本在帮我，可这个阴险的家伙却把我的私人计划告诉了老板。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡrɑːs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡræs"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "grasses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡrɑːsɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡræsɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "grassed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡrɑːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡræst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "grassed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ɡrɑːst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ɡræst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "grassing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɡrɑːsɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɡræsɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "grass over"
+        }
+      ],
+      "grammar": {
+        "transitivity": "intransitive"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "grass (on somebody)"
+            }
+          ],
+          "definition": {
+            "zh": "向警方告发某人的犯罪活动",
+            "en": "to tell the police about someone's criminal activities"
+          },
+          "examples": [
+            {
+              "en": "One of the thieves grassed on the others after the robbery.",
+              "zh": "抢劫后，其中一名窃贼向警方告发了其他同伙。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英式非正式用语。单独使用 grass 时是不及物动词，可用 grass 或 grass on somebody；短语 grass somebody up 可直接带告发对象作宾语。"
+            }
+          ],
+          "explanation": {
+            "en": "The person after 'on' is the person being reported, not the person receiving the information.",
+            "priority": "high"
+          },
+          "labels": {
+            "region": [
+              "British English"
+            ],
+            "register": [
+              "informal"
+            ]
+          }
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ],
+        "register": [
+          "informal"
+        ]
+      }
+    }
+  ]
+}

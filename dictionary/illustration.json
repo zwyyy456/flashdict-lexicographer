@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "illustration",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɪləˈstreɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌɪləˈstreɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "illustration by somebody"
+            },
+            {
+              "text": "illustration for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "black-and-white",
+                "colour/​color",
+                "coloured/​colored"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "illustration + verb",
+              "items": [
+                "depict something",
+                "show something",
+                "accompany something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in an/​the illustration",
+                "with an/​the illustration",
+                "illustration by"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（书刊等中的）插图，图解",
+            "en": "a picture in a book, magazine, or other text, used to decorate or explain it"
+          },
+          "examples": [
+            {
+              "en": "The illustration beside the recipe shows how to fold the dough.",
+              "zh": "食谱旁边的插图展示了如何折叠面团。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "绘制插图的过程；用图或例子说明的过程",
+            "en": "the process of making illustrations or using pictures or examples to explain something"
+          },
+          "examples": [
+            {
+              "en": "She spent six months on the illustration of the children's book.",
+              "zh": "她花了六个月为这本童书绘制插图。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, illustration is the process rather than the finished picture.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "as an illustration"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "excellent",
+                "good",
+                "perfect"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + illustration",
+              "items": [
+                "serve as",
+                "give (somebody)",
+                "offer"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "illustration + noun",
+              "items": [
+                "purposes"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "as an illustration",
+                "by way of illustration"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "（说明事实的）实例，例证",
+            "en": "a story, event, or example that clearly shows that something is true"
+          },
+          "examples": [
+            {
+              "en": "The empty shops are an illustration of how badly the factory closure has affected the town.",
+              "zh": "一家家空荡荡的商铺说明了工厂关闭对这个小镇的影响有多严重。"
+            }
+          ],
+          "explanation": {
+            "en": "An illustration can be an example that shows something, rather than a picture.",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ]
+}

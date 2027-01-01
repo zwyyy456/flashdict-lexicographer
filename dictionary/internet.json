@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "internet",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɪntənet"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɪntərnet"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        }
+      },
+      "grammar": {
+        "number": "singular_only"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on the internet"
+            },
+            {
+              "text": "via the internet"
+            },
+            {
+              "text": "over the internet"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "wireless",
+                "broadband",
+                "high-speed"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + Internet",
+              "items": [
+                "access",
+                "go on",
+                "navigate"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "Internet + noun",
+              "items": [
+                "site",
+                "website",
+                "gateway"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on the Internet",
+                "over the Internet"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "互联网；因特网",
+            "en": "a worldwide system connecting computer networks so people can share information"
+          },
+          "examples": [
+            {
+              "en": "The village now has a fast connection to the internet.",
+              "zh": "这个村子现在已经接入了高速互联网。"
+            }
+          ],
+          "explanation": {
+            "en": "The web is one service that uses the internet.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

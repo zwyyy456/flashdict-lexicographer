@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "maths",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mæθs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mæθs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "applied",
+                "pure",
+                "basic"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "maths/​math + noun",
+              "items": [
+                "problem",
+                "class",
+                "lesson"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "数学（尤指学校课程）",
+            "en": "the study of numbers, shapes and related ideas, especially as a school subject"
+          },
+          "examples": [
+            {
+              "en": "Maths is my favourite subject at school.",
+              "zh": "数学是我在学校最喜欢的科目。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "uncountable + singular or plural verb"
+            ]
+          },
+          "definition": {
+            "zh": "运算；计算",
+            "en": "the process of using numbers to work out an answer"
+          },
+          "examples": [
+            {
+              "en": "I checked my maths and found I had added the same number twice.",
+              "zh": "我检查了一遍计算，发现自己把同一个数加了两次。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "do the maths",
+          "senses": [
+            {
+              "definition": {
+                "zh": "仔细估算；全面斟酌",
+                "en": "to think carefully about the relevant facts and figures before doing something"
+              },
+              "examples": [
+                {
+                  "en": "Before you open the café, do the maths: consider the rent, wages and how many meals you need to sell.",
+                  "zh": "开咖啡馆之前，先仔细算算账：考虑一下租金、工资，以及需要卖出多少份餐食。"
+                }
+              ],
+              "explanation": {
+                "en": "‘Do the maths’ can mean thinking carefully about facts and figures, not just doing a calculation.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "region": [
+          "British English"
+        ]
+      },
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "英式英语用 maths，美式英语用 math；do the maths 在美式英语中通常说 do the math。"
+        }
+      ]
+    }
+  ]
+}

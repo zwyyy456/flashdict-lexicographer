@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hospital",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhɒspɪtl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhɑːspɪtl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "to/into (the) hospital"
+            },
+            {
+              "text": "in (the) hospital"
+            },
+            {
+              "text": "in a hospital"
+            },
+            {
+              "text": "out of (the) hospital"
+            },
+            {
+              "text": "at a hospital"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "community",
+                "district",
+                "local"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hospital",
+              "items": [
+                "go into",
+                "go to",
+                "rush somebody to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "hospital + noun",
+              "items": [
+                "administrator",
+                "doctor",
+                "staff"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the hospital",
+                "in (a/​the) hospital",
+                "to (a/​the) hospital"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "admission to hospital",
+                "admission to the hospital",
+                "a stay in hospital"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "医院",
+            "en": "a large building where sick or injured people receive medical treatment and care"
+          },
+          "examples": [
+            {
+              "en": "The hospital opened a new ward for children with serious illnesses.",
+              "zh": "这家医院新开了一个收治重病儿童的病房。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示去医院接受治疗或住院时，英式英语通常说 to hospital、in hospital；美式英语通常说 to the hospital、in the hospital。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

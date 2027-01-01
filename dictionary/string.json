@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "string",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "for tying/fastening",
+            "zh": "捆／系用"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "taut",
+                    "tight",
+                    "loose"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "… of string",
+                  "items": [
+                    "bit",
+                    "length",
+                    "piece"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + string",
+                  "items": [
+                    "tie",
+                    "tie something up with",
+                    "undo"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "string + noun",
+                  "items": [
+                    "vest"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in the string",
+                    "string of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "细绳；线；带子",
+                "en": "thin, strong material made of twisted threads, or a piece of it used to tie, pull or hold something in place"
+              },
+              "examples": [
+                {
+                  "en": "She tied the parcel with a piece of string.",
+                  "zh": "她用一根细绳把包裹捆好。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "things joined",
+            "zh": "串接物"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "一串（连在一起的东西）",
+                "en": "a set of things joined together, for example on a thread"
+              },
+              "examples": [
+                {
+                  "en": "A string of lights hung above the doorway.",
+                  "zh": "门口上方挂着一串灯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "series",
+            "zh": "系列"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "string of something"
+                }
+              ],
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "en": "a collection of things of the same kind, or a succession of people, events or things appearing close together in time",
+                "zh": "一系列；一连串；一批"
+              },
+              "examples": [
+                {
+                  "en": "A string of visitors arrived at the house that afternoon.",
+                  "zh": "那天下午，一批访客接连来到那座房子。"
+                }
+              ],
+              "explanation": {
+                "en": "Unlike a string of beads, a string of setbacks need not involve anything physically joined together.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "computing",
+            "zh": "计算机技术"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "字符串",
+                "en": "a series of letters, numbers, or other characters"
+              },
+              "examples": [
+                {
+                  "en": "The program checks whether the string contains a number.",
+                  "zh": "程序检查字符串中是否含有数字。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "musical instruments",
+            "zh": "乐器"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "open",
+                    "guitar",
+                    "violin"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + string",
+                  "items": [
+                    "tune",
+                    "loosen",
+                    "tighten"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "string + verb",
+                  "items": [
+                    "break",
+                    "vibrate"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "string + noun",
+                  "items": [
+                    "instrument"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on a/​the string"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（乐器的）弦",
+                "en": "a tightly stretched piece of wire or similar material that makes a musical note"
+              },
+              "examples": [
+                {
+                  "en": "One of the guitar strings broke during the song.",
+                  "zh": "歌曲演奏到一半时，吉他的一根弦断了。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "（管弦乐团的）弦乐器组；弦乐器组的演奏者",
+                "en": "the string instruments in an orchestra, or the people who play them"
+              },
+              "examples": [
+                {
+                  "en": "The strings began softly before the whole orchestra joined in.",
+                  "zh": "弦乐器组轻柔地开始演奏，随后整个管弦乐团加入进来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "on tennis racket",
+            "zh": "网球拍"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（网球等球拍上的）弦",
+                "en": "one of the tightly stretched pieces in a racket used to hit a ball"
+              },
+              "examples": [
+                {
+                  "en": "The tennis ball got stuck between the strings of his racket.",
+                  "zh": "网球卡在了他球拍的弦之间。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "conditions",
+            "zh": "条件"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "附带条件；限制",
+                "en": "special conditions or limits on an offer or agreement"
+              },
+              "examples": [
+                {
+                  "en": "The money came with no strings attached, so we could spend it as needed.",
+                  "zh": "这笔钱没有附带任何条件，所以我们可以按需要使用。"
+                }
+              ],
+              "explanation": {
+                "en": "No strings attached means there are no special conditions; it does not necessarily mean the offer is free.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "(tied to) somebody’s apron strings",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（过分受）某人的影响或控制",
+                "en": "too strongly influenced or controlled by someone"
+              },
+              "examples": [
+                {
+                  "en": "At thirty, he was still tied to his mother's apron strings.",
+                  "zh": "他三十岁了，还是事事受母亲摆布。"
+                }
+              ],
+              "explanation": {
+                "en": "The strings are not real: someone has too much influence or control over the person.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "have another string/more strings to your bow",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "还有另一手；有多种技能或多手准备",
+                "en": "to have another skill or plan available if needed"
+              },
+              "examples": [
+                {
+                  "en": "As a trained cook, she has another string to her bow if teaching doesn't work out.",
+                  "zh": "她受过厨师培训，如果教书不顺利，还可以另谋出路。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "how long is a piece of string?",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "没有确切的答案",
+                "en": "used to say that a question has no definite answer"
+              },
+              "examples": [
+                {
+                  "en": "“How long will the repairs take?” “How long is a piece of string? It depends on what we find.”",
+                  "zh": "“修理要花多长时间？”“这可说不准，得看我们发现什么问题。”"
+                }
+              ],
+              "explanation": {
+                "en": "This is an answer saying there is no definite answer, not a question about a real piece of string.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pull strings (for somebody)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "凭影响（为某人）谋好处；（为某人）活动",
+                "en": "to use your influence to get an advantage for someone"
+              },
+              "examples": [
+                {
+                  "en": "Her uncle pulled strings to get her an interview at the company.",
+                  "zh": "她叔叔托关系为她争取到了那家公司的面试机会。"
+                }
+              ],
+              "explanation": {
+                "en": "Pull strings means use influence to help someone; pull the strings means control what happens.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "pull the strings",
+          "senses": [
+            {
+              "definition": {
+                "zh": "幕后操纵；暗中控制",
+                "en": "to secretly control events or other people's actions"
+              },
+              "examples": [
+                {
+                  "en": "The director appeared to lead the project, but his boss was pulling the strings.",
+                  "zh": "表面上是主管在领导这个项目，实际上是他的老板在幕后操纵。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "have somebody on a string",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "en": "to have someone under your control so that they do whatever you want",
+                "zh": "操纵某人；任意支配某人"
+              },
+              "examples": [
+                {
+                  "en": "Her manager had her on a string, making her cancel all her weekend plans.",
+                  "zh": "她的经理把她控制得死死的，让她取消了所有周末计划。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "strings",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "strɪŋz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "strɪŋz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "strung",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "strʌŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "strʌŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "strung",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "strʌŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "strʌŋ"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "stringing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈstrɪŋɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈstrɪŋɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "string along"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "string out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "string together"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "string up"
+        }
+      ],
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "hang decoration",
+            "zh": "悬挂装饰物"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "string something + adv./prep."
+                },
+                {
+                  "text": "string A on, along, in, etc. B"
+                },
+                {
+                  "text": "string B with A"
+                }
+              ],
+              "definition": {
+                "zh": "悬挂；系；扎",
+                "en": "to hang or tie something in a particular place, especially as decoration"
+              },
+              "examples": [
+                {
+                  "en": "They strung lights across the garden for the party.",
+                  "zh": "他们为聚会在花园上方挂起了灯。"
+                }
+              ],
+              "explanation": {
+                "en": "In “string A along B” and “string B with A,” A is what you hang and B is where you hang it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "join things",
+            "zh": "串接东西"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "string something + adv./prep."
+                }
+              ],
+              "definition": {
+                "zh": "用线或绳等串起；连在一起",
+                "en": "to put small objects onto a thread or join things with it"
+              },
+              "examples": [
+                {
+                  "en": "The children strung beads on a piece of thread.",
+                  "zh": "孩子们用一根线把珠子串了起来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "racket/musical instrument",
+            "zh": "球拍；乐器"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "string something"
+                }
+              ],
+              "definition": {
+                "zh": "给（球拍或乐器）装弦",
+                "en": "to put a string or set of strings on a racket or instrument"
+              },
+              "examples": [
+                {
+                  "en": "He strung his guitar with a new set of strings.",
+                  "zh": "他给吉他换上了一套新弦。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be strung (out) along/across etc something"
+                }
+              ],
+              "labels": {
+                "register": [
+                  "written"
+                ]
+              },
+              "definition": {
+                "en": "to be arranged or spread in a line across or along a place",
+                "zh": "沿某处排列开来；排成一列"
+              },
+              "examples": [
+                {
+                  "en": "Small farms were strung out along the valley floor.",
+                  "zh": "一座座小农场沿着谷底分布。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "strɪŋ"
+          }
+        ]
+      },
+      "grammar": {
+        "position": "only_before_noun"
+      },
+      "pos": "adjective",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "musical instrument",
+            "zh": "乐器"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "由弦乐器组成的；弦乐器的",
+                "en": "made up of string instruments, or connected with them"
+              },
+              "examples": [
+                {
+                  "en": "She plays violin in a string orchestra.",
+                  "zh": "她在一个弦乐团里拉小提琴。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "made of string",
+            "zh": "用线制成"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "线织的；用线状物制成的",
+                "en": "made of string or a material like string"
+              },
+              "examples": [
+                {
+                  "en": "He carried the apples home in a string bag.",
+                  "zh": "他用线网兜把苹果带回了家。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

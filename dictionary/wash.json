@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "wash",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "wɒʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "wɑːʃ"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "washes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɒʃɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɑːʃɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "washed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "wɒʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "wɑːʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "washed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "wɒʃt"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "wɑːʃt"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "washing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈwɒʃɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈwɑːʃɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "wash away"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "wash down"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "wash off"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "wash out"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "wash over"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "wash up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "wash something/somebody"
+            },
+            {
+              "text": "wash something from something"
+            },
+            {
+              "text": "wash something/somebody + adj."
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "properly",
+                "thoroughly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "freshly washed",
+                "newly washed"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "洗；用水和通常加上肥皂洗净",
+            "en": "to clean someone or something with water and usually soap"
+          },
+          "examples": [
+            {
+              "en": "She washed the mud off her boots at the tap.",
+              "zh": "她在水龙头下洗掉了靴子上的泥。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'wash something from something', the first thing is removed from the second by washing.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "wash yourself"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "labels": {
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "洗澡；洗脸；洗手",
+            "en": "to clean your body or part of it with water and usually soap"
+          },
+          "examples": [
+            {
+              "en": "The children washed before coming to the table.",
+              "zh": "孩子们洗漱后才来到餐桌前。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "日常英语中，英国人常说 have a wash，美国人常说 wash up。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "(+ adv./prep.)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "definition": {
+            "zh": "耐洗；洗后不褪色、不受损",
+            "en": "to stay in good condition and keep its colour when washed"
+          },
+          "examples": [
+            {
+              "en": "This shirt washes well and still looks new after months of use.",
+              "zh": "这件衬衫很耐洗，穿了几个月后仍然看起来像新的一样。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, 'washes well' means the thing stays in good condition after washing, not that it is easy to clean.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "+ adv./prep."
+            },
+            {
+              "text": "wash something/somebody + adv./prep."
+            },
+            {
+              "text": "wash something + adj."
+            }
+          ],
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "流向；冲向；把……冲到某处",
+            "en": "to flow in a direction or carry someone or something along in water"
+          },
+          "examples": [
+            {
+              "en": "The waves washed a broken box onto the beach.",
+              "zh": "海浪把一个破箱子冲到了沙滩上。"
+            }
+          ],
+          "explanation": {
+            "en": "Water can wash something somewhere by carrying it there.",
+            "priority": "high"
+          }
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "air/wash your dirty laundry/linen in public",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "家丑外扬；公开谈论个人隐私或难堪的事",
+                "en": "to discuss private matters, especially embarrassing ones, in public"
+              },
+              "examples": [
+                {
+                  "en": "They argued at home instead of washing their dirty laundry in public.",
+                  "zh": "他们在家里争论，没有把家丑往外扬。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about discussing private matters, not cleaning clothes.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wash your hands of somebody/something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to decide to stop taking responsibility for someone or something, or to end your involvement with them",
+                "zh": "不再过问；拒绝再对……负责"
+              },
+              "examples": [
+                {
+                  "en": "After several attempts to help, she washed her hands of the project.",
+                  "zh": "几次尝试帮忙之后，她不再过问这个项目了。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about refusing further responsibility or involvement, not cleaning your hands.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "something won’t/doesn’t wash (with somebody)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（解释、借口、理由或态度等）站不住脚；不被相信或接受",
+                "en": "used to say that an excuse, reason, attitude, or other claim is unconvincing or unacceptable"
+              },
+              "examples": [
+                {
+                  "en": "His excuse that the dog ate his homework didn't wash with the teacher.",
+                  "zh": "他借口说狗吃了他的作业，老师不相信。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'it doesn't wash with someone', that person does not believe or accept it.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "口语用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "wash well",
+          "senses": [
+            {
+              "definition": {
+                "zh": "容易洗干净",
+                "en": "wash well: to be easy to get clean with water and soap"
+              },
+              "examples": [
+                {
+                  "en": "This wall paint washes well, so crayon marks come off easily.",
+                  "zh": "这种墙漆容易擦洗，蜡笔印很容易去掉。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "distinction",
+                  "zh": "此义强调容易洗净；耐洗义则强调洗后不易褪色或受损。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "wash your mouth out!",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ],
+                "time": [
+                  "old-fashioned"
+                ]
+              },
+              "definition": {
+                "en": "used to scold someone for something rude they have just said, especially a swear word",
+                "zh": "嘴巴放干净点！（用来责备刚说了脏话或无礼话的人）"
+              },
+              "examples": [
+                {
+                  "en": "“This soup tastes like crap!” “Wash your mouth out! Your grandad made it.”",
+                  "zh": "“这汤难喝得要死！”“嘴巴放干净点！这可是你爷爷做的。”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "wɒʃ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "wɑːʃ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "quick",
+                "car"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + wash",
+              "items": [
+                "have",
+                "do",
+                "could do with"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in the wash"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "come out in the wash"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable",
+            "number": "usually_singular"
+          },
+          "labels": {
+            "region": [
+              "especially British English"
+            ]
+          },
+          "definition": {
+            "zh": "洗；洗涤；清洗",
+            "en": "an act of cleaning someone or something with water and usually soap"
+          },
+          "examples": [
+            {
+              "en": "The car needs a good wash after our trip.",
+              "zh": "旅行回来后，这辆车需要好好洗一洗。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "number": "singular_only"
+          },
+          "definition": {
+            "zh": "（尤指船驶过激起的）水流，波浪；波浪声",
+            "en": "moving waves, especially those made by a passing boat, or their sound"
+          },
+          "examples": [
+            {
+              "en": "The little boat rocked in the wash from a ferry.",
+              "zh": "小船在渡轮激起的波浪中摇晃。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（尤指涂料的）薄涂层",
+            "en": "a thin layer of liquid, especially paint, put on a surface"
+          },
+          "examples": [
+            {
+              "en": "She added a wash of pale blue paint to the sky in her picture.",
+              "zh": "她在画中的天空上薄薄地涂了一层淡蓝色颜料。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "洁肤液；洗面奶；沐浴液等",
+            "en": "a liquid product for cleaning the skin"
+          },
+          "examples": [
+            {
+              "en": "He used a gentle face wash to clean his skin.",
+              "zh": "他用温和的洁面液清洁皮肤。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "number": "singular_only",
+            "countability": "uncountable"
+          },
+          "definition": {
+            "en": "clothes you need to wash or are washing, as well as those you have just washed",
+            "zh": "待洗、正在洗或刚洗好的衣物"
+          },
+          "examples": [
+            {
+              "en": "She hung the wash outside to dry.",
+              "zh": "她把洗好的衣服晾在外面。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "it will (all) come out in the wash",
+          "senses": [
+            {
+              "definition": {
+                "zh": "真相终将大白",
+                "en": "said to express confidence that what really happened will eventually be clear"
+              },
+              "examples": [
+                {
+                  "en": "We don't know who sent the letter, but it'll all come out in the wash.",
+                  "zh": "我们不知道是谁寄的信，但真相终会大白。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about the truth becoming known; nothing has to be washed.",
+                "priority": "high"
+              }
+            },
+            {
+              "definition": {
+                "zh": "问题终会解决的",
+                "en": "used to comfort someone by saying that problems will eventually be solved"
+              },
+              "examples": [
+                {
+                  "en": "Don't worry about the travel plans; it'll all come out in the wash.",
+                  "zh": "别担心旅行计划，问题总会解决的。"
+                }
+              ],
+              "explanation": {
+                "en": "This is a way to say that problems will be solved; nothing has to be washed.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          }
+        },
+        {
+          "type": "phrase",
+          "text": "the wash",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（有时被海水淹没的）浅水滩",
+                "en": "the wash: an area of land that is sometimes covered by the sea"
+              },
+              "examples": [
+                {
+                  "en": "At low tide, birds searched for food on the wash.",
+                  "zh": "退潮时，鸟儿在浅水滩上觅食。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

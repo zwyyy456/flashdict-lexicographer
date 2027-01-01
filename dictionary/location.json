@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "location",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ləʊˈkeɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ləʊˈkeɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "exact",
+                "precise",
+                "specific"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + location",
+              "items": [
+                "show",
+                "find",
+                "identify"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the… location",
+                "on location"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "地点；位置",
+            "en": "a place where something is or happens"
+          },
+          "examples": [
+            {
+              "en": "The map shows the location of each village.",
+              "zh": "地图上标出了每个村庄的位置。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "location for something"
+            },
+            {
+              "text": "on location"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "exact",
+                "precise",
+                "specific"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + location",
+              "items": [
+                "show",
+                "find",
+                "identify"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at a/​the… location",
+                "on location"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "外景拍摄地",
+            "en": "a place away from a film studio where scenes are filmed"
+          },
+          "examples": [
+            {
+              "en": "They used an old farm as a location for the film.",
+              "zh": "他们用一座旧农场作为这部电影的外景拍摄地。"
+            }
+          ],
+          "explanation": {
+            "en": "A filming location can be inside a building; it does not have to be outdoors.",
+            "priority": "medium"
+          }
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "定位；确定位置",
+            "en": "the act of finding where someone or something is"
+          },
+          "examples": [
+            {
+              "en": "The location of the buried pipes required special equipment.",
+              "zh": "确定地下管道的位置需要专门的设备。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, location means finding where someone or something is, rather than the place itself.",
+            "priority": "medium"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "（计算机内存的）位置；地址",
+            "en": "a position or address in a computer's memory"
+          },
+          "examples": [
+            {
+              "en": "The program writes each number to a different location in the computer's memory.",
+              "zh": "程序将每个数字写入计算机内存中的不同位置。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

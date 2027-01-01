@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "afternoon",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌɑːftəˈnuːn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌæftərˈnuːn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the afternoon"
+            },
+            {
+              "text": "on the afternoon of"
+            },
+            {
+              "text": "during the afternoon"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "this",
+                "tomorrow",
+                "yesterday"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + afternoon",
+              "items": [
+                "spend"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "afternoon + verb",
+              "items": [
+                "progress",
+                "wear on"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "afternoon + noun",
+              "items": [
+                "snack",
+                "tea",
+                "heat"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by afternoon",
+                "during the afternoon",
+                "in the afternoon"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an/​the afternoon off"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "下午，午后（从中午12点到傍晚6点左右）",
+            "en": "the part of the day from twelve noon until about six in the evening"
+          },
+          "examples": [
+            {
+              "en": "We spent the afternoon planting flowers in the garden.",
+              "zh": "我们一下午都在花园里种花。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示“在下午”用 in the afternoon；表示“在星期一下午”用 on Monday afternoon；表示“在某日的下午”可用 on the afternoon of。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "both"
+          },
+          "definition": {
+            "zh": "每天下午；下午时段（表示惯常发生）",
+            "en": "during the afternoon every day, as a regular pattern"
+          },
+          "examples": [
+            {
+              "en": "The library is closed afternoons.",
+              "zh": "这家图书馆每天下午都不开放。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用复数形式 afternoons。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "interjection",
+      "labels": {
+        "region": [
+          "British English"
+        ],
+        "register": [
+          "informal"
+        ]
+      },
+      "senses": [
+        {
+          "definition": {
+            "zh": "下午好（下午见面时的问候语）",
+            "en": "used to greet someone when you meet them in the afternoon"
+          },
+          "examples": [
+            {
+              "en": "Afternoon! Have you come to pick up the package?",
+              "zh": "下午好！你是来取包裹的吗？"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "英国英语中的非正式用法。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

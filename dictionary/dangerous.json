@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "dangerous",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈdeɪndʒərəs"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈdeɪndʒərəs"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "dangerous for somebody"
+            },
+            {
+              "text": "dangerous for somebody to do something"
+            },
+            {
+              "text": "dangerous to somebody/something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for",
+                "to"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "有危险的；可能造成人身伤害或物体损坏的",
+            "en": "likely to hurt or kill someone, or damage or destroy something"
+          },
+          "examples": [
+            {
+              "en": "It's dangerous to touch a broken electrical wire.",
+              "zh": "触碰破损的电线很危险。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'dangerous to someone', that person is the one who may be harmed.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "dangerous to do something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2"
+            }
+          },
+          "definition": {
+            "zh": "可能引起问题或带来恶果的",
+            "en": "likely to cause problems or lead to a bad result"
+          },
+          "examples": [
+            {
+              "en": "It's dangerous to assume that everyone agrees with your plan.",
+              "zh": "想当然地认为所有人都同意你的计划，可能会带来麻烦。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "a dangerous game",
+          "senses": [
+            {
+              "definition": {
+                "zh": "危险的游戏；通常为谋取好处而采取的冒险行为",
+                "en": "a situation in which someone takes risks, usually to gain an advantage"
+              },
+              "examples": [
+                {
+                  "en": "By hiding the losses from his partners, he was playing a dangerous game.",
+                  "zh": "他向合伙人隐瞒亏损，是在冒险行事。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'game' means the actions someone takes, rather than an actual game.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "dangerous ground | dangerous territory",
+          "senses": [
+            {
+              "definition": {
+                "zh": "容易激怒他人的处境或话题；危险处境",
+                "en": "a situation or subject that may make someone angry or involves risk"
+              },
+              "examples": [
+                {
+                  "en": "I knew I was on dangerous ground when I mentioned her family.",
+                  "zh": "提到她的家人时，我知道自己碰到了敏感话题。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'ground' can mean a subject or situation rather than a physical place.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "method",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmeθəd"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmeθəd"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "method of something"
+            },
+            {
+              "text": "method of doing something"
+            },
+            {
+              "text": "method for (doing) something"
+            },
+            {
+              "text": "method to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "accurate",
+                "effective",
+                "efficient"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + method",
+              "items": [
+                "adopt",
+                "apply",
+                "employ"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "method + verb",
+              "items": [
+                "involve something",
+                "work",
+                "employ something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "method for",
+                "method of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "方法；办法",
+            "en": "a particular way of doing something"
+          },
+          "examples": [
+            {
+              "en": "We tried a new method of keeping the soil wet.",
+              "zh": "我们尝试了一种保持土壤湿润的新方法。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "definition": {
+            "zh": "条理；有条不紊",
+            "en": "the quality of being well planned and organized"
+          },
+          "examples": [
+            {
+              "en": "There was little method in the way she stored her files.",
+              "zh": "她存放文件的方式没什么条理。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "there’s (a) method in somebody’s madness | there’s method to somebody’s madness",
+          "senses": [
+            {
+              "definition": {
+                "zh": "看来奇怪或愚蠢的行为自有其道理",
+                "en": "used to say that someone's strange actions have a sensible reason"
+              },
+              "examples": [
+                {
+                  "en": "There's method in Maya's madness: she labels empty boxes so they are ready when orders arrive.",
+                  "zh": "玛雅看似古怪的做法自有道理：她给空盒子贴上标签，这样订单一到就能用。"
+                }
+              ],
+              "explanation": {
+                "en": "In this saying, 'madness' means strange behaviour, not a mental illness.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

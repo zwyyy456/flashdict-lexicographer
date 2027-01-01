@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "hobby",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈhɒbi"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈhɑːbi"
+          }
+        ]
+      },
+      "inflections": {
+        "plural": [
+          {
+            "text": "hobbies"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "as a hobby"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "enjoyable",
+                "fun",
+                "interesting"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + hobby",
+              "items": [
+                "have",
+                "enjoy",
+                "indulge"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "among your hobbies",
+                "as a hobby"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "业余爱好",
+            "en": "an activity you enjoy doing regularly in your free time"
+          },
+          "examples": [
+            {
+              "en": "Mina took up pottery as a hobby after she retired.",
+              "zh": "米娜退休后开始把做陶器作为业余爱好。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

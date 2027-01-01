@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "choose",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "tʃuːz"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "tʃuːz"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "chooses",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtʃuːzɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtʃuːzɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "chose",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "tʃəʊz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "tʃəʊz"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "chosen",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtʃəʊzn"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtʃəʊzn"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "choosing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈtʃuːzɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈtʃuːzɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "choose between A and/or B"
+            },
+            {
+              "text": "choose something"
+            },
+            {
+              "text": "choose A from B"
+            },
+            {
+              "text": "choose A over B"
+            },
+            {
+              "text": "choose somebody/something as/for something"
+            },
+            {
+              "text": "choose whether, what, etc…"
+            },
+            {
+              "text": "choose to do something"
+            },
+            {
+              "text": "choose somebody to be/do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "carefully",
+                "wisely",
+                "freely"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + choose",
+              "items": [
+                "be able to",
+                "be free to",
+                "can"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "between",
+                "from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "pick and choose"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "选择；挑选；选取",
+            "en": "to decide which person or thing you want from those available"
+          },
+          "examples": [
+            {
+              "en": "Maya chose the red dress from the three on the bed.",
+              "zh": "玛雅从床上的三条连衣裙中挑了红色的那条。"
+            }
+          ],
+          "explanation": {
+            "en": "If you choose A over B, you choose A, not B.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "choose to do something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "宁愿；情愿；决定（做某事）",
+            "en": "to decide or prefer to do something"
+          },
+          "examples": [
+            {
+              "en": "He chose to stay silent, even though he knew the answer.",
+              "zh": "尽管知道答案，他还是选择了保持沉默。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "pick and choose",
+          "senses": [
+            {
+              "definition": {
+                "zh": "挑拣；只选自己特别喜欢或想要的",
+                "en": "to take only the things you especially like or want"
+              },
+              "examples": [
+                {
+                  "en": "There were so few jobs that I couldn't pick and choose.",
+                  "zh": "工作机会太少，我没法挑三拣四。"
+                }
+              ],
+              "explanation": {
+                "en": "If you cannot pick and choose, you may still have a choice, but you cannot be very selective.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "there is nothing/not much/little to choose between A and B",
+          "senses": [
+            {
+              "definition": {
+                "zh": "相差无几；不相上下",
+                "en": "used to say that two or more people or things are very similar"
+              },
+              "examples": [
+                {
+                  "en": "There is little to choose between the two teams; both play very well.",
+                  "zh": "两支球队实力相差无几，踢得都很好。"
+                }
+              ],
+              "explanation": {
+                "en": "This describes how similar the options are; it does not mean that you cannot choose between them.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

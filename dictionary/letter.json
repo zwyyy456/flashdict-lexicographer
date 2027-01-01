@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "letter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈletə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈletər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "letter to somebody"
+            },
+            {
+              "text": "letter from somebody"
+            },
+            {
+              "text": "a letter of something"
+            },
+            {
+              "text": "by letter"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lengthy",
+                "long",
+                "brief"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + letter",
+              "items": [
+                "draft",
+                "write",
+                "read"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "letter + verb",
+              "items": [
+                "arrive",
+                "come",
+                "reach somebody"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "letter + noun",
+              "items": [
+                "writer",
+                "writing",
+                "carrier"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "by letter",
+                "in a/​the letter",
+                "letter about"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "信；信件",
+            "en": "a message in written form addressed to a person or organization, usually delivered on paper or as an email attachment"
+          },
+          "examples": [
+            {
+              "en": "I received a letter from my cousin in Canada.",
+              "zh": "我收到了加拿大表亲的一封来信。"
+            }
+          ],
+          "explanation": {
+            "en": "A letter to someone is sent to them; a letter from someone is sent by them.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "in… letters"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "big",
+                "large",
+                "block"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in… letters"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the letters of the alphabet"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "字母",
+            "en": "a written or printed sign that represents a speech sound"
+          },
+          "examples": [
+            {
+              "en": "Her name begins with the letter M.",
+              "zh": "她的名字以字母 M 开头。"
+            }
+          ]
+        },
+        {
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "校运动队队员的布制字母标志",
+            "en": "a fabric symbol in the form of a letter, awarded to members of school or college athletic teams to wear on their clothes"
+          },
+          "examples": [
+            {
+              "en": "He sewed his school letter onto his jacket.",
+              "zh": "他把校运动队的字母标志缝在了夹克上。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于北美英语。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "en": "the literature of a country or language, especially as a field of study",
+            "zh": "（某国或某种语言的）文学"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "grammar": {
+            "restrictions": [
+              "plural"
+            ]
+          },
+          "patterns": [
+            {
+              "text": "English/American/German etc. letters"
+            }
+          ],
+          "examples": [
+            {
+              "en": "Her research focuses on nineteenth-century American letters.",
+              "zh": "她的研究侧重于十九世纪美国文学。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "the letter of the law",
+          "senses": [
+            {
+              "definition": {
+                "zh": "法律、规则或协议的字面含义",
+                "en": "the exact words of a law, rule, or agreement rather than its general or intended meaning"
+              },
+              "examples": [
+                {
+                  "en": "The company followed the letter of the law but ignored its purpose.",
+                  "zh": "这家公司遵守了法律的字面规定，却无视其立法目的。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常含贬义。"
+                }
+              ],
+              "explanation": {
+                "en": "Following the letter of a law does not always mean following its purpose.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "to the letter",
+          "senses": [
+            {
+              "definition": {
+                "zh": "丝毫不差地；不折不扣地",
+                "en": "exactly as instructed, paying attention to every detail"
+              },
+              "examples": [
+                {
+                  "en": "I followed the recipe to the letter, and the cake was perfect.",
+                  "zh": "我严格按照食谱操作，蛋糕做得非常成功。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈletə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈletər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "letters",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈletəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈletərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "lettered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈletəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈletərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "lettered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈletəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈletərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "lettering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈletərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈletərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "lettered (+ noun)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "用字母标示",
+            "en": "to mark something with a letter as part of a series or list"
+          },
+          "examples": [
+            {
+              "en": "The sections are lettered A to D.",
+              "zh": "各部分用字母 A 到 D 标示。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用于被动语态。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "lettered (in something)"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive",
+            "restrictions": [
+              "usually passive"
+            ]
+          },
+          "definition": {
+            "zh": "在……上印、写或缝制字母",
+            "en": "to print, paint, sew, or otherwise put letters on something"
+          },
+          "examples": [
+            {
+              "en": "The name was lettered in gold on the door.",
+              "zh": "门上用金色字母写着名字。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用于被动语态。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "intransitive"
+          },
+          "labels": {
+            "region": [
+              "North American English"
+            ]
+          },
+          "definition": {
+            "zh": "获得校运动队的布制字母标志",
+            "en": "to earn a cloth letter for playing on a school or college sports team"
+          },
+          "examples": [
+            {
+              "en": "Maya lettered in swimming in her first year of high school.",
+              "zh": "玛雅在高中一年级时因参加游泳队而获得了校队字母标志。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于北美英语。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

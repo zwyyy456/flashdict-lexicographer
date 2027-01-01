@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "forgive",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "fəˈɡɪv"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "fərˈɡɪv"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "forgives",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡɪvz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡɪvz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "forgave",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡeɪv"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡeɪv"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "forgiven",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡɪvn"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡɪvn"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "forgiving",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "fəˈɡɪvɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "fərˈɡɪvɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "forgive somebody"
+            },
+            {
+              "text": "forgive yourself"
+            },
+            {
+              "text": "forgive somebody/yourself for something"
+            },
+            {
+              "text": "forgive somebody/yourself for doing something"
+            },
+            {
+              "text": "forgive (something)"
+            },
+            {
+              "text": "forgive somebody something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "quite",
+                "ever",
+                "never"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + forgive",
+              "items": [
+                "be able to",
+                "be unable to",
+                "can"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "for"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "forgive and forget"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "en": "to let go of anger or blame towards someone or yourself for a mistake or for something hurtful or upsetting",
+            "zh": "原谅；宽恕（他人或自己的过错或令人受伤、不快的行为）"
+          },
+          "examples": [
+            {
+              "en": "Maya forgave her brother for breaking her favorite cup.",
+              "zh": "玛雅原谅了弟弟打碎她最喜欢的杯子。"
+            }
+          ],
+          "explanation": {
+            "en": "Forgiving someone does not mean you think what they did was right.",
+            "priority": "medium"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "forgive somebody something（原谅某人做的某事）用于正式或文学语境，日常常用 forgive somebody for something。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "forgive me"
+            },
+            {
+              "text": "forgive me for doing something"
+            },
+            {
+              "text": "forgive my…"
+            },
+            {
+              "text": "forgive my doing something"
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "对不起，请原谅（用于礼貌地为可能显得无礼或愚蠢的言行致歉）",
+            "en": "used to politely say sorry if what you say or do may seem rude or silly"
+          },
+          "examples": [
+            {
+              "en": "Forgive me for interrupting, but your phone is ringing.",
+              "zh": "请原谅我打断一下，不过你的电话响了。"
+            }
+          ],
+          "explanation": {
+            "en": "You can say this before you say or do something that might seem rude or silly.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "forgive (somebody) something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "免除（债务）",
+            "en": "to say that someone does not have to pay back money they owe"
+          },
+          "examples": [
+            {
+              "en": "The bank forgave the family part of their debt.",
+              "zh": "银行免除了这家人的部分债务。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "此义用于正式语境。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "somebody could/might be forgiven for doing something",
+          "senses": [
+            {
+              "definition": {
+                "en": "said when a person's mistaken belief or action is understandable in the circumstances",
+                "zh": "某人的想法或做法虽有误，却是情有可原的"
+              },
+              "examples": [
+                {
+                  "en": "After reading that sign, you could be forgiven for thinking the museum was closed.",
+                  "zh": "看了那个牌子后，你以为博物馆关门了，也是情有可原的。"
+                }
+              ],
+              "explanation": {
+                "en": "This means the mistake is understandable, not that anyone has actually forgiven it.",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "也可用 somebody can be forgiven for thinking/believing/feeling 等，表示某人的想法或感受可以理解，不一定暗示有错。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "forgive and forget",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不念旧恶；不记仇",
+                "en": "to stop being angry about what someone did and behave as if it had not happened"
+              },
+              "examples": [
+                {
+                  "en": "After their argument, the neighbors decided to forgive and forget.",
+                  "zh": "争吵过后，邻居们决定不计前嫌。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, forget means to act as if the event had not happened, not to lose the memory of it.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "receipt",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "rɪˈsiːt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "rɪˈsiːt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "receipt for something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "ATM",
+                "credit-card",
+                "original"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + receipt",
+              "items": [
+                "ask (somebody) for",
+                "need",
+                "get"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "receipt + verb",
+              "items": [
+                "show"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "receipt + noun",
+              "items": [
+                "book",
+                "printer"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "receipt for"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "zh": "收据；收条",
+            "en": "a paper or electronic document showing that something has been paid for"
+          },
+          "examples": [
+            {
+              "en": "Keep the receipt in case you need to return the lamp.",
+              "zh": "留好收据，以防需要退还那盏灯。"
+            }
+          ],
+          "explanation": {
+            "en": "A receipt shows that payment has been made; a bill asks for payment.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "receipt of something"
+            },
+            {
+              "text": "on receipt of something"
+            },
+            {
+              "text": "in receipt of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verb + receipt",
+              "items": [
+                "acknowledge"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "in receipt of",
+                "on receipt of",
+                "upon receipt of"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the date for receipt",
+                "receipt of payment",
+                "within 7, etc. days of receipt"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "countability": "uncountable"
+          },
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          },
+          "definition": {
+            "zh": "收到；接收",
+            "en": "the act of receiving something"
+          },
+          "examples": [
+            {
+              "en": "We will send the tickets within three days of receipt of your payment.",
+              "zh": "我们会在收到您的付款后三天内寄出票券。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "正式用语；on receipt of 意为“一收到……就”，in receipt of 意为“收到”或“正在领取”。"
+            }
+          ],
+          "explanation": {
+            "en": "‘On receipt of’ means as soon as something is received; ‘in receipt of’ means having received or receiving something.",
+            "priority": "high"
+          }
+        },
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "gross",
+                "total",
+                "net"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + receipts",
+              "items": [
+                "receive"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "receipts + verb",
+              "items": [
+                "rise",
+                "reach something",
+                "decline"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "receipts from"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "receipts and expenditure",
+                "receipts and expenditures",
+                "receipts and payments"
+              ],
+              "truncated": true
+            }
+          ],
+          "grammar": {
+            "number": "plural_only"
+          },
+          "definition": {
+            "zh": "（企业、银行或政府等的）收入，收款",
+            "en": "money received by a business, bank, or government"
+          },
+          "examples": [
+            {
+              "en": "Ticket receipts helped the museum pay for the new roof.",
+              "zh": "门票收入帮助博物馆支付了修建新屋顶的费用。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "表示此义时用复数形式 receipts。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

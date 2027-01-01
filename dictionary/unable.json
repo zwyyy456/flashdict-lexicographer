@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "unable",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ʌnˈeɪbl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ʌnˈeɪbl"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "restrictions": [
+          "not before noun"
+        ]
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "unable to do something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "appear",
+                "be",
+                "feel"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "completely",
+                "quite",
+                "totally"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "unwilling or unable"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "不能；无法（因缺乏能力、时间、知识等）",
+            "en": "not able to do something because of a lack of skill, time, knowledge, or another necessary thing"
+          },
+          "examples": [
+            {
+              "en": "Maya was unable to attend the meeting because her train was delayed.",
+              "zh": "玛雅因火车晚点而无法参加会议。"
+            }
+          ],
+          "explanation": {
+            "en": "You may want to do something and still be unable to do it.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "通常作表语，不用于名词前作定语；常接 to 加动词原形。较正式，日常英语中常用 can't 或 couldn't 代替。"
+        }
+      ],
+      "labels": {
+        "register": [
+          "rather formal"
+        ]
+      }
+    }
+  ]
+}

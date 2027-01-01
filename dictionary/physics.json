@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "physics",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɪzɪks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɪzɪks"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "physics of something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "classical",
+                "Newtonian",
+                "modern"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "the laws of physics"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "物理学",
+            "en": "the science of matter and energy, and how they affect each other"
+          },
+          "examples": [
+            {
+              "en": "In physics, we learned why light changes direction in water.",
+              "zh": "在物理课上，我们学习了光为什么在水中会改变方向。"
+            }
+          ],
+          "explanation": {
+            "en": "The physics of something means the physical laws and processes involved in it.",
+            "priority": "medium"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "type": "usage",
+          "zh": "physics 作学科名称时是不可数名词，作主语时谓语动词用单数。"
+        }
+      ]
+    }
+  ]
+}

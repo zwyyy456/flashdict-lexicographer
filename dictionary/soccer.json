@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "soccer",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsɒkə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsɑːkər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "amateur",
+                "pro",
+                "professional"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of soccer",
+              "items": [
+                "game"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + soccer",
+              "items": [
+                "play",
+                "watch"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "soccer + noun",
+              "items": [
+                "ball",
+                "field",
+                "ground"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "be on the soccer team"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "足球运动",
+            "en": "a game in which two teams of 11 try to kick a round ball into the other team's goal"
+          },
+          "examples": [
+            {
+              "en": "Maya plays soccer with her school team every Saturday.",
+              "zh": "玛雅每周六都和校队一起踢足球。"
+            }
+          ],
+          "explanation": {
+            "en": "In the UK, this game is usually called football, but in the US, football usually means a different game.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

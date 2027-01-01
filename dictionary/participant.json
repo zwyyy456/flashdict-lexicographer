@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "participant",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "pɑːˈtɪsɪpənt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "pɑːrˈtɪsɪpənt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "participant in something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "full",
+                "active",
+                "passive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + participant",
+              "items": [
+                "attract",
+                "select",
+                "ask"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "participant + verb",
+              "items": [
+                "attend something",
+                "experience something",
+                "describe something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "participant in"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "参加者；参与者",
+            "en": "a person who takes part in an activity or event"
+          },
+          "examples": [
+            {
+              "en": "Each participant in the study kept a daily record of their sleep.",
+              "zh": "研究中的每位参与者都每天记录自己的睡眠情况。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "conversation",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌkɒnvəˈseɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌkɑːnvərˈseɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 2
+        }
+      },
+      "grammar": {
+        "countability": "both"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "conversation with somebody"
+            },
+            {
+              "text": "conversation between A and B"
+            },
+            {
+              "text": "conversation about something"
+            },
+            {
+              "text": "in conversation"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "brief",
+                "short",
+                "lengthy"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of conversation",
+              "items": [
+                "snatch"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + conversation",
+              "items": [
+                "carry on",
+                "have",
+                "hold"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "conversation + verb",
+              "items": [
+                "occur",
+                "take place",
+                "continue"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "during conversation",
+                "in conversation with",
+                "conversation about"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "an attempt at conversation",
+                "be in… conversation (with somebody)",
+                "a buzz of conversation"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "en": "Informal talking among two or a few people, or a particular occasion when they talk together.",
+            "zh": "（非正式的）交谈，谈话"
+          },
+          "examples": [
+            {
+              "en": "I had a conversation with my neighbor about the new park.",
+              "zh": "我和邻居聊了聊新公园的事。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "matter",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmætə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmætər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "problem",
+            "zh": "问题"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "the matter with somebody/something"
+                },
+                {
+                  "text": "something/nothing is the matter"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（用于询问或说明）怎么了，出了什么问题",
+                "en": "used to ask or say what is wrong with someone or something"
+              },
+              "examples": [
+                {
+                  "en": "What's the matter with the printer? It won't start.",
+                  "zh": "打印机怎么了？它启动不了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "subject/situation",
+            "zh": "课题；情况"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "matter for somebody"
+                },
+                {
+                  "text": "matter of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "important",
+                    "pressing",
+                    "serious"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + matter",
+                  "items": [
+                    "bring up",
+                    "broach",
+                    "raise"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "matter + verb",
+                  "items": [
+                    "be related to",
+                    "pertain to",
+                    "relate to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "in a/​the matter",
+                    "on a/​the matter",
+                    "matter for"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "the crux of the matter",
+                    "the heart of the matter",
+                    "let the matter drop"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "事情；问题；需要考虑或处理的课题",
+                "en": "a subject or situation that needs to be considered or dealt with"
+              },
+              "examples": [
+                {
+                  "en": "The school will discuss the matter with the parents.",
+                  "zh": "学校将与家长讨论这件事。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义较常用于正式或官方语境。the little/small matter of something 常作反语，用来指实际上很重要或很难处理的事情。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + matters",
+                  "items": [
+                    "complicate",
+                    "confuse",
+                    "make worse"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "事态；当前或所谈到的情况",
+                "en": "the situation now or the situation being talked about"
+              },
+              "examples": [
+                {
+                  "en": "The road was closed, and heavy rain made matters worse.",
+                  "zh": "道路封闭了，大雨又使情况更加糟糕。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "a matter of (doing) something",
+            "zh": "关乎…"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "matter of something"
+                },
+                {
+                  "text": "matter of doing something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "关乎……的事；取决于……的事",
+                "en": "a situation that involves or depends on a particular thing or action"
+              },
+              "examples": [
+                {
+                  "en": "Choosing a color is a matter of personal taste.",
+                  "zh": "选择颜色取决于个人喜好。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "a matter of opinion 表示看法因人而异，常用于表示不同意见；a matter of principle 表示按原则必须或不得做的事；as a matter of something 表示出于某种考虑，如 as a matter of principle（出于原则考虑）；as a matter of urgency 表示需要紧急处理。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "substance",
+            "zh": "物质"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "solid",
+                    "organic",
+                    "vegetable"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "物质",
+                "en": "the physical substance that everything is made of, not mind or spirit"
+              },
+              "examples": [
+                {
+                  "en": "In science class, we learned that all matter takes up space.",
+                  "zh": "我们在科学课上学到，所有物质都占有空间。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "solid",
+                    "organic",
+                    "vegetable"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "（某一类的）物质；东西；材料（也指文字或印刷材料）",
+                "en": "a particular kind of substance or material, including written or printed material"
+              },
+              "examples": [
+                {
+                  "en": "Dead leaves add organic matter to the soil.",
+                  "zh": "枯叶为土壤增添有机物质。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "脓；眼屎",
+                "en": "a yellow or white substance in a wound or beside the eye"
+              },
+              "examples": [
+                {
+                  "en": "The nurse gently cleaned the matter from the child's eye.",
+                  "zh": "护士轻轻地擦掉孩子眼边的眼屎。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "as a matter of fact",
+          "senses": [
+            {
+              "definition": {
+                "zh": "事实上；其实（用于补充刚说过的话）",
+                "en": "used to add a detail to what you have just said"
+              },
+              "examples": [
+                {
+                  "en": "I know that café well. As a matter of fact, my sister works there.",
+                  "zh": "我很熟悉那家咖啡馆。其实，我姐姐就在那儿工作。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "事实上；其实（用于表示不同意）",
+                "en": "used to disagree with what someone has just said"
+              },
+              "examples": [
+                {
+                  "en": "“You don't like dancing.” “As a matter of fact, I love it.”",
+                  "zh": "“你不喜欢跳舞。”“其实，我很喜欢。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be another/a different matter",
+          "senses": [
+            {
+              "definition": {
+                "zh": "是另一回事；另当别论",
+                "en": "to be very different from the situation just mentioned"
+              },
+              "examples": [
+                {
+                  "en": "Planning a garden is easy; keeping it healthy is another matter.",
+                  "zh": "规划花园很容易，但要让花园长得好就是另一回事了。"
+                }
+              ],
+              "explanation": {
+                "en": "This compares two things and says that the second is different, often harder.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be no laughing matter",
+          "senses": [
+            {
+              "definition": {
+                "zh": "不是开玩笑的事；是严肃的事",
+                "en": "to be too serious to joke about"
+              },
+              "examples": [
+                {
+                  "en": "Driving when you are very tired is no laughing matter.",
+                  "zh": "疲劳驾驶可不是闹着玩的。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the fact (of the matter) is (that)…",
+          "senses": [
+            {
+              "definition": {
+                "zh": "事实上；实际上（用于强调，尤指与刚提到的情况相反）",
+                "en": "used to stress what is true, especially when it differs from what was just said"
+              },
+              "examples": [
+                {
+                  "en": "People think the shop is doing well, but the fact of the matter is that it may close.",
+                  "zh": "人们以为这家店生意不错，但实际情况是它可能要关门了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "for that matter",
+          "senses": [
+            {
+              "definition": {
+                "zh": "就此而论；在这方面（用于补充相关情况）",
+                "en": "used to add a related point to what you have just said"
+              },
+              "examples": [
+                {
+                  "en": "I haven't met her brother, or her sister, for that matter.",
+                  "zh": "我没见过她哥哥；说起来，她妹妹我也没见过。"
+                }
+              ],
+              "explanation": {
+                "en": "In a negative sentence, the negative usually applies to the added point too.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "it’s just/only a matter of time (before…)",
+          "senses": [
+            {
+              "definition": {
+                "zh": "只是时间问题；早晚会发生",
+                "en": "used to say that something will certainly happen, though when is not known"
+              },
+              "examples": [
+                {
+                  "en": "With all that practice, it's only a matter of time before she wins a race.",
+                  "zh": "经过那么多练习，她赢得一场比赛只是时间问题。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "(as) a matter of course",
+          "senses": [
+            {
+              "definition": {
+                "zh": "作为常规；理所当然地",
+                "en": "as the usual and correct thing to do"
+              },
+              "examples": [
+                {
+                  "en": "The doctor checks every patient's temperature as a matter of course.",
+                  "zh": "医生按常规给每位病人量体温。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'of course' is part of a phrase about usual practice, not a way to say something is obvious.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a matter of hours, minutes, etc. | a matter of inches, metres, etc.",
+          "senses": [
+            {
+              "definition": {
+                "zh": "仅仅几小时、几分钟（或几英寸、几米等）",
+                "en": "only a few hours, minutes, inches, meters, or similar units"
+              },
+              "examples": [
+                {
+                  "en": "The train station is a matter of minutes from our house.",
+                  "zh": "火车站离我们家只有几分钟的路程。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a matter of life and/or death",
+          "senses": [
+            {
+              "definition": {
+                "zh": "生死攸关的事；极其重要或严重的事",
+                "en": "a situation that is extremely important or serious, sometimes involving someone's life"
+              },
+              "examples": [
+                {
+                  "en": "For the injured climber, a quick rescue was a matter of life and death.",
+                  "zh": "对受伤的登山者来说，迅速获救是生死攸关的事。"
+                }
+              ],
+              "explanation": {
+                "en": "This can describe something very important even when nobody's life is in danger.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a matter of record",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "有案可查的事实",
+                "en": "a fact that has been officially written down"
+              },
+              "examples": [
+                {
+                  "en": "The date of the bridge's opening is a matter of record.",
+                  "zh": "这座桥的通车日期有案可查。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "no matter",
+          "senses": [
+            {
+              "definition": {
+                "zh": "没关系；不要紧",
+                "en": "used to say that something is not important"
+              },
+              "examples": [
+                {
+                  "en": "I forgot to bring a pen, but no matter; there are some here.",
+                  "zh": "我忘了带笔，不过没关系，这里有。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "wordLists": [
+                "Oxford3000"
+              ],
+              "cefr": "B2"
+            }
+          },
+          "type": "idiom",
+          "text": "no matter who, what, where, etc.",
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "不论……；无论……；不管……",
+                "en": "whatever the situation, person, thing, or place may be"
+              },
+              "examples": [
+                {
+                  "en": "No matter where you go, remember to call home.",
+                  "zh": "不管你去哪里，记得给家里打电话。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "no matter 后也可直接接名词短语，如 no matter the cost（不管代价如何）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "no matter that",
+          "senses": [
+            {
+              "definition": {
+                "zh": "即使；尽管",
+                "en": "used to say that a fact does not change or affect something"
+              },
+              "examples": [
+                {
+                  "en": "No matter that it was raining; the children wanted to play outside.",
+                  "zh": "尽管下着雨，孩子们还是想去外面玩。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "take matters into your own hands",
+          "senses": [
+            {
+              "definition": {
+                "en": "to start dealing with a problem yourself because others have not solved it",
+                "zh": "由于他人未能解决问题而亲自接手处理"
+              },
+              "examples": [
+                {
+                  "en": "After weeks without a reply from the school, Mia took matters into her own hands and arranged a meeting with the principal.",
+                  "zh": "几个星期都没收到学校的回复，米娅便亲自出面，安排了与校长的会面。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmætə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmætər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "matters",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "mattered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "mattered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "mattering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmætərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmætərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "transitivity": "both"
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "matter to somebody"
+            },
+            {
+              "text": "matter who, what, etc…"
+            },
+            {
+              "text": "matter to somebody who, what, etc…"
+            },
+            {
+              "text": "matter (to somebody) that…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "a great deal",
+                "a lot",
+                "greatly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + matter",
+              "items": [
+                "not seem to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about",
+                "to"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "not matter a/​one bit",
+                "not matter a/​one jot",
+                "not matter a/​one whit"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "要紧；重要；有重大影响",
+            "en": "to be important or to have an important effect on someone or something"
+          },
+          "examples": [
+            {
+              "en": "It matters to Maya that everyone gets a chance to speak.",
+              "zh": "对玛雅来说，让每个人都有机会发言很重要。"
+            }
+          ],
+          "explanation": {
+            "en": "In 'matter to someone', that person is the one who thinks something is important or is affected by it.",
+            "priority": "high"
+          },
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "It doesn't matter 常用来回应道歉，表示没关系；回答选择问题时也可表示无所谓、哪个都行。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

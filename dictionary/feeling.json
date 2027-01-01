@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "feeling",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfiːlɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfiːlɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "something that you feel",
+            "zh": "感觉"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "a feeling of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "strong",
+                    "overwhelming",
+                    "definite"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "experience",
+                    "feel",
+                    "get"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "feeling + verb",
+                  "items": [
+                    "come over somebody",
+                    "creep over somebody",
+                    "be mutual"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling about",
+                    "feeling of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（内心或身体的）感觉，感触",
+                "en": "something you experience in your mind or body"
+              },
+              "examples": [
+                {
+                  "en": "A feeling of relief came over me when the door opened.",
+                  "zh": "门打开时，我顿时松了一口气。"
+                },
+                {
+                  "en": "There was a strange feeling of warmth in her hand.",
+                  "zh": "她的手有一种奇怪的温热感。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "emotions",
+            "zh": "情感"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "intense",
+                    "strong"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feelings",
+                  "items": [
+                    "experience",
+                    "harbour/​harbor",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "feelings + verb",
+                  "items": [
+                    "sweep over somebody",
+                    "wash over somebody",
+                    "well up inside somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling about",
+                    "feeling for",
+                    "feeling of"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "no hard feelings"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "plural_only"
+              },
+              "definition": {
+                "zh": "感情；情绪",
+                "en": "a person's emotions, rather than their thoughts or ideas"
+              },
+              "examples": [
+                {
+                  "en": "Nina found it hard to talk about her feelings after the loss.",
+                  "zh": "失去亲人后，尼娜觉得很难谈起自己的感受。"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "feeling about something"
+                },
+                {
+                  "text": "with feeling"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "intense",
+                    "strong"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feelings",
+                  "items": [
+                    "experience",
+                    "harbour/​harbor",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "feelings + verb",
+                  "items": [
+                    "sweep over somebody",
+                    "wash over somebody",
+                    "well up inside somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling about",
+                    "feeling for",
+                    "feeling of"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "no hard feelings"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "强烈情绪；激情",
+                "en": "strong emotion, especially when people express it openly"
+              },
+              "examples": [
+                {
+                  "en": "Feelings ran high at the meeting about the school closure.",
+                  "zh": "在讨论学校关闭的会上，人们情绪激烈。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "attitude/opinion",
+            "zh": "态度；意见"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "feeling about something"
+                },
+                {
+                  "text": "feeling on something"
+                },
+                {
+                  "text": "feeling towards/toward somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "deep",
+                    "intense",
+                    "strong"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feelings",
+                  "items": [
+                    "experience",
+                    "harbour/​harbor",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "feelings + verb",
+                  "items": [
+                    "sweep over somebody",
+                    "wash over somebody",
+                    "well up inside somebody"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling about",
+                    "feeling for",
+                    "feeling of"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "no hard feelings"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "态度；看法",
+                "en": "an attitude or opinion about someone or something"
+              },
+              "examples": [
+                {
+                  "en": "My feelings about the plan changed after I heard the details.",
+                  "zh": "听到细节后，我对这个计划的看法变了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "public feeling 指公众的普遍态度；feeling against/in favour of something 指对某事的反对或支持态度，常用不可数形式。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "idea/belief",
+            "zh": "想法；信念"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "feeling (that)…"
+                },
+                {
+                  "text": "feeling of (doing) something"
+                },
+                {
+                  "text": "feeling about something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "strong",
+                    "overwhelming",
+                    "definite"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "experience",
+                    "feel",
+                    "get"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "feeling + verb",
+                  "items": [
+                    "come over somebody",
+                    "creep over somebody",
+                    "be mutual"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling about",
+                    "feeling of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "感觉；预感；直觉",
+                "en": "a belief that something is true or likely to happen, often without clear proof"
+              },
+              "examples": [
+                {
+                  "en": "I had a feeling that we had met before.",
+                  "zh": "我有种感觉，我们以前见过。"
+                }
+              ],
+              "explanation": {
+                "en": "A feeling that something is true does not mean that it is true.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "sympathy/love",
+            "zh": "同情；爱"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "feeling for somebody/something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "great",
+                    "wonderful",
+                    "genuine"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "have",
+                    "develop"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with feeling",
+                    "feeling for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "number": "plural_only",
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "同情；爱意",
+                "en": "sympathy or love for someone or something"
+              },
+              "examples": [
+                {
+                  "en": "He still has feelings for his former partner.",
+                  "zh": "他对前任仍有感情。"
+                },
+                {
+                  "en": "She has a lot of feeling for people who live alone.",
+                  "zh": "她非常同情独居的人。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "表示对某人的爱意时常用复数 feelings for somebody；表示同情时可用不可数 feeling for somebody，如 have a lot of feeling for someone。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "physical",
+            "zh": "身体"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "lose",
+                    "regain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling in"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "（身体的）知觉",
+                "en": "the ability to sense touch, pain, heat, and other physical things"
+              },
+              "examples": [
+                {
+                  "en": "After a few minutes, I got the feeling back in my fingers.",
+                  "zh": "几分钟后，我的手指恢复了知觉。"
+                }
+              ],
+              "explanation": {
+                "en": "This is the ability to feel things, not a particular feeling.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "understanding",
+            "zh": "理解"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "feeling for somebody/something"
+                },
+                {
+                  "text": "feeling of something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "great",
+                    "wonderful",
+                    "genuine"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "have",
+                    "develop"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with feeling",
+                    "feeling for"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "restrictions": [
+                  "uncountable or singular"
+                ]
+              },
+              "definition": {
+                "en": "an ability to understand someone or something, or a natural or developed skill in doing something with sensitivity",
+                "zh": "理解力；领悟力；敏锐的感受力；做某事的天分或本领"
+              },
+              "examples": [
+                {
+                  "en": "She has a good feeling for how children learn.",
+                  "zh": "她很懂得孩子是如何学习的。"
+                },
+                {
+                  "en": "Even as a child, he had a feeling for music.",
+                  "zh": "他小时候就有音乐天分。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, having a feeling for something means understanding it, not necessarily loving it.",
+                "priority": "medium"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "可用单数 a feeling for，如 a feeling for music；也可作不可数，如 have great feeling for colour。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "atmosphere",
+            "zh": "气氛"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "verb + feeling",
+                  "items": [
+                    "create",
+                    "recreate"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "feeling of"
+                  ]
+                }
+              ],
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（场所、情境等的）气氛；（书籍、影视等给人的）总体感受",
+                "en": "the overall mood or impression that a place, situation, book or film creates"
+              },
+              "examples": [
+                {
+                  "en": "The soft lights gave the room a peaceful feeling.",
+                  "zh": "柔和的灯光给房间营造出宁静的氛围。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "senses": [
+            {
+              "grammar": {
+                "countability": "uncountable"
+              },
+              "definition": {
+                "zh": "凭感情行事；感性反应",
+                "en": "a way of responding to things based on emotion rather than careful thought"
+              },
+              "examples": [
+                {
+                  "en": "His choice was guided more by feeling than by reason.",
+                  "zh": "他的选择更多是出于感情，而非理性。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "bad/ill feeling",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（尤指争执后的）敌意，怨恨",
+                "en": "anger or dislike between people, especially after an argument"
+              },
+              "examples": [
+                {
+                  "en": "There was still bad feeling between the neighbours after their argument about the fence.",
+                  "zh": "邻居们为栅栏争吵后，彼此仍有怨气。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "no hard feelings",
+          "senses": [
+            {
+              "definition": {
+                "zh": "别往心里去；别记恨",
+                "en": "used to say you want to stay friendly after an argument or contest"
+              },
+              "examples": [
+                {
+                  "en": "‘You played better than I did. No hard feelings?’ he said after the match.",
+                  "zh": "比赛结束后他说：“你打得比我好。咱们谁也别往心里去，好吗？”"
+                }
+              ],
+              "explanation": {
+                "en": "This is about leaving anger behind, not about having no feelings at all.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "a/that sinking feeling",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（意识到坏事已发生或将发生时的）不祥感，沮丧感",
+                "en": "an unpleasant feeling when you realize something bad has happened or may happen"
+              },
+              "examples": [
+                {
+                  "en": "I got that sinking feeling when I saw the broken window.",
+                  "zh": "看到那扇破窗户时，我心里一沉。"
+                }
+              ],
+              "explanation": {
+                "en": "The feeling is unpleasant, but nothing is actually sinking.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "spare somebody’s feelings",
+          "senses": [
+            {
+              "definition": {
+                "zh": "照顾某人的感受；避免伤害某人的感情",
+                "en": "to avoid saying or doing something that might upset someone"
+              },
+              "examples": [
+                {
+                  "en": "I thanked her for the gift to spare her feelings, even though it was not my taste.",
+                  "zh": "尽管那份礼物不是我喜欢的，但为了照顾她的感受，我还是向她道了谢。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "I know the feeling",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "我理解你的感受（因有过同样的经历）",
+                "en": "used to say you understand how someone feels because you have had the same experience"
+              },
+              "examples": [
+                {
+                  "en": "‘I hate waiting for exam results.’ ‘I know the feeling.’",
+                  "zh": "“我讨厌等待考试结果。”“我理解你的感受。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the feeling is mutual",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "zh": "我对你也有同样的感觉",
+                "en": "used to say you feel the same way about someone as they feel about you"
+              },
+              "examples": [
+                {
+                  "en": "‘I really enjoy working with you.’ ‘The feeling is mutual.’",
+                  "zh": "“我真的很喜欢和你共事。”“我也一样。”"
+                }
+              ],
+              "explanation": {
+                "en": "You can say this about a negative feeling as well as a positive one.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "with feeling",
+          "senses": [
+            {
+              "definition": {
+                "zh": "充满感情地；动情地",
+                "en": "in a way that shows strong emotion"
+              },
+              "examples": [
+                {
+                  "en": "She sang the final song with feeling.",
+                  "zh": "她饱含感情地唱了最后一首歌。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "adjective",
+      "senses": [
+        {
+          "definition": {
+            "zh": "表露强烈感情的；动情的",
+            "en": "showing strong emotion"
+          },
+          "examples": [
+            {
+              "en": "He gave a feeling speech about his late teacher.",
+              "zh": "他动情地讲述了已故老师的事迹。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

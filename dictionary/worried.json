@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "worried",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈwʌrid"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈwɜːrid"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "adjective",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "worried about somebody/something"
+            },
+            {
+              "text": "worried about doing something"
+            },
+            {
+              "text": "worried for somebody/something"
+            },
+            {
+              "text": "worried by something"
+            },
+            {
+              "text": "worried (that)…"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "verbs",
+              "items": [
+                "be",
+                "feel",
+                "look"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "extremely",
+                "fairly",
+                "very"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "about"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "worried sick"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "担心的；忧虑的",
+            "en": "unhappy and afraid because you are thinking about something bad that has happened or might happen"
+          },
+          "examples": [
+            {
+              "en": "Maya was worried about her father when he didn't answer the phone.",
+              "zh": "父亲没有接电话，玛雅很担心他。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "you had me worried",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "你让我虚惊一场",
+                "en": "used to say you were worried because you misunderstood someone or missed a joke"
+              },
+              "examples": [
+                {
+                  "en": "Oh, you meant next Friday, not tomorrow! You had me worried.",
+                  "zh": "哦，你说的是下周五，不是明天！你让我虚惊一场。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用语，表示因误解对方的话或没听出对方在开玩笑而白白担心。"
+                }
+              ],
+              "explanation": {
+                "en": "In 'you had me worried', 'me' is the person who felt worried.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "the worried well",
+          "senses": [
+            {
+              "definition": {
+                "zh": "忧病族，担心自己患病或会患病的健康人",
+                "en": "healthy people who worry that they are ill or might become ill"
+              },
+              "examples": [
+                {
+                  "en": "The clinic sees many of the worried well who have no signs of illness.",
+                  "zh": "这家诊所接诊了许多忧病族，他们并没有患病的迹象。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

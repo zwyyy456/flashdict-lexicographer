@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "mix",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mɪks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mɪks"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "mixes",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɪksɪz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɪksɪz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "mixed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mɪkst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mɪkst"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "mixed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "mɪkst"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "mɪkst"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "mixing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈmɪksɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈmɪksɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "mix in"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "mix into"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "mix to"
+        },
+        {
+          "type": "phrasal_verb",
+          "text": "mix up"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "combine",
+            "zh": "结合"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "mix with something"
+                },
+                {
+                  "text": "mix A and B (together)"
+                },
+                {
+                  "text": "mix A with B"
+                },
+                {
+                  "text": "mix A into B"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "thoroughly",
+                    "well",
+                    "gently"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "mix and match",
+                    "pick and mix"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "both"
+              },
+              "definition": {
+                "zh": "（使）混合，掺和，融合；（使活动、观念等）结合",
+                "en": "to combine substances, activities, ideas, etc., or to become combined; mixed substances are often hard to separate"
+              },
+              "examples": [
+                {
+                  "en": "Mix the blue paint with the yellow paint to make green.",
+                  "zh": "把蓝色颜料和黄色颜料混合，就能调出绿色。"
+                }
+              ],
+              "explanation": {
+                "en": "In mix A into B, B may be something you add A to (Mix the nuts into the dough) or the result of mixing the ingredients (Mix the flour and water into a paste).",
+                "priority": "high"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "mix something in 表示把某物掺进去，如 Mix in the chopped nuts.（拌入切碎的坚果。）"
+                }
+              ]
+            },
+            {
+              "patterns": [
+                {
+                  "text": "mix something"
+                },
+                {
+                  "text": "mix something for somebody"
+                },
+                {
+                  "text": "mix somebody something"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "thoroughly",
+                    "well",
+                    "gently"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "mix and match",
+                    "pick and mix"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "调配；配制",
+                "en": "to prepare something by combining different substances"
+              },
+              "examples": [
+                {
+                  "en": "Dad mixed a drink for each guest.",
+                  "zh": "爸爸为每位客人调了一杯饮料。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, the object of 'mix' is the thing you make, rather than the ingredients.",
+                "priority": "medium"
+              },
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "mix something up 也可表示调制食物或饮料，如 mix up a sauce（调制酱汁）。"
+                }
+              ]
+            },
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "相容；不会因结合而出问题",
+                "en": "to be safe or suitable together, without causing problems"
+              },
+              "examples": [
+                {
+                  "en": "Alcohol and driving don't mix.",
+                  "zh": "酒后不能开车。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "常用于否定形式，表示两种事物或活动不能相容。"
+                }
+              ],
+              "explanation": {
+                "en": "If two things don't mix, they can still be brought together, but doing so can cause problems.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "meet people",
+            "zh": "与人交往"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "mix with somebody"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adverb",
+                  "items": [
+                    "easily",
+                    "well",
+                    "freely"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "with"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "transitivity": "intransitive"
+              },
+              "definition": {
+                "zh": "交往；交际",
+                "en": "to spend time getting to know or talking to a variety of people, especially socially"
+              },
+              "examples": [
+                {
+                  "en": "At the party, Nina mixed easily with the other guests.",
+                  "zh": "聚会上，尼娜很自然地和其他客人交谈。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "music/sounds",
+            "zh": "音乐；声音"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "mix something"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "transitivity": "transitive"
+              },
+              "definition": {
+                "zh": "混录；混音（组合录制的声音或调节录音中声音的平衡）",
+                "en": "to combine recorded sounds or adjust how loud different sounds are in a recording, such as music or a film"
+              },
+              "examples": [
+                {
+                  "en": "The producer mixed the singer's voice with the recorded piano.",
+                  "zh": "制作人把歌手的声音和录好的钢琴声混录在一起。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "专业用语，用于音乐或影片的录音制作。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be/get mixed up in something",
+          "senses": [
+            {
+              "definition": {
+                "en": "to be or get connected with an activity, particularly one that breaks the law or involves dishonesty",
+                "zh": "卷入；与（尤指不正当的事）有牵连"
+              },
+              "examples": [
+                {
+                  "en": "He got mixed up in a plan to sell stolen phones.",
+                  "zh": "他卷入了一宗销赃手机的计划。"
+                }
+              ],
+              "explanation": {
+                "en": "'Get mixed up in' means become involved, while 'be mixed up in' means already be involved.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "be/get mixed up with somebody",
+          "senses": [
+            {
+              "definition": {
+                "zh": "与（别人不赞成的人）交往；和……厮混",
+                "en": "to become or be close to people whom others do not approve of"
+              },
+              "examples": [
+                {
+                  "en": "Her parents worried that she was getting mixed up with the wrong crowd.",
+                  "zh": "她的父母担心她正和一帮不三不四的人厮混。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "mix and match",
+          "senses": [
+            {
+              "definition": {
+                "zh": "混合搭配；混合重组",
+                "en": "to combine things in different ways for different purposes"
+              },
+              "examples": [
+                {
+                  "en": "You can mix and match the chairs and tables to suit the room.",
+                  "zh": "你可以根据房间的需要，把这些桌椅混搭起来。"
+                }
+              ],
+              "explanation": {
+                "en": "You can mix and match items without physically mixing them together.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "mix it (with somebody)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（与某人）吵架；找（某人的）茬",
+                "en": "to argue with someone or cause trouble"
+              },
+              "examples": [
+                {
+                  "en": "He was ready to mix it with anyone who questioned him.",
+                  "zh": "谁要是质疑他，他就准备跟谁吵。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法，也可指与人打架。也说 mix it up (with somebody)，属于冲突义；单说 mix it up 还可指改变一贯做法。mix it 尤用于英式英语。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'mix it' is about conflict, not combining things.",
+                "priority": "high"
+              }
+            }
+          ],
+          "labels": {
+            "region": [
+              "British English"
+            ]
+          }
+        },
+        {
+          "type": "idiom",
+          "text": "mix it up",
+          "senses": [
+            {
+              "definition": {
+                "zh": "改变做法；换换花样",
+                "en": "to do something differently from the usual way"
+              },
+              "examples": [
+                {
+                  "en": "We usually walk in the park, but today we mixed it up and went swimming.",
+                  "zh": "我们通常在公园散步，但今天换了个花样，去游泳了。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, 'mix it up' means change what you do, not confuse things.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "mɪks"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "mɪks"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B1"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "combination",
+            "zh": "结合"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "good",
+                    "perfect",
+                    "right"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + mix",
+                  "items": [
+                    "contain",
+                    "feature",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "mix + verb",
+                  "items": [
+                    "vary",
+                    "contain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "mix of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "混合；混杂；结合",
+                "en": "a combination of different people or things"
+              },
+              "examples": [
+                {
+                  "en": "The class has a good mix of local and international students.",
+                  "zh": "班上有本地学生，也有国际学生，两者比例很合适。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "good",
+                    "perfect",
+                    "right"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + mix",
+                  "items": [
+                    "contain",
+                    "feature",
+                    "have"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "mix + verb",
+                  "items": [
+                    "vary",
+                    "contain"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "mix of"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "both"
+              },
+              "definition": {
+                "zh": "混合配料；混合料",
+                "en": "a combination of ingredients used to make something, often sold as a powder"
+              },
+              "examples": [
+                {
+                  "en": "Add water and an egg to the cake mix.",
+                  "zh": "在蛋糕预拌粉中加入水和一个鸡蛋。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in popular music",
+            "zh": "流行音乐"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（音乐的）混音版本",
+                "en": "a new version of a recorded song or piece made by changing its sounds"
+              },
+              "examples": [
+                {
+                  "en": "The DJ played a new mix of the band's old song.",
+                  "zh": "那位 DJ 播放了这支乐队一首老歌的新混音版。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（乐曲中的）混音效果",
+                "en": "the particular way voices and instruments sound together in a piece of music"
+              },
+              "examples": [
+                {
+                  "en": "In the final mix, the singer's voice is louder than the drums.",
+                  "zh": "最终混音中，演唱者的声音比鼓声更响。"
+                }
+              ]
+            },
+            {
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "（尤指供跳舞用的）连奏乐曲；歌曲串烧",
+                "en": "several songs or pieces joined into one continuous piece, especially for dancing"
+              },
+              "examples": [
+                {
+                  "en": "She made a mix of dance songs for the party.",
+                  "zh": "她为聚会制作了一段舞曲串烧。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "throw, etc. something in/into the mix",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "加入有影响的人或事物",
+                "en": "to add someone or something that affects a situation"
+              },
+              "examples": [
+                {
+                  "en": "The project was already difficult, and a short deadline was thrown into the mix.",
+                  "zh": "这个项目本来就很难，现在又加上了紧迫的期限。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

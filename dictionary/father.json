@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "father",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɑːðə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɑːðər"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "father to somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "lone",
+                "single",
+                "married"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + father",
+              "items": [
+                "resemble",
+                "take after",
+                "follow"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "father + noun",
+              "items": [
+                "figure"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "a father of two, etc.",
+                "father to somebody",
+                "follow in your father’s footsteps"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A1",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "父亲；雄性亲本；担任父亲角色的男人",
+            "en": "a male parent of a person or animal, or a man who acts as a child's parent"
+          },
+          "examples": [
+            {
+              "en": "Though they are not related by blood, Amir has been a father to the boy since he was three.",
+              "zh": "虽然没有血缘关系，但阿米尔从男孩三岁起就一直像父亲一样照顾他。"
+            }
+          ],
+          "explanation": {
+            "en": "A man can be a child's father without being related to the child by birth.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "number": "plural_only"
+          },
+          "labels": {
+            "register": [
+              "literary"
+            ]
+          },
+          "definition": {
+            "zh": "祖先；先辈",
+            "en": "the people in a family who lived long ago"
+          },
+          "examples": [
+            {
+              "en": "Our fathers built these stone walls centuries ago.",
+              "zh": "几个世纪前，我们的祖先建造了这些石墙。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用复数形式 fathers，属文学用语。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "father (of something)"
+            }
+          ],
+          "definition": {
+            "zh": "创始人；奠基者；先驱",
+            "en": "the first man to introduce a new idea or way of doing something"
+          },
+          "examples": [
+            {
+              "en": "Many consider Dr Vale the father of modern river science.",
+              "zh": "许多人认为韦尔博士是现代河流科学的奠基人。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "天父；上帝",
+            "en": "a name used by Christians when speaking to or about God"
+          },
+          "examples": [
+            {
+              "en": "“Father, give us strength to help our neighbours,” she prayed.",
+              "zh": "她祈祷道：“天父，请赐给我们力量去帮助邻人。”"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用于此义时首字母大写。"
+            }
+          ]
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C1"
+            }
+          },
+          "definition": {
+            "zh": "神父",
+            "en": "a title for a priest, especially in the Roman Catholic or Orthodox Church"
+          },
+          "examples": [
+            {
+              "en": "Father Luis visited the family after the service.",
+              "zh": "礼拜结束后，路易斯神父拜访了那家人。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "用作称谓时首字母大写，也可缩写为 Fr。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "from father to son",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从父到子；世代相传",
+                "en": "from one generation of a family to the next"
+              },
+              "examples": [
+                {
+                  "en": "The skill of making these boats has passed from father to son for generations.",
+                  "zh": "制作这种船的技艺已经父子相传好几代了。"
+                }
+              ],
+              "explanation": {
+                "en": "This can describe something passed through many generations, not just from one father to his son.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "like father, like son",
+          "senses": [
+            {
+              "definition": {
+                "zh": "有其父必有其子",
+                "en": "used to say that a son behaves or thinks like his father"
+              },
+              "examples": [
+                {
+                  "en": "“Like father, like son,” Mia said as both men arrived late.",
+                  "zh": "父子俩都迟到了，米娅说：“真是有其父必有其子。”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "old enough to be somebody’s father/mother",
+          "senses": [
+            {
+              "labels": {
+                "attitude": [
+                  "disapproving"
+                ]
+              },
+              "definition": {
+                "zh": "年纪大得足以当某人的父亲／母亲",
+                "en": "much older than someone, especially too much older for a romantic or sexual relationship"
+              },
+              "examples": [
+                {
+                  "en": "He's old enough to be her father, yet he's asking her out.",
+                  "zh": "他的年纪都够当她父亲了，竟然还约她出去。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "含不赞成之意，尤用于暗示双方的爱情或性关系不合适。"
+                }
+              ],
+              "explanation": {
+                "en": "This compares two people's ages; it does not say that they are actually parent and child.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "the wish is father to the thought",
+          "senses": [
+            {
+              "definition": {
+                "zh": "希望什么就相信什么",
+                "en": "used to say that someone believes something because they want it to be true"
+              },
+              "examples": [
+                {
+                  "en": "He thinks she'll forgive him, but the wish is father to the thought.",
+                  "zh": "他认为她会原谅他，但那只是因为他希望如此。"
+                }
+              ],
+              "explanation": {
+                "en": "The wish comes first and leads to the belief.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "a bit of how's your father",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "性交；做爱",
+                "en": "the act of having sex"
+              },
+              "examples": [
+                {
+                  "en": "The film hints that they went upstairs for a bit of how's your father.",
+                  "zh": "影片暗示他们上楼去亲热了一番。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国非正式幽默用语。"
+                }
+              ],
+              "explanation": {
+                "en": "This phrase refers to sex, not to a question about someone's father.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɑːðə(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɑːðər"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "fathers",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɑːðəz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːðərz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "fathered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɑːðəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːðərd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "fathered",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɑːðəd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːðərd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "fathering",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈfɑːðərɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈfɑːðərɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "father somebody"
+            }
+          ],
+          "definition": {
+            "zh": "使（女子）怀孕而成为（孩子的）父亲",
+            "en": "to become a child's father by making a woman pregnant"
+          },
+          "examples": [
+            {
+              "en": "He fathered three children before he turned thirty.",
+              "zh": "他三十岁前就已是三个孩子的生父。"
+            }
+          ],
+          "explanation": {
+            "en": "The person after 'father' is the child, not the child's mother.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "father something"
+            }
+          ],
+          "definition": {
+            "zh": "创立新思想、新体系或新方法",
+            "en": "to originate a new idea, system, or way of doing something"
+          },
+          "examples": [
+            {
+              "en": "He fathered a new approach to teaching children to read.",
+              "zh": "他创立了一种教孩子阅读的新方法。"
+            }
+          ],
+          "labels": {
+            "register": [
+              "formal"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

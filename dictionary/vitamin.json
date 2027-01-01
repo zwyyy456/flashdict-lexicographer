@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "vitamin",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈvɪtəmɪn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈvaɪtəmɪn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "essential",
+                "important",
+                "antioxidant"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + vitamin",
+              "items": [
+                "take",
+                "contain",
+                "provide"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "vitamin + verb",
+              "items": [
+                "be found in something"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "vitamin + noun",
+              "items": [
+                "pills",
+                "supplements",
+                "tablets"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "vitamins and minerals"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "维生素；维他命",
+            "en": "a substance found naturally in food that people and animals need to grow and stay healthy"
+          },
+          "examples": [
+            {
+              "en": "This soup provides vitamin A, which helps keep your eyes healthy.",
+              "zh": "这种汤含有维生素A，有助于保持眼睛健康。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "countability": "countable"
+          },
+          "definition": {
+            "en": "a pill or supplement that contains one or more vitamins",
+            "zh": "维生素片；维生素补充剂"
+          },
+          "examples": [
+            {
+              "en": "I take my vitamins with breakfast every morning.",
+              "zh": "我每天早晨吃早餐时服用维生素补充剂。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

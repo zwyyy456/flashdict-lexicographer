@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "architect",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɑːkɪtekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːrkɪtekt"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "famous",
+                "great",
+                "leading"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + architect",
+              "items": [
+                "appoint",
+                "commission",
+                "employ"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "architect + verb",
+              "items": [
+                "design something",
+                "draw up plans (for something)",
+                "create something"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "建筑师",
+            "en": "a person whose job is to design buildings"
+          },
+          "examples": [
+            {
+              "en": "The architect designed a library with a garden on the roof.",
+              "zh": "建筑师设计了一座屋顶带花园的图书馆。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "设计者；缔造者",
+            "en": "someone whose planning or ideas are largely responsible for how something is created or developed"
+          },
+          "examples": [
+            {
+              "en": "She was the chief architect of the plan to bring the two schools together.",
+              "zh": "她是合并这两所学校的计划的主要设计者。"
+            }
+          ],
+          "explanation": {
+            "en": "Here, an architect can be someone with no connection to building design.",
+            "priority": "high"
+          }
+        },
+        {
+          "levels": {
+            "oxford": {
+              "cefr": "C2"
+            }
+          },
+          "definition": {
+            "zh": "（计算机）架构师",
+            "en": "a person who designs or puts together a computer program or system"
+          },
+          "examples": [
+            {
+              "en": "The architect planned how the different parts of the payment system would work together.",
+              "zh": "架构师规划了支付系统各部分如何协同运作。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈɑːkɪtekt"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈɑːrkɪtekt"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "architects",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːkɪtekts"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrkɪtekts"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "architected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːkɪtektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrkɪtektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "architected",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːkɪtektɪd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrkɪtektɪd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "architecting",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈɑːkɪtektɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈɑːrkɪtektɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "architect something"
+            }
+          ],
+          "definition": {
+            "zh": "（计算机）设计或搭建……的架构",
+            "en": "to design or put together a computer program or system"
+          },
+          "examples": [
+            {
+              "en": "The team architected the system to handle thousands of orders at once.",
+              "zh": "团队设计了这个系统的架构，使其能够同时处理数千笔订单。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

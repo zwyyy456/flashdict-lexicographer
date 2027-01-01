@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "golf",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ɡɒlf"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ɡɑːlf"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "amateur",
+                "championship",
+                "pro"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "… of golf",
+              "items": [
+                "game",
+                "round"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "verb + golf",
+              "items": [
+                "play",
+                "take up",
+                "watch"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "golf + noun",
+              "items": [
+                "course",
+                "links",
+                "hole"
+              ],
+              "truncated": true
+            }
+          ],
+          "definition": {
+            "zh": "高尔夫球运动",
+            "en": "a game in which players use clubs to hit a small ball into 9 or 18 holes with as few hits as possible"
+          },
+          "examples": [
+            {
+              "en": "We played a round of golf on a course by the sea.",
+              "zh": "我们在海边的球场打了一场高尔夫球。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

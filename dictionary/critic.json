@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "critic",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈkrɪtɪk"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈkrɪtɪk"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "B2"
+        },
+        "longman": {
+          "frequencyBand": 2,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "great",
+                "incisive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "critic + verb",
+              "items": [
+                "hail something",
+                "praise something",
+                "rave"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "zh": "评论家；评论员：对书籍、音乐等的优劣发表看法的人",
+            "en": "a person who judges and discusses the good and bad points of books, music, films, or art"
+          },
+          "examples": [
+            {
+              "en": "The film critic praised the actors but disliked the ending.",
+              "zh": "这位影评人称赞了演员的表演，却不喜欢影片的结尾。"
+            }
+          ],
+          "explanation": {
+            "en": "A critic in this sense can praise a work, not just find fault with it.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "critic of something/somebody"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "bitter",
+                "fierce",
+                "harsh"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + critic",
+              "items": [
+                "answer",
+                "respond to",
+                "defend yourself against"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "critic + verb",
+              "items": [
+                "accuse somebody",
+                "argue something",
+                "believe something"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "critic of"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "B2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "definition": {
+            "en": "someone who finds fault with a person, organization or idea, often speaking out about it publicly",
+            "zh": "批评者：对人或事表示不满并指出其缺点的人，尤指公开批评的人"
+          },
+          "examples": [
+            {
+              "en": "A critic of the new law warned that it would hurt small businesses.",
+              "zh": "一位新法律的批评者警告说，这项法律会损害小企业的利益。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "armchair critic",
+          "senses": [
+            {
+              "definition": {
+                "zh": "空谈的批评者：缺乏相关实际经验却批评从事该活动的人的人",
+                "en": "an armchair critic is someone who criticizes others' work without proper experience of doing it"
+              },
+              "examples": [
+                {
+                  "en": "As an armchair critic who has never coached a team, he finds it easy to blame the coach.",
+                  "zh": "作为一个从未执教过球队的空谈批评者，他动不动就责怪教练。"
+                }
+              ],
+              "explanation": {
+                "en": "Here, armchair refers to a lack of practical experience, not to where the person is sitting.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

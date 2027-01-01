@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "floor",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "flɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "flɔːr"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "of room",
+            "zh": "房间"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "on the floor"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bare",
+                    "cold",
+                    "hard"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + floor",
+                  "items": [
+                    "clean",
+                    "mop",
+                    "polish"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "floor + noun",
+                  "items": [
+                    "covering",
+                    "mat",
+                    "tile"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on the floor"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "from floor to ceiling"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "地板；室内地面",
+                "en": "the surface inside a room that people walk on"
+              },
+              "examples": [
+                {
+                  "en": "Mira sat on the kitchen floor and played with the cat.",
+                  "zh": "米拉坐在厨房地板上逗猫玩。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of vehicle",
+            "zh": "车辆"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bare",
+                    "cold",
+                    "hard"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + floor",
+                  "items": [
+                    "clean",
+                    "mop",
+                    "polish"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "floor + noun",
+                  "items": [
+                    "covering",
+                    "mat",
+                    "tile"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on the floor"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "phrases",
+                  "items": [
+                    "from floor to ceiling"
+                  ]
+                }
+              ],
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "（车辆内的）地板",
+                "en": "the bottom surface inside a vehicle where people put their feet"
+              },
+              "examples": [
+                {
+                  "en": "A bottle rolled across the floor of the bus.",
+                  "zh": "一个瓶子在公共汽车的地板上滚来滚去。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "level of building",
+            "zh": "楼层"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "on the… floor"
+                },
+                {
+                  "text": "on… floors"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bottom",
+                    "first",
+                    "ground"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + floor",
+                  "items": [
+                    "occupy"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "on the floor"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable"
+              },
+              "definition": {
+                "zh": "楼层",
+                "en": "one level of a building, including all the rooms on it"
+              },
+              "examples": [
+                {
+                  "en": "The children's library is on the fourth floor.",
+                  "zh": "儿童图书室在第四层。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语中，地面一层通常叫 ground floor，其上一层叫 first floor；美式英语中，地面一层通常叫 first floor，其上一层叫 second floor。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "of the sea/forests",
+            "zh": "海；森林"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "canyon",
+                    "cave",
+                    "desert"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "（海等的）底部；（森林等的）地面",
+                "en": "the ground at the bottom of the sea, a forest, or a similar place"
+              },
+              "examples": [
+                {
+                  "en": "Small fish searched for food on the ocean floor.",
+                  "zh": "小鱼在海底寻找食物。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "in parliament, etc.",
+            "zh": "议会等"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "number": "singular_only"
+              },
+              "definition": {
+                "zh": "（议会等的）议员席；全体议员；全体与会者",
+                "en": "the part of a meeting place used for debate, or the people attending"
+              },
+              "examples": [
+                {
+                  "en": "From the floor of parliament, the member called for a new vote.",
+                  "zh": "那名议员在议会席上呼吁重新投票。"
+                },
+                {
+                  "en": "The speaker invited questions from the floor.",
+                  "zh": "发言人请与会者提问。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "此义通常用 the floor。"
+                }
+              ],
+              "explanation": {
+                "en": "Questions from the floor come from people attending the meeting, rather than from the person speaking.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "area for work",
+            "zh": "工作区"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "（建筑物内供特定活动使用的）场地",
+                "en": "an area inside a building used for a particular activity"
+              },
+              "examples": [
+                {
+                  "en": "The dance floor was crowded after the band started playing.",
+                  "zh": "乐队开始演奏后，舞池里挤满了人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for wages/prices",
+            "zh": "工资；物价"
+          },
+          "senses": [
+            {
+              "grammar": {
+                "countability": "countable",
+                "number": "usually_singular"
+              },
+              "definition": {
+                "zh": "最低限额；下限；底价（如工资、价格等的最低水平）",
+                "en": "the lowest level or amount officially allowed, for example for wages or prices"
+              },
+              "examples": [
+                {
+                  "en": "The agreement set a floor on hourly wages for the workers.",
+                  "zh": "这项协议为工人设定了时薪下限。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "be/get in on the ground floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "从一开始就参与（计划、项目等）",
+                "en": "to become involved in a plan or project when it begins"
+              },
+              "examples": [
+                {
+                  "en": "She got in on the ground floor of the new business.",
+                  "zh": "她从一开始就参与了这家新企业的创建。"
+                }
+              ],
+              "explanation": {
+                "en": "This is about joining a project early, not about being on the lowest level of a building.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "get/be given/have the floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在讨论或辩论中）取得或拥有发言权",
+                "en": "to get or have the right to speak in a discussion or debate"
+              },
+              "examples": [
+                {
+                  "en": "Once he had the floor, he asked the committee to change its decision.",
+                  "zh": "他获得发言权后，请求委员会改变决定。"
+                }
+              ],
+              "explanation": {
+                "en": "Having the floor means having the right to speak; taking the floor means starting to speak.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "hold the floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在讨论或辩论中）发言；长时间占着发言权",
+                "en": "to speak in a discussion, especially for so long that others cannot speak"
+              },
+              "examples": [
+                {
+                  "en": "He held the floor for twenty minutes without taking a single question.",
+                  "zh": "他一连讲了二十分钟，一个问题也没让人提。"
+                }
+              ],
+              "explanation": {
+                "en": "Holding the floor does not always mean stopping other people from speaking.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "take (to) the floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在舞池）开始跳舞",
+                "en": "to start dancing on a dance floor"
+              },
+              "examples": [
+                {
+                  "en": "The couple took to the floor as soon as their favorite song began.",
+                  "zh": "他们最喜欢的歌一响起，两人就走进舞池跳了起来。"
+                }
+              ],
+              "explanation": {
+                "en": "Take the floor can mean start dancing or start speaking; the context tells you which.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "wipe/mop the floor with somebody",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "（在辩论或比赛中）彻底击败某人",
+                "en": "to defeat someone completely in an argument or competition"
+              },
+              "examples": [
+                {
+                  "en": "Our team wiped the floor with theirs in the final game.",
+                  "zh": "我们队在决赛中把他们队打得一败涂地。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "The person after 'with' is the one who is defeated.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "take the floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（在重要的公开会议上）开始发言",
+                "en": "to begin speaking at an important public meeting"
+              },
+              "examples": [
+                {
+                  "en": "The mayor took the floor to explain the city's plans.",
+                  "zh": "市长开始发言，解释市里的计划。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "go through the floor",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（价格、数量等）跌到极低水平",
+                "en": "to fall to a very low level, as a price or amount"
+              },
+              "examples": [
+                {
+                  "en": "Ticket sales went through the floor after the main band canceled.",
+                  "zh": "主打乐队取消演出后，门票销量跌到了极低水平。"
+                }
+              ],
+              "explanation": {
+                "en": "A price or amount that goes through the floor falls very low; it does not move through a real floor.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "flɔː(r)"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "flɔːr"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "floors",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "flɔːz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "flɔːrz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "floored",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "flɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "flɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "floored",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "flɔːd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "flɔːrd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "flooring",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈflɔːrɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈflɔːrɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "surprise/confuse",
+            "zh": "惊奇；困惑"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "floor somebody"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "使惊讶得不知所措；使困惑",
+                "en": "to surprise or confuse someone so much that they do not know what to say or do"
+              },
+              "examples": [
+                {
+                  "en": "Her sudden question floored me, and I could not think of an answer.",
+                  "zh": "她突然提出的问题把我难住了，我想不出答案。"
+                }
+              ],
+              "explanation": {
+                "en": "Someone who is floored in this way does not have to fall down.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "hit",
+            "zh": "击中"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be floored by somebody/something"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "（尤指在体育运动中）击倒，打倒",
+                "en": "to hit someone so hard that they fall down, especially in a sport"
+              },
+              "examples": [
+                {
+                  "en": "The boxer was floored by a powerful blow.",
+                  "zh": "那名拳击手被一记重拳击倒在地。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用于被动语态。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "building/room",
+            "zh": "建筑物；房间"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "be floored in/with something"
+                }
+              ],
+              "grammar": {
+                "restrictions": [
+                  "usually passive"
+                ]
+              },
+              "definition": {
+                "zh": "给（建筑物或房间）铺设地板",
+                "en": "to put a floor in a building or room"
+              },
+              "examples": [
+                {
+                  "en": "The hall was floored with pale wood.",
+                  "zh": "大厅铺了浅色木地板。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "通常用于被动语态。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "driving",
+            "zh": "驾驶"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "floor the accelerator"
+                },
+                {
+                  "text": "floor it"
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "把（汽车油门）踩到底",
+                "en": "to press a car's accelerator pedal down hard"
+              },
+              "examples": [
+                {
+                  "en": "She floored the accelerator and the car sped away.",
+                  "zh": "她把油门踩到底，车子飞驰而去。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "美式非正式用法常说 floor it（猛踩油门，使汽车尽量加速）。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

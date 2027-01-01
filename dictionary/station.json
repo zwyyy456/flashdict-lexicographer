@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "station",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsteɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsteɪʃn"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "noun",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "for trains/buses",
+            "zh": "火车；公共汽车"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "at a station"
+                }
+              ],
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "rail",
+                    "railroad",
+                    "railway"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + station",
+                  "items": [
+                    "get to",
+                    "go to",
+                    "leave"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "station + noun",
+                  "items": [
+                    "building",
+                    "platform",
+                    "car park"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at a/​the station",
+                    "in a/​the station"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "火车站；地铁站",
+                "en": "a place where trains stop for passengers, including its buildings"
+              },
+              "examples": [
+                {
+                  "en": "We met at the station before catching the train to York.",
+                  "zh": "我们在车站会合，然后乘火车去约克。"
+                }
+              ]
+            },
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "bus",
+                    "coach"
+                  ]
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + station",
+                  "items": [
+                    "get to",
+                    "go to",
+                    "leave"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "station + noun",
+                  "items": [
+                    "building",
+                    "platform",
+                    "car park"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "preposition",
+                  "items": [
+                    "at a/​the station",
+                    "in a/​the station"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A1",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "公共汽车站；长途汽车站",
+                "en": "a place where buses stop for passengers, including its buildings"
+              },
+              "examples": [
+                {
+                  "en": "At the bus station, she checked which platform her coach left from.",
+                  "zh": "她在长途汽车站查看自己要乘的车从哪个站台发车。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for work/service",
+            "zh": "工作；服务"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "ambulance",
+                    "fire",
+                    "lifeboat"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + station",
+                  "items": [
+                    "operate",
+                    "run",
+                    "close"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "station + noun",
+                  "items": [
+                    "house",
+                    "forecourt",
+                    "attendant"
+                  ],
+                  "truncated": true
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "站；所；局",
+                "en": "a place where a particular service is provided or special work is done"
+              },
+              "examples": [
+                {
+                  "en": "She went to the police station to report her stolen bag.",
+                  "zh": "她去警察局报案，说自己的包被偷了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "radio/TV company",
+            "zh": "广播／电视公司"
+          },
+          "senses": [
+            {
+              "collocations": [
+                {
+                  "kind": "group",
+                  "slot": "adjective",
+                  "items": [
+                    "radio",
+                    "television",
+                    "TV"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "verb + station",
+                  "items": [
+                    "get",
+                    "pick up",
+                    "tune in to"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "station + verb",
+                  "items": [
+                    "air something",
+                    "broadcast something",
+                    "play something"
+                  ],
+                  "truncated": true
+                },
+                {
+                  "kind": "group",
+                  "slot": "station + noun",
+                  "items": [
+                    "manager"
+                  ]
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "A2",
+                  "wordLists": [
+                    "Oxford3000"
+                  ]
+                }
+              },
+              "definition": {
+                "zh": "电台；电视台",
+                "en": "an organization that produces and sends out radio or television programmes, its premises, or its broadcast service"
+              },
+              "examples": [
+                {
+                  "en": "Our local radio station plays music by young musicians from the area.",
+                  "zh": "我们当地的广播电台播放本地年轻音乐人的作品。"
+                }
+              ],
+              "explanation": {
+                "en": "You can tune in to a station (its broadcast service) or work at a station (the organization or its building).",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "social position",
+            "zh": "社会地位"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "above your station"
+                }
+              ],
+              "definition": {
+                "zh": "社会地位；身份",
+                "en": "a person's position in society"
+              },
+              "examples": [
+                {
+                  "en": "Her family thought that marrying a prince was above her station.",
+                  "zh": "她的家人认为，以她的身份嫁给王子是高攀了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "旧式或正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "If something is considered above your station, people think your social position is too low for it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "position",
+            "zh": "位置"
+          },
+          "senses": [
+            {
+              "definition": {
+                "zh": "须坚守的位置；岗位",
+                "en": "a place where someone waits and watches or stays ready to work"
+              },
+              "examples": [
+                {
+                  "en": "The guard stayed at his station by the gate all night.",
+                  "zh": "守卫整夜坚守在大门旁的岗位上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "large farm",
+            "zh": "大农场"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C2"
+                }
+              },
+              "definition": {
+                "zh": "（澳大利亚或新西兰放养牛或羊的）大型牧场",
+                "en": "a large sheep or cattle farm in Australia or New Zealand"
+              },
+              "examples": [
+                {
+                  "en": "They raise sheep on a large station in western Australia.",
+                  "zh": "他们在澳大利亚西部的一个大型牧场养羊。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "for soldiers, sailors",
+            "zh": "陆军；海军"
+          },
+          "senses": [
+            {
+              "levels": {
+                "oxford": {
+                  "cefr": "C1"
+                }
+              },
+              "definition": {
+                "zh": "小型军事基地；驻军",
+                "en": "a small army or navy base, or the people living there"
+              },
+              "examples": [
+                {
+                  "en": "The navy built a small station on the island.",
+                  "zh": "海军在岛上建了一个小型基地。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "panic stations",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "慌乱的状态；（尤指）忙乱的状况",
+                "en": "a situation where people are anxious and rushing around, especially because time is short"
+              },
+              "examples": [
+                {
+                  "en": "It was panic stations when the guests arrived an hour early.",
+                  "zh": "客人提前一小时到了，大家顿时乱作一团。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英式英语，非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "Panic stations describes a state of worry and hurried activity, not a place.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈsteɪʃn"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈsteɪʃn"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "stations",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsteɪʃnz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsteɪʃnz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "stationed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsteɪʃnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsteɪʃnd"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "stationed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsteɪʃnd"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsteɪʃnd"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "stationing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈsteɪʃənɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈsteɪʃənɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "pos": "verb",
+      "senseGroups": [
+        {
+          "label": {
+            "en": "armed forces",
+            "zh": "武装部队"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "station somebody + adv./prep."
+                }
+              ],
+              "levels": {
+                "oxford": {
+                  "cefr": "B2"
+                }
+              },
+              "grammar": {
+                "voice": "often_passive"
+              },
+              "definition": {
+                "zh": "派驻；使驻扎",
+                "en": "to send someone, especially a soldier, to work in a place for a time"
+              },
+              "examples": [
+                {
+                  "en": "Her brother was stationed overseas for two years.",
+                  "zh": "她哥哥被派驻海外两年。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": {
+            "en": "go to position",
+            "zh": "前往"
+          },
+          "senses": [
+            {
+              "patterns": [
+                {
+                  "text": "station somebody/yourself + adv./prep."
+                }
+              ],
+              "labels": {
+                "register": [
+                  "formal"
+                ]
+              },
+              "definition": {
+                "zh": "到某处站（或坐）；把……安置到某处",
+                "en": "to stand or sit somewhere, especially to wait, or send someone there to do so"
+              },
+              "examples": [
+                {
+                  "en": "She stationed herself by the window to watch for the delivery van.",
+                  "zh": "她守在窗边，等着送货车到来。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "正式用法。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

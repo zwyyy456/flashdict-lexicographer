@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "fishing",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈfɪʃɪŋ"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈfɪʃɪŋ"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3
+        }
+      },
+      "grammar": {
+        "countability": "uncountable"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "good",
+                "coarse",
+                "deep-sea"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + fishing",
+              "items": [
+                "go"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "fishing + noun",
+              "items": [
+                "equipment",
+                "gear",
+                "line"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "fishing for"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "钓鱼；捕鱼（作为运动或谋生方式）",
+            "en": "the activity of catching fish for sport or to make money"
+          },
+          "examples": [
+            {
+              "en": "We went fishing at the lake on Saturday.",
+              "zh": "星期六我们去湖边钓鱼了。"
+            },
+            {
+              "en": "Fishing provides work for many families in the village.",
+              "zh": "捕鱼为村里许多家庭提供了生计。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "be on a fishing expedition",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "American English"
+                ],
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "通过问各种问题打探秘密消息",
+                "en": "to try to discover secret information by asking many questions about different things"
+              },
+              "examples": [
+                {
+                  "en": "The reporter was on a fishing expedition, asking employees all kinds of questions about the company's secret plans.",
+                  "zh": "那名记者在打探消息，向员工们问了各种有关公司秘密计划的问题。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "be on a fishing expedition 用于美式英语，非正式。"
+                }
+              ],
+              "explanation": {
+                "en": "In this expression, 'fishing' means looking for information, not catching fish.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

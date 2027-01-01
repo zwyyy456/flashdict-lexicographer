@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "kill",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kɪl"
+          }
+        ]
+      },
+      "inflections": {
+        "thirdPersonSingular": [
+          {
+            "text": "kills",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kɪlz"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kɪlz"
+                }
+              ]
+            }
+          }
+        ],
+        "past": [
+          {
+            "text": "killed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "pastParticiple": [
+          {
+            "text": "killed",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "kɪld"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "kɪld"
+                }
+              ]
+            }
+          }
+        ],
+        "presentParticiple": [
+          {
+            "text": "killing",
+            "pronunciations": {
+              "uk": [
+                {
+                  "ipa": "ˈkɪlɪŋ"
+                }
+              ],
+              "us": [
+                {
+                  "ipa": "ˈkɪlɪŋ"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "phrasal_verb",
+          "text": "kill off"
+        }
+      ],
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 1,
+          "written": 1
+        }
+      },
+      "pos": "verb",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "kill (somebody/something)"
+            },
+            {
+              "text": "kill yourself"
+            },
+            {
+              "text": "kill yourself doing something"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adverb",
+              "items": [
+                "outright",
+                "almost",
+                "nearly"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + kill",
+              "items": [
+                "want to",
+                "be prepared to",
+                "threaten to"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "admit killing somebody",
+                "admit to killing somebody",
+                "deny killing somebody"
+              ],
+              "truncated": true
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "transitivity": "both"
+          },
+          "definition": {
+            "zh": "杀死；弄死；导致死亡",
+            "en": "to cause a living thing to die"
+          },
+          "examples": [
+            {
+              "en": "The falling tree killed two sheep.",
+              "zh": "倒下的树砸死了两只羊。"
+            }
+          ],
+          "explanation": {
+            "en": "The death can happen by accident; it does not have to be planned.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "kill something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "破坏；毁掉；使停止",
+            "en": "to destroy something, make it less good, or make it stop"
+          },
+          "examples": [
+            {
+              "en": "The argument killed the happy mood at dinner.",
+              "zh": "这场争吵破坏了晚餐时的愉快气氛。"
+            },
+            {
+              "en": "The high cost killed their plan to build a pool.",
+              "zh": "高昂的费用使他们修建泳池的计划泡了汤。"
+            }
+          ]
+        },
+        {
+          "patterns": [
+            {
+              "text": "kill something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "关掉（灯或发动机）；使（计算机程序或进程）停止运行",
+            "en": "to turn a light or engine off, or end the operation of a computer program or process"
+          },
+          "examples": [
+            {
+              "en": "Kill the engine while we wait here.",
+              "zh": "我们在这里等的时候，把发动机关掉吧。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ],
+          "explanation": {
+            "en": "Killing a computer program stops it, but does not necessarily delete it.",
+            "priority": "medium"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "kill somebody"
+            },
+            {
+              "text": "it kills somebody to do something"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "使痛苦；使疼痛",
+            "en": "to cause someone physical or emotional pain"
+          },
+          "examples": [
+            {
+              "en": "These new shoes are killing my feet.",
+              "zh": "这双新鞋把我的脚疼坏了。"
+            },
+            {
+              "en": "It killed her to leave her family behind.",
+              "zh": "离开家人让她非常痛苦。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式用法。"
+            }
+          ],
+          "explanation": {
+            "en": "The object of 'kill' can be a person in great pain or a painful part of the body. It describes severe discomfort here.",
+            "priority": "high"
+          }
+        },
+        {
+          "patterns": [
+            {
+              "text": "kill somebody"
+            }
+          ],
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "region": [
+              "especially North American English"
+            ]
+          },
+          "definition": {
+            "zh": "使笑得前仰后合",
+            "en": "to make someone laugh a lot"
+          },
+          "examples": [
+            {
+              "en": "That silly voice you do kills me every time.",
+              "zh": "你模仿的那个傻乎乎的声音每次都把我逗得大笑。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "尤用于北美英语。"
+            }
+          ],
+          "explanation": {
+            "en": "The person after 'kill' is the one who laughs.",
+            "priority": "high"
+          }
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "labels": {
+            "register": [
+              "informal"
+            ]
+          },
+          "definition": {
+            "zh": "对（某人）大发雷霆",
+            "en": "to be extremely angry with someone"
+          },
+          "examples": [
+            {
+              "en": "Dad will kill me when he sees this broken window.",
+              "zh": "爸爸看到这扇打碎的窗户时，一定会对我大发雷霆。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "非正式的夸张说法，并非真的要杀人。"
+            }
+          ]
+        },
+        {
+          "grammar": {
+            "transitivity": "transitive"
+          },
+          "definition": {
+            "zh": "使烦恼；使担心等",
+            "en": "to make someone feel very annoyed, worried, or upset"
+          },
+          "examples": [
+            {
+              "en": "Not knowing whether she arrived safely is killing me.",
+              "zh": "不知道她是否平安抵达，让我担心得要命。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "idiom",
+          "text": "curiosity killed the cat",
+          "senses": [
+            {
+              "definition": {
+                "zh": "好奇害死猫（劝人不要打听与自己无关的事）",
+                "en": "used to warn someone not to ask about things that do not concern them"
+              },
+              "examples": [
+                {
+                  "en": "Don't ask what they're arguing about; curiosity killed the cat.",
+                  "zh": "别问他们在争吵什么了，好奇害死猫。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "dressed to kill",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "穿着华丽夺目；打扮得引人注目",
+                "en": "wearing clothes that make people notice and admire you"
+              },
+              "examples": [
+                {
+                  "en": "Maya arrived at the party dressed to kill in a bright red suit.",
+                  "zh": "玛雅身穿鲜红色套装来到聚会，打扮得十分抢眼。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "have time on your hands | have time to kill",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "有闲暇；没事可干",
+                "en": "to have free time and nothing to do"
+              },
+              "examples": [
+                {
+                  "en": "Since retiring, he has had more time on his hands.",
+                  "zh": "退休后，他有了更多闲暇时间。"
+                },
+                {
+                  "en": "We have time to kill before the next train.",
+                  "zh": "下一班火车来之前，我们还有一段空闲时间。"
+                }
+              ],
+              "explanation": {
+                "en": "Having time to kill means the time is free; it does not say how you spend it.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "if looks could kill…",
+          "senses": [
+            {
+              "definition": {
+                "zh": "眼神吓死人（形容某人怒目而视或面露不快）",
+                "en": "said about a look that expresses great anger or dislike towards someone"
+              },
+              "examples": [
+                {
+                  "en": "I took the last cake, and the look my brother gave me—if looks could kill!",
+                  "zh": "我拿了最后一块蛋糕，我弟弟看我的眼神——简直能杀死人！"
+                }
+              ],
+              "explanation": {
+                "en": "This describes someone's look; it does not say that anyone will die.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill the goose that lays the golden egg/eggs",
+          "senses": [
+            {
+              "definition": {
+                "zh": "杀鸡取卵；自绝财源",
+                "en": "to destroy something that could continue to bring you money or success"
+              },
+              "examples": [
+                {
+                  "en": "By charging visitors too much, the town risks killing the goose that lays the golden eggs.",
+                  "zh": "向游客收费过高，这个小镇有可能自断财路。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill it",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "informal"
+                ]
+              },
+              "definition": {
+                "zh": "做得极其出色",
+                "en": "to do something extremely well"
+              },
+              "examples": [
+                {
+                  "en": "You really killed it in your talk today.",
+                  "zh": "你今天的演讲实在太精彩了。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "非正式用法。"
+                }
+              ],
+              "explanation": {
+                "en": "'Kill it' praises how well someone does something rather than saying they ruined it.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill or cure",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "不是成功便是失败；成败在此一举",
+                "en": "used to say that a planned action will either succeed greatly or fail completely"
+              },
+              "examples": [
+                {
+                  "en": "We're changing the whole menu next month; it'll be kill or cure for the restaurant.",
+                  "zh": "下个月我们要更换整份菜单；这对餐厅来说不是大获成功，就是彻底失败。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语用法。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill time | kill an hour, a couple of hours, etc.",
+          "senses": [
+            {
+              "definition": {
+                "zh": "（等待时）消磨时间",
+                "en": "to spend time on something unimportant while waiting for something else"
+              },
+              "examples": [
+                {
+                  "en": "We played cards to kill an hour before our flight.",
+                  "zh": "我们打牌消磨登机前的一个小时。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill two birds with one stone",
+          "senses": [
+            {
+              "definition": {
+                "zh": "一石二鸟；一举两得",
+                "en": "to achieve two things with a single action"
+              },
+              "examples": [
+                {
+                  "en": "By cycling to work, I kill two birds with one stone: I exercise and save money.",
+                  "zh": "我骑车上班，一举两得：既锻炼身体，又省钱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill somebody/something with kindness",
+          "senses": [
+            {
+              "definition": {
+                "zh": "好心过度反而伤害；宠坏",
+                "en": "to harm someone or something by being too kind to them"
+              },
+              "examples": [
+                {
+                  "en": "You're killing the plant with kindness by watering it every day.",
+                  "zh": "你每天给这株植物浇水，好心过了头，反而害了它。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "idiom",
+          "text": "kill yourself laughing",
+          "senses": [
+            {
+              "labels": {
+                "region": [
+                  "British English"
+                ]
+              },
+              "definition": {
+                "zh": "笑得前仰后合",
+                "en": "to laugh a lot"
+              },
+              "examples": [
+                {
+                  "en": "We killed ourselves laughing when the dog jumped into the empty bath.",
+                  "zh": "狗跳进空浴缸时，我们笑得前仰后合。"
+                }
+              ],
+              "notes": [
+                {
+                  "type": "usage",
+                  "zh": "英国英语用法。"
+                }
+              ],
+              "explanation": {
+                "en": "You do the laughing yourself; you are not making someone else laugh.",
+                "priority": "high"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "kill yourself",
+          "senses": [
+            {
+              "definition": {
+                "zh": "kill yourself：拼命干活而累坏身体",
+                "en": "to work so hard to achieve something that you become ill or tired"
+              },
+              "examples": [
+                {
+                  "en": "She killed herself to finish the report on time.",
+                  "zh": "为了按时完成报告，她拼命工作，把自己累坏了。"
+                }
+              ],
+              "explanation": {
+                "en": "The person may not achieve what they are working so hard to do.",
+                "priority": "medium"
+              }
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "kill the fatted calf",
+          "senses": [
+            {
+              "definition": {
+                "zh": "kill the fatted calf：设盛宴欢迎（久别归来的人）",
+                "en": "to welcome someone home after a long absence with a large meal or celebration"
+              },
+              "examples": [
+                {
+                  "en": "When their son came home after two years abroad, they killed the fatted calf.",
+                  "zh": "儿子在国外待了两年后回到家，他们设宴为他接风。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "would/could kill for something",
+          "senses": [
+            {
+              "definition": {
+                "en": "used to say you want something very badly (would/could kill for something) or are extremely eager to do something (would kill to do something)",
+                "zh": "（夸张说法）would/could kill for something 表示极想得到某物，would kill to do something 表示极想做某事"
+              },
+              "examples": [
+                {
+                  "en": "After that long walk, I could kill for a cold drink.",
+                  "zh": "走了这么远的路，我真想来杯冷饮。"
+                },
+                {
+                  "en": "I'd kill to see that band play live.",
+                  "zh": "我做梦都想去现场看那支乐队演出。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "kill a beer/bottle of wine etc",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "to quickly drink a beer, a bottle of wine, etc. or finish what is left of it",
+                "zh": "很快喝掉或喝完（一杯啤酒、一瓶葡萄酒等）"
+              },
+              "examples": [
+                {
+                  "en": "When the taxi pulled up, Ben killed his beer and grabbed his coat.",
+                  "zh": "出租车一到，本就一口气喝完了啤酒，抓起了外套。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "it won't/wouldn't kill somebody (to do something)",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "used to suggest that someone should do something because it would take very little effort",
+                "zh": "（劝促某人）做这点事又不难，理应去做"
+              },
+              "examples": [
+                {
+                  "en": "It won't kill you to give me a hand with these bags.",
+                  "zh": "帮我提一下这些包又不费什么劲，你就搭把手吧。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "phrase",
+          "text": "(even) if it kills me",
+          "senses": [
+            {
+              "labels": {
+                "register": [
+                  "spoken"
+                ]
+              },
+              "definition": {
+                "en": "used to stress that no amount of difficulty will stop you from doing something",
+                "zh": "（强调决心）无论多难，我也一定要做到"
+              },
+              "examples": [
+                {
+                  "en": "I'll get this old clock working again even if it kills me.",
+                  "zh": "不管多难，我也一定要让这座老钟重新走起来。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "kɪl"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "kɪl"
+          }
+        ]
+      },
+      "grammar": {
+        "number": "usually_singular"
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in at the kill"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "clean",
+                "easy",
+                "quick"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + kill",
+              "items": [
+                "make",
+                "be in at",
+                "close in for"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "at the kill",
+                "for the kill"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "杀死；捕杀（尤指动物）",
+            "en": "an act of killing, especially of hunting or killing an animal"
+          },
+          "examples": [
+            {
+              "en": "The lion moved closer for the kill.",
+              "zh": "狮子靠近了些，准备捕杀猎物。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用单数。move in/close in for the kill 表示逐渐逼近以捕杀猎物，也可比喻准备击败对手或摧毁目标。"
+            }
+          ],
+          "explanation": {
+            "en": "'For the kill' can describe a moment before anything has been killed.",
+            "priority": "high"
+          }
+        },
+        {
+          "definition": {
+            "zh": "被捕杀的动物；猎物",
+            "en": "an animal that has been hunted and killed"
+          },
+          "examples": [
+            {
+              "en": "The wolves dragged their kill into the trees.",
+              "zh": "狼群把捕获的猎物拖进了树林。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

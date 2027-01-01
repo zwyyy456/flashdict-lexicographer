@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "DVD",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˌdiː viː ˈdiː"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˌdiː viː ˈdiː"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A1"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 3,
+          "written": 3
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "on DVD"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "blank",
+                "recordable",
+                "rewritable"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + DVD",
+              "items": [
+                "see",
+                "view",
+                "watch"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "DVD + noun",
+              "items": [
+                "player",
+                "recorder",
+                "drive"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "on DVD",
+                "DVD of"
+              ]
+            }
+          ],
+          "definition": {
+            "zh": "数字通用光盘；DVD 光盘",
+            "en": "a type of optical disc that can hold a lot of digital data, such as a whole film, and can be read by suitable players or computers"
+          },
+          "examples": [
+            {
+              "en": "She put the DVD of their wedding into the player.",
+              "zh": "她把他们的婚礼录像 DVD 放进了播放机。"
+            }
+          ],
+          "explanation": {
+            "en": "DVD can also refer to the film or other content on the disc, not just the disc itself.",
+            "priority": "medium"
+          }
+        }
+      ]
+    }
+  ]
+}

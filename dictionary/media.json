@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 4,
+  "type": "word",
+  "headword": "media",
+  "lexemes": [
+    {
+      "pronunciations": {
+        "uk": [
+          {
+            "ipa": "ˈmiːdiə"
+          }
+        ],
+        "us": [
+          {
+            "ipa": "ˈmiːdiə"
+          }
+        ]
+      },
+      "levels": {
+        "oxford": {
+          "wordLists": [
+            "Oxford3000"
+          ],
+          "cefr": "A2"
+        },
+        "longman": {
+          "frequencyBand": 3,
+          "spoken": 2,
+          "written": 2
+        }
+      },
+      "pos": "noun",
+      "senses": [
+        {
+          "patterns": [
+            {
+              "text": "in the media"
+            }
+          ],
+          "collocations": [
+            {
+              "kind": "group",
+              "slot": "adjective",
+              "items": [
+                "mass",
+                "audio-visual",
+                "broadcast"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "verb + media",
+              "items": [
+                "accuse",
+                "blame",
+                "criticize"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "media + verb",
+              "items": [
+                "cover something",
+                "report something",
+                "portray somebody/​something (as something)"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "media + noun",
+              "items": [
+                "attention",
+                "coverage",
+                "interest"
+              ],
+              "truncated": true
+            },
+            {
+              "kind": "group",
+              "slot": "preposition",
+              "items": [
+                "through the media",
+                "via the media"
+              ]
+            },
+            {
+              "kind": "group",
+              "slot": "phrases",
+              "items": [
+                "access to the media",
+                "the role of the media"
+              ]
+            }
+          ],
+          "levels": {
+            "oxford": {
+              "cefr": "A2",
+              "wordLists": [
+                "Oxford3000"
+              ]
+            }
+          },
+          "grammar": {
+            "restrictions": [
+              "countable + singular or plural verb"
+            ]
+          },
+          "definition": {
+            "zh": "大众传播媒介，大众传播工具",
+            "en": "the main ways people receive information and entertainment, including television, radio, newspapers and the internet"
+          },
+          "examples": [
+            {
+              "en": "The campaign used the media to reach people across the country.",
+              "zh": "这场宣传活动利用大众传播媒介覆盖全国各地的人们。"
+            }
+          ],
+          "notes": [
+            {
+              "type": "usage",
+              "zh": "通常用 the media，后接单数或复数动词均可。"
+            }
+          ]
+        },
+        {
+          "definition": {
+            "zh": "medium 的复数形式",
+            "en": "the plural form of medium"
+          },
+          "examples": [
+            {
+              "en": "The artist works in several media, including clay and glass.",
+              "zh": "这位艺术家使用多种媒材创作，包括黏土和玻璃。"
+            }
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "type": "phrase",
+          "text": "the media",
+          "senses": [
+            {
+              "definition": {
+                "zh": "新闻媒体，传媒界人士",
+                "en": "the organizations and people that provide news and information to the public"
+              },
+              "examples": [
+                {
+                  "en": "The media were waiting outside the court to speak to the lawyer.",
+                  "zh": "媒体记者在法院外等候，想采访那位律师。"
+                }
+              ],
+              "explanation": {
+                "en": "The media can mean the people who report news, not just the ways news is shared.",
+                "priority": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
