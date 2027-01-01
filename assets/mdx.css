@@ -1,0 +1,56 @@
+/* Only the dictionary pane belongs to the MDX. The host supplies its own toolbar. */
+.flashdict-mdx {
+  position: relative;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1em/1.55 var(--fd-font-family);
+  padding: .5em;
+  overflow-wrap: anywhere;
+  --fd-offset: 12px;
+}
+.flashdict-mdx summary { cursor: pointer; }
+.flashdict-mdx .fd-dict { max-width: 100%; min-width: 0; }
+.flashdict-mdx:has(> aside) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(200px, 21vw, 246px);
+  gap: clamp(36px, 6vw, 72px);
+}
+.flashdict-mdx > article { grid-area: 1 / 1; }
+.flashdict-mdx aside, .flashdict-mdx aside * { box-sizing: border-box; }
+.flashdict-mdx aside {
+  grid-area: 1 / 2;
+  position: sticky;
+  top: 12px;
+  align-self: start;
+  min-width: 0;
+  z-index: 10000;
+}
+.flashdict-mdx aside nav { max-height: min(75vh, 720px); }
+.flashdict-mdx aside a { text-decoration: none; }
+.flashdict-mdx aside svg { flex: none; width: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
+.flashdict-mdx aside :focus-visible { outline: 2px solid var(--fd-accent); outline-offset: -2px; }
+.flashdict-mdx .expression[data-selected] > .expression-header { background: var(--tint); border-radius: .45em; }
+.flashdict-mdx .expression[data-selected] > .expression-header .expression-text { color: var(--fd-accent); }
+/* No scroll-driven top/transform writes. The rail and article share a row. */
+.flashdict-mdx[data-frame] > article {
+  max-height: var(--fd-pane, 640px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: .4em;
+}
+.flashdict-mdx[data-frame] > aside {
+  position: static;
+  margin-top: 0;
+}
+.flashdict-mdx[data-frame] aside nav {
+  max-height: min(720px, calc(var(--fd-pane, 640px) - 48px));
+}
+@media (max-width: 850px), (orientation: landscape) and (max-height: 540px) {
+  .flashdict-mdx:has(> aside) { display: block; }
+  .flashdict-mdx > aside + article .headword { padding-right: 44px; }
+  .flashdict-mdx > aside { top: 4px; margin: 0 0 -39px auto; width: 39px; }
+  .flashdict-mdx[data-frame] > aside { position: absolute; top: .5em; right: .5em; }
+  .flashdict-mdx[data-frame] aside nav { max-height: min(480px, calc(var(--fd-pane, 640px) - 48px)); }
+  .flashdict-mdx aside summary { border-radius: 9px; background: var(--paper); }
+  .flashdict-mdx aside nav { width: min(360px, calc(100vw - 24px)); max-height: min(64vh, 480px); }
+}

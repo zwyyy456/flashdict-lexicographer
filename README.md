@@ -16,6 +16,16 @@ uv run --script scripts/export_html.py apple arrive bank "bank on" --fragments
 - `--fragments` 额外生成 `fragments/`。FlashDict 加载 [entry.css](assets/entry.css) 和词条片段，用 [提取规则](assets/flashdict_simple_extract_spec.js) 取义。片段保留 `entry://` 链接，不依赖网页脚本。网页外框由 [reader.html](assets/reader.html) 和 [reader.css](assets/reader.css) 控制。
 - 可用 `--source` 和 `--output` 指定目录。导出只覆盖同名产物，缩减词表时请使用新的输出目录。词条文件名沿用 JSON 的编码，网页中的链接会再次转义字面百分号。
 
+## 打包 MDX + MDD v2
+
+[打包脚本](scripts/export_mdx.py) 直接读取 `dictionary/`，无需先导出网页。用 `MDICT_ANALYSIS` 指定 MdictKit 中包含 `readmdict.py` 的目录，供脚本回读校验。
+
+```sh
+MDICT_ANALYSIS=/path/to/MdictKit/mdict-analysis uv run --script scripts/export_mdx.py
+```
+
+产物保存在 `work/mdx-v2/`。将 `FlashDict.zip` 解压到单独的目录，再用闪卡词典导入该目录。请将词条和目录所在的 `FlashDict.mdx` 与提供样式和脚本的 `FlashDict.mdd` 放在一起。`verification.json` 记录词条数、链接数和文件校验值。生成物不提交到 Git。
+
 ## 整批自动编纂
 
 准备[结构库](references/structure.md)，用 ChatGPT 账户登录 Codex CLI。下例全程使用 Codex 额度和内置网页搜索，无需 API 密钥。每批指定独立工作目录和完整词表。
