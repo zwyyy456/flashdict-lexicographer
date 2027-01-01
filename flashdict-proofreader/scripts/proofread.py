@@ -306,6 +306,11 @@ def cross_references(doc, db, links):
                 books[book] = stack.enter_context(closing(connect(db / (book + ".sqlite"))))
             meanings = target_meanings(books[book], links, book, page, target)
             head, entry = links.execute("SELECT head,entry FROM phrase WHERE book=? AND node=?", (book, target)).fetchone()
+            # Oxford can include the superscript homograph number in the
+            # printed head. Only strip it when both the page and markup agree.
+            if (book == "oaldpe" and head and head.startswith(page) and head[len(page):].isdigit()
+                    and any(tree.root == entry for tree in trees(books[book], book, page))):
+                head = page
             pos = [value.lstrip(", ") for value, in books[book].execute(
                 """SELECT n.value FROM nodes n JOIN nodes parent ON parent.id=n.parent_id
                    WHERE n.id BETWEEN ? AND (SELECT last_id FROM nodes WHERE id=?) AND n.kind='pos'

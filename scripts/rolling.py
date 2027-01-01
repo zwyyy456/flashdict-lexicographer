@@ -324,6 +324,8 @@ def revise(work, group, jobs, settings, db, *, feedback=None, limits=None, refer
                                   "recovery" if feedback else None)
             if references and self.word in references and FOCUS not in prompt:
                 prompt += "\n本地对照材料，核对原稿、归属和覆盖范围，不作外部引文。\n" + compact(references[self.word])
+            if phase == "修订":
+                prompt += '\n新增义用 ["fix","依据",1,[["add",1,{…}]]]。add 的句型用 patterns，groupPattern 仅用于 adopt。'
             if feedback and phase == "修订":
                 prompt += "\n前次未通过原因，仅供排查。\n" + compact(feedback[self.word])
             response = Future()

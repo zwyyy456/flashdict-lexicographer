@@ -912,6 +912,14 @@ def resolve_local(doc, cases, db, client, usage, folder):
                     reply = {k: reply[k] for k in active}
                 if not isinstance(reply, dict) or reply.keys() != active.keys():
                     raise ValueError(f"须逐项裁定 {list(active)}")
+                # An addition is an operation inside a fix. Canonicalize only
+                # this redundant wrapper before normal evidence and schema checks.
+                for key, row in reply.items():
+                    if (isinstance(row, list) and len(row) == 4 and row[0] == "add"
+                            and isinstance(row[3], list) and row[3]
+                            and all(isinstance(op, list) and len(op) == 3 and op[0] == "add"
+                                    for op in row[3])):
+                        reply[key] = ["fix", *row[1:]]
                 plan = {k: reply[k] if k in active else drafts.saved[k]["plan"] for k in cases}
                 try:
                     result = apply(plan)
